@@ -105,37 +105,37 @@
     "text": "43",
     "path": "sets.woe.color.white",
     "as": "int",
-    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is the small slice: 22 cards, not a guild set."
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
   },
   {
     "text": "42",
     "path": "sets.woe.color.blue",
     "as": "int",
-    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is the small slice: 22 cards, not a guild set."
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
   },
   {
     "text": "46",
     "path": "sets.woe.color.black",
     "as": "int",
-    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is the small slice: 22 cards, not a guild set."
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
   },
   {
     "text": "45",
     "path": "sets.woe.color.red",
     "as": "int",
-    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is the small slice: 22 cards, not a guild set."
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
   },
   {
     "text": "22",
     "path": "sets.woe.color.multicolor",
     "as": "int",
-    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is the small slice: 22 cards, not a guild set."
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
   },
   {
     "text": "20",
     "path": "sets.woe.color.colorless",
     "as": "int",
-    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is the small slice: 22 cards, not a guild set."
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
   },
   {
     "text": "1",
@@ -369,85 +369,85 @@
     "text": "2",
     "path": "sets.woe.curve_labels.2",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "52",
     "path": "sets.woe.curve.2",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "3",
     "path": "sets.woe.curve_labels.3",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "49",
     "path": "sets.woe.curve.3",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "7",
     "path": "sets.woe.fixing_lands",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "1",
     "path": "sets.woe.curve.7",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "34",
     "path": "sets.woe.keywords.0.count",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "31",
     "path": "sets.woe.removal",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "20",
     "path": "sets.woe.rarity.mythic",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "18",
     "path": "sets.woe.keywords.2.count",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "5",
     "path": "sets.woe.basics",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "39",
     "path": "decks.mtgjson-VirtueAndValor_WOC.land_count",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "50",
     "path": "sets.woe.layouts.adventure",
     "as": "int",
-    "context": "- Adding the 50 adventures to the 34 role-token cards and calling that a single mechanic. A card can be in either group, the other group, both, or neither."
+    "context": "- Adding the 50 adventures to the 34 role-token cards and calling that a single mechanic. A card can be in one group, both, or neither."
   },
   {
     "text": "34",
     "path": "sets.woe.keywords.0.count",
     "as": "int",
-    "context": "- Adding the 50 adventures to the 34 role-token cards and calling that a single mechanic. A card can be in either group, the other group, both, or neither."
+    "context": "- Adding the 50 adventures to the 34 role-token cards and calling that a single mechanic. A card can be in one group, both, or neither."
   },
   {
     "text": "20",
@@ -532,5 +532,11 @@
     "path": "sets.woe.fixing_lands",
     "as": "int",
     "context": "The booster rows came from the Scryfall default-cards bulk of 2026-11-01. A card stays when it has an English paper booster printing that is not a promo, a token, an art card, an oversized card, or a gold border. Basics are counted and then kept out of the 261. Removal matches the precon census, so blink is not removal. Fixing on this sheet is 19 cards, 7 of them lands. MTGJSON is the source of the commander list. No model ranked the keywords. The counting rules and the fan-content notice sit on the [method page](/method)."
+  },
+  {
+    "text": "one",
+    "path": "sets.woe.per_oracle",
+    "as": "words",
+    "context": "- Adding the 50 adventures to the 34 role-token cards and calling that a single mechanic. A card can be in one group, both, or neither."
   }
 ]

@@ -315,49 +315,49 @@
     "text": "25",
     "path": "sets.lci.keywords.0.count",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, which did not make the top of this note, is on 15 cards if you need the next keyword down."
+    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "22",
     "path": "sets.lci.rarity.mythic",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, which did not make the top of this note, is on 15 cards if you need the next keyword down."
+    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "19",
     "path": "sets.lci.keywords.2.count",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, which did not make the top of this note, is on 15 cards if you need the next keyword down."
+    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "16",
     "path": "sets.lci.curve.5",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, which did not make the top of this note, is on 15 cards if you need the next keyword down."
+    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, which did not make the top of this note, is on 15 cards if you need the next keyword down."
+    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "250",
     "path": "sets.lci.layouts.normal",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, which did not make the top of this note, is on 15 cards if you need the next keyword down."
+    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "286",
     "path": "sets.lci.cards",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, which did not make the top of this note, is on 15 cards if you need the next keyword down."
+    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "15",
     "path": "sets.lci.keywords.4.count",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, which did not make the top of this note, is on 15 cards if you need the next keyword down."
+    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "108",
@@ -387,31 +387,31 @@
     "text": "39",
     "path": "decks.mtgjson-VelociRampTor_LCC.land_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price. $107.34 is the Scryfall sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
   },
   {
     "text": "14",
     "path": "sets.lci.fixing_spells",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price. $107.34 is the Scryfall sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
   },
   {
     "text": "7",
     "path": "decks.mtgjson-VelociRampTor_LCC.draw_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price. $107.34 is the Scryfall sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-VelociRampTor_LCC.removal_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price. $107.34 is the Scryfall sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
   },
   {
     "text": "$107.34",
     "path": "decks.mtgjson-VelociRampTor_LCC.price_usd",
     "as": "usd",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price. $107.34 is the Scryfall sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
   },
   {
     "text": "37",
@@ -717,24 +717,42 @@
     "text": "189",
     "path": "sets.lci.curve_cards",
     "as": "int",
-    "context": "They include a common or uncommon that is not a land, at whatever mana value Scryfall stored. A transform card that is a land on the front face is a land and stays out of the 189. The 35 transform count is every rarity."
+    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "They include a common or uncommon that is not a land, at whatever mana value Scryfall stored. A transform card that is a land on the front face is a land and stays out of the 189. The 35 transform count is every rarity."
+    "context": "They include a common or uncommon that is not a land, at whatever mana value Scryfall stored. No transform card here is a land on its front face. The 35 transform count is every rarity."
   },
   {
     "text": "5",
     "path": "sets.lci.basics",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Method notes are on the [method page](/method)."
+    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
   },
   {
     "text": "286",
     "path": "sets.lci.cards",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Method notes are on the [method page](/method)."
+    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-VelociRampTor_LCC.removal_count",
+    "as": "int",
+    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
+  },
+  {
+    "text": "250",
+    "path": "sets.lci.layouts.normal",
+    "as": "int",
+    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
+  },
+  {
+    "text": "0",
+    "path": "sets.lci.outside_booster",
+    "as": "int",
+    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
   }
 ]

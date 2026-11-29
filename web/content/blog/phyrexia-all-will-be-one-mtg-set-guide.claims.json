@@ -303,31 +303,31 @@
     "text": "33",
     "path": "sets.one.keywords.0.count",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "32",
     "path": "sets.one.keywords.1.count",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "17",
     "path": "sets.one.keywords.2.count",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "10",
     "path": "sets.one.keywords.3.count",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "12",
@@ -627,18 +627,36 @@
     "text": "261",
     "path": "sets.one.cards",
     "as": "int",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
   },
   {
     "text": "one",
     "path": "sets.one.per_oracle",
     "as": "words",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+  },
+  {
+    "text": "26",
+    "path": "sets.one.color.multicolor",
+    "as": "int",
+    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+  },
+  {
+    "text": "40",
+    "path": "sets.one.color.colorless",
+    "as": "int",
+    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+  },
+  {
+    "text": "39",
+    "path": "sets.one.color.white",
+    "as": "int",
+    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
   }
 ]

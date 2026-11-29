@@ -135,31 +135,31 @@
     "text": "8",
     "path": "sets.afr.keywords.2.count",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "33",
     "path": "sets.afr.keywords.0.count",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "21",
     "path": "sets.afr.fixing",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "1",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "20",
     "path": "sets.afr.rarity.mythic",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "261",
@@ -285,55 +285,55 @@
     "text": "179",
     "path": "sets.afr.curve_cards",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "1",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "2",
     "path": "sets.afr.curve_labels.2",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "56",
     "path": "sets.afr.curve.2",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "42",
     "path": "sets.afr.curve.3",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "3",
     "path": "sets.afr.curve.7",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "43",
     "path": "sets.afr.color.red",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "24",
     "path": "sets.afr.color.multicolor",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "22",
     "path": "sets.afr.color.colorless",
     "as": "int",
-    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice."
   },
   {
     "text": "38",
@@ -567,6 +567,12 @@
     "text": "0",
     "path": "sets.afr.curve.0",
     "as": "int",
-    "context": "Booster rows from the Scryfall default-cards bulk dated 2026-11-01. English paper only, promo and token rows dropped, alternate arts collapsed. The outside-booster count for this set code is 0. MTGJSON supplied Aura of Courage, and the draw, ramp, and removal figures are the precon census, not a fresh reading of the box. No model picked venture over pack tactics. The rule text is on the [method page](/method)."
+    "context": "Booster rows from the Scryfall default-cards bulk dated 2026-11-01. English paper only, promo and token rows dropped, alternate arts collapsed. The outside-booster count for this set code is 0. MTGJSON supplied Aura of Courage, and the draw, ramp, and removal figures are the precon census, not a fresh reading of the box. No model picked venture over pack tactics. The class layout is 12. The rule text is on the [method page](/method)."
+  },
+  {
+    "text": "12",
+    "path": "sets.afr.layouts.class",
+    "as": "int",
+    "context": "Booster rows from the Scryfall default-cards bulk dated 2026-11-01. English paper only, promo and token rows dropped, alternate arts collapsed. The outside-booster count for this set code is 0. MTGJSON supplied Aura of Courage, and the draw, ramp, and removal figures are the precon census, not a fresh reading of the box. No model picked venture over pack tactics. The class layout is 12. The rule text is on the [method page](/method)."
   }
 ]

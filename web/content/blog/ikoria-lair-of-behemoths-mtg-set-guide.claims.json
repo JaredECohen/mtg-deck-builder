@@ -135,25 +135,25 @@
     "text": "111",
     "path": "sets.iko.rarity.common",
     "as": "int",
-    "context": "Rarity is the other oddity. Commons are 111. Rares are 53 and mythics are 15. Uncommons stay at 80."
+    "context": "Commons are 111, more than any other premier sheet in this batch. Rares are 53 and mythics are 15. Uncommons stay at 80."
   },
   {
     "text": "53",
     "path": "sets.iko.rarity.rare",
     "as": "int",
-    "context": "Rarity is the other oddity. Commons are 111. Rares are 53 and mythics are 15. Uncommons stay at 80."
+    "context": "Commons are 111, more than any other premier sheet in this batch. Rares are 53 and mythics are 15. Uncommons stay at 80."
   },
   {
     "text": "15",
     "path": "sets.iko.rarity.mythic",
     "as": "int",
-    "context": "Rarity is the other oddity. Commons are 111. Rares are 53 and mythics are 15. Uncommons stay at 80."
+    "context": "Commons are 111, more than any other premier sheet in this batch. Rares are 53 and mythics are 15. Uncommons stay at 80."
   },
   {
     "text": "80",
     "path": "sets.iko.rarity.uncommon",
     "as": "int",
-    "context": "Rarity is the other oddity. Commons are 111. Rares are 53 and mythics are 15. Uncommons stay at 80."
+    "context": "Commons are 111, more than any other premier sheet in this batch. Rares are 53 and mythics are 15. Uncommons stay at 80."
   },
   {
     "text": "35",
@@ -339,49 +339,43 @@
     "text": "180",
     "path": "sets.iko.curve_cards",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The cycling commons are not all one-drops. The 7 column is 4 spells."
+    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
   },
   {
     "text": "2",
     "path": "sets.iko.curve_labels.2",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The cycling commons are not all one-drops. The 7 column is 4 spells."
+    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
   },
   {
     "text": "3",
     "path": "sets.iko.curve_labels.3",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The cycling commons are not all one-drops. The 7 column is 4 spells."
+    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
   },
   {
     "text": "52",
     "path": "sets.iko.curve.3",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The cycling commons are not all one-drops. The 7 column is 4 spells."
+    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
   },
   {
     "text": "48",
     "path": "sets.iko.curve.2",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The cycling commons are not all one-drops. The 7 column is 4 spells."
-  },
-  {
-    "text": "one",
-    "path": "sets.iko.per_oracle",
-    "as": "words",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The cycling commons are not all one-drops. The 7 column is 4 spells."
+    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
   },
   {
     "text": "7",
     "path": "sets.iko.curve_labels.7",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The cycling commons are not all one-drops. The 7 column is 4 spells."
+    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
   },
   {
     "text": "4",
     "path": "sets.iko.curve.7",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The cycling commons are not all one-drops. The 7 column is 4 spells."
+    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
   },
   {
     "text": "38",

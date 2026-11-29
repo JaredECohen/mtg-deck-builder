@@ -117,49 +117,49 @@
     "text": "141",
     "path": "sets.clb.rarity.common",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. The special row is the last of those rarities. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
   },
   {
     "text": "120",
     "path": "sets.clb.rarity.uncommon",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. The special row is the last of those rarities. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
   },
   {
     "text": "77",
     "path": "sets.clb.rarity.rare",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. The special row is the last of those rarities. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
   },
   {
     "text": "22",
     "path": "sets.clb.rarity.mythic",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. The special row is the last of those rarities. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
   },
   {
     "text": "1",
     "path": "sets.clb.per_oracle",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. The special row is the last of those rarities. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. The special row is the last of those rarities. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
   },
   {
     "text": "2",
     "path": "sets.clb.curve_labels.2",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. The special row is the last of those rarities. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
   },
   {
     "text": "285",
     "path": "sets.clb.outside_booster",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. The special row is the last of those rarities. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
   },
   {
     "text": "1",
@@ -351,31 +351,31 @@
     "text": "28",
     "path": "sets.clb.removal",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. Some of those adventure cards also goad or make treasure. Adding 25 to 13 double-counts any card that is both."
+    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
   },
   {
     "text": "27",
     "path": "sets.clb.keywords.1.count",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. Some of those adventure cards also goad or make treasure. Adding 25 to 13 double-counts any card that is both."
+    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
   },
   {
     "text": "13",
     "path": "sets.clb.keywords.2.count",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. Some of those adventure cards also goad or make treasure. Adding 25 to 13 double-counts any card that is both."
+    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
   },
   {
     "text": "9",
     "path": "sets.clb.keywords.3.count",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. Some of those adventure cards also goad or make treasure. Adding 25 to 13 double-counts any card that is both."
+    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
   },
   {
     "text": "25",
     "path": "sets.clb.layouts.adventure",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. Some of those adventure cards also goad or make treasure. Adding 25 to 13 double-counts any card that is both."
+    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
   },
   {
     "text": "0",
@@ -543,7 +543,7 @@
     "text": "$155.32",
     "path": "decks.mtgjson-MindFlayarrrs_CLB.price_usd",
     "as": "usd",
-    "context": "- Using the mill guide's product price as $155.32. This page's dollar figure is the Scryfall sum. The deck block is the printing price."
+    "context": "- Using the deck block's MTGJSON price as $155.32. This page's dollar figure is the Scryfall sum."
   },
   {
     "text": "12",
@@ -580,5 +580,11 @@
     "path": "sets.clb.outside_booster",
     "as": "int",
     "context": "Scryfall default-cards, bulk 2026-11-01. A row joins the 361 when an English paper printing has booster set and is not a promo, token, or gold-bordered oversized card. The 285 are the other paper oracle cards in the set code. MTGJSON supplied Mind Flayarrrs. Removal follows the precon census, so a blink effect is excluded and Lightning Bolt is included. No model chose the keyword order. The [method page](/method) has the rest of the rule."
+  },
+  {
+    "text": "one",
+    "path": "sets.clb.per_oracle",
+    "as": "words",
+    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
   }
 ]
