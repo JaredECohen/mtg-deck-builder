@@ -3,91 +3,91 @@
     "text": "261",
     "path": "sets.one.cards",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "39",
     "path": "sets.one.color.red",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "26",
     "path": "sets.one.color.multicolor",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "40",
     "path": "sets.one.color.colorless",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "101",
     "path": "sets.one.rarity.common",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "80",
     "path": "sets.one.rarity.uncommon",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "60",
     "path": "sets.one.rarity.rare",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "20",
     "path": "sets.one.rarity.mythic",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "The Phyrexia booster census is 261 cards, and the mono-color split is flat in the data, not as a slogan. White, blue, black, red, and green each have 39 cards. Magic: The Gathering (MTG) sheets are often lopsided by a mechanic that lives in a single color. This sheet is not. Multicolor is 26. Colorless is 40, a hair past each mono color. Rarity is the ordinary premier shape: 101 commons, 80 uncommons, 60 rares, 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
   },
   {
     "text": "33",
     "path": "sets.one.keywords.0.count",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. The for-mirrodin keyword is on 10. Compleated is on 5. The commander deck boxed on 2023-02-10 does not carry that poison package as its identity. Rebellion Rising, commanded by Neyali, Suns' Vanguard, is a red-white token list with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list itself is on [commander precon stats](/commander-precons/stats)."
+    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
   },
   {
     "text": "32",
     "path": "sets.one.keywords.1.count",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. The for-mirrodin keyword is on 10. Compleated is on 5. The commander deck boxed on 2023-02-10 does not carry that poison package as its identity. Rebellion Rising, commanded by Neyali, Suns' Vanguard, is a red-white token list with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list itself is on [commander precon stats](/commander-precons/stats)."
+    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
   },
   {
     "text": "17",
     "path": "sets.one.keywords.2.count",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. The for-mirrodin keyword is on 10. Compleated is on 5. The commander deck boxed on 2023-02-10 does not carry that poison package as its identity. Rebellion Rising, commanded by Neyali, Suns' Vanguard, is a red-white token list with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list itself is on [commander precon stats](/commander-precons/stats)."
+    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
   },
   {
     "text": "10",
     "path": "sets.one.keywords.3.count",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. The for-mirrodin keyword is on 10. Compleated is on 5. The commander deck boxed on 2023-02-10 does not carry that poison package as its identity. Rebellion Rising, commanded by Neyali, Suns' Vanguard, is a red-white token list with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list itself is on [commander precon stats](/commander-precons/stats)."
+    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. The for-mirrodin keyword is on 10. Compleated is on 5. The commander deck boxed on 2023-02-10 does not carry that poison package as its identity. Rebellion Rising, commanded by Neyali, Suns' Vanguard, is a red-white token list with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list itself is on [commander precon stats](/commander-precons/stats)."
+    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-RebellionRising_ONC.ramp_count",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. The for-mirrodin keyword is on 10. Compleated is on 5. The commander deck boxed on 2023-02-10 does not carry that poison package as its identity. Rebellion Rising, commanded by Neyali, Suns' Vanguard, is a red-white token list with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list itself is on [commander precon stats](/commander-precons/stats)."
+    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
   },
   {
     "text": "39",
@@ -303,31 +303,31 @@
     "text": "33",
     "path": "sets.one.keywords.0.count",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards means the oil mechanic and the poison mechanic are the same order of magnitude. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated on 5 cards is a rare-shaped word, not a common theme. The for-mirrodin keyword on 10 cards is the rebel-equipment package, closer to the commander deck's world than toxic is."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "32",
     "path": "sets.one.keywords.1.count",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards means the oil mechanic and the poison mechanic are the same order of magnitude. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated on 5 cards is a rare-shaped word, not a common theme. The for-mirrodin keyword on 10 cards is the rebel-equipment package, closer to the commander deck's world than toxic is."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "17",
     "path": "sets.one.keywords.2.count",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards means the oil mechanic and the poison mechanic are the same order of magnitude. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated on 5 cards is a rare-shaped word, not a common theme. The for-mirrodin keyword on 10 cards is the rebel-equipment package, closer to the commander deck's world than toxic is."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards means the oil mechanic and the poison mechanic are the same order of magnitude. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated on 5 cards is a rare-shaped word, not a common theme. The for-mirrodin keyword on 10 cards is the rebel-equipment package, closer to the commander deck's world than toxic is."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "10",
     "path": "sets.one.keywords.3.count",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards means the oil mechanic and the poison mechanic are the same order of magnitude. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated on 5 cards is a rare-shaped word, not a common theme. The for-mirrodin keyword on 10 cards is the rebel-equipment package, closer to the commander deck's world than toxic is."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. A deck that proliferates without a corrupted payoff is using the larger keyword. A deck that waits for corrupted is on the smaller keyword. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
   },
   {
     "text": "12",
@@ -339,121 +339,139 @@
     "text": "38",
     "path": "decks.mtgjson-RebellionRising_ONC.land_count",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. That $75.53 is not the number in the deck block. The block is the MTGJSON product printing."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-RebellionRising_ONC.ramp_count",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. That $75.53 is not the number in the deck block. The block is the MTGJSON product printing."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
   },
   {
     "text": "10",
     "path": "sets.one.keywords.3.count",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. That $75.53 is not the number in the deck block. The block is the MTGJSON product printing."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. That $75.53 is not the number in the deck block. The block is the MTGJSON product printing."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
   },
   {
     "text": "7",
     "path": "sets.one.fixing_spells",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. That $75.53 is not the number in the deck block. The block is the MTGJSON product printing."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
   },
   {
     "text": "$75.53",
     "path": "decks.mtgjson-RebellionRising_ONC.price_usd",
     "as": "usd",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. That $75.53 is not the number in the deck block. The block is the MTGJSON product printing."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
   },
   {
     "text": "32",
     "path": "sets.one.keywords.1.count",
     "as": "int",
-    "context": "Neyali, Suns' Vanguard does not have toxic. The [precon census](/blog/precon-lands-ramp-draw) scores the list as tokens and creatures, not as a poison deck. Bringing the 32 toxic cards from the booster sheet into this box is a modification. The published removal count stays 5 until those cards are actually in the list."
+    "context": "Rebellion Rising's colors are red and white. The [precon census](/blog/precon-lands-ramp-draw) scores its lands, ramp, draw, and removal. It does not score toxic. Moving the sheet's 32 toxic cards into the box would be a new list. The printed removal count stays 5 until the list changes."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "Neyali, Suns' Vanguard does not have toxic. The [precon census](/blog/precon-lands-ramp-draw) scores the list as tokens and creatures, not as a poison deck. Bringing the 32 toxic cards from the booster sheet into this box is a modification. The published removal count stays 5 until those cards are actually in the list."
+    "context": "Rebellion Rising's colors are red and white. The [precon census](/blog/precon-lands-ramp-draw) scores its lands, ramp, draw, and removal. It does not score toxic. Moving the sheet's 32 toxic cards into the box would be a new list. The printed removal count stays 5 until the list changes."
   },
   {
     "text": "39",
-    "path": "sets.one.color.red",
+    "path": "sets.one.color.white",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "50",
     "path": "sets.one.curve.2",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "2",
     "path": "sets.one.curve.7",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "42",
     "path": "sets.one.curve.3",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "3",
     "path": "sets.one.curve_labels.3",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "32",
     "path": "sets.one.keywords.1.count",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "33",
     "path": "sets.one.keywords.0.count",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "17",
     "path": "sets.one.keywords.2.count",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "35",
     "path": "sets.one.removal",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-RebellionRising_ONC.land_count",
     "as": "int",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "$75.53",
     "path": "decks.mtgjson-RebellionRising_ONC.price_usd",
     "as": "usd",
-    "context": "Because every mono color is 39, a draft seat cannot wait for the set to hand it a weak color. The 50 spells at mana value 2 and the 42 at mana value 3 are spread across that flat split. Toxic on 32 cards and proliferate on 33 are large enough to show up in more than a single color, which is the point of the 39s. Corrupted on 17 cards is the payoff you do not get for free just because you proliferated. Rebellion Rising's 5 removal cards will not answer the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet."
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+  },
+  {
+    "text": "15",
+    "path": "sets.one.fixing",
+    "as": "int",
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+  },
+  {
+    "text": "8",
+    "path": "sets.one.fixing_lands",
+    "as": "int",
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+  },
+  {
+    "text": "12",
+    "path": "sets.one.removal_commons",
+    "as": "int",
+    "context": "Every mono color is 39, so the color columns do not pick a weak color for you. The 50 spells at mana value 2 and the 42 at mana value 3 sit on that flat split. Toxic is on 32 cards and proliferate is on 33. Corrupted on 17 cards is the smaller payoff, and it cares about poison counters you already have. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. The booster is the oil sheet. Fixing on that sheet is 15 cards, and 8 of them are lands. The 12 common removal spells are the interaction a draft seat can count on. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "39",
@@ -462,28 +480,28 @@
     "context": "- Averaging the colors and then saying a single color is the set. Each mono color is 39."
   },
   {
-    "text": "65",
-    "path": "decks.mtgjson-HatsuneMiku_SLD.nonland_count",
-    "as": "int",
-    "context": "- Adding toxic and proliferate into a single 65-card mechanic. They are 32 and 33, and a card can be both, so the sum double-counts."
-  },
-  {
     "text": "32",
     "path": "sets.one.keywords.1.count",
     "as": "int",
-    "context": "- Adding toxic and proliferate into a single 65-card mechanic. They are 32 and 33, and a card can be both, so the sum double-counts."
+    "context": "- Adding the 32 toxic cards to the 33 proliferate cards and calling the total a single mechanic. A card can be both, so the addition double-counts."
   },
   {
     "text": "33",
     "path": "sets.one.keywords.0.count",
     "as": "int",
-    "context": "- Adding toxic and proliferate into a single 65-card mechanic. They are 32 and 33, and a card can be both, so the sum double-counts."
+    "context": "- Adding the 32 toxic cards to the 33 proliferate cards and calling the total a single mechanic. A card can be both, so the addition double-counts."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "- Expecting Rebellion Rising to be the poison deck. Its removal count is 5, and its colors are red and white."
+    "context": "- Treating Rebellion Rising's 5 removal cards as the sheet's removal. The booster has 35."
+  },
+  {
+    "text": "35",
+    "path": "sets.one.removal",
+    "as": "int",
+    "context": "- Treating Rebellion Rising's 5 removal cards as the sheet's removal. The booster has 35."
   },
   {
     "text": "$75.53",
@@ -507,19 +525,13 @@
     "text": "261",
     "path": "sets.one.cards",
     "as": "int",
-    "context": "Because namong the 261 booster cards used a special layout value in this bulk. The mechanics are keywords on ordinary cards. Proliferate does not need a transform face."
+    "context": "Because none of the 261 booster cards used a special layout in this bulk. The mechanics are keywords on ordinary cards. Proliferate does not need a transform face."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
     "context": "### Where is the 5 removal measured?"
-  },
-  {
-    "text": "11",
-    "path": "summary.color_identity.1.decks",
-    "as": "int",
-    "context": "On Rebellion Rising's mainboard, with the precon removal rule, in the census built from MTGJSON and the Scryfall oracle bulk of 2026-11-01. The sheet's 35 removal cards are a different pile. They are draft cards, not the precon."
   },
   {
     "text": "35",
@@ -530,12 +542,6 @@
   {
     "text": "261",
     "path": "sets.one.cards",
-    "as": "int",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The published name of this set includes the word one. The census still keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. The [method page](/method) states the removal rule, including why blink is out."
-  },
-  {
-    "text": "11",
-    "path": "summary.color_identity.1.decks",
     "as": "int",
     "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The published name of this set includes the word one. The census still keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. The [method page](/method) states the removal rule, including why blink is out."
   },

@@ -3,85 +3,79 @@
     "text": "265",
     "path": "sets.znr.cards",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "36",
     "path": "sets.znr.layouts.modal_dfc",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "229",
     "path": "sets.znr.layouts.normal",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "101",
     "path": "sets.znr.rarity.common",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "80",
     "path": "sets.znr.rarity.uncommon",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "64",
     "path": "sets.znr.rarity.rare",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "20",
-    "path": "sets.znr.curve.4",
+    "path": "sets.znr.rarity.mythic",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "5",
     "path": "sets.znr.basics",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "38",
     "path": "sets.znr.color.red",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "25",
     "path": "sets.znr.keywords.1.count",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "2",
     "path": "sets.znr.curve_labels.2",
     "as": "int",
-    "context": "Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced cards. That layout is the sheet's structural fact. Magic: The Gathering (MTG) still filed the rest as ordinary cards: 229 of the 265. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The rare count is 64, and the modal cards sit beside that rare slot rather than replacing it. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. Nothing else in the non-evergreen keyword list is in that range. Fight is on 2 cards, which is a rounding error next to kicker."
-  },
-  {
-    "text": "25",
-    "path": "sets.znr.keywords.1.count",
-    "as": "int",
-    "context": "The commander release on 2020-09-25 boxed separate plans. Land's Wrath, commanded by Obuun, Mul Daya Ancestor, ramps with 14. Sneak Attack, commanded by Anowon, the Ruin Thief, ramps with 7 and is the mill-leaning list covered again in the [mill guide](/blog/mill-deck-guide). Both are rows on [commander precon stats](/commander-precons/stats)."
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. The 36 modal cards are not a substitute for the 64 rares. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-LandSWrath_ZNC.ramp_count",
     "as": "int",
-    "context": "The commander release on 2020-09-25 boxed separate plans. Land's Wrath, commanded by Obuun, Mul Daya Ancestor, ramps with 14. Sneak Attack, commanded by Anowon, the Ruin Thief, ramps with 7 and is the mill-leaning list covered again in the [mill guide](/blog/mill-deck-guide). Both are rows on [commander precon stats](/commander-precons/stats)."
+    "context": "The Commander decks from 2020-09-25 are Land's Wrath and Sneak Attack. Land's Wrath, commanded by Obuun, Mul Daya Ancestor, is green, red, and white, and ramps with 14. Sneak Attack, commanded by Anowon, the Ruin Thief, is blue and black, ramps with 7, and is the mill-leaning list in the [mill guide](/blog/mill-deck-guide). Both rows are on [commander precon stats](/commander-precons/stats)."
   },
   {
     "text": "7",
     "path": "sets.znr.curve_labels.7",
     "as": "int",
-    "context": "The commander release on 2020-09-25 boxed separate plans. Land's Wrath, commanded by Obuun, Mul Daya Ancestor, ramps with 14. Sneak Attack, commanded by Anowon, the Ruin Thief, ramps with 7 and is the mill-leaning list covered again in the [mill guide](/blog/mill-deck-guide). Both are rows on [commander precon stats](/commander-precons/stats)."
+    "context": "The Commander decks from 2020-09-25 are Land's Wrath and Sneak Attack. Land's Wrath, commanded by Obuun, Mul Daya Ancestor, is green, red, and white, and ramps with 14. Sneak Attack, commanded by Anowon, the Ruin Thief, is blue and black, ramps with 7, and is the mill-leaning list in the [mill guide](/blog/mill-deck-guide). Both rows are on [commander precon stats](/commander-precons/stats)."
   },
   {
     "text": "229",
@@ -99,13 +93,13 @@
     "text": "36",
     "path": "sets.znr.layouts.modal_dfc",
     "as": "int",
-    "context": "36 modal cards are not all lands, and they are not all rares. The rare count is 64. The modal count is 36. Use the 36 when the question is how many cards flip. Use the 64 when the question is how many rares are in the boosters."
+    "context": "The 36 modal cards are colorless lands. They are not all rares. The rare count on the sheet is 64. Use the 36 when the question is how many cards have a second face. Use the 64 when the question is how many rares are in the boosters."
   },
   {
     "text": "64",
     "path": "sets.znr.rarity.rare",
     "as": "int",
-    "context": "36 modal cards are not all lands, and they are not all rares. The rare count is 64. The modal count is 36. Use the 36 when the question is how many cards flip. Use the 64 when the question is how many rares are in the boosters."
+    "context": "The 36 modal cards are colorless lands. They are not all rares. The rare count on the sheet is 64. Use the 36 when the question is how many cards have a second face. Use the 64 when the question is how many rares are in the boosters."
   },
   {
     "text": "1",
@@ -195,73 +189,73 @@
     "text": "180",
     "path": "sets.znr.curve_cards",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "57",
     "path": "sets.znr.curve.2",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "2",
     "path": "sets.znr.curve_labels.2",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "50",
     "path": "sets.znr.curve.3",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "3",
     "path": "sets.znr.curve_labels.3",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "20",
     "path": "sets.znr.curve.4",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "4",
     "path": "sets.znr.curve_labels.4",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "1",
-    "path": "sets.znr.curve.7",
+    "path": "decks.mtgjson-LandSWrath_ZNC.removal_cards.0.quantity",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "13",
     "path": "sets.znr.removal_commons",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "27",
-    "path": "sets.znr.curve.1",
+    "path": "sets.znr.removal",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "14",
     "path": "sets.znr.fixing",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "8",
-    "path": "sets.znr.curve.6",
+    "path": "sets.znr.fixing_lands",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so the pathway-style lands are a real part of the fixing and not the whole of it."
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
   },
   {
     "text": "265",
@@ -297,31 +291,31 @@
     "text": "38",
     "path": "sets.znr.color.red",
     "as": "int",
-    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. There is no second pile of commander-only reprints hiding in the same set code the way a commander-draft set has."
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
   },
   {
     "text": "25",
     "path": "sets.znr.keywords.1.count",
     "as": "int",
-    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. There is no second pile of commander-only reprints hiding in the same set code the way a commander-draft set has."
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
   },
   {
     "text": "0",
     "path": "sets.znr.curve.0",
     "as": "int",
-    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. There is no second pile of commander-only reprints hiding in the same set code the way a commander-draft set has."
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
   },
   {
     "text": "265",
     "path": "sets.znr.cards",
     "as": "int",
-    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. There is no second pile of commander-only reprints hiding in the same set code the way a commander-draft set has."
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
   },
   {
     "text": "5",
     "path": "sets.znr.basics",
     "as": "int",
-    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. There is no second pile of commander-only reprints hiding in the same set code the way a commander-draft set has."
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
   },
   {
     "text": "37",
@@ -343,7 +337,7 @@
   },
   {
     "text": "8",
-    "path": "sets.znr.curve.6",
+    "path": "sets.znr.fixing_lands",
     "as": "int",
     "context": "Land's Wrath plays 37 lands, 14 ramp, 9 draw, and 8 removal. The Scryfall sum is $30.35, fully priced. That is a cheap complete sum next to the other precons in this batch. Ramp at 14 is the landfall deck doing the thing the keyword is for. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of that plan. The deck block price is the MTGJSON product printing, not $30.35."
   },
@@ -397,7 +391,7 @@
   },
   {
     "text": "8",
-    "path": "sets.znr.curve.6",
+    "path": "sets.znr.fixing_lands",
     "as": "int",
     "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
   },
@@ -417,49 +411,49 @@
     "text": "38",
     "path": "sets.znr.color.red",
     "as": "int",
-    "context": "Kicker on 38 cards is a mana-value decision: the spell is cheap, and the kicker is a later payment. Landfall on 25 cards does not care how you paid. It cares that a land entered. The 36 modal cards are a third decision, because the back face is a land often enough to push colorless to 53. Land's Wrath, with 14 ramp and a $30.35 sum, is the landfall plan in a box. Sneak Attack, with 7 ramp and a $41.70 sum, is not. A reader who buys the cheaper sum is buying the land deck. The mill list costs more in this Scryfall file and ramps less."
+    "context": "Kicker on 38 cards is a later payment on a spell you can also cast cheaply. Landfall on 25 cards cares that a land entered, not how you paid for a spell. The 36 modal cards are colorless lands, and colorless on the sheet is 53. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less. Those are different decks, and the prices should stay on the deck they belong to. Modal cards and kicker do different jobs. A modal card changes which face you play. Kicker adds a payment to a spell you already chose."
   },
   {
     "text": "25",
     "path": "sets.znr.keywords.1.count",
     "as": "int",
-    "context": "Kicker on 38 cards is a mana-value decision: the spell is cheap, and the kicker is a later payment. Landfall on 25 cards does not care how you paid. It cares that a land entered. The 36 modal cards are a third decision, because the back face is a land often enough to push colorless to 53. Land's Wrath, with 14 ramp and a $30.35 sum, is the landfall plan in a box. Sneak Attack, with 7 ramp and a $41.70 sum, is not. A reader who buys the cheaper sum is buying the land deck. The mill list costs more in this Scryfall file and ramps less."
+    "context": "Kicker on 38 cards is a later payment on a spell you can also cast cheaply. Landfall on 25 cards cares that a land entered, not how you paid for a spell. The 36 modal cards are colorless lands, and colorless on the sheet is 53. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less. Those are different decks, and the prices should stay on the deck they belong to. Modal cards and kicker do different jobs. A modal card changes which face you play. Kicker adds a payment to a spell you already chose."
   },
   {
     "text": "36",
     "path": "sets.znr.layouts.modal_dfc",
     "as": "int",
-    "context": "Kicker on 38 cards is a mana-value decision: the spell is cheap, and the kicker is a later payment. Landfall on 25 cards does not care how you paid. It cares that a land entered. The 36 modal cards are a third decision, because the back face is a land often enough to push colorless to 53. Land's Wrath, with 14 ramp and a $30.35 sum, is the landfall plan in a box. Sneak Attack, with 7 ramp and a $41.70 sum, is not. A reader who buys the cheaper sum is buying the land deck. The mill list costs more in this Scryfall file and ramps less."
+    "context": "Kicker on 38 cards is a later payment on a spell you can also cast cheaply. Landfall on 25 cards cares that a land entered, not how you paid for a spell. The 36 modal cards are colorless lands, and colorless on the sheet is 53. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less. Those are different decks, and the prices should stay on the deck they belong to. Modal cards and kicker do different jobs. A modal card changes which face you play. Kicker adds a payment to a spell you already chose."
   },
   {
     "text": "53",
     "path": "sets.znr.color.colorless",
     "as": "int",
-    "context": "Kicker on 38 cards is a mana-value decision: the spell is cheap, and the kicker is a later payment. Landfall on 25 cards does not care how you paid. It cares that a land entered. The 36 modal cards are a third decision, because the back face is a land often enough to push colorless to 53. Land's Wrath, with 14 ramp and a $30.35 sum, is the landfall plan in a box. Sneak Attack, with 7 ramp and a $41.70 sum, is not. A reader who buys the cheaper sum is buying the land deck. The mill list costs more in this Scryfall file and ramps less."
+    "context": "Kicker on 38 cards is a later payment on a spell you can also cast cheaply. Landfall on 25 cards cares that a land entered, not how you paid for a spell. The 36 modal cards are colorless lands, and colorless on the sheet is 53. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less. Those are different decks, and the prices should stay on the deck they belong to. Modal cards and kicker do different jobs. A modal card changes which face you play. Kicker adds a payment to a spell you already chose."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-LandSWrath_ZNC.ramp_count",
     "as": "int",
-    "context": "Kicker on 38 cards is a mana-value decision: the spell is cheap, and the kicker is a later payment. Landfall on 25 cards does not care how you paid. It cares that a land entered. The 36 modal cards are a third decision, because the back face is a land often enough to push colorless to 53. Land's Wrath, with 14 ramp and a $30.35 sum, is the landfall plan in a box. Sneak Attack, with 7 ramp and a $41.70 sum, is not. A reader who buys the cheaper sum is buying the land deck. The mill list costs more in this Scryfall file and ramps less."
+    "context": "Kicker on 38 cards is a later payment on a spell you can also cast cheaply. Landfall on 25 cards cares that a land entered, not how you paid for a spell. The 36 modal cards are colorless lands, and colorless on the sheet is 53. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less. Those are different decks, and the prices should stay on the deck they belong to. Modal cards and kicker do different jobs. A modal card changes which face you play. Kicker adds a payment to a spell you already chose."
   },
   {
     "text": "$30.35",
     "path": "decks.mtgjson-LandSWrath_ZNC.price_usd",
     "as": "usd",
-    "context": "Kicker on 38 cards is a mana-value decision: the spell is cheap, and the kicker is a later payment. Landfall on 25 cards does not care how you paid. It cares that a land entered. The 36 modal cards are a third decision, because the back face is a land often enough to push colorless to 53. Land's Wrath, with 14 ramp and a $30.35 sum, is the landfall plan in a box. Sneak Attack, with 7 ramp and a $41.70 sum, is not. A reader who buys the cheaper sum is buying the land deck. The mill list costs more in this Scryfall file and ramps less."
+    "context": "Kicker on 38 cards is a later payment on a spell you can also cast cheaply. Landfall on 25 cards cares that a land entered, not how you paid for a spell. The 36 modal cards are colorless lands, and colorless on the sheet is 53. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less. Those are different decks, and the prices should stay on the deck they belong to. Modal cards and kicker do different jobs. A modal card changes which face you play. Kicker adds a payment to a spell you already chose."
   },
   {
     "text": "7",
     "path": "sets.znr.curve_labels.7",
     "as": "int",
-    "context": "Kicker on 38 cards is a mana-value decision: the spell is cheap, and the kicker is a later payment. Landfall on 25 cards does not care how you paid. It cares that a land entered. The 36 modal cards are a third decision, because the back face is a land often enough to push colorless to 53. Land's Wrath, with 14 ramp and a $30.35 sum, is the landfall plan in a box. Sneak Attack, with 7 ramp and a $41.70 sum, is not. A reader who buys the cheaper sum is buying the land deck. The mill list costs more in this Scryfall file and ramps less."
+    "context": "Kicker on 38 cards is a later payment on a spell you can also cast cheaply. Landfall on 25 cards cares that a land entered, not how you paid for a spell. The 36 modal cards are colorless lands, and colorless on the sheet is 53. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less. Those are different decks, and the prices should stay on the deck they belong to. Modal cards and kicker do different jobs. A modal card changes which face you play. Kicker adds a payment to a spell you already chose."
   },
   {
     "text": "$41.70",
     "path": "decks.mtgjson-SneakAttack_ZNC.price_usd",
     "as": "usd",
-    "context": "Kicker on 38 cards is a mana-value decision: the spell is cheap, and the kicker is a later payment. Landfall on 25 cards does not care how you paid. It cares that a land entered. The 36 modal cards are a third decision, because the back face is a land often enough to push colorless to 53. Land's Wrath, with 14 ramp and a $30.35 sum, is the landfall plan in a box. Sneak Attack, with 7 ramp and a $41.70 sum, is not. A reader who buys the cheaper sum is buying the land deck. The mill list costs more in this Scryfall file and ramps less."
+    "context": "Kicker on 38 cards is a later payment on a spell you can also cast cheaply. Landfall on 25 cards cares that a land entered, not how you paid for a spell. The 36 modal cards are colorless lands, and colorless on the sheet is 53. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less. Those are different decks, and the prices should stay on the deck they belong to. Modal cards and kicker do different jobs. A modal card changes which face you play. Kicker adds a payment to a spell you already chose."
   },
   {
     "text": "36",
@@ -522,16 +516,16 @@
     "context": "### Do the 180 spells include the modal lands?"
   },
   {
-    "text": "180",
-    "path": "sets.znr.curve_cards",
-    "as": "int",
-    "context": "A modal card that is a land on its front face is a land, and lands are out of the 180. A modal spell that is not a land stays in, at Scryfall's mana value. The 36 count is every rarity and every card type."
-  },
-  {
     "text": "36",
     "path": "sets.znr.layouts.modal_dfc",
     "as": "int",
-    "context": "A modal card that is a land on its front face is a land, and lands are out of the 180. A modal spell that is not a land stays in, at Scryfall's mana value. The 36 count is every rarity and every card type."
+    "context": "No. All 36 modal cards are lands, and lands stay out of the 180. The 36 count includes every rarity."
+  },
+  {
+    "text": "180",
+    "path": "sets.znr.curve_cards",
+    "as": "int",
+    "context": "No. All 36 modal cards are lands, and lands stay out of the 180. The 36 count includes every rarity."
   },
   {
     "text": "64",
@@ -543,35 +537,29 @@
     "text": "64",
     "path": "sets.znr.rarity.rare",
     "as": "int",
-    "context": "Because that is how many booster cards have rarity rare after alternate printings collapse. The census does not subtract \"the ones that are lands.\" Lands that are rare are in the 64."
+    "context": "Because that is how many booster cards have rarity rare after alternate printings collapse. Lands that are rare stay in the 64. The 36 modal lands are a different count."
+  },
+  {
+    "text": "36",
+    "path": "sets.znr.layouts.modal_dfc",
+    "as": "int",
+    "context": "Because that is how many booster cards have rarity rare after alternate printings collapse. Lands that are rare stay in the 64. The 36 modal lands are a different count."
   },
   {
     "text": "$30.35",
     "path": "decks.mtgjson-LandSWrath_ZNC.price_usd",
     "as": "usd",
-    "context": "No. $30.35 and $41.70 are Scryfall nonfoil sums on the bulk of 2026-11-01. Each deck block is the MTGJSON printing receipt for that product."
+    "context": "No. $30.35 and $41.70 are Scryfall sums from 2026-11-01. Each deck block is the MTGJSON total for that product's own printing."
   },
   {
     "text": "$41.70",
     "path": "decks.mtgjson-SneakAttack_ZNC.price_usd",
     "as": "usd",
-    "context": "No. $30.35 and $41.70 are Scryfall nonfoil sums on the bulk of 2026-11-01. Each deck block is the MTGJSON printing receipt for that product."
-  },
-  {
-    "text": "11",
-    "path": "decks.mtgjson-SneakAttack_ZNC.draw_count",
-    "as": "int",
-    "context": "No. $30.35 and $41.70 are Scryfall nonfoil sums on the bulk of 2026-11-01. Each deck block is the MTGJSON printing receipt for that product."
-  },
-  {
-    "text": "11",
-    "path": "decks.mtgjson-SneakAttack_ZNC.draw_count",
-    "as": "int",
-    "context": "Scryfall default-cards, 2026-11-01, English paper booster printings, a single oracle id, promos and tokens removed. Zendikar Rising had no leftover non-booster paper cards under that rule, which is the 0 outside the booster flag. MTGJSON supplied Land's Wrath and Sneak Attack. Removal, ramp, and draw use the precon census rules. Keywords were counted, not ranked by a model. Rules for those counts are on the [method page](/method)."
+    "context": "No. $30.35 and $41.70 are Scryfall sums from 2026-11-01. Each deck block is the MTGJSON total for that product's own printing."
   },
   {
     "text": "0",
-    "path": "sets.znr.curve.0",
+    "path": "decks.mtgjson-LandSWrath_ZNC.commander_ramp",
     "as": "int",
     "context": "Scryfall default-cards, 2026-11-01, English paper booster printings, a single oracle id, promos and tokens removed. Zendikar Rising had no leftover non-booster paper cards under that rule, which is the 0 outside the booster flag. MTGJSON supplied Land's Wrath and Sneak Attack. Removal, ramp, and draw use the precon census rules. Keywords were counted, not ranked by a model. Rules for those counts are on the [method page](/method)."
   }

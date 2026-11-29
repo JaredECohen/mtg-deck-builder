@@ -3,103 +3,91 @@
     "text": "286",
     "path": "sets.lci.cards",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "72",
     "path": "sets.lci.color.colorless",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "108",
     "path": "sets.lci.rarity.common",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "92",
     "path": "sets.lci.rarity.uncommon",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "64",
     "path": "sets.lci.rarity.rare",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "22",
     "path": "sets.lci.rarity.mythic",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "5",
     "path": "sets.lci.basics",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "25",
     "path": "sets.lci.color.multicolor",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "19",
     "path": "sets.lci.keywords.2.count",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "16",
     "path": "sets.lci.curve.5",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "The Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless slice is the thing the sheet does that a normal gold set does not. Magic: The Gathering (MTG) still printed a full rarity ladder under it: 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore is the most common non-evergreen keyword, on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. Transform is the layout on 35 cards, which is the double-faced package, not a fourth keyword you add to descend."
-  },
-  {
-    "text": "11",
-    "path": "sets.lci.curve.6",
-    "as": "int",
-    "context": "A pair of commander decks were boxed with the set on 2023-11-17. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, ramps with 8 and draws with 9. Same release, different mana plan. Both lists are on the [commander precon stats](/commander-precons/stats) table. The ramp rule is the rule in the [precon land census](/blog/precon-lands-ramp-draw)."
-  },
-  {
-    "text": "17",
-    "path": "decks.mtgjson-VelociRampTor_LCC.mana_curve.3.card_count",
-    "as": "int",
-    "context": "A pair of commander decks were boxed with the set on 2023-11-17. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, ramps with 8 and draws with 9. Same release, different mana plan. Both lists are on the [commander precon stats](/commander-precons/stats) table. The ramp rule is the rule in the [precon land census](/blog/precon-lands-ramp-draw)."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards, and 72 of them are colorless. That colorless pile is larger than each mono color. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend."
   },
   {
     "text": "14",
     "path": "sets.lci.fixing_spells",
     "as": "int",
-    "context": "A pair of commander decks were boxed with the set on 2023-11-17. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, ramps with 8 and draws with 9. Same release, different mana plan. Both lists are on the [commander precon stats](/commander-precons/stats) table. The ramp rule is the rule in the [precon land census](/blog/precon-lands-ramp-draw)."
+    "context": "The 2023-11-17 Commander release in this snapshot is Veloci-Ramp-Tor, Blood Rites, Explorers of the Deep, and Ahoy Mateys. This page opens Veloci-Ramp-Tor and Blood Rites. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, is green, red, and white. It ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, is black and white. It ramps with 8 and draws with 9. Both rows are on the [commander precon stats](/commander-precons/stats) table. Ramp is scored the way the [precon land census](/blog/precon-lands-ramp-draw) scores it."
   },
   {
     "text": "7",
     "path": "decks.mtgjson-VelociRampTor_LCC.draw_count",
     "as": "int",
-    "context": "A pair of commander decks were boxed with the set on 2023-11-17. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, ramps with 8 and draws with 9. Same release, different mana plan. Both lists are on the [commander precon stats](/commander-precons/stats) table. The ramp rule is the rule in the [precon land census](/blog/precon-lands-ramp-draw)."
+    "context": "The 2023-11-17 Commander release in this snapshot is Veloci-Ramp-Tor, Blood Rites, Explorers of the Deep, and Ahoy Mateys. This page opens Veloci-Ramp-Tor and Blood Rites. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, is green, red, and white. It ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, is black and white. It ramps with 8 and draws with 9. Both rows are on the [commander precon stats](/commander-precons/stats) table. Ramp is scored the way the [precon land census](/blog/precon-lands-ramp-draw) scores it."
   },
   {
     "text": "8",
     "path": "decks.mtgjson-BloodRites_LCC.ramp_count",
     "as": "int",
-    "context": "A pair of commander decks were boxed with the set on 2023-11-17. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, ramps with 8 and draws with 9. Same release, different mana plan. Both lists are on the [commander precon stats](/commander-precons/stats) table. The ramp rule is the rule in the [precon land census](/blog/precon-lands-ramp-draw)."
+    "context": "The 2023-11-17 Commander release in this snapshot is Veloci-Ramp-Tor, Blood Rites, Explorers of the Deep, and Ahoy Mateys. This page opens Veloci-Ramp-Tor and Blood Rites. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, is green, red, and white. It ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, is black and white. It ramps with 8 and draws with 9. Both rows are on the [commander precon stats](/commander-precons/stats) table. Ramp is scored the way the [precon land census](/blog/precon-lands-ramp-draw) scores it."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-BloodRites_LCC.draw_count",
     "as": "int",
-    "context": "A pair of commander decks were boxed with the set on 2023-11-17. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, ramps with 8 and draws with 9. Same release, different mana plan. Both lists are on the [commander precon stats](/commander-precons/stats) table. The ramp rule is the rule in the [precon land census](/blog/precon-lands-ramp-draw)."
+    "context": "The 2023-11-17 Commander release in this snapshot is Veloci-Ramp-Tor, Blood Rites, Explorers of the Deep, and Ahoy Mateys. This page opens Veloci-Ramp-Tor and Blood Rites. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, is green, red, and white. It ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, is black and white. It ramps with 8 and draws with 9. Both rows are on the [commander precon stats](/commander-precons/stats) table. Ramp is scored the way the [precon land census](/blog/precon-lands-ramp-draw) scores it."
   },
   {
     "text": "38",
@@ -147,31 +135,31 @@
     "text": "39",
     "path": "sets.lci.color.black",
     "as": "int",
-    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. A draft seat that treats this as a five-color faction set is ignoring the biggest bucket. Artifacts, caves, and maps live in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
+    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. Calling this a five-color faction set ignores the biggest bucket. The caves are colorless, so they sit in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
   },
   {
     "text": "72",
     "path": "sets.lci.color.colorless",
     "as": "int",
-    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. A draft seat that treats this as a five-color faction set is ignoring the biggest bucket. Artifacts, caves, and maps live in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
+    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. Calling this a five-color faction set ignores the biggest bucket. The caves are colorless, so they sit in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
   },
   {
     "text": "25",
     "path": "sets.lci.color.multicolor",
     "as": "int",
-    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. A draft seat that treats this as a five-color faction set is ignoring the biggest bucket. Artifacts, caves, and maps live in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
+    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. Calling this a five-color faction set ignores the biggest bucket. The caves are colorless, so they sit in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. A draft seat that treats this as a five-color faction set is ignoring the biggest bucket. Artifacts, caves, and maps live in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
+    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. Calling this a five-color faction set ignores the biggest bucket. The caves are colorless, so they sit in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
   },
   {
     "text": "1",
     "path": "sets.lci.per_oracle",
     "as": "int",
-    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. A draft seat that treats this as a five-color faction set is ignoring the biggest bucket. Artifacts, caves, and maps live in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
+    "context": "No mono color clears 39. Colorless, at 72, is larger than any mono color and larger than the 25 multicolor cards. Calling this a five-color faction set ignores the biggest bucket. The caves are colorless, so they sit in that bucket. The transform layout (35 cards) is how a lot of the double-faced cards are filed. An adventure layout shows up on 1 card, which is a leftover shape, not the set's engine."
   },
   {
     "text": "1",
@@ -307,7 +295,7 @@
   },
   {
     "text": "24",
-    "path": "sets.lci.curve.4",
+    "path": "sets.lci.fixing",
     "as": "int",
     "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
   },
@@ -387,31 +375,31 @@
     "text": "39",
     "path": "decks.mtgjson-VelociRampTor_LCC.land_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the product printing from MTGJSON, not the $107.34 sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block prices the cards as they were printed in the box. $107.34 is the Scryfall sum instead."
   },
   {
     "text": "14",
     "path": "sets.lci.fixing_spells",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the product printing from MTGJSON, not the $107.34 sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block prices the cards as they were printed in the box. $107.34 is the Scryfall sum instead."
   },
   {
     "text": "7",
     "path": "decks.mtgjson-VelociRampTor_LCC.draw_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the product printing from MTGJSON, not the $107.34 sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block prices the cards as they were printed in the box. $107.34 is the Scryfall sum instead."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-VelociRampTor_LCC.removal_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the product printing from MTGJSON, not the $107.34 sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block prices the cards as they were printed in the box. $107.34 is the Scryfall sum instead."
   },
   {
     "text": "$107.34",
     "path": "decks.mtgjson-VelociRampTor_LCC.price_usd",
     "as": "usd",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the product printing from MTGJSON, not the $107.34 sum."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards is a dedicated mana deck. That 14 is the plan. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block prices the cards as they were printed in the box. $107.34 is the Scryfall sum instead."
   },
   {
     "text": "37",
@@ -606,27 +594,15 @@
     "context": "They include a common or uncommon that is not a land, at whatever mana value Scryfall stored. A transform card that is a land on the front face is a land and stays out of the 189. The 35 transform count is every rarity."
   },
   {
-    "text": "11",
-    "path": "sets.lci.curve.6",
-    "as": "int",
-    "context": "MTGJSON's Commander Deck snapshot, scored in the precon census against the Scryfall oracle bulk of 2026-11-01. The booster counts are a different file: default-cards, booster printings only."
-  },
-  {
-    "text": "11",
-    "path": "sets.lci.curve.6",
-    "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named both decks. Keyword order is a sort, not a model grade. Method notes are on the [method page](/method)."
-  },
-  {
     "text": "5",
     "path": "sets.lci.basics",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named both decks. Keyword order is a sort, not a model grade. Method notes are on the [method page](/method)."
+    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Method notes are on the [method page](/method)."
   },
   {
     "text": "286",
     "path": "sets.lci.cards",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named both decks. Keyword order is a sort, not a model grade. Method notes are on the [method page](/method)."
+    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Method notes are on the [method page](/method)."
   }
 ]

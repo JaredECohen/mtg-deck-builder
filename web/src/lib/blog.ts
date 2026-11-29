@@ -50,7 +50,7 @@ export const CATEGORIES = {
   sets: {
     label: "Set Guides",
     description:
-      "One guide per Magic set: the story, the mechanics, the cards that matter, how it drafts and what it did to the Constructed meta.",
+      "Nine set guides from one Scryfall booster census: size, rarity, removal, fixing, keywords, and the Commander precon each guide opens.",
   },
 } as const;
 

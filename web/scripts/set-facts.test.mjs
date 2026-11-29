@@ -4,7 +4,7 @@ import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { analyzeSets, isFixing, isRemoval } from "./set-facts.mjs";
+import { analyzeSets, isFixing, isRemoval, sourceFromBulkPath } from "./set-facts.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cards = JSON.parse(fs.readFileSync(path.join(root, "src/data/set-cards.json"), "utf8"));
@@ -116,7 +116,7 @@ test("each set's booster census stays pinned", () => {
   assert.equal(iko.keywords.find((row) => row.name === "Companion").count, 10);
   assert.equal(iko.layouts.mutate, 30);
 
-    for (const set of Object.values(facts)) {
+  for (const set of Object.values(facts)) {
     assert.equal(set.per_oracle, 1, set.code);
     assert.deepEqual(set.curve_labels, { 1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7 });
     const raritySum = Object.values(set.rarity).reduce((sum, count) => sum + count, 0);
@@ -125,4 +125,11 @@ test("each set's booster census stays pinned", () => {
     const curveSum = Object.values(set.curve).reduce((sum, count) => sum + count, 0);
     assert.equal(curveSum, set.curve_cards, set.code);
   }
+});
+
+test("a bulk filename supplies the source URL and the timestamp", () => {
+  const parsed = sourceFromBulkPath("/tmp/default-cards-20261101220628.jsonl.gz");
+  assert.equal(parsed.source, "https://data.scryfall.io/default-cards/default-cards-20261101220628.jsonl.gz");
+  assert.equal(parsed.updated_at, "2026-11-01T22:06:28+00:00");
+  assert.throws(() => sourceFromBulkPath("oracle-cards.jsonl.gz"), /Scryfall bulk date/);
 });

@@ -4,6 +4,13 @@
 // Removal matches the precon census (reminder text ignored, blink excluded).
 // Fixing is mana of two or more colors, two basic land types, or "any color".
 // No model is called.
+//
+// Regenerate, from web/, after downloading that bulk:
+//   node scripts/set-facts.mjs --extract /path/to/default-cards-YYYYMMDDHHMMSS.jsonl.gz
+// The filename supplies the source URL and the timestamp. The command rewrites
+// src/data/set-cards.json and src/data/set_facts.json.
+//   node scripts/set-facts.mjs
+// rewrites only set_facts.json from the committed card file.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -300,6 +307,18 @@ export function analyzeSets(doc) {
   };
 }
 
+/** Source URL and timestamp from a Scryfall default-cards filename. Seconds, not milliseconds. */
+export function sourceFromBulkPath(bulkPath) {
+  const base = path.basename(bulkPath);
+  const match = base.match(/^default-cards-(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\.jsonl\.gz$/);
+  if (!match) throw new Error(`cannot read a Scryfall bulk date from ${base}`);
+  const [, year, month, day, hour, minute, second] = match;
+  return {
+    source: `https://data.scryfall.io/default-cards/${base}`,
+    updated_at: `${year}-${month}-${day}T${hour}:${minute}:${second}+00:00`,
+  };
+}
+
 export async function extractSets(bulkPath) {
   const wanted = new Set(SETS);
   const chosen = new Map(SETS.map((code) => [code, new Map()]));
@@ -324,8 +343,7 @@ export async function extractSets(bulkPath) {
     };
   }
   return {
-    source: "https://data.scryfall.io/default-cards/default-cards-20261101220628.jsonl.gz",
-    updated_at: "2026-11-01T22:06:28.662+00:00",
+    ...sourceFromBulkPath(bulkPath),
     sets,
   };
 }
