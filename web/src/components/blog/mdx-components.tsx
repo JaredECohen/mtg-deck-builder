@@ -100,16 +100,24 @@ export function DeckBlock({
   }
   const fetchedAt = catalogFetchedAt();
   const priceCaption = deckPriceCaption(deck.analysis, fetchedAt);
+  const commanders =
+    deck.analysis.price_source === SCRYFALL_PRICE_SOURCE && Array.isArray(deck.commanders) && deck.commanders.length
+      ? deck.commanders
+      : deck.commander
+        ? [deck.commander]
+        : [];
   const buyUrl = tcgplayerMassEntryUrl(
     [
       ...deck.mainboard,
       ...deck.sideboard,
-      ...(deck.commander ? [{ name: deck.commander, quantity: 1 }] : []),
+      ...commanders.map((name) => ({ name, quantity: 1 })),
     ],
     { subId, affiliate },
   );
   const showDisclosure = isAffiliateUrl(buyUrl);
-  const kill = deck.analysis.goldfish.avg_kill_turn;
+  const goldfish = deck.analysis.goldfish;
+  const kill = goldfish ? goldfish.avg_kill_turn : null;
+  const tokens = deck.analysis.tokens_skipped ?? [];
   return (
     <section className="deck-block" aria-label={deck.name}>
       <h3 className="deck-block-title">{deck.name}</h3>
@@ -118,13 +126,16 @@ export function DeckBlock({
         {deck.analysis.unpriced?.length
           ? ` Priced cards only, ${deck.analysis.unpriced.length} unpriced (${deck.analysis.unpriced.join(", ")}).`
           : ""}
-        {kill != null
-          ? ` Goldfish average winning turn ${kill} over ${deck.analysis.goldfish.games} games.`
-          : ` Goldfish win rate ${(deck.analysis.goldfish.win_rate * 100).toFixed(0)}% over ${deck.analysis.goldfish.games} games.`}
+        {tokens.length ? ` Token cards stay in the list and stay out of the sum (${tokens.join(", ")}).` : ""}
+        {goldfish
+          ? kill != null
+            ? ` Goldfish average winning turn ${kill} over ${goldfish.games} games.`
+            : ` Goldfish win rate ${(goldfish.win_rate * 100).toFixed(0)}% over ${goldfish.games} games.`
+          : ""}
       </p>
-      {deck.commander ? (
+      {commanders.length ? (
         <p>
-          <strong>Commander:</strong> {deck.commander}
+          <strong>{commanders.length > 1 ? "Commanders" : "Commander"}:</strong> {commanders.join(", ")}
         </p>
       ) : null}
       <div className="deck-block-list">

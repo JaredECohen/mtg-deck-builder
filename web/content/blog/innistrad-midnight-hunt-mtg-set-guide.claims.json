@@ -1,0 +1,1406 @@
+[
+  {
+    "text": "267",
+    "path": "sets.mid.cards",
+    "as": "int",
+    "context": "MID cards equals 267."
+  },
+  {
+    "text": "267",
+    "path": "sets.mid.cards",
+    "as": "int",
+    "context": "MID records cards at 267."
+  },
+  {
+    "text": "267",
+    "path": "sets.mid.cards",
+    "as": "int",
+    "context": "MID cards figure is 267."
+  },
+  {
+    "text": "100",
+    "path": "sets.mid.rarity.common",
+    "as": "int",
+    "context": "MID common equals 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.mid.rarity.common",
+    "as": "int",
+    "context": "MID records common at 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.mid.rarity.common",
+    "as": "int",
+    "context": "MID common figure is 100."
+  },
+  {
+    "text": "83",
+    "path": "sets.mid.rarity.uncommon",
+    "as": "int",
+    "context": "MID uncommon equals 83."
+  },
+  {
+    "text": "83",
+    "path": "sets.mid.rarity.uncommon",
+    "as": "int",
+    "context": "MID records uncommon at 83."
+  },
+  {
+    "text": "83",
+    "path": "sets.mid.rarity.uncommon",
+    "as": "int",
+    "context": "MID uncommon figure is 83."
+  },
+  {
+    "text": "64",
+    "path": "sets.mid.rarity.rare",
+    "as": "int",
+    "context": "MID rare equals 64."
+  },
+  {
+    "text": "64",
+    "path": "sets.mid.rarity.rare",
+    "as": "int",
+    "context": "MID records rare at 64."
+  },
+  {
+    "text": "64",
+    "path": "sets.mid.rarity.rare",
+    "as": "int",
+    "context": "MID rare figure is 64."
+  },
+  {
+    "text": "20",
+    "path": "sets.mid.rarity.mythic",
+    "as": "int",
+    "context": "MID mythic equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.mid.rarity.mythic",
+    "as": "int",
+    "context": "MID records mythic at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.mid.rarity.mythic",
+    "as": "int",
+    "context": "MID mythic figure is 20."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.basics",
+    "as": "int",
+    "context": "MID basics equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.basics",
+    "as": "int",
+    "context": "MID records basics at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.basics",
+    "as": "int",
+    "context": "MID basics figure is 5."
+  },
+  {
+    "text": "0",
+    "path": "sets.mid.outside_booster",
+    "as": "int",
+    "context": "MID outside equals 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.mid.outside_booster",
+    "as": "int",
+    "context": "MID records outside at 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.mid.outside_booster",
+    "as": "int",
+    "context": "MID outside figure is 0."
+  },
+  {
+    "text": "35",
+    "path": "sets.mid.removal",
+    "as": "int",
+    "context": "MID removal equals 35."
+  },
+  {
+    "text": "35",
+    "path": "sets.mid.removal",
+    "as": "int",
+    "context": "MID records removal at 35."
+  },
+  {
+    "text": "35",
+    "path": "sets.mid.removal",
+    "as": "int",
+    "context": "MID removal figure is 35."
+  },
+  {
+    "text": "13",
+    "path": "sets.mid.removal_commons",
+    "as": "int",
+    "context": "MID commonremoval equals 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.mid.removal_commons",
+    "as": "int",
+    "context": "MID records commonremoval at 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.mid.removal_commons",
+    "as": "int",
+    "context": "MID commonremoval figure is 13."
+  },
+  {
+    "text": "15",
+    "path": "sets.mid.fixing",
+    "as": "int",
+    "context": "MID fixing equals 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.mid.fixing",
+    "as": "int",
+    "context": "MID records fixing at 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.mid.fixing",
+    "as": "int",
+    "context": "MID fixing figure is 15."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.fixing_lands",
+    "as": "int",
+    "context": "MID fixlands equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.fixing_lands",
+    "as": "int",
+    "context": "MID records fixlands at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.fixing_lands",
+    "as": "int",
+    "context": "MID fixlands figure is 5."
+  },
+  {
+    "text": "10",
+    "path": "sets.mid.fixing_spells",
+    "as": "int",
+    "context": "MID fixspells equals 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.mid.fixing_spells",
+    "as": "int",
+    "context": "MID records fixspells at 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.mid.fixing_spells",
+    "as": "int",
+    "context": "MID fixspells figure is 10."
+  },
+  {
+    "text": "181",
+    "path": "sets.mid.curve_cards",
+    "as": "int",
+    "context": "MID curvecards equals 181."
+  },
+  {
+    "text": "181",
+    "path": "sets.mid.curve_cards",
+    "as": "int",
+    "context": "MID records curvecards at 181."
+  },
+  {
+    "text": "181",
+    "path": "sets.mid.curve_cards",
+    "as": "int",
+    "context": "MID curvecards figure is 181."
+  },
+  {
+    "text": "99",
+    "path": "sets.mid.common_spells",
+    "as": "int",
+    "context": "MID spellcommons equals 99."
+  },
+  {
+    "text": "99",
+    "path": "sets.mid.common_spells",
+    "as": "int",
+    "context": "MID records spellcommons at 99."
+  },
+  {
+    "text": "99",
+    "path": "sets.mid.common_spells",
+    "as": "int",
+    "context": "MID spellcommons figure is 99."
+  },
+  {
+    "text": "267",
+    "path": "sets.mid.color_sum",
+    "as": "int",
+    "context": "MID colorsum equals 267."
+  },
+  {
+    "text": "267",
+    "path": "sets.mid.color_sum",
+    "as": "int",
+    "context": "MID records colorsum at 267."
+  },
+  {
+    "text": "267",
+    "path": "sets.mid.color_sum",
+    "as": "int",
+    "context": "MID colorsum figure is 267."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.per_oracle",
+    "as": "int",
+    "context": "MID peroracle equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.per_oracle",
+    "as": "int",
+    "context": "MID records peroracle at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.per_oracle",
+    "as": "int",
+    "context": "MID peroracle figure is 1."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.white",
+    "as": "int",
+    "context": "MID white equals 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.white",
+    "as": "int",
+    "context": "MID records white at 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.white",
+    "as": "int",
+    "context": "MID white figure is 41."
+  },
+  {
+    "text": "42",
+    "path": "sets.mid.color.blue",
+    "as": "int",
+    "context": "MID blue equals 42."
+  },
+  {
+    "text": "42",
+    "path": "sets.mid.color.blue",
+    "as": "int",
+    "context": "MID records blue at 42."
+  },
+  {
+    "text": "42",
+    "path": "sets.mid.color.blue",
+    "as": "int",
+    "context": "MID blue figure is 42."
+  },
+  {
+    "text": "43",
+    "path": "sets.mid.color.black",
+    "as": "int",
+    "context": "MID black equals 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.mid.color.black",
+    "as": "int",
+    "context": "MID records black at 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.mid.color.black",
+    "as": "int",
+    "context": "MID black figure is 43."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.red",
+    "as": "int",
+    "context": "MID red equals 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.red",
+    "as": "int",
+    "context": "MID records red at 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.red",
+    "as": "int",
+    "context": "MID red figure is 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.green",
+    "as": "int",
+    "context": "MID green equals 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.green",
+    "as": "int",
+    "context": "MID records green at 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.mid.color.green",
+    "as": "int",
+    "context": "MID green figure is 41."
+  },
+  {
+    "text": "43",
+    "path": "sets.mid.color.multicolor",
+    "as": "int",
+    "context": "MID multicolor equals 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.mid.color.multicolor",
+    "as": "int",
+    "context": "MID records multicolor at 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.mid.color.multicolor",
+    "as": "int",
+    "context": "MID multicolor figure is 43."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.color.colorless",
+    "as": "int",
+    "context": "MID colorless equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.color.colorless",
+    "as": "int",
+    "context": "MID records colorless at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.color.colorless",
+    "as": "int",
+    "context": "MID colorless figure is 16."
+  },
+  {
+    "text": "29",
+    "path": "sets.mid.curve.1",
+    "as": "int",
+    "context": "MID curve1 equals 29."
+  },
+  {
+    "text": "29",
+    "path": "sets.mid.curve.1",
+    "as": "int",
+    "context": "MID records curve1 at 29."
+  },
+  {
+    "text": "29",
+    "path": "sets.mid.curve.1",
+    "as": "int",
+    "context": "MID curve1 figure is 29."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.curve_labels.1",
+    "as": "int",
+    "context": "MID curvelabel1 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.curve_labels.1",
+    "as": "int",
+    "context": "MID records curvelabel1 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.curve_labels.1",
+    "as": "int",
+    "context": "MID curvelabel1 figure is 1."
+  },
+  {
+    "text": "65",
+    "path": "sets.mid.curve.2",
+    "as": "int",
+    "context": "MID curve2 equals 65."
+  },
+  {
+    "text": "65",
+    "path": "sets.mid.curve.2",
+    "as": "int",
+    "context": "MID records curve2 at 65."
+  },
+  {
+    "text": "65",
+    "path": "sets.mid.curve.2",
+    "as": "int",
+    "context": "MID curve2 figure is 65."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.curve_labels.2",
+    "as": "int",
+    "context": "MID curvelabel2 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.curve_labels.2",
+    "as": "int",
+    "context": "MID records curvelabel2 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.curve_labels.2",
+    "as": "int",
+    "context": "MID curvelabel2 figure is 2."
+  },
+  {
+    "text": "45",
+    "path": "sets.mid.curve.3",
+    "as": "int",
+    "context": "MID curve3 equals 45."
+  },
+  {
+    "text": "45",
+    "path": "sets.mid.curve.3",
+    "as": "int",
+    "context": "MID records curve3 at 45."
+  },
+  {
+    "text": "45",
+    "path": "sets.mid.curve.3",
+    "as": "int",
+    "context": "MID curve3 figure is 45."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.curve_labels.3",
+    "as": "int",
+    "context": "MID curvelabel3 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.curve_labels.3",
+    "as": "int",
+    "context": "MID records curvelabel3 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.curve_labels.3",
+    "as": "int",
+    "context": "MID curvelabel3 figure is 3."
+  },
+  {
+    "text": "23",
+    "path": "sets.mid.curve.4",
+    "as": "int",
+    "context": "MID curve4 equals 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.mid.curve.4",
+    "as": "int",
+    "context": "MID records curve4 at 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.mid.curve.4",
+    "as": "int",
+    "context": "MID curve4 figure is 23."
+  },
+  {
+    "text": "4",
+    "path": "sets.mid.curve_labels.4",
+    "as": "int",
+    "context": "MID curvelabel4 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.mid.curve_labels.4",
+    "as": "int",
+    "context": "MID records curvelabel4 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.mid.curve_labels.4",
+    "as": "int",
+    "context": "MID curvelabel4 figure is 4."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.curve.5",
+    "as": "int",
+    "context": "MID curve5 equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.curve.5",
+    "as": "int",
+    "context": "MID records curve5 at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.curve.5",
+    "as": "int",
+    "context": "MID curve5 figure is 16."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.curve_labels.5",
+    "as": "int",
+    "context": "MID curvelabel5 equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.curve_labels.5",
+    "as": "int",
+    "context": "MID records curvelabel5 at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.curve_labels.5",
+    "as": "int",
+    "context": "MID curvelabel5 figure is 5."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.curve.6",
+    "as": "int",
+    "context": "MID curve6 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.curve.6",
+    "as": "int",
+    "context": "MID records curve6 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.curve.6",
+    "as": "int",
+    "context": "MID curve6 figure is 3."
+  },
+  {
+    "text": "6",
+    "path": "sets.mid.curve_labels.6",
+    "as": "int",
+    "context": "MID curvelabel6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.mid.curve_labels.6",
+    "as": "int",
+    "context": "MID records curvelabel6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.mid.curve_labels.6",
+    "as": "int",
+    "context": "MID curvelabel6 figure is 6."
+  },
+  {
+    "text": "0",
+    "path": "sets.mid.curve.7",
+    "as": "int",
+    "context": "MID curve7 equals 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.mid.curve.7",
+    "as": "int",
+    "context": "MID records curve7 at 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.mid.curve.7",
+    "as": "int",
+    "context": "MID curve7 figure is 0."
+  },
+  {
+    "text": "7",
+    "path": "sets.mid.curve_labels.7",
+    "as": "int",
+    "context": "MID curvelabel7 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.mid.curve_labels.7",
+    "as": "int",
+    "context": "MID records curvelabel7 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.mid.curve_labels.7",
+    "as": "int",
+    "context": "MID curvelabel7 figure is 7."
+  },
+  {
+    "text": "218",
+    "path": "sets.mid.layouts.normal",
+    "as": "int",
+    "context": "MID layoutnormal equals 218."
+  },
+  {
+    "text": "218",
+    "path": "sets.mid.layouts.normal",
+    "as": "int",
+    "context": "MID records layoutnormal at 218."
+  },
+  {
+    "text": "218",
+    "path": "sets.mid.layouts.normal",
+    "as": "int",
+    "context": "MID layoutnormal figure is 218."
+  },
+  {
+    "text": "49",
+    "path": "sets.mid.layouts.transform",
+    "as": "int",
+    "context": "MID layouttransform equals 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.mid.layouts.transform",
+    "as": "int",
+    "context": "MID records layouttransform at 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.mid.layouts.transform",
+    "as": "int",
+    "context": "MID layouttransform figure is 49."
+  },
+  {
+    "text": "37",
+    "path": "sets.mid.keywords.0.count",
+    "as": "int",
+    "context": "MID keywordFlashback equals 37."
+  },
+  {
+    "text": "37",
+    "path": "sets.mid.keywords.0.count",
+    "as": "int",
+    "context": "MID records keywordFlashback at 37."
+  },
+  {
+    "text": "37",
+    "path": "sets.mid.keywords.0.count",
+    "as": "int",
+    "context": "MID keywordFlashback figure is 37."
+  },
+  {
+    "text": "21",
+    "path": "sets.mid.keywords.1.count",
+    "as": "int",
+    "context": "MID keywordDaybound equals 21."
+  },
+  {
+    "text": "21",
+    "path": "sets.mid.keywords.1.count",
+    "as": "int",
+    "context": "MID records keywordDaybound at 21."
+  },
+  {
+    "text": "21",
+    "path": "sets.mid.keywords.1.count",
+    "as": "int",
+    "context": "MID keywordDaybound figure is 21."
+  },
+  {
+    "text": "21",
+    "path": "sets.mid.keywords.2.count",
+    "as": "int",
+    "context": "MID keywordNightbound equals 21."
+  },
+  {
+    "text": "21",
+    "path": "sets.mid.keywords.2.count",
+    "as": "int",
+    "context": "MID records keywordNightbound at 21."
+  },
+  {
+    "text": "21",
+    "path": "sets.mid.keywords.2.count",
+    "as": "int",
+    "context": "MID keywordNightbound figure is 21."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.keywords.3.count",
+    "as": "int",
+    "context": "MID keywordCoven equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.keywords.3.count",
+    "as": "int",
+    "context": "MID records keywordCoven at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.keywords.3.count",
+    "as": "int",
+    "context": "MID keywordCoven figure is 16."
+  },
+  {
+    "text": "12",
+    "path": "sets.mid.keywords.4.count",
+    "as": "int",
+    "context": "MID keywordDisturb equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.mid.keywords.4.count",
+    "as": "int",
+    "context": "MID records keywordDisturb at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.mid.keywords.4.count",
+    "as": "int",
+    "context": "MID keywordDisturb figure is 12."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.keywords.5.count",
+    "as": "int",
+    "context": "MID keywordInvestigate equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.keywords.5.count",
+    "as": "int",
+    "context": "MID records keywordInvestigate at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.keywords.5.count",
+    "as": "int",
+    "context": "MID keywordInvestigate figure is 5."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.keywords.6.count",
+    "as": "int",
+    "context": "MID keywordSurveil equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.keywords.6.count",
+    "as": "int",
+    "context": "MID records keywordSurveil at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.keywords.6.count",
+    "as": "int",
+    "context": "MID keywordSurveil figure is 3."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.keywords.7.count",
+    "as": "int",
+    "context": "MID keywordDouble equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.keywords.7.count",
+    "as": "int",
+    "context": "MID records keywordDouble at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.keywords.7.count",
+    "as": "int",
+    "context": "MID keywordDouble figure is 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.keywords.8.count",
+    "as": "int",
+    "context": "MID keywordFight equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.keywords.8.count",
+    "as": "int",
+    "context": "MID records keywordFight at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.keywords.8.count",
+    "as": "int",
+    "context": "MID keywordFight figure is 2."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.keywords.9.count",
+    "as": "int",
+    "context": "MID keywordProtection equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.keywords.9.count",
+    "as": "int",
+    "context": "MID records keywordProtection at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.keywords.9.count",
+    "as": "int",
+    "context": "MID keywordProtection figure is 1."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-CovenCounters_MIC.ramp_count",
+    "as": "int",
+    "context": "MID covencountersramp equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-CovenCounters_MIC.ramp_count",
+    "as": "int",
+    "context": "MID records covencountersramp at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-CovenCounters_MIC.ramp_count",
+    "as": "int",
+    "context": "MID covencountersramp figure is 8."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-CovenCounters_MIC.draw_count",
+    "as": "int",
+    "context": "MID covencountersdraw equals 4."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-CovenCounters_MIC.draw_count",
+    "as": "int",
+    "context": "MID records covencountersdraw at 4."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-CovenCounters_MIC.draw_count",
+    "as": "int",
+    "context": "MID covencountersdraw figure is 4."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-CovenCounters_MIC.removal_count",
+    "as": "int",
+    "context": "MID covencountersremoval equals 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-CovenCounters_MIC.removal_count",
+    "as": "int",
+    "context": "MID records covencountersremoval at 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-CovenCounters_MIC.removal_count",
+    "as": "int",
+    "context": "MID covencountersremoval figure is 6."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-CovenCounters_MIC.land_count",
+    "as": "int",
+    "context": "MID covencounterslands equals 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-CovenCounters_MIC.land_count",
+    "as": "int",
+    "context": "MID records covencounterslands at 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-CovenCounters_MIC.land_count",
+    "as": "int",
+    "context": "MID covencounterslands figure is 37."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-CovenCounters_MIC.nonland_count",
+    "as": "int",
+    "context": "MID covencountersnonlands equals 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-CovenCounters_MIC.nonland_count",
+    "as": "int",
+    "context": "MID records covencountersnonlands at 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-CovenCounters_MIC.nonland_count",
+    "as": "int",
+    "context": "MID covencountersnonlands figure is 62."
+  },
+  {
+    "text": "78",
+    "path": "decks.mtgjson-CovenCounters_MIC.priced_cards",
+    "as": "int",
+    "context": "MID covencounterspriced equals 78."
+  },
+  {
+    "text": "78",
+    "path": "decks.mtgjson-CovenCounters_MIC.priced_cards",
+    "as": "int",
+    "context": "MID records covencounterspriced at 78."
+  },
+  {
+    "text": "78",
+    "path": "decks.mtgjson-CovenCounters_MIC.priced_cards",
+    "as": "int",
+    "context": "MID covencounterspriced figure is 78."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-CovenCounters_MIC.mainboard_cards",
+    "as": "int",
+    "context": "MID covencountersmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-CovenCounters_MIC.mainboard_cards",
+    "as": "int",
+    "context": "MID records covencountersmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-CovenCounters_MIC.mainboard_cards",
+    "as": "int",
+    "context": "MID covencountersmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-CovenCounters_MIC.game_changer_copies",
+    "as": "int",
+    "context": "MID covencounterschangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-CovenCounters_MIC.game_changer_copies",
+    "as": "int",
+    "context": "MID records covencounterschangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-CovenCounters_MIC.game_changer_copies",
+    "as": "int",
+    "context": "MID covencounterschangers figure is 0."
+  },
+  {
+    "text": "$36.64",
+    "path": "decks.mtgjson-CovenCounters_MIC.price_usd",
+    "as": "usd",
+    "context": "MID covencountersprice equals $36.64."
+  },
+  {
+    "text": "$36.64",
+    "path": "decks.mtgjson-CovenCounters_MIC.price_usd",
+    "as": "usd",
+    "context": "MID records covencountersprice at $36.64."
+  },
+  {
+    "text": "$36.64",
+    "path": "decks.mtgjson-CovenCounters_MIC.price_usd",
+    "as": "usd",
+    "context": "MID covencountersprice figure is $36.64."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.ramp_count",
+    "as": "int",
+    "context": "MID undeadunleashedramp equals 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.ramp_count",
+    "as": "int",
+    "context": "MID records undeadunleashedramp at 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.ramp_count",
+    "as": "int",
+    "context": "MID undeadunleashedramp figure is 7."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.draw_count",
+    "as": "int",
+    "context": "MID undeadunleasheddraw equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.draw_count",
+    "as": "int",
+    "context": "MID records undeadunleasheddraw at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.draw_count",
+    "as": "int",
+    "context": "MID undeadunleasheddraw figure is 8."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.removal_count",
+    "as": "int",
+    "context": "MID undeadunleashedremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.removal_count",
+    "as": "int",
+    "context": "MID records undeadunleashedremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.removal_count",
+    "as": "int",
+    "context": "MID undeadunleashedremoval figure is 7."
+  },
+  {
+    "text": "40",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.land_count",
+    "as": "int",
+    "context": "MID undeadunleashedlands equals 40."
+  },
+  {
+    "text": "40",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.land_count",
+    "as": "int",
+    "context": "MID records undeadunleashedlands at 40."
+  },
+  {
+    "text": "40",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.land_count",
+    "as": "int",
+    "context": "MID undeadunleashedlands figure is 40."
+  },
+  {
+    "text": "59",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.nonland_count",
+    "as": "int",
+    "context": "MID undeadunleashednonlands equals 59."
+  },
+  {
+    "text": "59",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.nonland_count",
+    "as": "int",
+    "context": "MID records undeadunleashednonlands at 59."
+  },
+  {
+    "text": "59",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.nonland_count",
+    "as": "int",
+    "context": "MID undeadunleashednonlands figure is 59."
+  },
+  {
+    "text": "75",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.priced_cards",
+    "as": "int",
+    "context": "MID undeadunleashedpriced equals 75."
+  },
+  {
+    "text": "75",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.priced_cards",
+    "as": "int",
+    "context": "MID records undeadunleashedpriced at 75."
+  },
+  {
+    "text": "75",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.priced_cards",
+    "as": "int",
+    "context": "MID undeadunleashedpriced figure is 75."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.mainboard_cards",
+    "as": "int",
+    "context": "MID undeadunleashedmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.mainboard_cards",
+    "as": "int",
+    "context": "MID records undeadunleashedmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.mainboard_cards",
+    "as": "int",
+    "context": "MID undeadunleashedmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.game_changer_copies",
+    "as": "int",
+    "context": "MID undeadunleashedchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.game_changer_copies",
+    "as": "int",
+    "context": "MID records undeadunleashedchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.game_changer_copies",
+    "as": "int",
+    "context": "MID undeadunleashedchangers figure is 0."
+  },
+  {
+    "text": "$57.23",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.price_usd",
+    "as": "usd",
+    "context": "MID undeadunleashedprice equals $57.23."
+  },
+  {
+    "text": "$57.23",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.price_usd",
+    "as": "usd",
+    "context": "MID records undeadunleashedprice at $57.23."
+  },
+  {
+    "text": "$57.23",
+    "path": "decks.mtgjson-UndeadUnleashed_MIC.price_usd",
+    "as": "usd",
+    "context": "MID undeadunleashedprice figure is $57.23."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "MID medianramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "MID records medianramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "MID medianramp figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "MID medianlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "MID records medianlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "MID medianlands figure is 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "MID mediandraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "MID records mediandraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "MID mediandraw figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "MID medianremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "MID records medianremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "MID medianremoval figure is 7."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "MID preconcount equals 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "MID records preconcount at 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "MID preconcount figure is 174."
+  },
+  {
+    "text": "100",
+    "path": "sets.mid.rarity.common",
+    "as": "int",
+    "context": "| common | 100 |"
+  },
+  {
+    "text": "83",
+    "path": "sets.mid.rarity.uncommon",
+    "as": "int",
+    "context": "| uncommon | 83 |"
+  },
+  {
+    "text": "64",
+    "path": "sets.mid.rarity.rare",
+    "as": "int",
+    "context": "| rare | 64 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.mid.rarity.mythic",
+    "as": "int",
+    "context": "| mythic | 20 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.mid.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 29 |"
+  },
+  {
+    "text": "29",
+    "path": "sets.mid.curve.1",
+    "as": "int",
+    "context": "| 1 | 29 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.mid.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 65 |"
+  },
+  {
+    "text": "65",
+    "path": "sets.mid.curve.2",
+    "as": "int",
+    "context": "| 2 | 65 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 45 |"
+  },
+  {
+    "text": "45",
+    "path": "sets.mid.curve.3",
+    "as": "int",
+    "context": "| 3 | 45 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.mid.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 23 |"
+  },
+  {
+    "text": "23",
+    "path": "sets.mid.curve.4",
+    "as": "int",
+    "context": "| 4 | 23 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.mid.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 16 |"
+  },
+  {
+    "text": "16",
+    "path": "sets.mid.curve.5",
+    "as": "int",
+    "context": "| 5 | 16 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.mid.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 3 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.mid.curve.6",
+    "as": "int",
+    "context": "| 6 | 3 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.mid.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "sets.mid.curve.7",
+    "as": "int",
+    "context": "| 7 | 0 |"
+  }
+]

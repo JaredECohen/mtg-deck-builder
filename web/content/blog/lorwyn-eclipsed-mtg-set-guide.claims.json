@@ -1,0 +1,1586 @@
+[
+  {
+    "text": "269",
+    "path": "sets.ecl.cards",
+    "as": "int",
+    "context": "ECL cards equals 269."
+  },
+  {
+    "text": "269",
+    "path": "sets.ecl.cards",
+    "as": "int",
+    "context": "ECL records cards at 269."
+  },
+  {
+    "text": "269",
+    "path": "sets.ecl.cards",
+    "as": "int",
+    "context": "ECL cards figure is 269."
+  },
+  {
+    "text": "81",
+    "path": "sets.ecl.rarity.common",
+    "as": "int",
+    "context": "ECL common equals 81."
+  },
+  {
+    "text": "81",
+    "path": "sets.ecl.rarity.common",
+    "as": "int",
+    "context": "ECL records common at 81."
+  },
+  {
+    "text": "81",
+    "path": "sets.ecl.rarity.common",
+    "as": "int",
+    "context": "ECL common figure is 81."
+  },
+  {
+    "text": "100",
+    "path": "sets.ecl.rarity.uncommon",
+    "as": "int",
+    "context": "ECL uncommon equals 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.ecl.rarity.uncommon",
+    "as": "int",
+    "context": "ECL records uncommon at 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.ecl.rarity.uncommon",
+    "as": "int",
+    "context": "ECL uncommon figure is 100."
+  },
+  {
+    "text": "66",
+    "path": "sets.ecl.rarity.rare",
+    "as": "int",
+    "context": "ECL rare equals 66."
+  },
+  {
+    "text": "66",
+    "path": "sets.ecl.rarity.rare",
+    "as": "int",
+    "context": "ECL records rare at 66."
+  },
+  {
+    "text": "66",
+    "path": "sets.ecl.rarity.rare",
+    "as": "int",
+    "context": "ECL rare figure is 66."
+  },
+  {
+    "text": "22",
+    "path": "sets.ecl.rarity.mythic",
+    "as": "int",
+    "context": "ECL mythic equals 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.ecl.rarity.mythic",
+    "as": "int",
+    "context": "ECL records mythic at 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.ecl.rarity.mythic",
+    "as": "int",
+    "context": "ECL mythic figure is 22."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.basics",
+    "as": "int",
+    "context": "ECL basics equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.basics",
+    "as": "int",
+    "context": "ECL records basics at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.basics",
+    "as": "int",
+    "context": "ECL basics figure is 5."
+  },
+  {
+    "text": "0",
+    "path": "sets.ecl.outside_booster",
+    "as": "int",
+    "context": "ECL outside equals 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.ecl.outside_booster",
+    "as": "int",
+    "context": "ECL records outside at 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.ecl.outside_booster",
+    "as": "int",
+    "context": "ECL outside figure is 0."
+  },
+  {
+    "text": "22",
+    "path": "sets.ecl.removal",
+    "as": "int",
+    "context": "ECL removal equals 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.ecl.removal",
+    "as": "int",
+    "context": "ECL records removal at 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.ecl.removal",
+    "as": "int",
+    "context": "ECL removal figure is 22."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.removal_commons",
+    "as": "int",
+    "context": "ECL commonremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.removal_commons",
+    "as": "int",
+    "context": "ECL records commonremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.removal_commons",
+    "as": "int",
+    "context": "ECL commonremoval figure is 7."
+  },
+  {
+    "text": "20",
+    "path": "sets.ecl.fixing",
+    "as": "int",
+    "context": "ECL fixing equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.ecl.fixing",
+    "as": "int",
+    "context": "ECL records fixing at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.ecl.fixing",
+    "as": "int",
+    "context": "ECL fixing figure is 20."
+  },
+  {
+    "text": "6",
+    "path": "sets.ecl.fixing_lands",
+    "as": "int",
+    "context": "ECL fixlands equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.ecl.fixing_lands",
+    "as": "int",
+    "context": "ECL records fixlands at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.ecl.fixing_lands",
+    "as": "int",
+    "context": "ECL fixlands figure is 6."
+  },
+  {
+    "text": "14",
+    "path": "sets.ecl.fixing_spells",
+    "as": "int",
+    "context": "ECL fixspells equals 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.ecl.fixing_spells",
+    "as": "int",
+    "context": "ECL records fixspells at 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.ecl.fixing_spells",
+    "as": "int",
+    "context": "ECL fixspells figure is 14."
+  },
+  {
+    "text": "179",
+    "path": "sets.ecl.curve_cards",
+    "as": "int",
+    "context": "ECL curvecards equals 179."
+  },
+  {
+    "text": "179",
+    "path": "sets.ecl.curve_cards",
+    "as": "int",
+    "context": "ECL records curvecards at 179."
+  },
+  {
+    "text": "179",
+    "path": "sets.ecl.curve_cards",
+    "as": "int",
+    "context": "ECL curvecards figure is 179."
+  },
+  {
+    "text": "80",
+    "path": "sets.ecl.common_spells",
+    "as": "int",
+    "context": "ECL spellcommons equals 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.ecl.common_spells",
+    "as": "int",
+    "context": "ECL records spellcommons at 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.ecl.common_spells",
+    "as": "int",
+    "context": "ECL spellcommons figure is 80."
+  },
+  {
+    "text": "269",
+    "path": "sets.ecl.color_sum",
+    "as": "int",
+    "context": "ECL colorsum equals 269."
+  },
+  {
+    "text": "269",
+    "path": "sets.ecl.color_sum",
+    "as": "int",
+    "context": "ECL records colorsum at 269."
+  },
+  {
+    "text": "269",
+    "path": "sets.ecl.color_sum",
+    "as": "int",
+    "context": "ECL colorsum figure is 269."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.per_oracle",
+    "as": "int",
+    "context": "ECL peroracle equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.per_oracle",
+    "as": "int",
+    "context": "ECL records peroracle at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.per_oracle",
+    "as": "int",
+    "context": "ECL peroracle figure is 1."
+  },
+  {
+    "text": "41",
+    "path": "sets.ecl.color.white",
+    "as": "int",
+    "context": "ECL white equals 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.ecl.color.white",
+    "as": "int",
+    "context": "ECL records white at 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.ecl.color.white",
+    "as": "int",
+    "context": "ECL white figure is 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.ecl.color.blue",
+    "as": "int",
+    "context": "ECL blue equals 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.ecl.color.blue",
+    "as": "int",
+    "context": "ECL records blue at 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.ecl.color.blue",
+    "as": "int",
+    "context": "ECL blue figure is 41."
+  },
+  {
+    "text": "39",
+    "path": "sets.ecl.color.black",
+    "as": "int",
+    "context": "ECL black equals 39."
+  },
+  {
+    "text": "39",
+    "path": "sets.ecl.color.black",
+    "as": "int",
+    "context": "ECL records black at 39."
+  },
+  {
+    "text": "39",
+    "path": "sets.ecl.color.black",
+    "as": "int",
+    "context": "ECL black figure is 39."
+  },
+  {
+    "text": "40",
+    "path": "sets.ecl.color.red",
+    "as": "int",
+    "context": "ECL red equals 40."
+  },
+  {
+    "text": "40",
+    "path": "sets.ecl.color.red",
+    "as": "int",
+    "context": "ECL records red at 40."
+  },
+  {
+    "text": "40",
+    "path": "sets.ecl.color.red",
+    "as": "int",
+    "context": "ECL red figure is 40."
+  },
+  {
+    "text": "40",
+    "path": "sets.ecl.color.green",
+    "as": "int",
+    "context": "ECL green equals 40."
+  },
+  {
+    "text": "40",
+    "path": "sets.ecl.color.green",
+    "as": "int",
+    "context": "ECL records green at 40."
+  },
+  {
+    "text": "40",
+    "path": "sets.ecl.color.green",
+    "as": "int",
+    "context": "ECL green figure is 40."
+  },
+  {
+    "text": "49",
+    "path": "sets.ecl.color.multicolor",
+    "as": "int",
+    "context": "ECL multicolor equals 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.ecl.color.multicolor",
+    "as": "int",
+    "context": "ECL records multicolor at 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.ecl.color.multicolor",
+    "as": "int",
+    "context": "ECL multicolor figure is 49."
+  },
+  {
+    "text": "19",
+    "path": "sets.ecl.color.colorless",
+    "as": "int",
+    "context": "ECL colorless equals 19."
+  },
+  {
+    "text": "19",
+    "path": "sets.ecl.color.colorless",
+    "as": "int",
+    "context": "ECL records colorless at 19."
+  },
+  {
+    "text": "19",
+    "path": "sets.ecl.color.colorless",
+    "as": "int",
+    "context": "ECL colorless figure is 19."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.curve.1",
+    "as": "int",
+    "context": "ECL curve1 equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.curve.1",
+    "as": "int",
+    "context": "ECL records curve1 at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.curve.1",
+    "as": "int",
+    "context": "ECL curve1 figure is 16."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.curve_labels.1",
+    "as": "int",
+    "context": "ECL curvelabel1 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.curve_labels.1",
+    "as": "int",
+    "context": "ECL records curvelabel1 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.curve_labels.1",
+    "as": "int",
+    "context": "ECL curvelabel1 figure is 1."
+  },
+  {
+    "text": "57",
+    "path": "sets.ecl.curve.2",
+    "as": "int",
+    "context": "ECL curve2 equals 57."
+  },
+  {
+    "text": "57",
+    "path": "sets.ecl.curve.2",
+    "as": "int",
+    "context": "ECL records curve2 at 57."
+  },
+  {
+    "text": "57",
+    "path": "sets.ecl.curve.2",
+    "as": "int",
+    "context": "ECL curve2 figure is 57."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.curve_labels.2",
+    "as": "int",
+    "context": "ECL curvelabel2 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.curve_labels.2",
+    "as": "int",
+    "context": "ECL records curvelabel2 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.curve_labels.2",
+    "as": "int",
+    "context": "ECL curvelabel2 figure is 2."
+  },
+  {
+    "text": "49",
+    "path": "sets.ecl.curve.3",
+    "as": "int",
+    "context": "ECL curve3 equals 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.ecl.curve.3",
+    "as": "int",
+    "context": "ECL records curve3 at 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.ecl.curve.3",
+    "as": "int",
+    "context": "ECL curve3 figure is 49."
+  },
+  {
+    "text": "3",
+    "path": "sets.ecl.curve_labels.3",
+    "as": "int",
+    "context": "ECL curvelabel3 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.ecl.curve_labels.3",
+    "as": "int",
+    "context": "ECL records curvelabel3 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.ecl.curve_labels.3",
+    "as": "int",
+    "context": "ECL curvelabel3 figure is 3."
+  },
+  {
+    "text": "33",
+    "path": "sets.ecl.curve.4",
+    "as": "int",
+    "context": "ECL curve4 equals 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.ecl.curve.4",
+    "as": "int",
+    "context": "ECL records curve4 at 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.ecl.curve.4",
+    "as": "int",
+    "context": "ECL curve4 figure is 33."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve_labels.4",
+    "as": "int",
+    "context": "ECL curvelabel4 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve_labels.4",
+    "as": "int",
+    "context": "ECL records curvelabel4 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve_labels.4",
+    "as": "int",
+    "context": "ECL curvelabel4 figure is 4."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.curve.5",
+    "as": "int",
+    "context": "ECL curve5 equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.curve.5",
+    "as": "int",
+    "context": "ECL records curve5 at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.curve.5",
+    "as": "int",
+    "context": "ECL curve5 figure is 16."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.curve_labels.5",
+    "as": "int",
+    "context": "ECL curvelabel5 equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.curve_labels.5",
+    "as": "int",
+    "context": "ECL records curvelabel5 at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.curve_labels.5",
+    "as": "int",
+    "context": "ECL curvelabel5 figure is 5."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve.6",
+    "as": "int",
+    "context": "ECL curve6 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve.6",
+    "as": "int",
+    "context": "ECL records curve6 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve.6",
+    "as": "int",
+    "context": "ECL curve6 figure is 4."
+  },
+  {
+    "text": "6",
+    "path": "sets.ecl.curve_labels.6",
+    "as": "int",
+    "context": "ECL curvelabel6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.ecl.curve_labels.6",
+    "as": "int",
+    "context": "ECL records curvelabel6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.ecl.curve_labels.6",
+    "as": "int",
+    "context": "ECL curvelabel6 figure is 6."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve.7",
+    "as": "int",
+    "context": "ECL curve7 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve.7",
+    "as": "int",
+    "context": "ECL records curve7 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve.7",
+    "as": "int",
+    "context": "ECL curve7 figure is 4."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.curve_labels.7",
+    "as": "int",
+    "context": "ECL curvelabel7 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.curve_labels.7",
+    "as": "int",
+    "context": "ECL records curvelabel7 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.curve_labels.7",
+    "as": "int",
+    "context": "ECL curvelabel7 figure is 7."
+  },
+  {
+    "text": "261",
+    "path": "sets.ecl.layouts.normal",
+    "as": "int",
+    "context": "ECL layoutnormal equals 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ecl.layouts.normal",
+    "as": "int",
+    "context": "ECL records layoutnormal at 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ecl.layouts.normal",
+    "as": "int",
+    "context": "ECL layoutnormal figure is 261."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.layouts.transform",
+    "as": "int",
+    "context": "ECL layouttransform equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.layouts.transform",
+    "as": "int",
+    "context": "ECL records layouttransform at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.layouts.transform",
+    "as": "int",
+    "context": "ECL layouttransform figure is 7."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.layouts.reversible_card",
+    "as": "int",
+    "context": "ECL layoutreversiblecard equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.layouts.reversible_card",
+    "as": "int",
+    "context": "ECL records layoutreversiblecard at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.layouts.reversible_card",
+    "as": "int",
+    "context": "ECL layoutreversiblecard figure is 1."
+  },
+  {
+    "text": "24",
+    "path": "sets.ecl.keywords.0.count",
+    "as": "int",
+    "context": "ECL keywordBlight equals 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.ecl.keywords.0.count",
+    "as": "int",
+    "context": "ECL records keywordBlight at 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.ecl.keywords.0.count",
+    "as": "int",
+    "context": "ECL keywordBlight figure is 24."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.keywords.1.count",
+    "as": "int",
+    "context": "ECL keywordChangeling equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.keywords.1.count",
+    "as": "int",
+    "context": "ECL records keywordChangeling at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.keywords.1.count",
+    "as": "int",
+    "context": "ECL keywordChangeling figure is 16."
+  },
+  {
+    "text": "15",
+    "path": "sets.ecl.keywords.2.count",
+    "as": "int",
+    "context": "ECL keywordConvoke equals 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.ecl.keywords.2.count",
+    "as": "int",
+    "context": "ECL records keywordConvoke at 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.ecl.keywords.2.count",
+    "as": "int",
+    "context": "ECL keywordConvoke figure is 15."
+  },
+  {
+    "text": "14",
+    "path": "sets.ecl.keywords.3.count",
+    "as": "int",
+    "context": "ECL keywordVivid equals 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.ecl.keywords.3.count",
+    "as": "int",
+    "context": "ECL records keywordVivid at 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.ecl.keywords.3.count",
+    "as": "int",
+    "context": "ECL keywordVivid figure is 14."
+  },
+  {
+    "text": "12",
+    "path": "sets.ecl.keywords.4.count",
+    "as": "int",
+    "context": "ECL keywordBehold equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.ecl.keywords.4.count",
+    "as": "int",
+    "context": "ECL records keywordBehold at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.ecl.keywords.4.count",
+    "as": "int",
+    "context": "ECL keywordBehold figure is 12."
+  },
+  {
+    "text": "9",
+    "path": "sets.ecl.keywords.5.count",
+    "as": "int",
+    "context": "ECL keywordSurveil equals 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.ecl.keywords.5.count",
+    "as": "int",
+    "context": "ECL records keywordSurveil at 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.ecl.keywords.5.count",
+    "as": "int",
+    "context": "ECL keywordSurveil figure is 9."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.keywords.6.count",
+    "as": "int",
+    "context": "ECL keywordEvoke equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.keywords.6.count",
+    "as": "int",
+    "context": "ECL records keywordEvoke at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.keywords.6.count",
+    "as": "int",
+    "context": "ECL keywordEvoke figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.keywords.7.count",
+    "as": "int",
+    "context": "ECL keywordTreasure equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.keywords.7.count",
+    "as": "int",
+    "context": "ECL records keywordTreasure at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.keywords.7.count",
+    "as": "int",
+    "context": "ECL keywordTreasure figure is 5."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.8.count",
+    "as": "int",
+    "context": "ECL keywordBasiclandcycling equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.8.count",
+    "as": "int",
+    "context": "ECL records keywordBasiclandcycling at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.8.count",
+    "as": "int",
+    "context": "ECL keywordBasiclandcycling figure is 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.9.count",
+    "as": "int",
+    "context": "ECL keywordCycling equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.9.count",
+    "as": "int",
+    "context": "ECL records keywordCycling at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.9.count",
+    "as": "int",
+    "context": "ECL keywordCycling figure is 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.10.count",
+    "as": "int",
+    "context": "ECL keywordFight equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.10.count",
+    "as": "int",
+    "context": "ECL records keywordFight at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.10.count",
+    "as": "int",
+    "context": "ECL keywordFight figure is 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.11.count",
+    "as": "int",
+    "context": "ECL keywordLandcycling equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.11.count",
+    "as": "int",
+    "context": "ECL records keywordLandcycling at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.11.count",
+    "as": "int",
+    "context": "ECL keywordLandcycling figure is 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.12.count",
+    "as": "int",
+    "context": "ECL keywordTypecycling equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.12.count",
+    "as": "int",
+    "context": "ECL records keywordTypecycling at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.keywords.12.count",
+    "as": "int",
+    "context": "ECL keywordTypecycling figure is 2."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.13.count",
+    "as": "int",
+    "context": "ECL keywordAffinity equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.13.count",
+    "as": "int",
+    "context": "ECL records keywordAffinity at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.13.count",
+    "as": "int",
+    "context": "ECL keywordAffinity figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.14.count",
+    "as": "int",
+    "context": "ECL keywordDouble equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.14.count",
+    "as": "int",
+    "context": "ECL records keywordDouble at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.14.count",
+    "as": "int",
+    "context": "ECL keywordDouble figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.15.count",
+    "as": "int",
+    "context": "ECL keywordFlashback equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.15.count",
+    "as": "int",
+    "context": "ECL records keywordFlashback at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.15.count",
+    "as": "int",
+    "context": "ECL keywordFlashback figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.16.count",
+    "as": "int",
+    "context": "ECL keywordLandfall equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.16.count",
+    "as": "int",
+    "context": "ECL records keywordLandfall at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.16.count",
+    "as": "int",
+    "context": "ECL keywordLandfall figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.17.count",
+    "as": "int",
+    "context": "ECL keywordProliferate equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.17.count",
+    "as": "int",
+    "context": "ECL records keywordProliferate at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.17.count",
+    "as": "int",
+    "context": "ECL keywordProliferate figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.18.count",
+    "as": "int",
+    "context": "ECL keywordWither equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.18.count",
+    "as": "int",
+    "context": "ECL records keywordWither at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.keywords.18.count",
+    "as": "int",
+    "context": "ECL keywordWither figure is 1."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-BlightCurse_ECC.ramp_count",
+    "as": "int",
+    "context": "ECL blightcurseramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-BlightCurse_ECC.ramp_count",
+    "as": "int",
+    "context": "ECL records blightcurseramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-BlightCurse_ECC.ramp_count",
+    "as": "int",
+    "context": "ECL blightcurseramp figure is 10."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-BlightCurse_ECC.draw_count",
+    "as": "int",
+    "context": "ECL blightcursedraw equals 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-BlightCurse_ECC.draw_count",
+    "as": "int",
+    "context": "ECL records blightcursedraw at 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-BlightCurse_ECC.draw_count",
+    "as": "int",
+    "context": "ECL blightcursedraw figure is 12."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-BlightCurse_ECC.removal_count",
+    "as": "int",
+    "context": "ECL blightcurseremoval equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-BlightCurse_ECC.removal_count",
+    "as": "int",
+    "context": "ECL records blightcurseremoval at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-BlightCurse_ECC.removal_count",
+    "as": "int",
+    "context": "ECL blightcurseremoval figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-BlightCurse_ECC.land_count",
+    "as": "int",
+    "context": "ECL blightcurselands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-BlightCurse_ECC.land_count",
+    "as": "int",
+    "context": "ECL records blightcurselands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-BlightCurse_ECC.land_count",
+    "as": "int",
+    "context": "ECL blightcurselands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-BlightCurse_ECC.nonland_count",
+    "as": "int",
+    "context": "ECL blightcursenonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-BlightCurse_ECC.nonland_count",
+    "as": "int",
+    "context": "ECL records blightcursenonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-BlightCurse_ECC.nonland_count",
+    "as": "int",
+    "context": "ECL blightcursenonlands figure is 61."
+  },
+  {
+    "text": "85",
+    "path": "decks.mtgjson-BlightCurse_ECC.priced_cards",
+    "as": "int",
+    "context": "ECL blightcursepriced equals 85."
+  },
+  {
+    "text": "85",
+    "path": "decks.mtgjson-BlightCurse_ECC.priced_cards",
+    "as": "int",
+    "context": "ECL records blightcursepriced at 85."
+  },
+  {
+    "text": "85",
+    "path": "decks.mtgjson-BlightCurse_ECC.priced_cards",
+    "as": "int",
+    "context": "ECL blightcursepriced figure is 85."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-BlightCurse_ECC.mainboard_cards",
+    "as": "int",
+    "context": "ECL blightcursemainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-BlightCurse_ECC.mainboard_cards",
+    "as": "int",
+    "context": "ECL records blightcursemainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-BlightCurse_ECC.mainboard_cards",
+    "as": "int",
+    "context": "ECL blightcursemainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-BlightCurse_ECC.game_changer_copies",
+    "as": "int",
+    "context": "ECL blightcursechangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-BlightCurse_ECC.game_changer_copies",
+    "as": "int",
+    "context": "ECL records blightcursechangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-BlightCurse_ECC.game_changer_copies",
+    "as": "int",
+    "context": "ECL blightcursechangers figure is 0."
+  },
+  {
+    "text": "$46.05",
+    "path": "decks.mtgjson-BlightCurse_ECC.price_usd",
+    "as": "usd",
+    "context": "ECL blightcurseprice equals $46.05."
+  },
+  {
+    "text": "$46.05",
+    "path": "decks.mtgjson-BlightCurse_ECC.price_usd",
+    "as": "usd",
+    "context": "ECL records blightcurseprice at $46.05."
+  },
+  {
+    "text": "$46.05",
+    "path": "decks.mtgjson-BlightCurse_ECC.price_usd",
+    "as": "usd",
+    "context": "ECL blightcurseprice figure is $46.05."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.ramp_count",
+    "as": "int",
+    "context": "ECL danceoftheelementsramp equals 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.ramp_count",
+    "as": "int",
+    "context": "ECL records danceoftheelementsramp at 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.ramp_count",
+    "as": "int",
+    "context": "ECL danceoftheelementsramp figure is 14."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.draw_count",
+    "as": "int",
+    "context": "ECL danceoftheelementsdraw equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.draw_count",
+    "as": "int",
+    "context": "ECL records danceoftheelementsdraw at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.draw_count",
+    "as": "int",
+    "context": "ECL danceoftheelementsdraw figure is 9."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.removal_count",
+    "as": "int",
+    "context": "ECL danceoftheelementsremoval equals 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.removal_count",
+    "as": "int",
+    "context": "ECL records danceoftheelementsremoval at 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.removal_count",
+    "as": "int",
+    "context": "ECL danceoftheelementsremoval figure is 12."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.land_count",
+    "as": "int",
+    "context": "ECL danceoftheelementslands equals 39."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.land_count",
+    "as": "int",
+    "context": "ECL records danceoftheelementslands at 39."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.land_count",
+    "as": "int",
+    "context": "ECL danceoftheelementslands figure is 39."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.nonland_count",
+    "as": "int",
+    "context": "ECL danceoftheelementsnonlands equals 60."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.nonland_count",
+    "as": "int",
+    "context": "ECL records danceoftheelementsnonlands at 60."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.nonland_count",
+    "as": "int",
+    "context": "ECL danceoftheelementsnonlands figure is 60."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.priced_cards",
+    "as": "int",
+    "context": "ECL danceoftheelementspriced equals 89."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.priced_cards",
+    "as": "int",
+    "context": "ECL records danceoftheelementspriced at 89."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.priced_cards",
+    "as": "int",
+    "context": "ECL danceoftheelementspriced figure is 89."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.mainboard_cards",
+    "as": "int",
+    "context": "ECL danceoftheelementsmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.mainboard_cards",
+    "as": "int",
+    "context": "ECL records danceoftheelementsmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.mainboard_cards",
+    "as": "int",
+    "context": "ECL danceoftheelementsmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.game_changer_copies",
+    "as": "int",
+    "context": "ECL danceoftheelementschangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.game_changer_copies",
+    "as": "int",
+    "context": "ECL records danceoftheelementschangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.game_changer_copies",
+    "as": "int",
+    "context": "ECL danceoftheelementschangers figure is 0."
+  },
+  {
+    "text": "$54.41",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.price_usd",
+    "as": "usd",
+    "context": "ECL danceoftheelementsprice equals $54.41."
+  },
+  {
+    "text": "$54.41",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.price_usd",
+    "as": "usd",
+    "context": "ECL records danceoftheelementsprice at $54.41."
+  },
+  {
+    "text": "$54.41",
+    "path": "decks.mtgjson-DanceOfTheElements_ECC.price_usd",
+    "as": "usd",
+    "context": "ECL danceoftheelementsprice figure is $54.41."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "ECL medianramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "ECL records medianramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "ECL medianramp figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "ECL medianlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "ECL records medianlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "ECL medianlands figure is 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "ECL mediandraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "ECL records mediandraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "ECL mediandraw figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "ECL medianremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "ECL records medianremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "ECL medianremoval figure is 7."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "ECL preconcount equals 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "ECL records preconcount at 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "ECL preconcount figure is 174."
+  },
+  {
+    "text": "81",
+    "path": "sets.ecl.rarity.common",
+    "as": "int",
+    "context": "| common | 81 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.ecl.rarity.uncommon",
+    "as": "int",
+    "context": "| uncommon | 100 |"
+  },
+  {
+    "text": "66",
+    "path": "sets.ecl.rarity.rare",
+    "as": "int",
+    "context": "| rare | 66 |"
+  },
+  {
+    "text": "22",
+    "path": "sets.ecl.rarity.mythic",
+    "as": "int",
+    "context": "| mythic | 22 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.ecl.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 16 |"
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.curve.1",
+    "as": "int",
+    "context": "| 1 | 16 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.ecl.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 57 |"
+  },
+  {
+    "text": "57",
+    "path": "sets.ecl.curve.2",
+    "as": "int",
+    "context": "| 2 | 57 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.ecl.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 49 |"
+  },
+  {
+    "text": "49",
+    "path": "sets.ecl.curve.3",
+    "as": "int",
+    "context": "| 3 | 49 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 33 |"
+  },
+  {
+    "text": "33",
+    "path": "sets.ecl.curve.4",
+    "as": "int",
+    "context": "| 4 | 33 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.ecl.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 16 |"
+  },
+  {
+    "text": "16",
+    "path": "sets.ecl.curve.5",
+    "as": "int",
+    "context": "| 5 | 16 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.ecl.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 4 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve.6",
+    "as": "int",
+    "context": "| 6 | 4 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.ecl.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 4 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.ecl.curve.7",
+    "as": "int",
+    "context": "| 7 | 4 |"
+  }
+]

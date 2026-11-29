@@ -10,11 +10,13 @@ export type CatalogDeck = {
   name: string;
   format: string;
   commander: string;
+  commanders?: string[];
   source_url: string | null;
   mtgjson_file: string;
   mtgjson_deck_url: string;
   release_date: string;
   type: string;
+  set_code?: string;
   mainboard: ExampleCard[];
   sideboard: ExampleCard[];
   analysis: {
@@ -23,7 +25,8 @@ export type CatalogDeck = {
     unpriced: string[];
     /** Set when the total is a Scryfall nonfoil sum, not AllPricesToday. */
     price_source?: string;
-    goldfish: Goldfish;
+    tokens_skipped?: string[];
+    goldfish: Goldfish | null;
   };
 };
 
@@ -45,7 +48,9 @@ export function getCatalogDeck(id: string | null | undefined): CatalogDeck | nul
   const list = readExampleDeck(decks, id);
   if (!list || typeof id !== "string" || !Object.hasOwn(decks, id)) return null;
   const deck = (decks as Record<string, CatalogDeck>)[id];
-  if (!deck.analysis || typeof deck.analysis.total_cost_usd !== "number" || !deck.analysis.goldfish) return null;
+  if (!deck.analysis || typeof deck.analysis.total_cost_usd !== "number") return null;
+  const scryfall = deck.analysis.price_source === "scryfall-nonfoil";
+  if (!scryfall && !deck.analysis.goldfish) return null;
   if (typeof deck.type !== "string" || typeof deck.release_date !== "string") return null;
   return deck;
 }

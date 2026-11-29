@@ -1,3 +1,4 @@
+import opened from "@/data/opened-set-guides.json";
 import preconFacts from "@/data/precon_facts.json";
 import setFacts from "@/data/set_facts.json";
 
@@ -17,17 +18,7 @@ export type SetGuideRow = {
 };
 
 /** The Commander list each guide opens, in snapshot order. Counts stay in set_facts.json. */
-const FEATURED: { code: string; slug: string; preconIds: string[] }[] = [
-  { code: "iko", slug: "ikoria-lair-of-behemoths-mtg-set-guide", preconIds: ["mtgjson-ArcaneMaelstrom_C20"] },
-  { code: "znr", slug: "zendikar-rising-mtg-set-guide", preconIds: ["mtgjson-LandSWrath_ZNC", "mtgjson-SneakAttack_ZNC"] },
-  { code: "stx", slug: "strixhaven-school-of-mages-mtg-set-guide", preconIds: ["mtgjson-PrismariPerformance_C21"] },
-  { code: "afr", slug: "adventures-in-the-forgotten-realms-mtg-set-guide", preconIds: ["mtgjson-AuraOfCourage_AFC"] },
-  { code: "clb", slug: "commander-legends-battle-for-baldurs-gate-mtg-set-guide", preconIds: ["mtgjson-MindFlayarrrs_CLB"] },
-  { code: "one", slug: "phyrexia-all-will-be-one-mtg-set-guide", preconIds: ["mtgjson-RebellionRising_ONC"] },
-  { code: "woe", slug: "wilds-of-eldraine-mtg-set-guide", preconIds: ["mtgjson-VirtueAndValor_WOC"] },
-  { code: "lci", slug: "lost-caverns-of-ixalan-mtg-set-guide", preconIds: ["mtgjson-VelociRampTor_LCC", "mtgjson-BloodRites_LCC"] },
-  { code: "mkm", slug: "murders-at-karlov-manor-mtg-set-guide", preconIds: ["mtgjson-RevenantRecon_MKC"] },
-];
+const FEATURED = opened.featured as { code: string; slug: string; preconIds: string[] }[];
 
 type DeckFacts = { name?: string; release_date?: string; color_identity?: string[] };
 

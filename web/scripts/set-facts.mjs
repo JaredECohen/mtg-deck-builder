@@ -18,7 +18,12 @@ import readline from "node:readline";
 import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
 
-export const SETS = ["woe", "lci", "mkm", "one", "znr", "afr", "clb", "stx", "iko"];
+export const SETS = [
+  "woe", "lci", "mkm", "one", "znr", "afr", "clb", "stx", "iko",
+  "dsk", "blb", "tdm", "fdn", "otj", "mom", "snc", "mh3", "dft",
+  "fin", "eoe", "ecl", "ltr", "bro", "dmu", "neo", "vow", "mid", "khm",
+  "cmm", "cmr",
+];
 
 export const SKIP_LAYOUT = new Set([
   "token",

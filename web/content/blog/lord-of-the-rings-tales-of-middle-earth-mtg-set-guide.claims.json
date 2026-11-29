@@ -1,0 +1,1820 @@
+[
+  {
+    "text": "261",
+    "path": "sets.ltr.cards",
+    "as": "int",
+    "context": "LTR cards equals 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.cards",
+    "as": "int",
+    "context": "LTR records cards at 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.cards",
+    "as": "int",
+    "context": "LTR cards figure is 261."
+  },
+  {
+    "text": "101",
+    "path": "sets.ltr.rarity.common",
+    "as": "int",
+    "context": "LTR common equals 101."
+  },
+  {
+    "text": "101",
+    "path": "sets.ltr.rarity.common",
+    "as": "int",
+    "context": "LTR records common at 101."
+  },
+  {
+    "text": "101",
+    "path": "sets.ltr.rarity.common",
+    "as": "int",
+    "context": "LTR common figure is 101."
+  },
+  {
+    "text": "80",
+    "path": "sets.ltr.rarity.uncommon",
+    "as": "int",
+    "context": "LTR uncommon equals 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.ltr.rarity.uncommon",
+    "as": "int",
+    "context": "LTR records uncommon at 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.ltr.rarity.uncommon",
+    "as": "int",
+    "context": "LTR uncommon figure is 80."
+  },
+  {
+    "text": "60",
+    "path": "sets.ltr.rarity.rare",
+    "as": "int",
+    "context": "LTR rare equals 60."
+  },
+  {
+    "text": "60",
+    "path": "sets.ltr.rarity.rare",
+    "as": "int",
+    "context": "LTR records rare at 60."
+  },
+  {
+    "text": "60",
+    "path": "sets.ltr.rarity.rare",
+    "as": "int",
+    "context": "LTR rare figure is 60."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.rarity.mythic",
+    "as": "int",
+    "context": "LTR mythic equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.rarity.mythic",
+    "as": "int",
+    "context": "LTR records mythic at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.rarity.mythic",
+    "as": "int",
+    "context": "LTR mythic figure is 20."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.basics",
+    "as": "int",
+    "context": "LTR basics equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.basics",
+    "as": "int",
+    "context": "LTR records basics at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.basics",
+    "as": "int",
+    "context": "LTR basics figure is 5."
+  },
+  {
+    "text": "22",
+    "path": "sets.ltr.outside_booster",
+    "as": "int",
+    "context": "LTR outside equals 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.ltr.outside_booster",
+    "as": "int",
+    "context": "LTR records outside at 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.ltr.outside_booster",
+    "as": "int",
+    "context": "LTR outside figure is 22."
+  },
+  {
+    "text": "29",
+    "path": "sets.ltr.removal",
+    "as": "int",
+    "context": "LTR removal equals 29."
+  },
+  {
+    "text": "29",
+    "path": "sets.ltr.removal",
+    "as": "int",
+    "context": "LTR records removal at 29."
+  },
+  {
+    "text": "29",
+    "path": "sets.ltr.removal",
+    "as": "int",
+    "context": "LTR removal figure is 29."
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.removal_commons",
+    "as": "int",
+    "context": "LTR commonremoval equals 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.removal_commons",
+    "as": "int",
+    "context": "LTR records commonremoval at 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.removal_commons",
+    "as": "int",
+    "context": "LTR commonremoval figure is 14."
+  },
+  {
+    "text": "15",
+    "path": "sets.ltr.fixing",
+    "as": "int",
+    "context": "LTR fixing equals 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.ltr.fixing",
+    "as": "int",
+    "context": "LTR records fixing at 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.ltr.fixing",
+    "as": "int",
+    "context": "LTR fixing figure is 15."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.fixing_lands",
+    "as": "int",
+    "context": "LTR fixlands equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.fixing_lands",
+    "as": "int",
+    "context": "LTR records fixlands at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.fixing_lands",
+    "as": "int",
+    "context": "LTR fixlands figure is 3."
+  },
+  {
+    "text": "12",
+    "path": "sets.ltr.fixing_spells",
+    "as": "int",
+    "context": "LTR fixspells equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.ltr.fixing_spells",
+    "as": "int",
+    "context": "LTR records fixspells at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.ltr.fixing_spells",
+    "as": "int",
+    "context": "LTR fixspells figure is 12."
+  },
+  {
+    "text": "178",
+    "path": "sets.ltr.curve_cards",
+    "as": "int",
+    "context": "LTR curvecards equals 178."
+  },
+  {
+    "text": "178",
+    "path": "sets.ltr.curve_cards",
+    "as": "int",
+    "context": "LTR records curvecards at 178."
+  },
+  {
+    "text": "178",
+    "path": "sets.ltr.curve_cards",
+    "as": "int",
+    "context": "LTR curvecards figure is 178."
+  },
+  {
+    "text": "99",
+    "path": "sets.ltr.common_spells",
+    "as": "int",
+    "context": "LTR spellcommons equals 99."
+  },
+  {
+    "text": "99",
+    "path": "sets.ltr.common_spells",
+    "as": "int",
+    "context": "LTR records spellcommons at 99."
+  },
+  {
+    "text": "99",
+    "path": "sets.ltr.common_spells",
+    "as": "int",
+    "context": "LTR spellcommons figure is 99."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.color_sum",
+    "as": "int",
+    "context": "LTR colorsum equals 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.color_sum",
+    "as": "int",
+    "context": "LTR records colorsum at 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.color_sum",
+    "as": "int",
+    "context": "LTR colorsum figure is 261."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.per_oracle",
+    "as": "int",
+    "context": "LTR peroracle equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.per_oracle",
+    "as": "int",
+    "context": "LTR records peroracle at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.per_oracle",
+    "as": "int",
+    "context": "LTR peroracle figure is 1."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.white",
+    "as": "int",
+    "context": "LTR white equals 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.white",
+    "as": "int",
+    "context": "LTR records white at 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.white",
+    "as": "int",
+    "context": "LTR white figure is 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.blue",
+    "as": "int",
+    "context": "LTR blue equals 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.blue",
+    "as": "int",
+    "context": "LTR records blue at 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.blue",
+    "as": "int",
+    "context": "LTR blue figure is 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.black",
+    "as": "int",
+    "context": "LTR black equals 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.black",
+    "as": "int",
+    "context": "LTR records black at 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.black",
+    "as": "int",
+    "context": "LTR black figure is 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.red",
+    "as": "int",
+    "context": "LTR red equals 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.red",
+    "as": "int",
+    "context": "LTR records red at 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.red",
+    "as": "int",
+    "context": "LTR red figure is 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.green",
+    "as": "int",
+    "context": "LTR green equals 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.green",
+    "as": "int",
+    "context": "LTR records green at 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.green",
+    "as": "int",
+    "context": "LTR green figure is 38."
+  },
+  {
+    "text": "45",
+    "path": "sets.ltr.color.multicolor",
+    "as": "int",
+    "context": "LTR multicolor equals 45."
+  },
+  {
+    "text": "45",
+    "path": "sets.ltr.color.multicolor",
+    "as": "int",
+    "context": "LTR records multicolor at 45."
+  },
+  {
+    "text": "45",
+    "path": "sets.ltr.color.multicolor",
+    "as": "int",
+    "context": "LTR multicolor figure is 45."
+  },
+  {
+    "text": "26",
+    "path": "sets.ltr.color.colorless",
+    "as": "int",
+    "context": "LTR colorless equals 26."
+  },
+  {
+    "text": "26",
+    "path": "sets.ltr.color.colorless",
+    "as": "int",
+    "context": "LTR records colorless at 26."
+  },
+  {
+    "text": "26",
+    "path": "sets.ltr.color.colorless",
+    "as": "int",
+    "context": "LTR colorless figure is 26."
+  },
+  {
+    "text": "23",
+    "path": "sets.ltr.curve.1",
+    "as": "int",
+    "context": "LTR curve1 equals 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.ltr.curve.1",
+    "as": "int",
+    "context": "LTR records curve1 at 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.ltr.curve.1",
+    "as": "int",
+    "context": "LTR curve1 figure is 23."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.curve_labels.1",
+    "as": "int",
+    "context": "LTR curvelabel1 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.curve_labels.1",
+    "as": "int",
+    "context": "LTR records curvelabel1 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.curve_labels.1",
+    "as": "int",
+    "context": "LTR curvelabel1 figure is 1."
+  },
+  {
+    "text": "54",
+    "path": "sets.ltr.curve.2",
+    "as": "int",
+    "context": "LTR curve2 equals 54."
+  },
+  {
+    "text": "54",
+    "path": "sets.ltr.curve.2",
+    "as": "int",
+    "context": "LTR records curve2 at 54."
+  },
+  {
+    "text": "54",
+    "path": "sets.ltr.curve.2",
+    "as": "int",
+    "context": "LTR curve2 figure is 54."
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.curve_labels.2",
+    "as": "int",
+    "context": "LTR curvelabel2 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.curve_labels.2",
+    "as": "int",
+    "context": "LTR records curvelabel2 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.curve_labels.2",
+    "as": "int",
+    "context": "LTR curvelabel2 figure is 2."
+  },
+  {
+    "text": "44",
+    "path": "sets.ltr.curve.3",
+    "as": "int",
+    "context": "LTR curve3 equals 44."
+  },
+  {
+    "text": "44",
+    "path": "sets.ltr.curve.3",
+    "as": "int",
+    "context": "LTR records curve3 at 44."
+  },
+  {
+    "text": "44",
+    "path": "sets.ltr.curve.3",
+    "as": "int",
+    "context": "LTR curve3 figure is 44."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.curve_labels.3",
+    "as": "int",
+    "context": "LTR curvelabel3 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.curve_labels.3",
+    "as": "int",
+    "context": "LTR records curvelabel3 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.curve_labels.3",
+    "as": "int",
+    "context": "LTR curvelabel3 figure is 3."
+  },
+  {
+    "text": "36",
+    "path": "sets.ltr.curve.4",
+    "as": "int",
+    "context": "LTR curve4 equals 36."
+  },
+  {
+    "text": "36",
+    "path": "sets.ltr.curve.4",
+    "as": "int",
+    "context": "LTR records curve4 at 36."
+  },
+  {
+    "text": "36",
+    "path": "sets.ltr.curve.4",
+    "as": "int",
+    "context": "LTR curve4 figure is 36."
+  },
+  {
+    "text": "4",
+    "path": "sets.ltr.curve_labels.4",
+    "as": "int",
+    "context": "LTR curvelabel4 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.ltr.curve_labels.4",
+    "as": "int",
+    "context": "LTR records curvelabel4 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.ltr.curve_labels.4",
+    "as": "int",
+    "context": "LTR curvelabel4 figure is 4."
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.curve.5",
+    "as": "int",
+    "context": "LTR curve5 equals 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.curve.5",
+    "as": "int",
+    "context": "LTR records curve5 at 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.curve.5",
+    "as": "int",
+    "context": "LTR curve5 figure is 14."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.curve_labels.5",
+    "as": "int",
+    "context": "LTR curvelabel5 equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.curve_labels.5",
+    "as": "int",
+    "context": "LTR records curvelabel5 at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.curve_labels.5",
+    "as": "int",
+    "context": "LTR curvelabel5 figure is 5."
+  },
+  {
+    "text": "7",
+    "path": "sets.ltr.curve.6",
+    "as": "int",
+    "context": "LTR curve6 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ltr.curve.6",
+    "as": "int",
+    "context": "LTR records curve6 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ltr.curve.6",
+    "as": "int",
+    "context": "LTR curve6 figure is 7."
+  },
+  {
+    "text": "6",
+    "path": "sets.ltr.curve_labels.6",
+    "as": "int",
+    "context": "LTR curvelabel6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.ltr.curve_labels.6",
+    "as": "int",
+    "context": "LTR records curvelabel6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.ltr.curve_labels.6",
+    "as": "int",
+    "context": "LTR curvelabel6 figure is 6."
+  },
+  {
+    "text": "0",
+    "path": "sets.ltr.curve.7",
+    "as": "int",
+    "context": "LTR curve7 equals 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.ltr.curve.7",
+    "as": "int",
+    "context": "LTR records curve7 at 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.ltr.curve.7",
+    "as": "int",
+    "context": "LTR curve7 figure is 0."
+  },
+  {
+    "text": "7",
+    "path": "sets.ltr.curve_labels.7",
+    "as": "int",
+    "context": "LTR curvelabel7 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ltr.curve_labels.7",
+    "as": "int",
+    "context": "LTR records curvelabel7 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.ltr.curve_labels.7",
+    "as": "int",
+    "context": "LTR curvelabel7 figure is 7."
+  },
+  {
+    "text": "251",
+    "path": "sets.ltr.layouts.normal",
+    "as": "int",
+    "context": "LTR layoutnormal equals 251."
+  },
+  {
+    "text": "251",
+    "path": "sets.ltr.layouts.normal",
+    "as": "int",
+    "context": "LTR records layoutnormal at 251."
+  },
+  {
+    "text": "251",
+    "path": "sets.ltr.layouts.normal",
+    "as": "int",
+    "context": "LTR layoutnormal figure is 251."
+  },
+  {
+    "text": "10",
+    "path": "sets.ltr.layouts.saga",
+    "as": "int",
+    "context": "LTR layoutsaga equals 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.ltr.layouts.saga",
+    "as": "int",
+    "context": "LTR records layoutsaga at 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.ltr.layouts.saga",
+    "as": "int",
+    "context": "LTR layoutsaga figure is 10."
+  },
+  {
+    "text": "24",
+    "path": "sets.ltr.keywords.0.count",
+    "as": "int",
+    "context": "LTR keywordAmass equals 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.ltr.keywords.0.count",
+    "as": "int",
+    "context": "LTR records keywordAmass at 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.ltr.keywords.0.count",
+    "as": "int",
+    "context": "LTR keywordAmass figure is 24."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.keywords.1.count",
+    "as": "int",
+    "context": "LTR keywordFood equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.keywords.1.count",
+    "as": "int",
+    "context": "LTR records keywordFood at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.keywords.1.count",
+    "as": "int",
+    "context": "LTR keywordFood figure is 20."
+  },
+  {
+    "text": "11",
+    "path": "sets.ltr.keywords.2.count",
+    "as": "int",
+    "context": "LTR keywordTreasure equals 11."
+  },
+  {
+    "text": "11",
+    "path": "sets.ltr.keywords.2.count",
+    "as": "int",
+    "context": "LTR records keywordTreasure at 11."
+  },
+  {
+    "text": "11",
+    "path": "sets.ltr.keywords.2.count",
+    "as": "int",
+    "context": "LTR keywordTreasure figure is 11."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.3.count",
+    "as": "int",
+    "context": "LTR keywordCycling equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.3.count",
+    "as": "int",
+    "context": "LTR records keywordCycling at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.3.count",
+    "as": "int",
+    "context": "LTR keywordCycling figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.4.count",
+    "as": "int",
+    "context": "LTR keywordLandcycling equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.4.count",
+    "as": "int",
+    "context": "LTR records keywordLandcycling at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.4.count",
+    "as": "int",
+    "context": "LTR keywordLandcycling figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.5.count",
+    "as": "int",
+    "context": "LTR keywordTypecycling equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.5.count",
+    "as": "int",
+    "context": "LTR records keywordTypecycling at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keywords.5.count",
+    "as": "int",
+    "context": "LTR keywordTypecycling figure is 5."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.keywords.6.count",
+    "as": "int",
+    "context": "LTR keywordFight equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.keywords.6.count",
+    "as": "int",
+    "context": "LTR records keywordFight at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.keywords.6.count",
+    "as": "int",
+    "context": "LTR keywordFight figure is 3."
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.keywords.7.count",
+    "as": "int",
+    "context": "LTR keywordLandfall equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.keywords.7.count",
+    "as": "int",
+    "context": "LTR records keywordLandfall at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.keywords.7.count",
+    "as": "int",
+    "context": "LTR keywordLandfall figure is 2."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.8.count",
+    "as": "int",
+    "context": "LTR keywordCrew equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.8.count",
+    "as": "int",
+    "context": "LTR records keywordCrew at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.8.count",
+    "as": "int",
+    "context": "LTR keywordCrew figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.9.count",
+    "as": "int",
+    "context": "LTR keywordForestcycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.9.count",
+    "as": "int",
+    "context": "LTR records keywordForestcycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.9.count",
+    "as": "int",
+    "context": "LTR keywordForestcycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.10.count",
+    "as": "int",
+    "context": "LTR keywordGoad equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.10.count",
+    "as": "int",
+    "context": "LTR records keywordGoad at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.10.count",
+    "as": "int",
+    "context": "LTR keywordGoad figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.11.count",
+    "as": "int",
+    "context": "LTR keywordIslandcycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.11.count",
+    "as": "int",
+    "context": "LTR records keywordIslandcycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.11.count",
+    "as": "int",
+    "context": "LTR keywordIslandcycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.12.count",
+    "as": "int",
+    "context": "LTR keywordMountaincycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.12.count",
+    "as": "int",
+    "context": "LTR records keywordMountaincycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.12.count",
+    "as": "int",
+    "context": "LTR keywordMountaincycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.13.count",
+    "as": "int",
+    "context": "LTR keywordPlainscycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.13.count",
+    "as": "int",
+    "context": "LTR records keywordPlainscycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.13.count",
+    "as": "int",
+    "context": "LTR keywordPlainscycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.14.count",
+    "as": "int",
+    "context": "LTR keywordSwampcycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.14.count",
+    "as": "int",
+    "context": "LTR records keywordSwampcycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.keywords.14.count",
+    "as": "int",
+    "context": "LTR keywordSwampcycling figure is 1."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR elvencouncilramp equals 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR records elvencouncilramp at 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR elvencouncilramp figure is 16."
+  },
+  {
+    "text": "17",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
+    "as": "int",
+    "context": "LTR elvencouncildraw equals 17."
+  },
+  {
+    "text": "17",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
+    "as": "int",
+    "context": "LTR records elvencouncildraw at 17."
+  },
+  {
+    "text": "17",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
+    "as": "int",
+    "context": "LTR elvencouncildraw figure is 17."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.removal_count",
+    "as": "int",
+    "context": "LTR elvencouncilremoval equals 4."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.removal_count",
+    "as": "int",
+    "context": "LTR records elvencouncilremoval at 4."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.removal_count",
+    "as": "int",
+    "context": "LTR elvencouncilremoval figure is 4."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.land_count",
+    "as": "int",
+    "context": "LTR elvencouncillands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.land_count",
+    "as": "int",
+    "context": "LTR records elvencouncillands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.land_count",
+    "as": "int",
+    "context": "LTR elvencouncillands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR elvencouncilnonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR records elvencouncilnonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR elvencouncilnonlands figure is 61."
+  },
+  {
+    "text": "76",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR elvencouncilpriced equals 76."
+  },
+  {
+    "text": "76",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR records elvencouncilpriced at 76."
+  },
+  {
+    "text": "76",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR elvencouncilpriced figure is 76."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR elvencouncilmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR records elvencouncilmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR elvencouncilmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR elvencouncilchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR records elvencouncilchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR elvencouncilchangers figure is 0."
+  },
+  {
+    "text": "$82.40",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR elvencouncilprice equals $82.40."
+  },
+  {
+    "text": "$82.40",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR records elvencouncilprice at $82.40."
+  },
+  {
+    "text": "$82.40",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR elvencouncilprice figure is $82.40."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR foodandfellowshipramp equals 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR records foodandfellowshipramp at 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR foodandfellowshipramp figure is 13."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.draw_count",
+    "as": "int",
+    "context": "LTR foodandfellowshipdraw equals 11."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.draw_count",
+    "as": "int",
+    "context": "LTR records foodandfellowshipdraw at 11."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.draw_count",
+    "as": "int",
+    "context": "LTR foodandfellowshipdraw figure is 11."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.removal_count",
+    "as": "int",
+    "context": "LTR foodandfellowshipremoval equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.removal_count",
+    "as": "int",
+    "context": "LTR records foodandfellowshipremoval at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.removal_count",
+    "as": "int",
+    "context": "LTR foodandfellowshipremoval figure is 9."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.land_count",
+    "as": "int",
+    "context": "LTR foodandfellowshiplands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.land_count",
+    "as": "int",
+    "context": "LTR records foodandfellowshiplands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.land_count",
+    "as": "int",
+    "context": "LTR foodandfellowshiplands figure is 38."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR foodandfellowshipnonlands equals 60."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR records foodandfellowshipnonlands at 60."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR foodandfellowshipnonlands figure is 60."
+  },
+  {
+    "text": "87",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR foodandfellowshippriced equals 87."
+  },
+  {
+    "text": "87",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR records foodandfellowshippriced at 87."
+  },
+  {
+    "text": "87",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR foodandfellowshippriced figure is 87."
+  },
+  {
+    "text": "98",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR foodandfellowshipmainboard equals 98."
+  },
+  {
+    "text": "98",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR records foodandfellowshipmainboard at 98."
+  },
+  {
+    "text": "98",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR foodandfellowshipmainboard figure is 98."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR foodandfellowshipchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR records foodandfellowshipchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR foodandfellowshipchangers figure is 0."
+  },
+  {
+    "text": "$73.46",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR foodandfellowshipprice equals $73.46."
+  },
+  {
+    "text": "$73.46",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR records foodandfellowshipprice at $73.46."
+  },
+  {
+    "text": "$73.46",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR foodandfellowshipprice figure is $73.46."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR ridersofrohanramp equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR records ridersofrohanramp at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR ridersofrohanramp figure is 8."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.draw_count",
+    "as": "int",
+    "context": "LTR ridersofrohandraw equals 5."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.draw_count",
+    "as": "int",
+    "context": "LTR records ridersofrohandraw at 5."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.draw_count",
+    "as": "int",
+    "context": "LTR ridersofrohandraw figure is 5."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.removal_count",
+    "as": "int",
+    "context": "LTR ridersofrohanremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.removal_count",
+    "as": "int",
+    "context": "LTR records ridersofrohanremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.removal_count",
+    "as": "int",
+    "context": "LTR ridersofrohanremoval figure is 7."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.land_count",
+    "as": "int",
+    "context": "LTR ridersofrohanlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.land_count",
+    "as": "int",
+    "context": "LTR records ridersofrohanlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.land_count",
+    "as": "int",
+    "context": "LTR ridersofrohanlands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR ridersofrohannonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR records ridersofrohannonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR ridersofrohannonlands figure is 61."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR ridersofrohanpriced equals 84."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR records ridersofrohanpriced at 84."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR ridersofrohanpriced figure is 84."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR ridersofrohanmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR records ridersofrohanmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR ridersofrohanmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR ridersofrohanchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR records ridersofrohanchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR ridersofrohanchangers figure is 0."
+  },
+  {
+    "text": "$63.03",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR ridersofrohanprice equals $63.03."
+  },
+  {
+    "text": "$63.03",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR records ridersofrohanprice at $63.03."
+  },
+  {
+    "text": "$63.03",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR ridersofrohanprice figure is $63.03."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR thehostsofmordorramp equals 11."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR records thehostsofmordorramp at 11."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.ramp_count",
+    "as": "int",
+    "context": "LTR thehostsofmordorramp figure is 11."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.draw_count",
+    "as": "int",
+    "context": "LTR thehostsofmordordraw equals 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.draw_count",
+    "as": "int",
+    "context": "LTR records thehostsofmordordraw at 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.draw_count",
+    "as": "int",
+    "context": "LTR thehostsofmordordraw figure is 14."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.removal_count",
+    "as": "int",
+    "context": "LTR thehostsofmordorremoval equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.removal_count",
+    "as": "int",
+    "context": "LTR records thehostsofmordorremoval at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.removal_count",
+    "as": "int",
+    "context": "LTR thehostsofmordorremoval figure is 8."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.land_count",
+    "as": "int",
+    "context": "LTR thehostsofmordorlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.land_count",
+    "as": "int",
+    "context": "LTR records thehostsofmordorlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.land_count",
+    "as": "int",
+    "context": "LTR thehostsofmordorlands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR thehostsofmordornonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR records thehostsofmordornonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.nonland_count",
+    "as": "int",
+    "context": "LTR thehostsofmordornonlands figure is 61."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR thehostsofmordorpriced equals 84."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR records thehostsofmordorpriced at 84."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.priced_cards",
+    "as": "int",
+    "context": "LTR thehostsofmordorpriced figure is 84."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR thehostsofmordormainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR records thehostsofmordormainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.mainboard_cards",
+    "as": "int",
+    "context": "LTR thehostsofmordormainboard figure is 99."
+  },
+  {
+    "text": "1",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR thehostsofmordorchangers equals 1."
+  },
+  {
+    "text": "1",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR records thehostsofmordorchangers at 1."
+  },
+  {
+    "text": "1",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.game_changer_copies",
+    "as": "int",
+    "context": "LTR thehostsofmordorchangers figure is 1."
+  },
+  {
+    "text": "$94.69",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR thehostsofmordorprice equals $94.69."
+  },
+  {
+    "text": "$94.69",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR records thehostsofmordorprice at $94.69."
+  },
+  {
+    "text": "$94.69",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.price_usd",
+    "as": "usd",
+    "context": "LTR thehostsofmordorprice figure is $94.69."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "LTR medianramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "LTR records medianramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "LTR medianramp figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "LTR medianlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "LTR records medianlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "LTR medianlands figure is 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "LTR mediandraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "LTR records mediandraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "LTR mediandraw figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "LTR medianremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "LTR records medianremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "LTR medianremoval figure is 7."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "LTR preconcount equals 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "LTR records preconcount at 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "LTR preconcount figure is 174."
+  },
+  {
+    "text": "101",
+    "path": "sets.ltr.rarity.common",
+    "as": "int",
+    "context": "| common | 101 |"
+  },
+  {
+    "text": "80",
+    "path": "sets.ltr.rarity.uncommon",
+    "as": "int",
+    "context": "| uncommon | 80 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.ltr.rarity.rare",
+    "as": "int",
+    "context": "| rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.rarity.mythic",
+    "as": "int",
+    "context": "| mythic | 20 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.ltr.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 23 |"
+  },
+  {
+    "text": "23",
+    "path": "sets.ltr.curve.1",
+    "as": "int",
+    "context": "| 1 | 23 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 54 |"
+  },
+  {
+    "text": "54",
+    "path": "sets.ltr.curve.2",
+    "as": "int",
+    "context": "| 2 | 54 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 44 |"
+  },
+  {
+    "text": "44",
+    "path": "sets.ltr.curve.3",
+    "as": "int",
+    "context": "| 3 | 44 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.ltr.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 36 |"
+  },
+  {
+    "text": "36",
+    "path": "sets.ltr.curve.4",
+    "as": "int",
+    "context": "| 4 | 36 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 14 |"
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.curve.5",
+    "as": "int",
+    "context": "| 5 | 14 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.ltr.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 7 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.ltr.curve.6",
+    "as": "int",
+    "context": "| 6 | 7 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.ltr.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "sets.ltr.curve.7",
+    "as": "int",
+    "context": "| 7 | 0 |"
+  }
+]

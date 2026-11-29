@@ -1,0 +1,1352 @@
+[
+  {
+    "text": "270",
+    "path": "sets.bro.cards",
+    "as": "int",
+    "context": "BRO cards equals 270."
+  },
+  {
+    "text": "270",
+    "path": "sets.bro.cards",
+    "as": "int",
+    "context": "BRO records cards at 270."
+  },
+  {
+    "text": "270",
+    "path": "sets.bro.cards",
+    "as": "int",
+    "context": "BRO cards figure is 270."
+  },
+  {
+    "text": "101",
+    "path": "sets.bro.rarity.common",
+    "as": "int",
+    "context": "BRO common equals 101."
+  },
+  {
+    "text": "101",
+    "path": "sets.bro.rarity.common",
+    "as": "int",
+    "context": "BRO records common at 101."
+  },
+  {
+    "text": "101",
+    "path": "sets.bro.rarity.common",
+    "as": "int",
+    "context": "BRO common figure is 101."
+  },
+  {
+    "text": "80",
+    "path": "sets.bro.rarity.uncommon",
+    "as": "int",
+    "context": "BRO uncommon equals 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.bro.rarity.uncommon",
+    "as": "int",
+    "context": "BRO records uncommon at 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.bro.rarity.uncommon",
+    "as": "int",
+    "context": "BRO uncommon figure is 80."
+  },
+  {
+    "text": "63",
+    "path": "sets.bro.rarity.rare",
+    "as": "int",
+    "context": "BRO rare equals 63."
+  },
+  {
+    "text": "63",
+    "path": "sets.bro.rarity.rare",
+    "as": "int",
+    "context": "BRO records rare at 63."
+  },
+  {
+    "text": "63",
+    "path": "sets.bro.rarity.rare",
+    "as": "int",
+    "context": "BRO rare figure is 63."
+  },
+  {
+    "text": "26",
+    "path": "sets.bro.rarity.mythic",
+    "as": "int",
+    "context": "BRO mythic equals 26."
+  },
+  {
+    "text": "26",
+    "path": "sets.bro.rarity.mythic",
+    "as": "int",
+    "context": "BRO records mythic at 26."
+  },
+  {
+    "text": "26",
+    "path": "sets.bro.rarity.mythic",
+    "as": "int",
+    "context": "BRO mythic figure is 26."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.basics",
+    "as": "int",
+    "context": "BRO basics equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.basics",
+    "as": "int",
+    "context": "BRO records basics at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.basics",
+    "as": "int",
+    "context": "BRO basics figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.outside_booster",
+    "as": "int",
+    "context": "BRO outside equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.outside_booster",
+    "as": "int",
+    "context": "BRO records outside at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.outside_booster",
+    "as": "int",
+    "context": "BRO outside figure is 5."
+  },
+  {
+    "text": "27",
+    "path": "sets.bro.removal",
+    "as": "int",
+    "context": "BRO removal equals 27."
+  },
+  {
+    "text": "27",
+    "path": "sets.bro.removal",
+    "as": "int",
+    "context": "BRO records removal at 27."
+  },
+  {
+    "text": "27",
+    "path": "sets.bro.removal",
+    "as": "int",
+    "context": "BRO removal figure is 27."
+  },
+  {
+    "text": "10",
+    "path": "sets.bro.removal_commons",
+    "as": "int",
+    "context": "BRO commonremoval equals 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.bro.removal_commons",
+    "as": "int",
+    "context": "BRO records commonremoval at 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.bro.removal_commons",
+    "as": "int",
+    "context": "BRO commonremoval figure is 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.bro.fixing",
+    "as": "int",
+    "context": "BRO fixing equals 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.bro.fixing",
+    "as": "int",
+    "context": "BRO records fixing at 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.bro.fixing",
+    "as": "int",
+    "context": "BRO fixing figure is 10."
+  },
+  {
+    "text": "6",
+    "path": "sets.bro.fixing_lands",
+    "as": "int",
+    "context": "BRO fixlands equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.bro.fixing_lands",
+    "as": "int",
+    "context": "BRO records fixlands at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.bro.fixing_lands",
+    "as": "int",
+    "context": "BRO fixlands figure is 6."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.fixing_spells",
+    "as": "int",
+    "context": "BRO fixspells equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.fixing_spells",
+    "as": "int",
+    "context": "BRO records fixspells at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.fixing_spells",
+    "as": "int",
+    "context": "BRO fixspells figure is 4."
+  },
+  {
+    "text": "178",
+    "path": "sets.bro.curve_cards",
+    "as": "int",
+    "context": "BRO curvecards equals 178."
+  },
+  {
+    "text": "178",
+    "path": "sets.bro.curve_cards",
+    "as": "int",
+    "context": "BRO records curvecards at 178."
+  },
+  {
+    "text": "178",
+    "path": "sets.bro.curve_cards",
+    "as": "int",
+    "context": "BRO curvecards figure is 178."
+  },
+  {
+    "text": "99",
+    "path": "sets.bro.common_spells",
+    "as": "int",
+    "context": "BRO spellcommons equals 99."
+  },
+  {
+    "text": "99",
+    "path": "sets.bro.common_spells",
+    "as": "int",
+    "context": "BRO records spellcommons at 99."
+  },
+  {
+    "text": "99",
+    "path": "sets.bro.common_spells",
+    "as": "int",
+    "context": "BRO spellcommons figure is 99."
+  },
+  {
+    "text": "270",
+    "path": "sets.bro.color_sum",
+    "as": "int",
+    "context": "BRO colorsum equals 270."
+  },
+  {
+    "text": "270",
+    "path": "sets.bro.color_sum",
+    "as": "int",
+    "context": "BRO records colorsum at 270."
+  },
+  {
+    "text": "270",
+    "path": "sets.bro.color_sum",
+    "as": "int",
+    "context": "BRO colorsum figure is 270."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.per_oracle",
+    "as": "int",
+    "context": "BRO peroracle equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.per_oracle",
+    "as": "int",
+    "context": "BRO records peroracle at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.per_oracle",
+    "as": "int",
+    "context": "BRO peroracle figure is 1."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.white",
+    "as": "int",
+    "context": "BRO white equals 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.white",
+    "as": "int",
+    "context": "BRO records white at 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.white",
+    "as": "int",
+    "context": "BRO white figure is 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.blue",
+    "as": "int",
+    "context": "BRO blue equals 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.blue",
+    "as": "int",
+    "context": "BRO records blue at 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.blue",
+    "as": "int",
+    "context": "BRO blue figure is 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.black",
+    "as": "int",
+    "context": "BRO black equals 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.black",
+    "as": "int",
+    "context": "BRO records black at 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.bro.color.black",
+    "as": "int",
+    "context": "BRO black figure is 33."
+  },
+  {
+    "text": "32",
+    "path": "sets.bro.color.red",
+    "as": "int",
+    "context": "BRO red equals 32."
+  },
+  {
+    "text": "32",
+    "path": "sets.bro.color.red",
+    "as": "int",
+    "context": "BRO records red at 32."
+  },
+  {
+    "text": "32",
+    "path": "sets.bro.color.red",
+    "as": "int",
+    "context": "BRO red figure is 32."
+  },
+  {
+    "text": "32",
+    "path": "sets.bro.color.green",
+    "as": "int",
+    "context": "BRO green equals 32."
+  },
+  {
+    "text": "32",
+    "path": "sets.bro.color.green",
+    "as": "int",
+    "context": "BRO records green at 32."
+  },
+  {
+    "text": "32",
+    "path": "sets.bro.color.green",
+    "as": "int",
+    "context": "BRO green figure is 32."
+  },
+  {
+    "text": "25",
+    "path": "sets.bro.color.multicolor",
+    "as": "int",
+    "context": "BRO multicolor equals 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.bro.color.multicolor",
+    "as": "int",
+    "context": "BRO records multicolor at 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.bro.color.multicolor",
+    "as": "int",
+    "context": "BRO multicolor figure is 25."
+  },
+  {
+    "text": "82",
+    "path": "sets.bro.color.colorless",
+    "as": "int",
+    "context": "BRO colorless equals 82."
+  },
+  {
+    "text": "82",
+    "path": "sets.bro.color.colorless",
+    "as": "int",
+    "context": "BRO records colorless at 82."
+  },
+  {
+    "text": "82",
+    "path": "sets.bro.color.colorless",
+    "as": "int",
+    "context": "BRO colorless figure is 82."
+  },
+  {
+    "text": "25",
+    "path": "sets.bro.curve.1",
+    "as": "int",
+    "context": "BRO curve1 equals 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.bro.curve.1",
+    "as": "int",
+    "context": "BRO records curve1 at 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.bro.curve.1",
+    "as": "int",
+    "context": "BRO curve1 figure is 25."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.curve_labels.1",
+    "as": "int",
+    "context": "BRO curvelabel1 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.curve_labels.1",
+    "as": "int",
+    "context": "BRO records curvelabel1 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.curve_labels.1",
+    "as": "int",
+    "context": "BRO curvelabel1 figure is 1."
+  },
+  {
+    "text": "48",
+    "path": "sets.bro.curve.2",
+    "as": "int",
+    "context": "BRO curve2 equals 48."
+  },
+  {
+    "text": "48",
+    "path": "sets.bro.curve.2",
+    "as": "int",
+    "context": "BRO records curve2 at 48."
+  },
+  {
+    "text": "48",
+    "path": "sets.bro.curve.2",
+    "as": "int",
+    "context": "BRO curve2 figure is 48."
+  },
+  {
+    "text": "2",
+    "path": "sets.bro.curve_labels.2",
+    "as": "int",
+    "context": "BRO curvelabel2 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.bro.curve_labels.2",
+    "as": "int",
+    "context": "BRO records curvelabel2 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.bro.curve_labels.2",
+    "as": "int",
+    "context": "BRO curvelabel2 figure is 2."
+  },
+  {
+    "text": "40",
+    "path": "sets.bro.curve.3",
+    "as": "int",
+    "context": "BRO curve3 equals 40."
+  },
+  {
+    "text": "40",
+    "path": "sets.bro.curve.3",
+    "as": "int",
+    "context": "BRO records curve3 at 40."
+  },
+  {
+    "text": "40",
+    "path": "sets.bro.curve.3",
+    "as": "int",
+    "context": "BRO curve3 figure is 40."
+  },
+  {
+    "text": "3",
+    "path": "sets.bro.curve_labels.3",
+    "as": "int",
+    "context": "BRO curvelabel3 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.bro.curve_labels.3",
+    "as": "int",
+    "context": "BRO records curvelabel3 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.bro.curve_labels.3",
+    "as": "int",
+    "context": "BRO curvelabel3 figure is 3."
+  },
+  {
+    "text": "27",
+    "path": "sets.bro.curve.4",
+    "as": "int",
+    "context": "BRO curve4 equals 27."
+  },
+  {
+    "text": "27",
+    "path": "sets.bro.curve.4",
+    "as": "int",
+    "context": "BRO records curve4 at 27."
+  },
+  {
+    "text": "27",
+    "path": "sets.bro.curve.4",
+    "as": "int",
+    "context": "BRO curve4 figure is 27."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.curve_labels.4",
+    "as": "int",
+    "context": "BRO curvelabel4 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.curve_labels.4",
+    "as": "int",
+    "context": "BRO records curvelabel4 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.curve_labels.4",
+    "as": "int",
+    "context": "BRO curvelabel4 figure is 4."
+  },
+  {
+    "text": "19",
+    "path": "sets.bro.curve.5",
+    "as": "int",
+    "context": "BRO curve5 equals 19."
+  },
+  {
+    "text": "19",
+    "path": "sets.bro.curve.5",
+    "as": "int",
+    "context": "BRO records curve5 at 19."
+  },
+  {
+    "text": "19",
+    "path": "sets.bro.curve.5",
+    "as": "int",
+    "context": "BRO curve5 figure is 19."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.curve_labels.5",
+    "as": "int",
+    "context": "BRO curvelabel5 equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.curve_labels.5",
+    "as": "int",
+    "context": "BRO records curvelabel5 at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.curve_labels.5",
+    "as": "int",
+    "context": "BRO curvelabel5 figure is 5."
+  },
+  {
+    "text": "8",
+    "path": "sets.bro.curve.6",
+    "as": "int",
+    "context": "BRO curve6 equals 8."
+  },
+  {
+    "text": "8",
+    "path": "sets.bro.curve.6",
+    "as": "int",
+    "context": "BRO records curve6 at 8."
+  },
+  {
+    "text": "8",
+    "path": "sets.bro.curve.6",
+    "as": "int",
+    "context": "BRO curve6 figure is 8."
+  },
+  {
+    "text": "6",
+    "path": "sets.bro.curve_labels.6",
+    "as": "int",
+    "context": "BRO curvelabel6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.bro.curve_labels.6",
+    "as": "int",
+    "context": "BRO records curvelabel6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.bro.curve_labels.6",
+    "as": "int",
+    "context": "BRO curvelabel6 figure is 6."
+  },
+  {
+    "text": "11",
+    "path": "sets.bro.curve.7",
+    "as": "int",
+    "context": "BRO curve7 equals 11."
+  },
+  {
+    "text": "11",
+    "path": "sets.bro.curve.7",
+    "as": "int",
+    "context": "BRO records curve7 at 11."
+  },
+  {
+    "text": "11",
+    "path": "sets.bro.curve.7",
+    "as": "int",
+    "context": "BRO curve7 figure is 11."
+  },
+  {
+    "text": "7",
+    "path": "sets.bro.curve_labels.7",
+    "as": "int",
+    "context": "BRO curvelabel7 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.bro.curve_labels.7",
+    "as": "int",
+    "context": "BRO records curvelabel7 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.bro.curve_labels.7",
+    "as": "int",
+    "context": "BRO curvelabel7 figure is 7."
+  },
+  {
+    "text": "244",
+    "path": "sets.bro.layouts.normal",
+    "as": "int",
+    "context": "BRO layoutnormal equals 244."
+  },
+  {
+    "text": "244",
+    "path": "sets.bro.layouts.normal",
+    "as": "int",
+    "context": "BRO records layoutnormal at 244."
+  },
+  {
+    "text": "244",
+    "path": "sets.bro.layouts.normal",
+    "as": "int",
+    "context": "BRO layoutnormal figure is 244."
+  },
+  {
+    "text": "17",
+    "path": "sets.bro.layouts.prototype",
+    "as": "int",
+    "context": "BRO layoutprototype equals 17."
+  },
+  {
+    "text": "17",
+    "path": "sets.bro.layouts.prototype",
+    "as": "int",
+    "context": "BRO records layoutprototype at 17."
+  },
+  {
+    "text": "17",
+    "path": "sets.bro.layouts.prototype",
+    "as": "int",
+    "context": "BRO layoutprototype figure is 17."
+  },
+  {
+    "text": "9",
+    "path": "sets.bro.layouts.meld",
+    "as": "int",
+    "context": "BRO layoutmeld equals 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.bro.layouts.meld",
+    "as": "int",
+    "context": "BRO records layoutmeld at 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.bro.layouts.meld",
+    "as": "int",
+    "context": "BRO layoutmeld figure is 9."
+  },
+  {
+    "text": "18",
+    "path": "sets.bro.keywords.0.count",
+    "as": "int",
+    "context": "BRO keywordUnearth equals 18."
+  },
+  {
+    "text": "18",
+    "path": "sets.bro.keywords.0.count",
+    "as": "int",
+    "context": "BRO records keywordUnearth at 18."
+  },
+  {
+    "text": "18",
+    "path": "sets.bro.keywords.0.count",
+    "as": "int",
+    "context": "BRO keywordUnearth figure is 18."
+  },
+  {
+    "text": "17",
+    "path": "sets.bro.keywords.1.count",
+    "as": "int",
+    "context": "BRO keywordPrototype equals 17."
+  },
+  {
+    "text": "17",
+    "path": "sets.bro.keywords.1.count",
+    "as": "int",
+    "context": "BRO records keywordPrototype at 17."
+  },
+  {
+    "text": "17",
+    "path": "sets.bro.keywords.1.count",
+    "as": "int",
+    "context": "BRO keywordPrototype figure is 17."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.keywords.2.count",
+    "as": "int",
+    "context": "BRO keywordSurveil equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.keywords.2.count",
+    "as": "int",
+    "context": "BRO records keywordSurveil at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.keywords.2.count",
+    "as": "int",
+    "context": "BRO keywordSurveil figure is 4."
+  },
+  {
+    "text": "3",
+    "path": "sets.bro.keywords.3.count",
+    "as": "int",
+    "context": "BRO keywordMeld equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.bro.keywords.3.count",
+    "as": "int",
+    "context": "BRO records keywordMeld at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.bro.keywords.3.count",
+    "as": "int",
+    "context": "BRO keywordMeld figure is 3."
+  },
+  {
+    "text": "2",
+    "path": "sets.bro.keywords.4.count",
+    "as": "int",
+    "context": "BRO keywordFight equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.bro.keywords.4.count",
+    "as": "int",
+    "context": "BRO records keywordFight at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.bro.keywords.4.count",
+    "as": "int",
+    "context": "BRO keywordFight figure is 2."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.keywords.5.count",
+    "as": "int",
+    "context": "BRO keywordProtection equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.keywords.5.count",
+    "as": "int",
+    "context": "BRO records keywordProtection at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.keywords.5.count",
+    "as": "int",
+    "context": "BRO keywordProtection figure is 1."
+  },
+  {
+    "text": "17",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.ramp_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbaramp equals 17."
+  },
+  {
+    "text": "17",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.ramp_count",
+    "as": "int",
+    "context": "BRO records mishrasburnishedbaramp at 17."
+  },
+  {
+    "text": "17",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.ramp_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbaramp figure is 17."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.draw_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbadraw equals 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.draw_count",
+    "as": "int",
+    "context": "BRO records mishrasburnishedbadraw at 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.draw_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbadraw figure is 16."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.removal_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbaremoval equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.removal_count",
+    "as": "int",
+    "context": "BRO records mishrasburnishedbaremoval at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.removal_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbaremoval figure is 9."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.land_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbalands equals 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.land_count",
+    "as": "int",
+    "context": "BRO records mishrasburnishedbalands at 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.land_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbalands figure is 37."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.nonland_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbanonlands equals 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.nonland_count",
+    "as": "int",
+    "context": "BRO records mishrasburnishedbanonlands at 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.nonland_count",
+    "as": "int",
+    "context": "BRO mishrasburnishedbanonlands figure is 62."
+  },
+  {
+    "text": "90",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.priced_cards",
+    "as": "int",
+    "context": "BRO mishrasburnishedbapriced equals 90."
+  },
+  {
+    "text": "90",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.priced_cards",
+    "as": "int",
+    "context": "BRO records mishrasburnishedbapriced at 90."
+  },
+  {
+    "text": "90",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.priced_cards",
+    "as": "int",
+    "context": "BRO mishrasburnishedbapriced figure is 90."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.mainboard_cards",
+    "as": "int",
+    "context": "BRO mishrasburnishedbamainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.mainboard_cards",
+    "as": "int",
+    "context": "BRO records mishrasburnishedbamainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.mainboard_cards",
+    "as": "int",
+    "context": "BRO mishrasburnishedbamainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.game_changer_copies",
+    "as": "int",
+    "context": "BRO mishrasburnishedbachangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.game_changer_copies",
+    "as": "int",
+    "context": "BRO records mishrasburnishedbachangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.game_changer_copies",
+    "as": "int",
+    "context": "BRO mishrasburnishedbachangers figure is 0."
+  },
+  {
+    "text": "$76.60",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.price_usd",
+    "as": "usd",
+    "context": "BRO mishrasburnishedbaprice equals $76.60."
+  },
+  {
+    "text": "$76.60",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.price_usd",
+    "as": "usd",
+    "context": "BRO records mishrasburnishedbaprice at $76.60."
+  },
+  {
+    "text": "$76.60",
+    "path": "decks.mtgjson-MishraSBurnishedBanner_BRC.price_usd",
+    "as": "usd",
+    "context": "BRO mishrasburnishedbaprice figure is $76.60."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.ramp_count",
+    "as": "int",
+    "context": "BRO urzasironallianceramp equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.ramp_count",
+    "as": "int",
+    "context": "BRO records urzasironallianceramp at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.ramp_count",
+    "as": "int",
+    "context": "BRO urzasironallianceramp figure is 9."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.draw_count",
+    "as": "int",
+    "context": "BRO urzasironalliancedraw equals 15."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.draw_count",
+    "as": "int",
+    "context": "BRO records urzasironalliancedraw at 15."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.draw_count",
+    "as": "int",
+    "context": "BRO urzasironalliancedraw figure is 15."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.removal_count",
+    "as": "int",
+    "context": "BRO urzasironallianceremoval equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.removal_count",
+    "as": "int",
+    "context": "BRO records urzasironallianceremoval at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.removal_count",
+    "as": "int",
+    "context": "BRO urzasironallianceremoval figure is 8."
+  },
+  {
+    "text": "36",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.land_count",
+    "as": "int",
+    "context": "BRO urzasironalliancelands equals 36."
+  },
+  {
+    "text": "36",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.land_count",
+    "as": "int",
+    "context": "BRO records urzasironalliancelands at 36."
+  },
+  {
+    "text": "36",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.land_count",
+    "as": "int",
+    "context": "BRO urzasironalliancelands figure is 36."
+  },
+  {
+    "text": "63",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.nonland_count",
+    "as": "int",
+    "context": "BRO urzasironalliancenonlands equals 63."
+  },
+  {
+    "text": "63",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.nonland_count",
+    "as": "int",
+    "context": "BRO records urzasironalliancenonlands at 63."
+  },
+  {
+    "text": "63",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.nonland_count",
+    "as": "int",
+    "context": "BRO urzasironalliancenonlands figure is 63."
+  },
+  {
+    "text": "92",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.priced_cards",
+    "as": "int",
+    "context": "BRO urzasironalliancepriced equals 92."
+  },
+  {
+    "text": "92",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.priced_cards",
+    "as": "int",
+    "context": "BRO records urzasironalliancepriced at 92."
+  },
+  {
+    "text": "92",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.priced_cards",
+    "as": "int",
+    "context": "BRO urzasironalliancepriced figure is 92."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.mainboard_cards",
+    "as": "int",
+    "context": "BRO urzasironalliancemainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.mainboard_cards",
+    "as": "int",
+    "context": "BRO records urzasironalliancemainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.mainboard_cards",
+    "as": "int",
+    "context": "BRO urzasironalliancemainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.game_changer_copies",
+    "as": "int",
+    "context": "BRO urzasironalliancechangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.game_changer_copies",
+    "as": "int",
+    "context": "BRO records urzasironalliancechangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.game_changer_copies",
+    "as": "int",
+    "context": "BRO urzasironalliancechangers figure is 0."
+  },
+  {
+    "text": "$65.85",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.price_usd",
+    "as": "usd",
+    "context": "BRO urzasironallianceprice equals $65.85."
+  },
+  {
+    "text": "$65.85",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.price_usd",
+    "as": "usd",
+    "context": "BRO records urzasironallianceprice at $65.85."
+  },
+  {
+    "text": "$65.85",
+    "path": "decks.mtgjson-UrzaSIronAlliance_BRC.price_usd",
+    "as": "usd",
+    "context": "BRO urzasironallianceprice figure is $65.85."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "BRO medianramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "BRO records medianramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "BRO medianramp figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "BRO medianlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "BRO records medianlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "BRO medianlands figure is 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "BRO mediandraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "BRO records mediandraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "BRO mediandraw figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "BRO medianremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "BRO records medianremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "BRO medianremoval figure is 7."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "BRO preconcount equals 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "BRO records preconcount at 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "BRO preconcount figure is 174."
+  },
+  {
+    "text": "101",
+    "path": "sets.bro.rarity.common",
+    "as": "int",
+    "context": "| common | 101 |"
+  },
+  {
+    "text": "80",
+    "path": "sets.bro.rarity.uncommon",
+    "as": "int",
+    "context": "| uncommon | 80 |"
+  },
+  {
+    "text": "63",
+    "path": "sets.bro.rarity.rare",
+    "as": "int",
+    "context": "| rare | 63 |"
+  },
+  {
+    "text": "26",
+    "path": "sets.bro.rarity.mythic",
+    "as": "int",
+    "context": "| mythic | 26 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.bro.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 25 |"
+  },
+  {
+    "text": "25",
+    "path": "sets.bro.curve.1",
+    "as": "int",
+    "context": "| 1 | 25 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.bro.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 48 |"
+  },
+  {
+    "text": "48",
+    "path": "sets.bro.curve.2",
+    "as": "int",
+    "context": "| 2 | 48 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.bro.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 40 |"
+  },
+  {
+    "text": "40",
+    "path": "sets.bro.curve.3",
+    "as": "int",
+    "context": "| 3 | 40 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.bro.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 27 |"
+  },
+  {
+    "text": "27",
+    "path": "sets.bro.curve.4",
+    "as": "int",
+    "context": "| 4 | 27 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.bro.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 19 |"
+  },
+  {
+    "text": "19",
+    "path": "sets.bro.curve.5",
+    "as": "int",
+    "context": "| 5 | 19 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.bro.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 8 |"
+  },
+  {
+    "text": "8",
+    "path": "sets.bro.curve.6",
+    "as": "int",
+    "context": "| 6 | 8 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.bro.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 11 |"
+  },
+  {
+    "text": "11",
+    "path": "sets.bro.curve.7",
+    "as": "int",
+    "context": "| 7 | 11 |"
+  }
+]

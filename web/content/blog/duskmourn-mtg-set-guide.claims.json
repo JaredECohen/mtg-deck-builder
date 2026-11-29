@@ -1,0 +1,1946 @@
+[
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "DSK cards equals 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "DSK records cards at 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "DSK cards figure is 271."
+  },
+  {
+    "text": "91",
+    "path": "sets.dsk.rarity.common",
+    "as": "int",
+    "context": "DSK common equals 91."
+  },
+  {
+    "text": "91",
+    "path": "sets.dsk.rarity.common",
+    "as": "int",
+    "context": "DSK records common at 91."
+  },
+  {
+    "text": "91",
+    "path": "sets.dsk.rarity.common",
+    "as": "int",
+    "context": "DSK common figure is 91."
+  },
+  {
+    "text": "100",
+    "path": "sets.dsk.rarity.uncommon",
+    "as": "int",
+    "context": "DSK uncommon equals 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.dsk.rarity.uncommon",
+    "as": "int",
+    "context": "DSK records uncommon at 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.dsk.rarity.uncommon",
+    "as": "int",
+    "context": "DSK uncommon figure is 100."
+  },
+  {
+    "text": "60",
+    "path": "sets.dsk.rarity.rare",
+    "as": "int",
+    "context": "DSK rare equals 60."
+  },
+  {
+    "text": "60",
+    "path": "sets.dsk.rarity.rare",
+    "as": "int",
+    "context": "DSK records rare at 60."
+  },
+  {
+    "text": "60",
+    "path": "sets.dsk.rarity.rare",
+    "as": "int",
+    "context": "DSK rare figure is 60."
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.rarity.mythic",
+    "as": "int",
+    "context": "DSK mythic equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.rarity.mythic",
+    "as": "int",
+    "context": "DSK records mythic at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.rarity.mythic",
+    "as": "int",
+    "context": "DSK mythic figure is 20."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.basics",
+    "as": "int",
+    "context": "DSK basics equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.basics",
+    "as": "int",
+    "context": "DSK records basics at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.basics",
+    "as": "int",
+    "context": "DSK basics figure is 5."
+  },
+  {
+    "text": "0",
+    "path": "sets.dsk.outside_booster",
+    "as": "int",
+    "context": "DSK outside equals 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.dsk.outside_booster",
+    "as": "int",
+    "context": "DSK records outside at 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.dsk.outside_booster",
+    "as": "int",
+    "context": "DSK outside figure is 0."
+  },
+  {
+    "text": "30",
+    "path": "sets.dsk.removal",
+    "as": "int",
+    "context": "DSK removal equals 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.dsk.removal",
+    "as": "int",
+    "context": "DSK records removal at 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.dsk.removal",
+    "as": "int",
+    "context": "DSK removal figure is 30."
+  },
+  {
+    "text": "11",
+    "path": "sets.dsk.removal_commons",
+    "as": "int",
+    "context": "DSK commonremoval equals 11."
+  },
+  {
+    "text": "11",
+    "path": "sets.dsk.removal_commons",
+    "as": "int",
+    "context": "DSK records commonremoval at 11."
+  },
+  {
+    "text": "11",
+    "path": "sets.dsk.removal_commons",
+    "as": "int",
+    "context": "DSK commonremoval figure is 11."
+  },
+  {
+    "text": "22",
+    "path": "sets.dsk.fixing",
+    "as": "int",
+    "context": "DSK fixing equals 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.dsk.fixing",
+    "as": "int",
+    "context": "DSK records fixing at 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.dsk.fixing",
+    "as": "int",
+    "context": "DSK fixing figure is 22."
+  },
+  {
+    "text": "16",
+    "path": "sets.dsk.fixing_lands",
+    "as": "int",
+    "context": "DSK fixlands equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.dsk.fixing_lands",
+    "as": "int",
+    "context": "DSK records fixlands at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.dsk.fixing_lands",
+    "as": "int",
+    "context": "DSK fixlands figure is 16."
+  },
+  {
+    "text": "6",
+    "path": "sets.dsk.fixing_spells",
+    "as": "int",
+    "context": "DSK fixspells equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.dsk.fixing_spells",
+    "as": "int",
+    "context": "DSK records fixspells at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.dsk.fixing_spells",
+    "as": "int",
+    "context": "DSK fixspells figure is 6."
+  },
+  {
+    "text": "180",
+    "path": "sets.dsk.curve_cards",
+    "as": "int",
+    "context": "DSK curvecards equals 180."
+  },
+  {
+    "text": "180",
+    "path": "sets.dsk.curve_cards",
+    "as": "int",
+    "context": "DSK records curvecards at 180."
+  },
+  {
+    "text": "180",
+    "path": "sets.dsk.curve_cards",
+    "as": "int",
+    "context": "DSK curvecards figure is 180."
+  },
+  {
+    "text": "80",
+    "path": "sets.dsk.common_spells",
+    "as": "int",
+    "context": "DSK spellcommons equals 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.dsk.common_spells",
+    "as": "int",
+    "context": "DSK records spellcommons at 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.dsk.common_spells",
+    "as": "int",
+    "context": "DSK spellcommons figure is 80."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.color_sum",
+    "as": "int",
+    "context": "DSK colorsum equals 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.color_sum",
+    "as": "int",
+    "context": "DSK records colorsum at 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.color_sum",
+    "as": "int",
+    "context": "DSK colorsum figure is 271."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.per_oracle",
+    "as": "int",
+    "context": "DSK peroracle equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.per_oracle",
+    "as": "int",
+    "context": "DSK records peroracle at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.per_oracle",
+    "as": "int",
+    "context": "DSK peroracle figure is 1."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.white",
+    "as": "int",
+    "context": "DSK white equals 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.white",
+    "as": "int",
+    "context": "DSK records white at 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.white",
+    "as": "int",
+    "context": "DSK white figure is 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.blue",
+    "as": "int",
+    "context": "DSK blue equals 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.blue",
+    "as": "int",
+    "context": "DSK records blue at 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.blue",
+    "as": "int",
+    "context": "DSK blue figure is 41."
+  },
+  {
+    "text": "42",
+    "path": "sets.dsk.color.black",
+    "as": "int",
+    "context": "DSK black equals 42."
+  },
+  {
+    "text": "42",
+    "path": "sets.dsk.color.black",
+    "as": "int",
+    "context": "DSK records black at 42."
+  },
+  {
+    "text": "42",
+    "path": "sets.dsk.color.black",
+    "as": "int",
+    "context": "DSK black figure is 42."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.red",
+    "as": "int",
+    "context": "DSK red equals 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.red",
+    "as": "int",
+    "context": "DSK records red at 41."
+  },
+  {
+    "text": "41",
+    "path": "sets.dsk.color.red",
+    "as": "int",
+    "context": "DSK red figure is 41."
+  },
+  {
+    "text": "42",
+    "path": "sets.dsk.color.green",
+    "as": "int",
+    "context": "DSK green equals 42."
+  },
+  {
+    "text": "42",
+    "path": "sets.dsk.color.green",
+    "as": "int",
+    "context": "DSK records green at 42."
+  },
+  {
+    "text": "42",
+    "path": "sets.dsk.color.green",
+    "as": "int",
+    "context": "DSK green figure is 42."
+  },
+  {
+    "text": "34",
+    "path": "sets.dsk.color.multicolor",
+    "as": "int",
+    "context": "DSK multicolor equals 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.dsk.color.multicolor",
+    "as": "int",
+    "context": "DSK records multicolor at 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.dsk.color.multicolor",
+    "as": "int",
+    "context": "DSK multicolor figure is 34."
+  },
+  {
+    "text": "30",
+    "path": "sets.dsk.color.colorless",
+    "as": "int",
+    "context": "DSK colorless equals 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.dsk.color.colorless",
+    "as": "int",
+    "context": "DSK records colorless at 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.dsk.color.colorless",
+    "as": "int",
+    "context": "DSK colorless figure is 30."
+  },
+  {
+    "text": "24",
+    "path": "sets.dsk.curve.1",
+    "as": "int",
+    "context": "DSK curve1 equals 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.dsk.curve.1",
+    "as": "int",
+    "context": "DSK records curve1 at 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.dsk.curve.1",
+    "as": "int",
+    "context": "DSK curve1 figure is 24."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.curve_labels.1",
+    "as": "int",
+    "context": "DSK curvelabel1 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.curve_labels.1",
+    "as": "int",
+    "context": "DSK records curvelabel1 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.curve_labels.1",
+    "as": "int",
+    "context": "DSK curvelabel1 figure is 1."
+  },
+  {
+    "text": "56",
+    "path": "sets.dsk.curve.2",
+    "as": "int",
+    "context": "DSK curve2 equals 56."
+  },
+  {
+    "text": "56",
+    "path": "sets.dsk.curve.2",
+    "as": "int",
+    "context": "DSK records curve2 at 56."
+  },
+  {
+    "text": "56",
+    "path": "sets.dsk.curve.2",
+    "as": "int",
+    "context": "DSK curve2 figure is 56."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.curve_labels.2",
+    "as": "int",
+    "context": "DSK curvelabel2 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.curve_labels.2",
+    "as": "int",
+    "context": "DSK records curvelabel2 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.curve_labels.2",
+    "as": "int",
+    "context": "DSK curvelabel2 figure is 2."
+  },
+  {
+    "text": "38",
+    "path": "sets.dsk.curve.3",
+    "as": "int",
+    "context": "DSK curve3 equals 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.dsk.curve.3",
+    "as": "int",
+    "context": "DSK records curve3 at 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.dsk.curve.3",
+    "as": "int",
+    "context": "DSK curve3 figure is 38."
+  },
+  {
+    "text": "3",
+    "path": "sets.dsk.curve_labels.3",
+    "as": "int",
+    "context": "DSK curvelabel3 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.dsk.curve_labels.3",
+    "as": "int",
+    "context": "DSK records curvelabel3 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.dsk.curve_labels.3",
+    "as": "int",
+    "context": "DSK curvelabel3 figure is 3."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.curve.4",
+    "as": "int",
+    "context": "DSK curve4 equals 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.curve.4",
+    "as": "int",
+    "context": "DSK records curve4 at 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.curve.4",
+    "as": "int",
+    "context": "DSK curve4 figure is 23."
+  },
+  {
+    "text": "4",
+    "path": "sets.dsk.curve_labels.4",
+    "as": "int",
+    "context": "DSK curvelabel4 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.dsk.curve_labels.4",
+    "as": "int",
+    "context": "DSK records curvelabel4 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.dsk.curve_labels.4",
+    "as": "int",
+    "context": "DSK curvelabel4 figure is 4."
+  },
+  {
+    "text": "17",
+    "path": "sets.dsk.curve.5",
+    "as": "int",
+    "context": "DSK curve5 equals 17."
+  },
+  {
+    "text": "17",
+    "path": "sets.dsk.curve.5",
+    "as": "int",
+    "context": "DSK records curve5 at 17."
+  },
+  {
+    "text": "17",
+    "path": "sets.dsk.curve.5",
+    "as": "int",
+    "context": "DSK curve5 figure is 17."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.curve_labels.5",
+    "as": "int",
+    "context": "DSK curvelabel5 equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.curve_labels.5",
+    "as": "int",
+    "context": "DSK records curvelabel5 at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.curve_labels.5",
+    "as": "int",
+    "context": "DSK curvelabel5 figure is 5."
+  },
+  {
+    "text": "12",
+    "path": "sets.dsk.curve.6",
+    "as": "int",
+    "context": "DSK curve6 equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.dsk.curve.6",
+    "as": "int",
+    "context": "DSK records curve6 at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.dsk.curve.6",
+    "as": "int",
+    "context": "DSK curve6 figure is 12."
+  },
+  {
+    "text": "6",
+    "path": "sets.dsk.curve_labels.6",
+    "as": "int",
+    "context": "DSK curvelabel6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.dsk.curve_labels.6",
+    "as": "int",
+    "context": "DSK records curvelabel6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.dsk.curve_labels.6",
+    "as": "int",
+    "context": "DSK curvelabel6 figure is 6."
+  },
+  {
+    "text": "10",
+    "path": "sets.dsk.curve.7",
+    "as": "int",
+    "context": "DSK curve7 equals 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.dsk.curve.7",
+    "as": "int",
+    "context": "DSK records curve7 at 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.dsk.curve.7",
+    "as": "int",
+    "context": "DSK curve7 figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "sets.dsk.curve_labels.7",
+    "as": "int",
+    "context": "DSK curvelabel7 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.dsk.curve_labels.7",
+    "as": "int",
+    "context": "DSK records curvelabel7 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.dsk.curve_labels.7",
+    "as": "int",
+    "context": "DSK curvelabel7 figure is 7."
+  },
+  {
+    "text": "247",
+    "path": "sets.dsk.layouts.normal",
+    "as": "int",
+    "context": "DSK layoutnormal equals 247."
+  },
+  {
+    "text": "247",
+    "path": "sets.dsk.layouts.normal",
+    "as": "int",
+    "context": "DSK records layoutnormal at 247."
+  },
+  {
+    "text": "247",
+    "path": "sets.dsk.layouts.normal",
+    "as": "int",
+    "context": "DSK layoutnormal figure is 247."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.layouts.split",
+    "as": "int",
+    "context": "DSK layoutsplit equals 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.layouts.split",
+    "as": "int",
+    "context": "DSK records layoutsplit at 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.layouts.split",
+    "as": "int",
+    "context": "DSK layoutsplit figure is 23."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.layouts.saga",
+    "as": "int",
+    "context": "DSK layoutsaga equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.layouts.saga",
+    "as": "int",
+    "context": "DSK records layoutsaga at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.layouts.saga",
+    "as": "int",
+    "context": "DSK layoutsaga figure is 1."
+  },
+  {
+    "text": "25",
+    "path": "sets.dsk.keywords.0.count",
+    "as": "int",
+    "context": "DSK keywordManifest equals 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.dsk.keywords.0.count",
+    "as": "int",
+    "context": "DSK records keywordManifest at 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.dsk.keywords.0.count",
+    "as": "int",
+    "context": "DSK keywordManifest figure is 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.dsk.keywords.1.count",
+    "as": "int",
+    "context": "DSK keywordManifestdread equals 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.dsk.keywords.1.count",
+    "as": "int",
+    "context": "DSK records keywordManifestdread at 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.dsk.keywords.1.count",
+    "as": "int",
+    "context": "DSK keywordManifestdread figure is 25."
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.keywords.2.count",
+    "as": "int",
+    "context": "DSK keywordDelirium equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.keywords.2.count",
+    "as": "int",
+    "context": "DSK records keywordDelirium at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.keywords.2.count",
+    "as": "int",
+    "context": "DSK keywordDelirium figure is 20."
+  },
+  {
+    "text": "15",
+    "path": "sets.dsk.keywords.3.count",
+    "as": "int",
+    "context": "DSK keywordEerie equals 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.dsk.keywords.3.count",
+    "as": "int",
+    "context": "DSK records keywordEerie at 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.dsk.keywords.3.count",
+    "as": "int",
+    "context": "DSK keywordEerie figure is 15."
+  },
+  {
+    "text": "13",
+    "path": "sets.dsk.keywords.4.count",
+    "as": "int",
+    "context": "DSK keywordSurvival equals 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.dsk.keywords.4.count",
+    "as": "int",
+    "context": "DSK records keywordSurvival at 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.dsk.keywords.4.count",
+    "as": "int",
+    "context": "DSK keywordSurvival figure is 13."
+  },
+  {
+    "text": "12",
+    "path": "sets.dsk.keywords.5.count",
+    "as": "int",
+    "context": "DSK keywordSurveil equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.dsk.keywords.5.count",
+    "as": "int",
+    "context": "DSK records keywordSurveil at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.dsk.keywords.5.count",
+    "as": "int",
+    "context": "DSK keywordSurveil figure is 12."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.6.count",
+    "as": "int",
+    "context": "DSK keywordCycling equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.6.count",
+    "as": "int",
+    "context": "DSK records keywordCycling at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.6.count",
+    "as": "int",
+    "context": "DSK keywordCycling figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.7.count",
+    "as": "int",
+    "context": "DSK keywordImpending equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.7.count",
+    "as": "int",
+    "context": "DSK records keywordImpending at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.7.count",
+    "as": "int",
+    "context": "DSK keywordImpending figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.8.count",
+    "as": "int",
+    "context": "DSK keywordLandcycling equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.8.count",
+    "as": "int",
+    "context": "DSK records keywordLandcycling at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.8.count",
+    "as": "int",
+    "context": "DSK keywordLandcycling figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.9.count",
+    "as": "int",
+    "context": "DSK keywordTypecycling equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.9.count",
+    "as": "int",
+    "context": "DSK records keywordTypecycling at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.9.count",
+    "as": "int",
+    "context": "DSK keywordTypecycling figure is 5."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.keywords.10.count",
+    "as": "int",
+    "context": "DSK keywordCrew equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.keywords.10.count",
+    "as": "int",
+    "context": "DSK records keywordCrew at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.keywords.10.count",
+    "as": "int",
+    "context": "DSK keywordCrew figure is 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.keywords.11.count",
+    "as": "int",
+    "context": "DSK keywordDouble equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.keywords.11.count",
+    "as": "int",
+    "context": "DSK records keywordDouble at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.keywords.11.count",
+    "as": "int",
+    "context": "DSK keywordDouble figure is 2."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.12.count",
+    "as": "int",
+    "context": "DSK keywordConvoke equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.12.count",
+    "as": "int",
+    "context": "DSK records keywordConvoke at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.12.count",
+    "as": "int",
+    "context": "DSK keywordConvoke figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.13.count",
+    "as": "int",
+    "context": "DSK keywordFlashback equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.13.count",
+    "as": "int",
+    "context": "DSK records keywordFlashback at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.13.count",
+    "as": "int",
+    "context": "DSK keywordFlashback figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.14.count",
+    "as": "int",
+    "context": "DSK keywordForestcycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.14.count",
+    "as": "int",
+    "context": "DSK records keywordForestcycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.14.count",
+    "as": "int",
+    "context": "DSK keywordForestcycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.15.count",
+    "as": "int",
+    "context": "DSK keywordIslandcycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.15.count",
+    "as": "int",
+    "context": "DSK records keywordIslandcycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.15.count",
+    "as": "int",
+    "context": "DSK keywordIslandcycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.16.count",
+    "as": "int",
+    "context": "DSK keywordMountaincycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.16.count",
+    "as": "int",
+    "context": "DSK records keywordMountaincycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.16.count",
+    "as": "int",
+    "context": "DSK keywordMountaincycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.17.count",
+    "as": "int",
+    "context": "DSK keywordNinjutsu equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.17.count",
+    "as": "int",
+    "context": "DSK records keywordNinjutsu at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.17.count",
+    "as": "int",
+    "context": "DSK keywordNinjutsu figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.18.count",
+    "as": "int",
+    "context": "DSK keywordPlainscycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.18.count",
+    "as": "int",
+    "context": "DSK records keywordPlainscycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.18.count",
+    "as": "int",
+    "context": "DSK keywordPlainscycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.19.count",
+    "as": "int",
+    "context": "DSK keywordSwampcycling equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.19.count",
+    "as": "int",
+    "context": "DSK records keywordSwampcycling at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.19.count",
+    "as": "int",
+    "context": "DSK keywordSwampcycling figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.20.count",
+    "as": "int",
+    "context": "DSK keywordTreasure equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.20.count",
+    "as": "int",
+    "context": "DSK records keywordTreasure at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.keywords.20.count",
+    "as": "int",
+    "context": "DSK keywordTreasure figure is 1."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-DeathToll_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK deathtollramp equals 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-DeathToll_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK records deathtollramp at 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-DeathToll_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK deathtollramp figure is 14."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-DeathToll_DSC.draw_count",
+    "as": "int",
+    "context": "DSK deathtolldraw equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-DeathToll_DSC.draw_count",
+    "as": "int",
+    "context": "DSK records deathtolldraw at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-DeathToll_DSC.draw_count",
+    "as": "int",
+    "context": "DSK deathtolldraw figure is 8."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-DeathToll_DSC.removal_count",
+    "as": "int",
+    "context": "DSK deathtollremoval equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-DeathToll_DSC.removal_count",
+    "as": "int",
+    "context": "DSK records deathtollremoval at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-DeathToll_DSC.removal_count",
+    "as": "int",
+    "context": "DSK deathtollremoval figure is 9."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-DeathToll_DSC.land_count",
+    "as": "int",
+    "context": "DSK deathtolllands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-DeathToll_DSC.land_count",
+    "as": "int",
+    "context": "DSK records deathtolllands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-DeathToll_DSC.land_count",
+    "as": "int",
+    "context": "DSK deathtolllands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-DeathToll_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK deathtollnonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-DeathToll_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK records deathtollnonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-DeathToll_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK deathtollnonlands figure is 61."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-DeathToll_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK deathtollpriced equals 88."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-DeathToll_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK records deathtollpriced at 88."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-DeathToll_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK deathtollpriced figure is 88."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-DeathToll_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK deathtollmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-DeathToll_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK records deathtollmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-DeathToll_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK deathtollmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-DeathToll_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK deathtollchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-DeathToll_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK records deathtollchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-DeathToll_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK deathtollchangers figure is 0."
+  },
+  {
+    "text": "$66.57",
+    "path": "decks.mtgjson-DeathToll_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK deathtollprice equals $66.57."
+  },
+  {
+    "text": "$66.57",
+    "path": "decks.mtgjson-DeathToll_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK records deathtollprice at $66.57."
+  },
+  {
+    "text": "$66.57",
+    "path": "decks.mtgjson-DeathToll_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK deathtollprice figure is $66.57."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentramp equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK records endlesspunishmentramp at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentramp figure is 9."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.draw_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentdraw equals 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.draw_count",
+    "as": "int",
+    "context": "DSK records endlesspunishmentdraw at 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.draw_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentdraw figure is 12."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.removal_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentremoval equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.removal_count",
+    "as": "int",
+    "context": "DSK records endlesspunishmentremoval at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.removal_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentremoval figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.land_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.land_count",
+    "as": "int",
+    "context": "DSK records endlesspunishmentlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.land_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentlands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentnonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK records endlesspunishmentnonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK endlesspunishmentnonlands figure is 61."
+  },
+  {
+    "text": "86",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK endlesspunishmentpriced equals 86."
+  },
+  {
+    "text": "86",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK records endlesspunishmentpriced at 86."
+  },
+  {
+    "text": "86",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK endlesspunishmentpriced figure is 86."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK endlesspunishmentmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK records endlesspunishmentmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK endlesspunishmentmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK endlesspunishmentchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK records endlesspunishmentchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK endlesspunishmentchangers figure is 0."
+  },
+  {
+    "text": "$142.67",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK endlesspunishmentprice equals $142.67."
+  },
+  {
+    "text": "$142.67",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK records endlesspunishmentprice at $142.67."
+  },
+  {
+    "text": "$142.67",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK endlesspunishmentprice figure is $142.67."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK jumpscareramp equals 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK records jumpscareramp at 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK jumpscareramp figure is 16."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-JumpScare_DSC.draw_count",
+    "as": "int",
+    "context": "DSK jumpscaredraw equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-JumpScare_DSC.draw_count",
+    "as": "int",
+    "context": "DSK records jumpscaredraw at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-JumpScare_DSC.draw_count",
+    "as": "int",
+    "context": "DSK jumpscaredraw figure is 8."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-JumpScare_DSC.removal_count",
+    "as": "int",
+    "context": "DSK jumpscareremoval equals 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-JumpScare_DSC.removal_count",
+    "as": "int",
+    "context": "DSK records jumpscareremoval at 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-JumpScare_DSC.removal_count",
+    "as": "int",
+    "context": "DSK jumpscareremoval figure is 6."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-JumpScare_DSC.land_count",
+    "as": "int",
+    "context": "DSK jumpscarelands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-JumpScare_DSC.land_count",
+    "as": "int",
+    "context": "DSK records jumpscarelands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-JumpScare_DSC.land_count",
+    "as": "int",
+    "context": "DSK jumpscarelands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-JumpScare_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK jumpscarenonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-JumpScare_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK records jumpscarenonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-JumpScare_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK jumpscarenonlands figure is 61."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-JumpScare_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK jumpscarepriced equals 84."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-JumpScare_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK records jumpscarepriced at 84."
+  },
+  {
+    "text": "84",
+    "path": "decks.mtgjson-JumpScare_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK jumpscarepriced figure is 84."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-JumpScare_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK jumpscaremainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-JumpScare_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK records jumpscaremainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-JumpScare_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK jumpscaremainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-JumpScare_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK jumpscarechangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-JumpScare_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK records jumpscarechangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-JumpScare_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK jumpscarechangers figure is 0."
+  },
+  {
+    "text": "$82.62",
+    "path": "decks.mtgjson-JumpScare_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK jumpscareprice equals $82.62."
+  },
+  {
+    "text": "$82.62",
+    "path": "decks.mtgjson-JumpScare_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK records jumpscareprice at $82.62."
+  },
+  {
+    "text": "$82.62",
+    "path": "decks.mtgjson-JumpScare_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK jumpscareprice figure is $82.62."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-MiracleWorker_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK miracleworkerramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-MiracleWorker_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK records miracleworkerramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-MiracleWorker_DSC.ramp_count",
+    "as": "int",
+    "context": "DSK miracleworkerramp figure is 10."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-MiracleWorker_DSC.draw_count",
+    "as": "int",
+    "context": "DSK miracleworkerdraw equals 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-MiracleWorker_DSC.draw_count",
+    "as": "int",
+    "context": "DSK records miracleworkerdraw at 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-MiracleWorker_DSC.draw_count",
+    "as": "int",
+    "context": "DSK miracleworkerdraw figure is 13."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-MiracleWorker_DSC.removal_count",
+    "as": "int",
+    "context": "DSK miracleworkerremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-MiracleWorker_DSC.removal_count",
+    "as": "int",
+    "context": "DSK records miracleworkerremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-MiracleWorker_DSC.removal_count",
+    "as": "int",
+    "context": "DSK miracleworkerremoval figure is 7."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MiracleWorker_DSC.land_count",
+    "as": "int",
+    "context": "DSK miracleworkerlands equals 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MiracleWorker_DSC.land_count",
+    "as": "int",
+    "context": "DSK records miracleworkerlands at 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MiracleWorker_DSC.land_count",
+    "as": "int",
+    "context": "DSK miracleworkerlands figure is 37."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MiracleWorker_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK miracleworkernonlands equals 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MiracleWorker_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK records miracleworkernonlands at 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MiracleWorker_DSC.nonland_count",
+    "as": "int",
+    "context": "DSK miracleworkernonlands figure is 62."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-MiracleWorker_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK miracleworkerpriced equals 89."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-MiracleWorker_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK records miracleworkerpriced at 89."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-MiracleWorker_DSC.priced_cards",
+    "as": "int",
+    "context": "DSK miracleworkerpriced figure is 89."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MiracleWorker_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK miracleworkermainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MiracleWorker_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK records miracleworkermainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MiracleWorker_DSC.mainboard_cards",
+    "as": "int",
+    "context": "DSK miracleworkermainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MiracleWorker_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK miracleworkerchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MiracleWorker_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK records miracleworkerchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MiracleWorker_DSC.game_changer_copies",
+    "as": "int",
+    "context": "DSK miracleworkerchangers figure is 0."
+  },
+  {
+    "text": "$84.44",
+    "path": "decks.mtgjson-MiracleWorker_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK miracleworkerprice equals $84.44."
+  },
+  {
+    "text": "$84.44",
+    "path": "decks.mtgjson-MiracleWorker_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK records miracleworkerprice at $84.44."
+  },
+  {
+    "text": "$84.44",
+    "path": "decks.mtgjson-MiracleWorker_DSC.price_usd",
+    "as": "usd",
+    "context": "DSK miracleworkerprice figure is $84.44."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "DSK medianramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "DSK records medianramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "DSK medianramp figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "DSK medianlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "DSK records medianlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "DSK medianlands figure is 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "DSK mediandraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "DSK records mediandraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "DSK mediandraw figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "DSK medianremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "DSK records medianremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "DSK medianremoval figure is 7."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "DSK preconcount equals 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "DSK records preconcount at 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "DSK preconcount figure is 174."
+  },
+  {
+    "text": "91",
+    "path": "sets.dsk.rarity.common",
+    "as": "int",
+    "context": "| common | 91 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.dsk.rarity.uncommon",
+    "as": "int",
+    "context": "| uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.dsk.rarity.rare",
+    "as": "int",
+    "context": "| rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.rarity.mythic",
+    "as": "int",
+    "context": "| mythic | 20 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.dsk.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 24 |"
+  },
+  {
+    "text": "24",
+    "path": "sets.dsk.curve.1",
+    "as": "int",
+    "context": "| 1 | 24 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 56 |"
+  },
+  {
+    "text": "56",
+    "path": "sets.dsk.curve.2",
+    "as": "int",
+    "context": "| 2 | 56 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.dsk.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 38 |"
+  },
+  {
+    "text": "38",
+    "path": "sets.dsk.curve.3",
+    "as": "int",
+    "context": "| 3 | 38 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.dsk.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 23 |"
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.curve.4",
+    "as": "int",
+    "context": "| 4 | 23 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 17 |"
+  },
+  {
+    "text": "17",
+    "path": "sets.dsk.curve.5",
+    "as": "int",
+    "context": "| 5 | 17 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.dsk.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 12 |"
+  },
+  {
+    "text": "12",
+    "path": "sets.dsk.curve.6",
+    "as": "int",
+    "context": "| 6 | 12 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.dsk.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 10 |"
+  },
+  {
+    "text": "10",
+    "path": "sets.dsk.curve.7",
+    "as": "int",
+    "context": "| 7 | 10 |"
+  }
+]

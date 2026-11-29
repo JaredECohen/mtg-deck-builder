@@ -1,0 +1,2000 @@
+[
+  {
+    "text": "271",
+    "path": "sets.tdm.cards",
+    "as": "int",
+    "context": "TDM cards equals 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.tdm.cards",
+    "as": "int",
+    "context": "TDM records cards at 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.tdm.cards",
+    "as": "int",
+    "context": "TDM cards figure is 271."
+  },
+  {
+    "text": "91",
+    "path": "sets.tdm.rarity.common",
+    "as": "int",
+    "context": "TDM common equals 91."
+  },
+  {
+    "text": "91",
+    "path": "sets.tdm.rarity.common",
+    "as": "int",
+    "context": "TDM records common at 91."
+  },
+  {
+    "text": "91",
+    "path": "sets.tdm.rarity.common",
+    "as": "int",
+    "context": "TDM common figure is 91."
+  },
+  {
+    "text": "100",
+    "path": "sets.tdm.rarity.uncommon",
+    "as": "int",
+    "context": "TDM uncommon equals 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.tdm.rarity.uncommon",
+    "as": "int",
+    "context": "TDM records uncommon at 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.tdm.rarity.uncommon",
+    "as": "int",
+    "context": "TDM uncommon figure is 100."
+  },
+  {
+    "text": "60",
+    "path": "sets.tdm.rarity.rare",
+    "as": "int",
+    "context": "TDM rare equals 60."
+  },
+  {
+    "text": "60",
+    "path": "sets.tdm.rarity.rare",
+    "as": "int",
+    "context": "TDM records rare at 60."
+  },
+  {
+    "text": "60",
+    "path": "sets.tdm.rarity.rare",
+    "as": "int",
+    "context": "TDM rare figure is 60."
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.rarity.mythic",
+    "as": "int",
+    "context": "TDM mythic equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.rarity.mythic",
+    "as": "int",
+    "context": "TDM records mythic at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.rarity.mythic",
+    "as": "int",
+    "context": "TDM mythic figure is 20."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.basics",
+    "as": "int",
+    "context": "TDM basics equals 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.basics",
+    "as": "int",
+    "context": "TDM records basics at 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.basics",
+    "as": "int",
+    "context": "TDM basics figure is 0."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.outside_booster",
+    "as": "int",
+    "context": "TDM outside equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.outside_booster",
+    "as": "int",
+    "context": "TDM records outside at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.outside_booster",
+    "as": "int",
+    "context": "TDM outside figure is 1."
+  },
+  {
+    "text": "32",
+    "path": "sets.tdm.removal",
+    "as": "int",
+    "context": "TDM removal equals 32."
+  },
+  {
+    "text": "32",
+    "path": "sets.tdm.removal",
+    "as": "int",
+    "context": "TDM records removal at 32."
+  },
+  {
+    "text": "32",
+    "path": "sets.tdm.removal",
+    "as": "int",
+    "context": "TDM removal figure is 32."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.removal_commons",
+    "as": "int",
+    "context": "TDM commonremoval equals 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.removal_commons",
+    "as": "int",
+    "context": "TDM records commonremoval at 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.removal_commons",
+    "as": "int",
+    "context": "TDM commonremoval figure is 10."
+  },
+  {
+    "text": "29",
+    "path": "sets.tdm.fixing",
+    "as": "int",
+    "context": "TDM fixing equals 29."
+  },
+  {
+    "text": "29",
+    "path": "sets.tdm.fixing",
+    "as": "int",
+    "context": "TDM records fixing at 29."
+  },
+  {
+    "text": "29",
+    "path": "sets.tdm.fixing",
+    "as": "int",
+    "context": "TDM fixing figure is 29."
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.fixing_lands",
+    "as": "int",
+    "context": "TDM fixlands equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.fixing_lands",
+    "as": "int",
+    "context": "TDM records fixlands at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.fixing_lands",
+    "as": "int",
+    "context": "TDM fixlands figure is 16."
+  },
+  {
+    "text": "13",
+    "path": "sets.tdm.fixing_spells",
+    "as": "int",
+    "context": "TDM fixspells equals 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.tdm.fixing_spells",
+    "as": "int",
+    "context": "TDM records fixspells at 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.tdm.fixing_spells",
+    "as": "int",
+    "context": "TDM fixspells figure is 13."
+  },
+  {
+    "text": "175",
+    "path": "sets.tdm.curve_cards",
+    "as": "int",
+    "context": "TDM curvecards equals 175."
+  },
+  {
+    "text": "175",
+    "path": "sets.tdm.curve_cards",
+    "as": "int",
+    "context": "TDM records curvecards at 175."
+  },
+  {
+    "text": "175",
+    "path": "sets.tdm.curve_cards",
+    "as": "int",
+    "context": "TDM curvecards figure is 175."
+  },
+  {
+    "text": "80",
+    "path": "sets.tdm.common_spells",
+    "as": "int",
+    "context": "TDM spellcommons equals 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.tdm.common_spells",
+    "as": "int",
+    "context": "TDM records spellcommons at 80."
+  },
+  {
+    "text": "80",
+    "path": "sets.tdm.common_spells",
+    "as": "int",
+    "context": "TDM spellcommons figure is 80."
+  },
+  {
+    "text": "271",
+    "path": "sets.tdm.color_sum",
+    "as": "int",
+    "context": "TDM colorsum equals 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.tdm.color_sum",
+    "as": "int",
+    "context": "TDM records colorsum at 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.tdm.color_sum",
+    "as": "int",
+    "context": "TDM colorsum figure is 271."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.per_oracle",
+    "as": "int",
+    "context": "TDM peroracle equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.per_oracle",
+    "as": "int",
+    "context": "TDM records peroracle at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.per_oracle",
+    "as": "int",
+    "context": "TDM peroracle figure is 1."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.white",
+    "as": "int",
+    "context": "TDM white equals 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.white",
+    "as": "int",
+    "context": "TDM records white at 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.white",
+    "as": "int",
+    "context": "TDM white figure is 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.blue",
+    "as": "int",
+    "context": "TDM blue equals 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.blue",
+    "as": "int",
+    "context": "TDM records blue at 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.blue",
+    "as": "int",
+    "context": "TDM blue figure is 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.black",
+    "as": "int",
+    "context": "TDM black equals 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.black",
+    "as": "int",
+    "context": "TDM records black at 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.black",
+    "as": "int",
+    "context": "TDM black figure is 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.red",
+    "as": "int",
+    "context": "TDM red equals 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.red",
+    "as": "int",
+    "context": "TDM records red at 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.red",
+    "as": "int",
+    "context": "TDM red figure is 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.green",
+    "as": "int",
+    "context": "TDM green equals 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.green",
+    "as": "int",
+    "context": "TDM records green at 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.green",
+    "as": "int",
+    "context": "TDM green figure is 34."
+  },
+  {
+    "text": "66",
+    "path": "sets.tdm.color.multicolor",
+    "as": "int",
+    "context": "TDM multicolor equals 66."
+  },
+  {
+    "text": "66",
+    "path": "sets.tdm.color.multicolor",
+    "as": "int",
+    "context": "TDM records multicolor at 66."
+  },
+  {
+    "text": "66",
+    "path": "sets.tdm.color.multicolor",
+    "as": "int",
+    "context": "TDM multicolor figure is 66."
+  },
+  {
+    "text": "35",
+    "path": "sets.tdm.color.colorless",
+    "as": "int",
+    "context": "TDM colorless equals 35."
+  },
+  {
+    "text": "35",
+    "path": "sets.tdm.color.colorless",
+    "as": "int",
+    "context": "TDM records colorless at 35."
+  },
+  {
+    "text": "35",
+    "path": "sets.tdm.color.colorless",
+    "as": "int",
+    "context": "TDM colorless figure is 35."
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.curve.1",
+    "as": "int",
+    "context": "TDM curve1 equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.curve.1",
+    "as": "int",
+    "context": "TDM records curve1 at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.curve.1",
+    "as": "int",
+    "context": "TDM curve1 figure is 16."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.curve_labels.1",
+    "as": "int",
+    "context": "TDM curvelabel1 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.curve_labels.1",
+    "as": "int",
+    "context": "TDM records curvelabel1 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.curve_labels.1",
+    "as": "int",
+    "context": "TDM curvelabel1 figure is 1."
+  },
+  {
+    "text": "54",
+    "path": "sets.tdm.curve.2",
+    "as": "int",
+    "context": "TDM curve2 equals 54."
+  },
+  {
+    "text": "54",
+    "path": "sets.tdm.curve.2",
+    "as": "int",
+    "context": "TDM records curve2 at 54."
+  },
+  {
+    "text": "54",
+    "path": "sets.tdm.curve.2",
+    "as": "int",
+    "context": "TDM curve2 figure is 54."
+  },
+  {
+    "text": "2",
+    "path": "sets.tdm.curve_labels.2",
+    "as": "int",
+    "context": "TDM curvelabel2 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.tdm.curve_labels.2",
+    "as": "int",
+    "context": "TDM records curvelabel2 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.tdm.curve_labels.2",
+    "as": "int",
+    "context": "TDM curvelabel2 figure is 2."
+  },
+  {
+    "text": "36",
+    "path": "sets.tdm.curve.3",
+    "as": "int",
+    "context": "TDM curve3 equals 36."
+  },
+  {
+    "text": "36",
+    "path": "sets.tdm.curve.3",
+    "as": "int",
+    "context": "TDM records curve3 at 36."
+  },
+  {
+    "text": "36",
+    "path": "sets.tdm.curve.3",
+    "as": "int",
+    "context": "TDM curve3 figure is 36."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.curve_labels.3",
+    "as": "int",
+    "context": "TDM curvelabel3 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.curve_labels.3",
+    "as": "int",
+    "context": "TDM records curvelabel3 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.curve_labels.3",
+    "as": "int",
+    "context": "TDM curvelabel3 figure is 3."
+  },
+  {
+    "text": "30",
+    "path": "sets.tdm.curve.4",
+    "as": "int",
+    "context": "TDM curve4 equals 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.tdm.curve.4",
+    "as": "int",
+    "context": "TDM records curve4 at 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.tdm.curve.4",
+    "as": "int",
+    "context": "TDM curve4 figure is 30."
+  },
+  {
+    "text": "4",
+    "path": "sets.tdm.curve_labels.4",
+    "as": "int",
+    "context": "TDM curvelabel4 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.tdm.curve_labels.4",
+    "as": "int",
+    "context": "TDM records curvelabel4 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.tdm.curve_labels.4",
+    "as": "int",
+    "context": "TDM curvelabel4 figure is 4."
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.curve.5",
+    "as": "int",
+    "context": "TDM curve5 equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.curve.5",
+    "as": "int",
+    "context": "TDM records curve5 at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.curve.5",
+    "as": "int",
+    "context": "TDM curve5 figure is 20."
+  },
+  {
+    "text": "5",
+    "path": "sets.tdm.curve_labels.5",
+    "as": "int",
+    "context": "TDM curvelabel5 equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.tdm.curve_labels.5",
+    "as": "int",
+    "context": "TDM records curvelabel5 at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.tdm.curve_labels.5",
+    "as": "int",
+    "context": "TDM curvelabel5 figure is 5."
+  },
+  {
+    "text": "19",
+    "path": "sets.tdm.curve.6",
+    "as": "int",
+    "context": "TDM curve6 equals 19."
+  },
+  {
+    "text": "19",
+    "path": "sets.tdm.curve.6",
+    "as": "int",
+    "context": "TDM records curve6 at 19."
+  },
+  {
+    "text": "19",
+    "path": "sets.tdm.curve.6",
+    "as": "int",
+    "context": "TDM curve6 figure is 19."
+  },
+  {
+    "text": "6",
+    "path": "sets.tdm.curve_labels.6",
+    "as": "int",
+    "context": "TDM curvelabel6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.tdm.curve_labels.6",
+    "as": "int",
+    "context": "TDM records curvelabel6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.tdm.curve_labels.6",
+    "as": "int",
+    "context": "TDM curvelabel6 figure is 6."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.curve.7",
+    "as": "int",
+    "context": "TDM curve7 equals 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.curve.7",
+    "as": "int",
+    "context": "TDM records curve7 at 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.curve.7",
+    "as": "int",
+    "context": "TDM curve7 figure is 0."
+  },
+  {
+    "text": "7",
+    "path": "sets.tdm.curve_labels.7",
+    "as": "int",
+    "context": "TDM curvelabel7 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.tdm.curve_labels.7",
+    "as": "int",
+    "context": "TDM records curvelabel7 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.tdm.curve_labels.7",
+    "as": "int",
+    "context": "TDM curvelabel7 figure is 7."
+  },
+  {
+    "text": "253",
+    "path": "sets.tdm.layouts.normal",
+    "as": "int",
+    "context": "TDM layoutnormal equals 253."
+  },
+  {
+    "text": "253",
+    "path": "sets.tdm.layouts.normal",
+    "as": "int",
+    "context": "TDM records layoutnormal at 253."
+  },
+  {
+    "text": "253",
+    "path": "sets.tdm.layouts.normal",
+    "as": "int",
+    "context": "TDM layoutnormal figure is 253."
+  },
+  {
+    "text": "5",
+    "path": "sets.tdm.layouts.saga",
+    "as": "int",
+    "context": "TDM layoutsaga equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.tdm.layouts.saga",
+    "as": "int",
+    "context": "TDM records layoutsaga at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.tdm.layouts.saga",
+    "as": "int",
+    "context": "TDM layoutsaga figure is 5."
+  },
+  {
+    "text": "13",
+    "path": "sets.tdm.layouts.adventure",
+    "as": "int",
+    "context": "TDM layoutadventure equals 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.tdm.layouts.adventure",
+    "as": "int",
+    "context": "TDM records layoutadventure at 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.tdm.layouts.adventure",
+    "as": "int",
+    "context": "TDM layoutadventure figure is 13."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.0.count",
+    "as": "int",
+    "context": "TDM keywordMobilize equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.0.count",
+    "as": "int",
+    "context": "TDM records keywordMobilize at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.0.count",
+    "as": "int",
+    "context": "TDM keywordMobilize figure is 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.1.count",
+    "as": "int",
+    "context": "TDM keywordRenew equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.1.count",
+    "as": "int",
+    "context": "TDM records keywordRenew at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.1.count",
+    "as": "int",
+    "context": "TDM keywordRenew figure is 12."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.2.count",
+    "as": "int",
+    "context": "TDM keywordEndure equals 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.2.count",
+    "as": "int",
+    "context": "TDM records keywordEndure at 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.2.count",
+    "as": "int",
+    "context": "TDM keywordEndure figure is 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.3.count",
+    "as": "int",
+    "context": "TDM keywordHarmonize equals 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.3.count",
+    "as": "int",
+    "context": "TDM records keywordHarmonize at 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.3.count",
+    "as": "int",
+    "context": "TDM keywordHarmonize figure is 10."
+  },
+  {
+    "text": "9",
+    "path": "sets.tdm.keywords.4.count",
+    "as": "int",
+    "context": "TDM keywordFlurry equals 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.tdm.keywords.4.count",
+    "as": "int",
+    "context": "TDM records keywordFlurry at 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.tdm.keywords.4.count",
+    "as": "int",
+    "context": "TDM keywordFlurry figure is 9."
+  },
+  {
+    "text": "8",
+    "path": "sets.tdm.keywords.5.count",
+    "as": "int",
+    "context": "TDM keywordSurveil equals 8."
+  },
+  {
+    "text": "8",
+    "path": "sets.tdm.keywords.5.count",
+    "as": "int",
+    "context": "TDM records keywordSurveil at 8."
+  },
+  {
+    "text": "8",
+    "path": "sets.tdm.keywords.5.count",
+    "as": "int",
+    "context": "TDM keywordSurveil figure is 8."
+  },
+  {
+    "text": "6",
+    "path": "sets.tdm.keywords.6.count",
+    "as": "int",
+    "context": "TDM keywordBehold equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.tdm.keywords.6.count",
+    "as": "int",
+    "context": "TDM records keywordBehold at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.tdm.keywords.6.count",
+    "as": "int",
+    "context": "TDM keywordBehold figure is 6."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.keywords.7.count",
+    "as": "int",
+    "context": "TDM keywordDouble equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.keywords.7.count",
+    "as": "int",
+    "context": "TDM records keywordDouble at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.keywords.7.count",
+    "as": "int",
+    "context": "TDM keywordDouble figure is 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.keywords.8.count",
+    "as": "int",
+    "context": "TDM keywordTreasure equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.keywords.8.count",
+    "as": "int",
+    "context": "TDM records keywordTreasure at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.keywords.8.count",
+    "as": "int",
+    "context": "TDM keywordTreasure figure is 3."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.9.count",
+    "as": "int",
+    "context": "TDM keywordAffinity equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.9.count",
+    "as": "int",
+    "context": "TDM records keywordAffinity at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.9.count",
+    "as": "int",
+    "context": "TDM keywordAffinity figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.10.count",
+    "as": "int",
+    "context": "TDM keywordDecayed equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.10.count",
+    "as": "int",
+    "context": "TDM records keywordDecayed at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.10.count",
+    "as": "int",
+    "context": "TDM keywordDecayed figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.11.count",
+    "as": "int",
+    "context": "TDM keywordFight equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.11.count",
+    "as": "int",
+    "context": "TDM records keywordFight at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.11.count",
+    "as": "int",
+    "context": "TDM keywordFight figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.12.count",
+    "as": "int",
+    "context": "TDM keywordLandfall equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.12.count",
+    "as": "int",
+    "context": "TDM records keywordLandfall at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.12.count",
+    "as": "int",
+    "context": "TDM keywordLandfall figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.13.count",
+    "as": "int",
+    "context": "TDM keywordProtection equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.13.count",
+    "as": "int",
+    "context": "TDM records keywordProtection at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.13.count",
+    "as": "int",
+    "context": "TDM keywordProtection figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.14.count",
+    "as": "int",
+    "context": "TDM keywordStorm equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.14.count",
+    "as": "int",
+    "context": "TDM records keywordStorm at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.keywords.14.count",
+    "as": "int",
+    "context": "TDM keywordStorm figure is 1."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-AbzanArmor_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM abzanarmorramp equals 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-AbzanArmor_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM records abzanarmorramp at 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-AbzanArmor_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM abzanarmorramp figure is 13."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-AbzanArmor_TDC.draw_count",
+    "as": "int",
+    "context": "TDM abzanarmordraw equals 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-AbzanArmor_TDC.draw_count",
+    "as": "int",
+    "context": "TDM records abzanarmordraw at 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-AbzanArmor_TDC.draw_count",
+    "as": "int",
+    "context": "TDM abzanarmordraw figure is 6."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-AbzanArmor_TDC.removal_count",
+    "as": "int",
+    "context": "TDM abzanarmorremoval equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-AbzanArmor_TDC.removal_count",
+    "as": "int",
+    "context": "TDM records abzanarmorremoval at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-AbzanArmor_TDC.removal_count",
+    "as": "int",
+    "context": "TDM abzanarmorremoval figure is 8."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-AbzanArmor_TDC.land_count",
+    "as": "int",
+    "context": "TDM abzanarmorlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-AbzanArmor_TDC.land_count",
+    "as": "int",
+    "context": "TDM records abzanarmorlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-AbzanArmor_TDC.land_count",
+    "as": "int",
+    "context": "TDM abzanarmorlands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-AbzanArmor_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM abzanarmornonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-AbzanArmor_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM records abzanarmornonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-AbzanArmor_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM abzanarmornonlands figure is 61."
+  },
+  {
+    "text": "85",
+    "path": "decks.mtgjson-AbzanArmor_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM abzanarmorpriced equals 85."
+  },
+  {
+    "text": "85",
+    "path": "decks.mtgjson-AbzanArmor_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM records abzanarmorpriced at 85."
+  },
+  {
+    "text": "85",
+    "path": "decks.mtgjson-AbzanArmor_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM abzanarmorpriced figure is 85."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-AbzanArmor_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM abzanarmormainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-AbzanArmor_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM records abzanarmormainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-AbzanArmor_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM abzanarmormainboard figure is 99."
+  },
+  {
+    "text": "1",
+    "path": "decks.mtgjson-AbzanArmor_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM abzanarmorchangers equals 1."
+  },
+  {
+    "text": "1",
+    "path": "decks.mtgjson-AbzanArmor_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM records abzanarmorchangers at 1."
+  },
+  {
+    "text": "1",
+    "path": "decks.mtgjson-AbzanArmor_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM abzanarmorchangers figure is 1."
+  },
+  {
+    "text": "$77.84",
+    "path": "decks.mtgjson-AbzanArmor_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM abzanarmorprice equals $77.84."
+  },
+  {
+    "text": "$77.84",
+    "path": "decks.mtgjson-AbzanArmor_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM records abzanarmorprice at $77.84."
+  },
+  {
+    "text": "$77.84",
+    "path": "decks.mtgjson-AbzanArmor_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM abzanarmorprice figure is $77.84."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM jeskaistrikerramp equals 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM records jeskaistrikerramp at 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM jeskaistrikerramp figure is 14."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.draw_count",
+    "as": "int",
+    "context": "TDM jeskaistrikerdraw equals 19."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.draw_count",
+    "as": "int",
+    "context": "TDM records jeskaistrikerdraw at 19."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.draw_count",
+    "as": "int",
+    "context": "TDM jeskaistrikerdraw figure is 19."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.removal_count",
+    "as": "int",
+    "context": "TDM jeskaistrikerremoval equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.removal_count",
+    "as": "int",
+    "context": "TDM records jeskaistrikerremoval at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.removal_count",
+    "as": "int",
+    "context": "TDM jeskaistrikerremoval figure is 10."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.land_count",
+    "as": "int",
+    "context": "TDM jeskaistrikerlands equals 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.land_count",
+    "as": "int",
+    "context": "TDM records jeskaistrikerlands at 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.land_count",
+    "as": "int",
+    "context": "TDM jeskaistrikerlands figure is 37."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM jeskaistrikernonlands equals 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM records jeskaistrikernonlands at 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM jeskaistrikernonlands figure is 62."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM jeskaistrikerpriced equals 89."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM records jeskaistrikerpriced at 89."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM jeskaistrikerpriced figure is 89."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM jeskaistrikermainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM records jeskaistrikermainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM jeskaistrikermainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM jeskaistrikerchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM records jeskaistrikerchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM jeskaistrikerchangers figure is 0."
+  },
+  {
+    "text": "$53.62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM jeskaistrikerprice equals $53.62."
+  },
+  {
+    "text": "$53.62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM records jeskaistrikerprice at $53.62."
+  },
+  {
+    "text": "$53.62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM jeskaistrikerprice figure is $53.62."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MarduSurge_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM mardusurgeramp equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MarduSurge_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM records mardusurgeramp at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MarduSurge_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM mardusurgeramp figure is 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MarduSurge_TDC.draw_count",
+    "as": "int",
+    "context": "TDM mardusurgedraw equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MarduSurge_TDC.draw_count",
+    "as": "int",
+    "context": "TDM records mardusurgedraw at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MarduSurge_TDC.draw_count",
+    "as": "int",
+    "context": "TDM mardusurgedraw figure is 9."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-MarduSurge_TDC.removal_count",
+    "as": "int",
+    "context": "TDM mardusurgeremoval equals 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-MarduSurge_TDC.removal_count",
+    "as": "int",
+    "context": "TDM records mardusurgeremoval at 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-MarduSurge_TDC.removal_count",
+    "as": "int",
+    "context": "TDM mardusurgeremoval figure is 6."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MarduSurge_TDC.land_count",
+    "as": "int",
+    "context": "TDM mardusurgelands equals 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MarduSurge_TDC.land_count",
+    "as": "int",
+    "context": "TDM records mardusurgelands at 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MarduSurge_TDC.land_count",
+    "as": "int",
+    "context": "TDM mardusurgelands figure is 37."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MarduSurge_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM mardusurgenonlands equals 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MarduSurge_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM records mardusurgenonlands at 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-MarduSurge_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM mardusurgenonlands figure is 62."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-MarduSurge_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM mardusurgepriced equals 88."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-MarduSurge_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM records mardusurgepriced at 88."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-MarduSurge_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM mardusurgepriced figure is 88."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MarduSurge_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM mardusurgemainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MarduSurge_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM records mardusurgemainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-MarduSurge_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM mardusurgemainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MarduSurge_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM mardusurgechangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MarduSurge_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM records mardusurgechangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MarduSurge_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM mardusurgechangers figure is 0."
+  },
+  {
+    "text": "$66.88",
+    "path": "decks.mtgjson-MarduSurge_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM mardusurgeprice equals $66.88."
+  },
+  {
+    "text": "$66.88",
+    "path": "decks.mtgjson-MarduSurge_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM records mardusurgeprice at $66.88."
+  },
+  {
+    "text": "$66.88",
+    "path": "decks.mtgjson-MarduSurge_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM mardusurgeprice figure is $66.88."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-SultaiArisen_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM sultaiarisenramp equals 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-SultaiArisen_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM records sultaiarisenramp at 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-SultaiArisen_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM sultaiarisenramp figure is 12."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-SultaiArisen_TDC.draw_count",
+    "as": "int",
+    "context": "TDM sultaiarisendraw equals 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-SultaiArisen_TDC.draw_count",
+    "as": "int",
+    "context": "TDM records sultaiarisendraw at 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-SultaiArisen_TDC.draw_count",
+    "as": "int",
+    "context": "TDM sultaiarisendraw figure is 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-SultaiArisen_TDC.removal_count",
+    "as": "int",
+    "context": "TDM sultaiarisenremoval equals 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-SultaiArisen_TDC.removal_count",
+    "as": "int",
+    "context": "TDM records sultaiarisenremoval at 6."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-SultaiArisen_TDC.removal_count",
+    "as": "int",
+    "context": "TDM sultaiarisenremoval figure is 6."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-SultaiArisen_TDC.land_count",
+    "as": "int",
+    "context": "TDM sultaiarisenlands equals 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-SultaiArisen_TDC.land_count",
+    "as": "int",
+    "context": "TDM records sultaiarisenlands at 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-SultaiArisen_TDC.land_count",
+    "as": "int",
+    "context": "TDM sultaiarisenlands figure is 37."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-SultaiArisen_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM sultaiarisennonlands equals 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-SultaiArisen_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM records sultaiarisennonlands at 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-SultaiArisen_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM sultaiarisennonlands figure is 62."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-SultaiArisen_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM sultaiarisenpriced equals 88."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-SultaiArisen_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM records sultaiarisenpriced at 88."
+  },
+  {
+    "text": "88",
+    "path": "decks.mtgjson-SultaiArisen_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM sultaiarisenpriced figure is 88."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-SultaiArisen_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM sultaiarisenmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-SultaiArisen_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM records sultaiarisenmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-SultaiArisen_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM sultaiarisenmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-SultaiArisen_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM sultaiarisenchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-SultaiArisen_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM records sultaiarisenchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-SultaiArisen_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM sultaiarisenchangers figure is 0."
+  },
+  {
+    "text": "$90.06",
+    "path": "decks.mtgjson-SultaiArisen_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM sultaiarisenprice equals $90.06."
+  },
+  {
+    "text": "$90.06",
+    "path": "decks.mtgjson-SultaiArisen_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM records sultaiarisenprice at $90.06."
+  },
+  {
+    "text": "$90.06",
+    "path": "decks.mtgjson-SultaiArisen_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM sultaiarisenprice figure is $90.06."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TemurRoar_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM temurroarramp equals 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TemurRoar_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM records temurroarramp at 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TemurRoar_TDC.ramp_count",
+    "as": "int",
+    "context": "TDM temurroarramp figure is 14."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-TemurRoar_TDC.draw_count",
+    "as": "int",
+    "context": "TDM temurroardraw equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-TemurRoar_TDC.draw_count",
+    "as": "int",
+    "context": "TDM records temurroardraw at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-TemurRoar_TDC.draw_count",
+    "as": "int",
+    "context": "TDM temurroardraw figure is 8."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-TemurRoar_TDC.removal_count",
+    "as": "int",
+    "context": "TDM temurroarremoval equals 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-TemurRoar_TDC.removal_count",
+    "as": "int",
+    "context": "TDM records temurroarremoval at 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-TemurRoar_TDC.removal_count",
+    "as": "int",
+    "context": "TDM temurroarremoval figure is 13."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-TemurRoar_TDC.land_count",
+    "as": "int",
+    "context": "TDM temurroarlands equals 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-TemurRoar_TDC.land_count",
+    "as": "int",
+    "context": "TDM records temurroarlands at 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-TemurRoar_TDC.land_count",
+    "as": "int",
+    "context": "TDM temurroarlands figure is 37."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-TemurRoar_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM temurroarnonlands equals 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-TemurRoar_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM records temurroarnonlands at 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-TemurRoar_TDC.nonland_count",
+    "as": "int",
+    "context": "TDM temurroarnonlands figure is 62."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-TemurRoar_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM temurroarpriced equals 89."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-TemurRoar_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM records temurroarpriced at 89."
+  },
+  {
+    "text": "89",
+    "path": "decks.mtgjson-TemurRoar_TDC.priced_cards",
+    "as": "int",
+    "context": "TDM temurroarpriced figure is 89."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TemurRoar_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM temurroarmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TemurRoar_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM records temurroarmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TemurRoar_TDC.mainboard_cards",
+    "as": "int",
+    "context": "TDM temurroarmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-TemurRoar_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM temurroarchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-TemurRoar_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM records temurroarchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-TemurRoar_TDC.game_changer_copies",
+    "as": "int",
+    "context": "TDM temurroarchangers figure is 0."
+  },
+  {
+    "text": "$70.76",
+    "path": "decks.mtgjson-TemurRoar_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM temurroarprice equals $70.76."
+  },
+  {
+    "text": "$70.76",
+    "path": "decks.mtgjson-TemurRoar_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM records temurroarprice at $70.76."
+  },
+  {
+    "text": "$70.76",
+    "path": "decks.mtgjson-TemurRoar_TDC.price_usd",
+    "as": "usd",
+    "context": "TDM temurroarprice figure is $70.76."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "TDM medianramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "TDM records medianramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "TDM medianramp figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "TDM medianlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "TDM records medianlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "TDM medianlands figure is 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "TDM mediandraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "TDM records mediandraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "TDM mediandraw figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "TDM medianremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "TDM records medianremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "TDM medianremoval figure is 7."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "TDM preconcount equals 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "TDM records preconcount at 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "TDM preconcount figure is 174."
+  },
+  {
+    "text": "91",
+    "path": "sets.tdm.rarity.common",
+    "as": "int",
+    "context": "| common | 91 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.tdm.rarity.uncommon",
+    "as": "int",
+    "context": "| uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.tdm.rarity.rare",
+    "as": "int",
+    "context": "| rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.rarity.mythic",
+    "as": "int",
+    "context": "| mythic | 20 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 16 |"
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.curve.1",
+    "as": "int",
+    "context": "| 1 | 16 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.tdm.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 54 |"
+  },
+  {
+    "text": "54",
+    "path": "sets.tdm.curve.2",
+    "as": "int",
+    "context": "| 2 | 54 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.tdm.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 36 |"
+  },
+  {
+    "text": "36",
+    "path": "sets.tdm.curve.3",
+    "as": "int",
+    "context": "| 3 | 36 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.tdm.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 30 |"
+  },
+  {
+    "text": "30",
+    "path": "sets.tdm.curve.4",
+    "as": "int",
+    "context": "| 4 | 30 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.tdm.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 20 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.curve.5",
+    "as": "int",
+    "context": "| 5 | 20 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.tdm.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 19 |"
+  },
+  {
+    "text": "19",
+    "path": "sets.tdm.curve.6",
+    "as": "int",
+    "context": "| 6 | 19 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.tdm.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.curve.7",
+    "as": "int",
+    "context": "| 7 | 0 |"
+  }
+]

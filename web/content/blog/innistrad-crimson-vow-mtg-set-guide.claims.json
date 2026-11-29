@@ -1,0 +1,1406 @@
+[
+  {
+    "text": "267",
+    "path": "sets.vow.cards",
+    "as": "int",
+    "context": "VOW cards equals 267."
+  },
+  {
+    "text": "267",
+    "path": "sets.vow.cards",
+    "as": "int",
+    "context": "VOW records cards at 267."
+  },
+  {
+    "text": "267",
+    "path": "sets.vow.cards",
+    "as": "int",
+    "context": "VOW cards figure is 267."
+  },
+  {
+    "text": "100",
+    "path": "sets.vow.rarity.common",
+    "as": "int",
+    "context": "VOW common equals 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.vow.rarity.common",
+    "as": "int",
+    "context": "VOW records common at 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.vow.rarity.common",
+    "as": "int",
+    "context": "VOW common figure is 100."
+  },
+  {
+    "text": "83",
+    "path": "sets.vow.rarity.uncommon",
+    "as": "int",
+    "context": "VOW uncommon equals 83."
+  },
+  {
+    "text": "83",
+    "path": "sets.vow.rarity.uncommon",
+    "as": "int",
+    "context": "VOW records uncommon at 83."
+  },
+  {
+    "text": "83",
+    "path": "sets.vow.rarity.uncommon",
+    "as": "int",
+    "context": "VOW uncommon figure is 83."
+  },
+  {
+    "text": "64",
+    "path": "sets.vow.rarity.rare",
+    "as": "int",
+    "context": "VOW rare equals 64."
+  },
+  {
+    "text": "64",
+    "path": "sets.vow.rarity.rare",
+    "as": "int",
+    "context": "VOW records rare at 64."
+  },
+  {
+    "text": "64",
+    "path": "sets.vow.rarity.rare",
+    "as": "int",
+    "context": "VOW rare figure is 64."
+  },
+  {
+    "text": "20",
+    "path": "sets.vow.rarity.mythic",
+    "as": "int",
+    "context": "VOW mythic equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.vow.rarity.mythic",
+    "as": "int",
+    "context": "VOW records mythic at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.vow.rarity.mythic",
+    "as": "int",
+    "context": "VOW mythic figure is 20."
+  },
+  {
+    "text": "5",
+    "path": "sets.vow.basics",
+    "as": "int",
+    "context": "VOW basics equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.vow.basics",
+    "as": "int",
+    "context": "VOW records basics at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.vow.basics",
+    "as": "int",
+    "context": "VOW basics figure is 5."
+  },
+  {
+    "text": "0",
+    "path": "sets.vow.outside_booster",
+    "as": "int",
+    "context": "VOW outside equals 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.vow.outside_booster",
+    "as": "int",
+    "context": "VOW records outside at 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.vow.outside_booster",
+    "as": "int",
+    "context": "VOW outside figure is 0."
+  },
+  {
+    "text": "25",
+    "path": "sets.vow.removal",
+    "as": "int",
+    "context": "VOW removal equals 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.vow.removal",
+    "as": "int",
+    "context": "VOW records removal at 25."
+  },
+  {
+    "text": "25",
+    "path": "sets.vow.removal",
+    "as": "int",
+    "context": "VOW removal figure is 25."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.removal_commons",
+    "as": "int",
+    "context": "VOW commonremoval equals 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.removal_commons",
+    "as": "int",
+    "context": "VOW records commonremoval at 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.removal_commons",
+    "as": "int",
+    "context": "VOW commonremoval figure is 9."
+  },
+  {
+    "text": "12",
+    "path": "sets.vow.fixing",
+    "as": "int",
+    "context": "VOW fixing equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.vow.fixing",
+    "as": "int",
+    "context": "VOW records fixing at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.vow.fixing",
+    "as": "int",
+    "context": "VOW fixing figure is 12."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.fixing_lands",
+    "as": "int",
+    "context": "VOW fixlands equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.fixing_lands",
+    "as": "int",
+    "context": "VOW records fixlands at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.fixing_lands",
+    "as": "int",
+    "context": "VOW fixlands figure is 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.fixing_spells",
+    "as": "int",
+    "context": "VOW fixspells equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.fixing_spells",
+    "as": "int",
+    "context": "VOW records fixspells at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.fixing_spells",
+    "as": "int",
+    "context": "VOW fixspells figure is 6."
+  },
+  {
+    "text": "182",
+    "path": "sets.vow.curve_cards",
+    "as": "int",
+    "context": "VOW curvecards equals 182."
+  },
+  {
+    "text": "182",
+    "path": "sets.vow.curve_cards",
+    "as": "int",
+    "context": "VOW records curvecards at 182."
+  },
+  {
+    "text": "182",
+    "path": "sets.vow.curve_cards",
+    "as": "int",
+    "context": "VOW curvecards figure is 182."
+  },
+  {
+    "text": "99",
+    "path": "sets.vow.common_spells",
+    "as": "int",
+    "context": "VOW spellcommons equals 99."
+  },
+  {
+    "text": "99",
+    "path": "sets.vow.common_spells",
+    "as": "int",
+    "context": "VOW records spellcommons at 99."
+  },
+  {
+    "text": "99",
+    "path": "sets.vow.common_spells",
+    "as": "int",
+    "context": "VOW spellcommons figure is 99."
+  },
+  {
+    "text": "267",
+    "path": "sets.vow.color_sum",
+    "as": "int",
+    "context": "VOW colorsum equals 267."
+  },
+  {
+    "text": "267",
+    "path": "sets.vow.color_sum",
+    "as": "int",
+    "context": "VOW records colorsum at 267."
+  },
+  {
+    "text": "267",
+    "path": "sets.vow.color_sum",
+    "as": "int",
+    "context": "VOW colorsum figure is 267."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.per_oracle",
+    "as": "int",
+    "context": "VOW peroracle equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.per_oracle",
+    "as": "int",
+    "context": "VOW records peroracle at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.per_oracle",
+    "as": "int",
+    "context": "VOW peroracle figure is 1."
+  },
+  {
+    "text": "46",
+    "path": "sets.vow.color.white",
+    "as": "int",
+    "context": "VOW white equals 46."
+  },
+  {
+    "text": "46",
+    "path": "sets.vow.color.white",
+    "as": "int",
+    "context": "VOW records white at 46."
+  },
+  {
+    "text": "46",
+    "path": "sets.vow.color.white",
+    "as": "int",
+    "context": "VOW white figure is 46."
+  },
+  {
+    "text": "45",
+    "path": "sets.vow.color.blue",
+    "as": "int",
+    "context": "VOW blue equals 45."
+  },
+  {
+    "text": "45",
+    "path": "sets.vow.color.blue",
+    "as": "int",
+    "context": "VOW records blue at 45."
+  },
+  {
+    "text": "45",
+    "path": "sets.vow.color.blue",
+    "as": "int",
+    "context": "VOW blue figure is 45."
+  },
+  {
+    "text": "47",
+    "path": "sets.vow.color.black",
+    "as": "int",
+    "context": "VOW black equals 47."
+  },
+  {
+    "text": "47",
+    "path": "sets.vow.color.black",
+    "as": "int",
+    "context": "VOW records black at 47."
+  },
+  {
+    "text": "47",
+    "path": "sets.vow.color.black",
+    "as": "int",
+    "context": "VOW black figure is 47."
+  },
+  {
+    "text": "46",
+    "path": "sets.vow.color.red",
+    "as": "int",
+    "context": "VOW red equals 46."
+  },
+  {
+    "text": "46",
+    "path": "sets.vow.color.red",
+    "as": "int",
+    "context": "VOW records red at 46."
+  },
+  {
+    "text": "46",
+    "path": "sets.vow.color.red",
+    "as": "int",
+    "context": "VOW red figure is 46."
+  },
+  {
+    "text": "45",
+    "path": "sets.vow.color.green",
+    "as": "int",
+    "context": "VOW green equals 45."
+  },
+  {
+    "text": "45",
+    "path": "sets.vow.color.green",
+    "as": "int",
+    "context": "VOW records green at 45."
+  },
+  {
+    "text": "45",
+    "path": "sets.vow.color.green",
+    "as": "int",
+    "context": "VOW green figure is 45."
+  },
+  {
+    "text": "22",
+    "path": "sets.vow.color.multicolor",
+    "as": "int",
+    "context": "VOW multicolor equals 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.vow.color.multicolor",
+    "as": "int",
+    "context": "VOW records multicolor at 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.vow.color.multicolor",
+    "as": "int",
+    "context": "VOW multicolor figure is 22."
+  },
+  {
+    "text": "16",
+    "path": "sets.vow.color.colorless",
+    "as": "int",
+    "context": "VOW colorless equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.vow.color.colorless",
+    "as": "int",
+    "context": "VOW records colorless at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.vow.color.colorless",
+    "as": "int",
+    "context": "VOW colorless figure is 16."
+  },
+  {
+    "text": "23",
+    "path": "sets.vow.curve.1",
+    "as": "int",
+    "context": "VOW curve1 equals 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.vow.curve.1",
+    "as": "int",
+    "context": "VOW records curve1 at 23."
+  },
+  {
+    "text": "23",
+    "path": "sets.vow.curve.1",
+    "as": "int",
+    "context": "VOW curve1 figure is 23."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.curve_labels.1",
+    "as": "int",
+    "context": "VOW curvelabel1 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.curve_labels.1",
+    "as": "int",
+    "context": "VOW records curvelabel1 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.curve_labels.1",
+    "as": "int",
+    "context": "VOW curvelabel1 figure is 1."
+  },
+  {
+    "text": "54",
+    "path": "sets.vow.curve.2",
+    "as": "int",
+    "context": "VOW curve2 equals 54."
+  },
+  {
+    "text": "54",
+    "path": "sets.vow.curve.2",
+    "as": "int",
+    "context": "VOW records curve2 at 54."
+  },
+  {
+    "text": "54",
+    "path": "sets.vow.curve.2",
+    "as": "int",
+    "context": "VOW curve2 figure is 54."
+  },
+  {
+    "text": "2",
+    "path": "sets.vow.curve_labels.2",
+    "as": "int",
+    "context": "VOW curvelabel2 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.vow.curve_labels.2",
+    "as": "int",
+    "context": "VOW records curvelabel2 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.vow.curve_labels.2",
+    "as": "int",
+    "context": "VOW curvelabel2 figure is 2."
+  },
+  {
+    "text": "53",
+    "path": "sets.vow.curve.3",
+    "as": "int",
+    "context": "VOW curve3 equals 53."
+  },
+  {
+    "text": "53",
+    "path": "sets.vow.curve.3",
+    "as": "int",
+    "context": "VOW records curve3 at 53."
+  },
+  {
+    "text": "53",
+    "path": "sets.vow.curve.3",
+    "as": "int",
+    "context": "VOW curve3 figure is 53."
+  },
+  {
+    "text": "3",
+    "path": "sets.vow.curve_labels.3",
+    "as": "int",
+    "context": "VOW curvelabel3 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.vow.curve_labels.3",
+    "as": "int",
+    "context": "VOW records curvelabel3 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.vow.curve_labels.3",
+    "as": "int",
+    "context": "VOW curvelabel3 figure is 3."
+  },
+  {
+    "text": "30",
+    "path": "sets.vow.curve.4",
+    "as": "int",
+    "context": "VOW curve4 equals 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.vow.curve.4",
+    "as": "int",
+    "context": "VOW records curve4 at 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.vow.curve.4",
+    "as": "int",
+    "context": "VOW curve4 figure is 30."
+  },
+  {
+    "text": "4",
+    "path": "sets.vow.curve_labels.4",
+    "as": "int",
+    "context": "VOW curvelabel4 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.vow.curve_labels.4",
+    "as": "int",
+    "context": "VOW records curvelabel4 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.vow.curve_labels.4",
+    "as": "int",
+    "context": "VOW curvelabel4 figure is 4."
+  },
+  {
+    "text": "15",
+    "path": "sets.vow.curve.5",
+    "as": "int",
+    "context": "VOW curve5 equals 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.vow.curve.5",
+    "as": "int",
+    "context": "VOW records curve5 at 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.vow.curve.5",
+    "as": "int",
+    "context": "VOW curve5 figure is 15."
+  },
+  {
+    "text": "5",
+    "path": "sets.vow.curve_labels.5",
+    "as": "int",
+    "context": "VOW curvelabel5 equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.vow.curve_labels.5",
+    "as": "int",
+    "context": "VOW records curvelabel5 at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.vow.curve_labels.5",
+    "as": "int",
+    "context": "VOW curvelabel5 figure is 5."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.curve.6",
+    "as": "int",
+    "context": "VOW curve6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.curve.6",
+    "as": "int",
+    "context": "VOW records curve6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.curve.6",
+    "as": "int",
+    "context": "VOW curve6 figure is 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.curve_labels.6",
+    "as": "int",
+    "context": "VOW curvelabel6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.curve_labels.6",
+    "as": "int",
+    "context": "VOW records curvelabel6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.curve_labels.6",
+    "as": "int",
+    "context": "VOW curvelabel6 figure is 6."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.curve.7",
+    "as": "int",
+    "context": "VOW curve7 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.curve.7",
+    "as": "int",
+    "context": "VOW records curve7 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.curve.7",
+    "as": "int",
+    "context": "VOW curve7 figure is 1."
+  },
+  {
+    "text": "7",
+    "path": "sets.vow.curve_labels.7",
+    "as": "int",
+    "context": "VOW curvelabel7 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.vow.curve_labels.7",
+    "as": "int",
+    "context": "VOW records curvelabel7 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.vow.curve_labels.7",
+    "as": "int",
+    "context": "VOW curvelabel7 figure is 7."
+  },
+  {
+    "text": "218",
+    "path": "sets.vow.layouts.normal",
+    "as": "int",
+    "context": "VOW layoutnormal equals 218."
+  },
+  {
+    "text": "218",
+    "path": "sets.vow.layouts.normal",
+    "as": "int",
+    "context": "VOW records layoutnormal at 218."
+  },
+  {
+    "text": "218",
+    "path": "sets.vow.layouts.normal",
+    "as": "int",
+    "context": "VOW layoutnormal figure is 218."
+  },
+  {
+    "text": "49",
+    "path": "sets.vow.layouts.transform",
+    "as": "int",
+    "context": "VOW layouttransform equals 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.vow.layouts.transform",
+    "as": "int",
+    "context": "VOW records layouttransform at 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.vow.layouts.transform",
+    "as": "int",
+    "context": "VOW layouttransform figure is 49."
+  },
+  {
+    "text": "14",
+    "path": "sets.vow.keywords.0.count",
+    "as": "int",
+    "context": "VOW keywordDaybound equals 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.vow.keywords.0.count",
+    "as": "int",
+    "context": "VOW records keywordDaybound at 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.vow.keywords.0.count",
+    "as": "int",
+    "context": "VOW keywordDaybound figure is 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.vow.keywords.1.count",
+    "as": "int",
+    "context": "VOW keywordNightbound equals 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.vow.keywords.1.count",
+    "as": "int",
+    "context": "VOW records keywordNightbound at 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.vow.keywords.1.count",
+    "as": "int",
+    "context": "VOW keywordNightbound figure is 14."
+  },
+  {
+    "text": "13",
+    "path": "sets.vow.keywords.2.count",
+    "as": "int",
+    "context": "VOW keywordDisturb equals 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.vow.keywords.2.count",
+    "as": "int",
+    "context": "VOW records keywordDisturb at 13."
+  },
+  {
+    "text": "13",
+    "path": "sets.vow.keywords.2.count",
+    "as": "int",
+    "context": "VOW keywordDisturb figure is 13."
+  },
+  {
+    "text": "12",
+    "path": "sets.vow.keywords.3.count",
+    "as": "int",
+    "context": "VOW keywordCleave equals 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.vow.keywords.3.count",
+    "as": "int",
+    "context": "VOW records keywordCleave at 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.vow.keywords.3.count",
+    "as": "int",
+    "context": "VOW keywordCleave figure is 12."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.keywords.4.count",
+    "as": "int",
+    "context": "VOW keywordExploit equals 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.keywords.4.count",
+    "as": "int",
+    "context": "VOW records keywordExploit at 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.keywords.4.count",
+    "as": "int",
+    "context": "VOW keywordExploit figure is 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.keywords.5.count",
+    "as": "int",
+    "context": "VOW keywordTraining equals 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.keywords.5.count",
+    "as": "int",
+    "context": "VOW records keywordTraining at 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.vow.keywords.5.count",
+    "as": "int",
+    "context": "VOW keywordTraining figure is 9."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.6.count",
+    "as": "int",
+    "context": "VOW keywordFight equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.6.count",
+    "as": "int",
+    "context": "VOW records keywordFight at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.6.count",
+    "as": "int",
+    "context": "VOW keywordFight figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.7.count",
+    "as": "int",
+    "context": "VOW keywordProtection equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.7.count",
+    "as": "int",
+    "context": "VOW records keywordProtection at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.7.count",
+    "as": "int",
+    "context": "VOW keywordProtection figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.8.count",
+    "as": "int",
+    "context": "VOW keywordSurveil equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.8.count",
+    "as": "int",
+    "context": "VOW records keywordSurveil at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.8.count",
+    "as": "int",
+    "context": "VOW keywordSurveil figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.9.count",
+    "as": "int",
+    "context": "VOW keywordTreasure equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.9.count",
+    "as": "int",
+    "context": "VOW records keywordTreasure at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.keywords.9.count",
+    "as": "int",
+    "context": "VOW keywordTreasure figure is 1."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.ramp_count",
+    "as": "int",
+    "context": "VOW spiritsquadronramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.ramp_count",
+    "as": "int",
+    "context": "VOW records spiritsquadronramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.ramp_count",
+    "as": "int",
+    "context": "VOW spiritsquadronramp figure is 10."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.draw_count",
+    "as": "int",
+    "context": "VOW spiritsquadrondraw equals 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.draw_count",
+    "as": "int",
+    "context": "VOW records spiritsquadrondraw at 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.draw_count",
+    "as": "int",
+    "context": "VOW spiritsquadrondraw figure is 13."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.removal_count",
+    "as": "int",
+    "context": "VOW spiritsquadronremoval equals 5."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.removal_count",
+    "as": "int",
+    "context": "VOW records spiritsquadronremoval at 5."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.removal_count",
+    "as": "int",
+    "context": "VOW spiritsquadronremoval figure is 5."
+  },
+  {
+    "text": "35",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.land_count",
+    "as": "int",
+    "context": "VOW spiritsquadronlands equals 35."
+  },
+  {
+    "text": "35",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.land_count",
+    "as": "int",
+    "context": "VOW records spiritsquadronlands at 35."
+  },
+  {
+    "text": "35",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.land_count",
+    "as": "int",
+    "context": "VOW spiritsquadronlands figure is 35."
+  },
+  {
+    "text": "64",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.nonland_count",
+    "as": "int",
+    "context": "VOW spiritsquadronnonlands equals 64."
+  },
+  {
+    "text": "64",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.nonland_count",
+    "as": "int",
+    "context": "VOW records spiritsquadronnonlands at 64."
+  },
+  {
+    "text": "64",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.nonland_count",
+    "as": "int",
+    "context": "VOW spiritsquadronnonlands figure is 64."
+  },
+  {
+    "text": "79",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.priced_cards",
+    "as": "int",
+    "context": "VOW spiritsquadronpriced equals 79."
+  },
+  {
+    "text": "79",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.priced_cards",
+    "as": "int",
+    "context": "VOW records spiritsquadronpriced at 79."
+  },
+  {
+    "text": "79",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.priced_cards",
+    "as": "int",
+    "context": "VOW spiritsquadronpriced figure is 79."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.mainboard_cards",
+    "as": "int",
+    "context": "VOW spiritsquadronmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.mainboard_cards",
+    "as": "int",
+    "context": "VOW records spiritsquadronmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.mainboard_cards",
+    "as": "int",
+    "context": "VOW spiritsquadronmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.game_changer_copies",
+    "as": "int",
+    "context": "VOW spiritsquadronchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.game_changer_copies",
+    "as": "int",
+    "context": "VOW records spiritsquadronchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.game_changer_copies",
+    "as": "int",
+    "context": "VOW spiritsquadronchangers figure is 0."
+  },
+  {
+    "text": "$44.99",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.price_usd",
+    "as": "usd",
+    "context": "VOW spiritsquadronprice equals $44.99."
+  },
+  {
+    "text": "$44.99",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.price_usd",
+    "as": "usd",
+    "context": "VOW records spiritsquadronprice at $44.99."
+  },
+  {
+    "text": "$44.99",
+    "path": "decks.mtgjson-SpiritSquadron_VOC.price_usd",
+    "as": "usd",
+    "context": "VOW spiritsquadronprice figure is $44.99."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.ramp_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlineramp equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.ramp_count",
+    "as": "int",
+    "context": "VOW records vampiricbloodlineramp at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.ramp_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlineramp figure is 8."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.draw_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlinedraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.draw_count",
+    "as": "int",
+    "context": "VOW records vampiricbloodlinedraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.draw_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlinedraw figure is 10."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.removal_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlineremoval equals 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.removal_count",
+    "as": "int",
+    "context": "VOW records vampiricbloodlineremoval at 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.removal_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlineremoval figure is 12."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.land_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlinelands equals 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.land_count",
+    "as": "int",
+    "context": "VOW records vampiricbloodlinelands at 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.land_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlinelands figure is 37."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.nonland_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlinenonlands equals 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.nonland_count",
+    "as": "int",
+    "context": "VOW records vampiricbloodlinenonlands at 62."
+  },
+  {
+    "text": "62",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.nonland_count",
+    "as": "int",
+    "context": "VOW vampiricbloodlinenonlands figure is 62."
+  },
+  {
+    "text": "77",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.priced_cards",
+    "as": "int",
+    "context": "VOW vampiricbloodlinepriced equals 77."
+  },
+  {
+    "text": "77",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.priced_cards",
+    "as": "int",
+    "context": "VOW records vampiricbloodlinepriced at 77."
+  },
+  {
+    "text": "77",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.priced_cards",
+    "as": "int",
+    "context": "VOW vampiricbloodlinepriced figure is 77."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.mainboard_cards",
+    "as": "int",
+    "context": "VOW vampiricbloodlinemainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.mainboard_cards",
+    "as": "int",
+    "context": "VOW records vampiricbloodlinemainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.mainboard_cards",
+    "as": "int",
+    "context": "VOW vampiricbloodlinemainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.game_changer_copies",
+    "as": "int",
+    "context": "VOW vampiricbloodlinechangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.game_changer_copies",
+    "as": "int",
+    "context": "VOW records vampiricbloodlinechangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.game_changer_copies",
+    "as": "int",
+    "context": "VOW vampiricbloodlinechangers figure is 0."
+  },
+  {
+    "text": "$62.10",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.price_usd",
+    "as": "usd",
+    "context": "VOW vampiricbloodlineprice equals $62.10."
+  },
+  {
+    "text": "$62.10",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.price_usd",
+    "as": "usd",
+    "context": "VOW records vampiricbloodlineprice at $62.10."
+  },
+  {
+    "text": "$62.10",
+    "path": "decks.mtgjson-VampiricBloodline_VOC.price_usd",
+    "as": "usd",
+    "context": "VOW vampiricbloodlineprice figure is $62.10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "VOW medianramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "VOW records medianramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "VOW medianramp figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "VOW medianlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "VOW records medianlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "VOW medianlands figure is 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "VOW mediandraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "VOW records mediandraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "VOW mediandraw figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "VOW medianremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "VOW records medianremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "VOW medianremoval figure is 7."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "VOW preconcount equals 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "VOW records preconcount at 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "VOW preconcount figure is 174."
+  },
+  {
+    "text": "100",
+    "path": "sets.vow.rarity.common",
+    "as": "int",
+    "context": "| common | 100 |"
+  },
+  {
+    "text": "83",
+    "path": "sets.vow.rarity.uncommon",
+    "as": "int",
+    "context": "| uncommon | 83 |"
+  },
+  {
+    "text": "64",
+    "path": "sets.vow.rarity.rare",
+    "as": "int",
+    "context": "| rare | 64 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.vow.rarity.mythic",
+    "as": "int",
+    "context": "| mythic | 20 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 23 |"
+  },
+  {
+    "text": "23",
+    "path": "sets.vow.curve.1",
+    "as": "int",
+    "context": "| 1 | 23 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.vow.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 54 |"
+  },
+  {
+    "text": "54",
+    "path": "sets.vow.curve.2",
+    "as": "int",
+    "context": "| 2 | 54 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.vow.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 53 |"
+  },
+  {
+    "text": "53",
+    "path": "sets.vow.curve.3",
+    "as": "int",
+    "context": "| 3 | 53 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.vow.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 30 |"
+  },
+  {
+    "text": "30",
+    "path": "sets.vow.curve.4",
+    "as": "int",
+    "context": "| 4 | 30 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.vow.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 15 |"
+  },
+  {
+    "text": "15",
+    "path": "sets.vow.curve.5",
+    "as": "int",
+    "context": "| 5 | 15 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 6 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.vow.curve.6",
+    "as": "int",
+    "context": "| 6 | 6 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.vow.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.vow.curve.7",
+    "as": "int",
+    "context": "| 7 | 1 |"
+  }
+]

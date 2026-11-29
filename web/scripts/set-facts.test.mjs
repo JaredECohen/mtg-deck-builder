@@ -118,6 +118,33 @@ test("each set's booster census stays pinned", () => {
   assert.equal(stx.keywords.find((row) => row.name === "Learn").count, 21);
   assert.equal(stx.keywords.find((row) => row.name === "Magecraft").count, 24);
 
+  const dsk = facts.dsk;
+  assert.equal(dsk.cards, 271);
+  assert.equal(dsk.rarity.common, 91);
+  assert.equal(dsk.rarity.uncommon, 100);
+  assert.equal(dsk.keywords.find((row) => row.name === "Manifest").count, 25);
+  assert.equal(dsk.keywords.find((row) => row.name === "Manifest dread").count, 25);
+  assert.equal(dsk.layouts.split, 23);
+  assert.equal(dsk.removal, 30);
+
+  const blb = facts.blb;
+  assert.equal(blb.cards, 261);
+  assert.equal(blb.outside_booster, 13);
+  assert.equal(blb.keywords.find((row) => row.name === "Gift").count, 22);
+  assert.equal(blb.keywords.find((row) => row.name === "Offspring").count, 17);
+
+  const tdm = facts.tdm;
+  assert.equal(tdm.cards, 271);
+  assert.equal(tdm.basics, 0);
+  assert.equal(tdm.color.multicolor, 66);
+  assert.equal(tdm.keywords.find((row) => row.name === "Mobilize").count, 12);
+
+  const fdn = facts.fdn;
+  assert.equal(fdn.cards, 271);
+  assert.equal(fdn.outside_booster, 241);
+  assert.equal(fdn.basics, 5);
+  assert.equal(fdn.keywords.find((row) => row.name === "Raid").count, 9);
+
   const iko = facts.iko;
   assert.equal(iko.cards, 259);
   assert.equal(iko.rarity.common, 111);

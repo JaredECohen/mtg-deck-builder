@@ -1,0 +1,1964 @@
+[
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "FDN cards equals 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "FDN records cards at 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "FDN cards figure is 271."
+  },
+  {
+    "text": "90",
+    "path": "sets.fdn.rarity.common",
+    "as": "int",
+    "context": "FDN common equals 90."
+  },
+  {
+    "text": "90",
+    "path": "sets.fdn.rarity.common",
+    "as": "int",
+    "context": "FDN records common at 90."
+  },
+  {
+    "text": "90",
+    "path": "sets.fdn.rarity.common",
+    "as": "int",
+    "context": "FDN common figure is 90."
+  },
+  {
+    "text": "101",
+    "path": "sets.fdn.rarity.uncommon",
+    "as": "int",
+    "context": "FDN uncommon equals 101."
+  },
+  {
+    "text": "101",
+    "path": "sets.fdn.rarity.uncommon",
+    "as": "int",
+    "context": "FDN records uncommon at 101."
+  },
+  {
+    "text": "101",
+    "path": "sets.fdn.rarity.uncommon",
+    "as": "int",
+    "context": "FDN uncommon figure is 101."
+  },
+  {
+    "text": "60",
+    "path": "sets.fdn.rarity.rare",
+    "as": "int",
+    "context": "FDN rare equals 60."
+  },
+  {
+    "text": "60",
+    "path": "sets.fdn.rarity.rare",
+    "as": "int",
+    "context": "FDN records rare at 60."
+  },
+  {
+    "text": "60",
+    "path": "sets.fdn.rarity.rare",
+    "as": "int",
+    "context": "FDN rare figure is 60."
+  },
+  {
+    "text": "20",
+    "path": "sets.fdn.rarity.mythic",
+    "as": "int",
+    "context": "FDN mythic equals 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.fdn.rarity.mythic",
+    "as": "int",
+    "context": "FDN records mythic at 20."
+  },
+  {
+    "text": "20",
+    "path": "sets.fdn.rarity.mythic",
+    "as": "int",
+    "context": "FDN mythic figure is 20."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.basics",
+    "as": "int",
+    "context": "FDN basics equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.basics",
+    "as": "int",
+    "context": "FDN records basics at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.basics",
+    "as": "int",
+    "context": "FDN basics figure is 5."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "FDN outside equals 241."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "FDN records outside at 241."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "FDN outside figure is 241."
+  },
+  {
+    "text": "27",
+    "path": "sets.fdn.removal",
+    "as": "int",
+    "context": "FDN removal equals 27."
+  },
+  {
+    "text": "27",
+    "path": "sets.fdn.removal",
+    "as": "int",
+    "context": "FDN records removal at 27."
+  },
+  {
+    "text": "27",
+    "path": "sets.fdn.removal",
+    "as": "int",
+    "context": "FDN removal figure is 27."
+  },
+  {
+    "text": "14",
+    "path": "sets.fdn.removal_commons",
+    "as": "int",
+    "context": "FDN commonremoval equals 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.fdn.removal_commons",
+    "as": "int",
+    "context": "FDN records commonremoval at 14."
+  },
+  {
+    "text": "14",
+    "path": "sets.fdn.removal_commons",
+    "as": "int",
+    "context": "FDN commonremoval figure is 14."
+  },
+  {
+    "text": "19",
+    "path": "sets.fdn.fixing",
+    "as": "int",
+    "context": "FDN fixing equals 19."
+  },
+  {
+    "text": "19",
+    "path": "sets.fdn.fixing",
+    "as": "int",
+    "context": "FDN records fixing at 19."
+  },
+  {
+    "text": "19",
+    "path": "sets.fdn.fixing",
+    "as": "int",
+    "context": "FDN fixing figure is 19."
+  },
+  {
+    "text": "11",
+    "path": "sets.fdn.fixing_lands",
+    "as": "int",
+    "context": "FDN fixlands equals 11."
+  },
+  {
+    "text": "11",
+    "path": "sets.fdn.fixing_lands",
+    "as": "int",
+    "context": "FDN records fixlands at 11."
+  },
+  {
+    "text": "11",
+    "path": "sets.fdn.fixing_lands",
+    "as": "int",
+    "context": "FDN fixlands figure is 11."
+  },
+  {
+    "text": "8",
+    "path": "sets.fdn.fixing_spells",
+    "as": "int",
+    "context": "FDN fixspells equals 8."
+  },
+  {
+    "text": "8",
+    "path": "sets.fdn.fixing_spells",
+    "as": "int",
+    "context": "FDN records fixspells at 8."
+  },
+  {
+    "text": "8",
+    "path": "sets.fdn.fixing_spells",
+    "as": "int",
+    "context": "FDN fixspells figure is 8."
+  },
+  {
+    "text": "178",
+    "path": "sets.fdn.curve_cards",
+    "as": "int",
+    "context": "FDN curvecards equals 178."
+  },
+  {
+    "text": "178",
+    "path": "sets.fdn.curve_cards",
+    "as": "int",
+    "context": "FDN records curvecards at 178."
+  },
+  {
+    "text": "178",
+    "path": "sets.fdn.curve_cards",
+    "as": "int",
+    "context": "FDN curvecards figure is 178."
+  },
+  {
+    "text": "79",
+    "path": "sets.fdn.common_spells",
+    "as": "int",
+    "context": "FDN spellcommons equals 79."
+  },
+  {
+    "text": "79",
+    "path": "sets.fdn.common_spells",
+    "as": "int",
+    "context": "FDN records spellcommons at 79."
+  },
+  {
+    "text": "79",
+    "path": "sets.fdn.common_spells",
+    "as": "int",
+    "context": "FDN spellcommons figure is 79."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.color_sum",
+    "as": "int",
+    "context": "FDN colorsum equals 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.color_sum",
+    "as": "int",
+    "context": "FDN records colorsum at 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.color_sum",
+    "as": "int",
+    "context": "FDN colorsum figure is 271."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.per_oracle",
+    "as": "int",
+    "context": "FDN peroracle equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.per_oracle",
+    "as": "int",
+    "context": "FDN records peroracle at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.per_oracle",
+    "as": "int",
+    "context": "FDN peroracle figure is 1."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.white",
+    "as": "int",
+    "context": "FDN white equals 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.white",
+    "as": "int",
+    "context": "FDN records white at 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.white",
+    "as": "int",
+    "context": "FDN white figure is 43."
+  },
+  {
+    "text": "44",
+    "path": "sets.fdn.color.blue",
+    "as": "int",
+    "context": "FDN blue equals 44."
+  },
+  {
+    "text": "44",
+    "path": "sets.fdn.color.blue",
+    "as": "int",
+    "context": "FDN records blue at 44."
+  },
+  {
+    "text": "44",
+    "path": "sets.fdn.color.blue",
+    "as": "int",
+    "context": "FDN blue figure is 44."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.black",
+    "as": "int",
+    "context": "FDN black equals 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.black",
+    "as": "int",
+    "context": "FDN records black at 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.black",
+    "as": "int",
+    "context": "FDN black figure is 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.red",
+    "as": "int",
+    "context": "FDN red equals 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.red",
+    "as": "int",
+    "context": "FDN records red at 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.red",
+    "as": "int",
+    "context": "FDN red figure is 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.green",
+    "as": "int",
+    "context": "FDN green equals 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.green",
+    "as": "int",
+    "context": "FDN records green at 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.green",
+    "as": "int",
+    "context": "FDN green figure is 43."
+  },
+  {
+    "text": "24",
+    "path": "sets.fdn.color.multicolor",
+    "as": "int",
+    "context": "FDN multicolor equals 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.fdn.color.multicolor",
+    "as": "int",
+    "context": "FDN records multicolor at 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.fdn.color.multicolor",
+    "as": "int",
+    "context": "FDN multicolor figure is 24."
+  },
+  {
+    "text": "31",
+    "path": "sets.fdn.color.colorless",
+    "as": "int",
+    "context": "FDN colorless equals 31."
+  },
+  {
+    "text": "31",
+    "path": "sets.fdn.color.colorless",
+    "as": "int",
+    "context": "FDN records colorless at 31."
+  },
+  {
+    "text": "31",
+    "path": "sets.fdn.color.colorless",
+    "as": "int",
+    "context": "FDN colorless figure is 31."
+  },
+  {
+    "text": "26",
+    "path": "sets.fdn.curve.1",
+    "as": "int",
+    "context": "FDN curve1 equals 26."
+  },
+  {
+    "text": "26",
+    "path": "sets.fdn.curve.1",
+    "as": "int",
+    "context": "FDN records curve1 at 26."
+  },
+  {
+    "text": "26",
+    "path": "sets.fdn.curve.1",
+    "as": "int",
+    "context": "FDN curve1 figure is 26."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.curve_labels.1",
+    "as": "int",
+    "context": "FDN curvelabel1 equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.curve_labels.1",
+    "as": "int",
+    "context": "FDN records curvelabel1 at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.curve_labels.1",
+    "as": "int",
+    "context": "FDN curvelabel1 figure is 1."
+  },
+  {
+    "text": "47",
+    "path": "sets.fdn.curve.2",
+    "as": "int",
+    "context": "FDN curve2 equals 47."
+  },
+  {
+    "text": "47",
+    "path": "sets.fdn.curve.2",
+    "as": "int",
+    "context": "FDN records curve2 at 47."
+  },
+  {
+    "text": "47",
+    "path": "sets.fdn.curve.2",
+    "as": "int",
+    "context": "FDN curve2 figure is 47."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve_labels.2",
+    "as": "int",
+    "context": "FDN curvelabel2 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve_labels.2",
+    "as": "int",
+    "context": "FDN records curvelabel2 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve_labels.2",
+    "as": "int",
+    "context": "FDN curvelabel2 figure is 2."
+  },
+  {
+    "text": "49",
+    "path": "sets.fdn.curve.3",
+    "as": "int",
+    "context": "FDN curve3 equals 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.fdn.curve.3",
+    "as": "int",
+    "context": "FDN records curve3 at 49."
+  },
+  {
+    "text": "49",
+    "path": "sets.fdn.curve.3",
+    "as": "int",
+    "context": "FDN curve3 figure is 49."
+  },
+  {
+    "text": "3",
+    "path": "sets.fdn.curve_labels.3",
+    "as": "int",
+    "context": "FDN curvelabel3 equals 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.fdn.curve_labels.3",
+    "as": "int",
+    "context": "FDN records curvelabel3 at 3."
+  },
+  {
+    "text": "3",
+    "path": "sets.fdn.curve_labels.3",
+    "as": "int",
+    "context": "FDN curvelabel3 figure is 3."
+  },
+  {
+    "text": "30",
+    "path": "sets.fdn.curve.4",
+    "as": "int",
+    "context": "FDN curve4 equals 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.fdn.curve.4",
+    "as": "int",
+    "context": "FDN records curve4 at 30."
+  },
+  {
+    "text": "30",
+    "path": "sets.fdn.curve.4",
+    "as": "int",
+    "context": "FDN curve4 figure is 30."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.curve_labels.4",
+    "as": "int",
+    "context": "FDN curvelabel4 equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.curve_labels.4",
+    "as": "int",
+    "context": "FDN records curvelabel4 at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.curve_labels.4",
+    "as": "int",
+    "context": "FDN curvelabel4 figure is 4."
+  },
+  {
+    "text": "16",
+    "path": "sets.fdn.curve.5",
+    "as": "int",
+    "context": "FDN curve5 equals 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.fdn.curve.5",
+    "as": "int",
+    "context": "FDN records curve5 at 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.fdn.curve.5",
+    "as": "int",
+    "context": "FDN curve5 figure is 16."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.curve_labels.5",
+    "as": "int",
+    "context": "FDN curvelabel5 equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.curve_labels.5",
+    "as": "int",
+    "context": "FDN records curvelabel5 at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.curve_labels.5",
+    "as": "int",
+    "context": "FDN curvelabel5 figure is 5."
+  },
+  {
+    "text": "8",
+    "path": "sets.fdn.curve.6",
+    "as": "int",
+    "context": "FDN curve6 equals 8."
+  },
+  {
+    "text": "8",
+    "path": "sets.fdn.curve.6",
+    "as": "int",
+    "context": "FDN records curve6 at 8."
+  },
+  {
+    "text": "8",
+    "path": "sets.fdn.curve.6",
+    "as": "int",
+    "context": "FDN curve6 figure is 8."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.curve_labels.6",
+    "as": "int",
+    "context": "FDN curvelabel6 equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.curve_labels.6",
+    "as": "int",
+    "context": "FDN records curvelabel6 at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.curve_labels.6",
+    "as": "int",
+    "context": "FDN curvelabel6 figure is 6."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve.7",
+    "as": "int",
+    "context": "FDN curve7 equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve.7",
+    "as": "int",
+    "context": "FDN records curve7 at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve.7",
+    "as": "int",
+    "context": "FDN curve7 figure is 2."
+  },
+  {
+    "text": "7",
+    "path": "sets.fdn.curve_labels.7",
+    "as": "int",
+    "context": "FDN curvelabel7 equals 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.fdn.curve_labels.7",
+    "as": "int",
+    "context": "FDN records curvelabel7 at 7."
+  },
+  {
+    "text": "7",
+    "path": "sets.fdn.curve_labels.7",
+    "as": "int",
+    "context": "FDN curvelabel7 figure is 7."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.layouts.normal",
+    "as": "int",
+    "context": "FDN layoutnormal equals 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.layouts.normal",
+    "as": "int",
+    "context": "FDN records layoutnormal at 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.layouts.normal",
+    "as": "int",
+    "context": "FDN layoutnormal figure is 271."
+  },
+  {
+    "text": "9",
+    "path": "sets.fdn.keywords.0.count",
+    "as": "int",
+    "context": "FDN keywordRaid equals 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.fdn.keywords.0.count",
+    "as": "int",
+    "context": "FDN records keywordRaid at 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.fdn.keywords.0.count",
+    "as": "int",
+    "context": "FDN keywordRaid figure is 9."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.1.count",
+    "as": "int",
+    "context": "FDN keywordFlashback equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.1.count",
+    "as": "int",
+    "context": "FDN records keywordFlashback at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.1.count",
+    "as": "int",
+    "context": "FDN keywordFlashback figure is 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.2.count",
+    "as": "int",
+    "context": "FDN keywordLandfall equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.2.count",
+    "as": "int",
+    "context": "FDN records keywordLandfall at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.2.count",
+    "as": "int",
+    "context": "FDN keywordLandfall figure is 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.3.count",
+    "as": "int",
+    "context": "FDN keywordSurveil equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.3.count",
+    "as": "int",
+    "context": "FDN records keywordSurveil at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.3.count",
+    "as": "int",
+    "context": "FDN keywordSurveil figure is 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.4.count",
+    "as": "int",
+    "context": "FDN keywordTreasure equals 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.4.count",
+    "as": "int",
+    "context": "FDN records keywordTreasure at 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.4.count",
+    "as": "int",
+    "context": "FDN keywordTreasure figure is 6."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.5.count",
+    "as": "int",
+    "context": "FDN keywordKicker equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.5.count",
+    "as": "int",
+    "context": "FDN records keywordKicker at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.5.count",
+    "as": "int",
+    "context": "FDN keywordKicker figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.6.count",
+    "as": "int",
+    "context": "FDN keywordMorbid equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.6.count",
+    "as": "int",
+    "context": "FDN records keywordMorbid at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.6.count",
+    "as": "int",
+    "context": "FDN keywordMorbid figure is 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.7.count",
+    "as": "int",
+    "context": "FDN keywordThreshold equals 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.7.count",
+    "as": "int",
+    "context": "FDN records keywordThreshold at 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.7.count",
+    "as": "int",
+    "context": "FDN keywordThreshold figure is 5."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.keywords.8.count",
+    "as": "int",
+    "context": "FDN keywordDouble equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.keywords.8.count",
+    "as": "int",
+    "context": "FDN records keywordDouble at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.keywords.8.count",
+    "as": "int",
+    "context": "FDN keywordDouble figure is 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.keywords.9.count",
+    "as": "int",
+    "context": "FDN keywordFood equals 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.keywords.9.count",
+    "as": "int",
+    "context": "FDN records keywordFood at 4."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.keywords.9.count",
+    "as": "int",
+    "context": "FDN keywordFood figure is 4."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.keywords.10.count",
+    "as": "int",
+    "context": "FDN keywordFight equals 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.keywords.10.count",
+    "as": "int",
+    "context": "FDN records keywordFight at 2."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.keywords.10.count",
+    "as": "int",
+    "context": "FDN keywordFight figure is 2."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.11.count",
+    "as": "int",
+    "context": "FDN keywordAffinity equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.11.count",
+    "as": "int",
+    "context": "FDN records keywordAffinity at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.11.count",
+    "as": "int",
+    "context": "FDN keywordAffinity figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.12.count",
+    "as": "int",
+    "context": "FDN keywordFerocious equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.12.count",
+    "as": "int",
+    "context": "FDN records keywordFerocious at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.12.count",
+    "as": "int",
+    "context": "FDN keywordFerocious figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.13.count",
+    "as": "int",
+    "context": "FDN keywordHexprooffrom equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.13.count",
+    "as": "int",
+    "context": "FDN records keywordHexprooffrom at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.13.count",
+    "as": "int",
+    "context": "FDN keywordHexprooffrom figure is 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.14.count",
+    "as": "int",
+    "context": "FDN keywordProtection equals 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.14.count",
+    "as": "int",
+    "context": "FDN records keywordProtection at 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.keywords.14.count",
+    "as": "int",
+    "context": "FDN keywordProtection figure is 1."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN callingallangelsramp equals 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN records callingallangelsramp at 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN callingallangelsramp figure is 7."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.draw_count",
+    "as": "int",
+    "context": "FDN callingallangelsdraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.draw_count",
+    "as": "int",
+    "context": "FDN records callingallangelsdraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.draw_count",
+    "as": "int",
+    "context": "FDN callingallangelsdraw figure is 10."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.removal_count",
+    "as": "int",
+    "context": "FDN callingallangelsremoval equals 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.removal_count",
+    "as": "int",
+    "context": "FDN records callingallangelsremoval at 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.removal_count",
+    "as": "int",
+    "context": "FDN callingallangelsremoval figure is 9."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.land_count",
+    "as": "int",
+    "context": "FDN callingallangelslands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.land_count",
+    "as": "int",
+    "context": "FDN records callingallangelslands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.land_count",
+    "as": "int",
+    "context": "FDN callingallangelslands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN callingallangelsnonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN records callingallangelsnonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN callingallangelsnonlands figure is 61."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN callingallangelspriced equals 69."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN records callingallangelspriced at 69."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN callingallangelspriced figure is 69."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN callingallangelsmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN records callingallangelsmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN callingallangelsmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN callingallangelschangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN records callingallangelschangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN callingallangelschangers figure is 0."
+  },
+  {
+    "text": "$43.39",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN callingallangelsprice equals $43.39."
+  },
+  {
+    "text": "$43.39",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN records callingallangelsprice at $43.39."
+  },
+  {
+    "text": "$43.39",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN callingallangelsprice figure is $43.39."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-KeenEngineering_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN keenengineeringramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-KeenEngineering_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN records keenengineeringramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-KeenEngineering_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN keenengineeringramp figure is 10."
+  },
+  {
+    "text": "18",
+    "path": "decks.mtgjson-KeenEngineering_FDC.draw_count",
+    "as": "int",
+    "context": "FDN keenengineeringdraw equals 18."
+  },
+  {
+    "text": "18",
+    "path": "decks.mtgjson-KeenEngineering_FDC.draw_count",
+    "as": "int",
+    "context": "FDN records keenengineeringdraw at 18."
+  },
+  {
+    "text": "18",
+    "path": "decks.mtgjson-KeenEngineering_FDC.draw_count",
+    "as": "int",
+    "context": "FDN keenengineeringdraw figure is 18."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-KeenEngineering_FDC.removal_count",
+    "as": "int",
+    "context": "FDN keenengineeringremoval equals 4."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-KeenEngineering_FDC.removal_count",
+    "as": "int",
+    "context": "FDN records keenengineeringremoval at 4."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-KeenEngineering_FDC.removal_count",
+    "as": "int",
+    "context": "FDN keenengineeringremoval figure is 4."
+  },
+  {
+    "text": "40",
+    "path": "decks.mtgjson-KeenEngineering_FDC.land_count",
+    "as": "int",
+    "context": "FDN keenengineeringlands equals 40."
+  },
+  {
+    "text": "40",
+    "path": "decks.mtgjson-KeenEngineering_FDC.land_count",
+    "as": "int",
+    "context": "FDN records keenengineeringlands at 40."
+  },
+  {
+    "text": "40",
+    "path": "decks.mtgjson-KeenEngineering_FDC.land_count",
+    "as": "int",
+    "context": "FDN keenengineeringlands figure is 40."
+  },
+  {
+    "text": "59",
+    "path": "decks.mtgjson-KeenEngineering_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN keenengineeringnonlands equals 59."
+  },
+  {
+    "text": "59",
+    "path": "decks.mtgjson-KeenEngineering_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN records keenengineeringnonlands at 59."
+  },
+  {
+    "text": "59",
+    "path": "decks.mtgjson-KeenEngineering_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN keenengineeringnonlands figure is 59."
+  },
+  {
+    "text": "67",
+    "path": "decks.mtgjson-KeenEngineering_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN keenengineeringpriced equals 67."
+  },
+  {
+    "text": "67",
+    "path": "decks.mtgjson-KeenEngineering_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN records keenengineeringpriced at 67."
+  },
+  {
+    "text": "67",
+    "path": "decks.mtgjson-KeenEngineering_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN keenengineeringpriced figure is 67."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-KeenEngineering_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN keenengineeringmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-KeenEngineering_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN records keenengineeringmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-KeenEngineering_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN keenengineeringmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-KeenEngineering_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN keenengineeringchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-KeenEngineering_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN records keenengineeringchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-KeenEngineering_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN keenengineeringchangers figure is 0."
+  },
+  {
+    "text": "$45.38",
+    "path": "decks.mtgjson-KeenEngineering_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN keenengineeringprice equals $45.38."
+  },
+  {
+    "text": "$45.38",
+    "path": "decks.mtgjson-KeenEngineering_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN records keenengineeringprice at $45.38."
+  },
+  {
+    "text": "$45.38",
+    "path": "decks.mtgjson-KeenEngineering_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN keenengineeringprice figure is $45.38."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN reignofdragonsramp equals 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN records reignofdragonsramp at 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN reignofdragonsramp figure is 16."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.draw_count",
+    "as": "int",
+    "context": "FDN reignofdragonsdraw equals 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.draw_count",
+    "as": "int",
+    "context": "FDN records reignofdragonsdraw at 8."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.draw_count",
+    "as": "int",
+    "context": "FDN reignofdragonsdraw figure is 8."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
+    "as": "int",
+    "context": "FDN reignofdragonsremoval equals 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
+    "as": "int",
+    "context": "FDN records reignofdragonsremoval at 12."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
+    "as": "int",
+    "context": "FDN reignofdragonsremoval figure is 12."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.land_count",
+    "as": "int",
+    "context": "FDN reignofdragonslands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.land_count",
+    "as": "int",
+    "context": "FDN records reignofdragonslands at 38."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.land_count",
+    "as": "int",
+    "context": "FDN reignofdragonslands figure is 38."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN reignofdragonsnonlands equals 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN records reignofdragonsnonlands at 61."
+  },
+  {
+    "text": "61",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN reignofdragonsnonlands figure is 61."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN reignofdragonspriced equals 69."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN records reignofdragonspriced at 69."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN reignofdragonspriced figure is 69."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN reignofdragonsmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN records reignofdragonsmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN reignofdragonsmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN reignofdragonschangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN records reignofdragonschangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN reignofdragonschangers figure is 0."
+  },
+  {
+    "text": "$50.39",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN reignofdragonsprice equals $50.39."
+  },
+  {
+    "text": "$50.39",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN records reignofdragonsprice at $50.39."
+  },
+  {
+    "text": "$50.39",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN reignofdragonsprice figure is $50.39."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexramp equals 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN records tramplesaurusrexramp at 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexramp figure is 13."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.draw_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexdraw equals 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.draw_count",
+    "as": "int",
+    "context": "FDN records tramplesaurusrexdraw at 14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.draw_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexdraw figure is 14."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.removal_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexremoval equals 5."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.removal_count",
+    "as": "int",
+    "context": "FDN records tramplesaurusrexremoval at 5."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.removal_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexremoval figure is 5."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.land_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexlands equals 39."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.land_count",
+    "as": "int",
+    "context": "FDN records tramplesaurusrexlands at 39."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.land_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexlands figure is 39."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexnonlands equals 60."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN records tramplesaurusrexnonlands at 60."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN tramplesaurusrexnonlands figure is 60."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN tramplesaurusrexpriced equals 69."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN records tramplesaurusrexpriced at 69."
+  },
+  {
+    "text": "69",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN tramplesaurusrexpriced figure is 69."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN tramplesaurusrexmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN records tramplesaurusrexmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN tramplesaurusrexmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN tramplesaurusrexchangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN records tramplesaurusrexchangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN tramplesaurusrexchangers figure is 0."
+  },
+  {
+    "text": "$64.63",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN tramplesaurusrexprice equals $64.63."
+  },
+  {
+    "text": "$64.63",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN records tramplesaurusrexprice at $64.63."
+  },
+  {
+    "text": "$64.63",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN tramplesaurusrexprice figure is $64.63."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-WretchedRanks_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN wretchedranksramp equals 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-WretchedRanks_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN records wretchedranksramp at 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-WretchedRanks_FDC.ramp_count",
+    "as": "int",
+    "context": "FDN wretchedranksramp figure is 7."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-WretchedRanks_FDC.draw_count",
+    "as": "int",
+    "context": "FDN wretchedranksdraw equals 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-WretchedRanks_FDC.draw_count",
+    "as": "int",
+    "context": "FDN records wretchedranksdraw at 13."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-WretchedRanks_FDC.draw_count",
+    "as": "int",
+    "context": "FDN wretchedranksdraw figure is 13."
+  },
+  {
+    "text": "3",
+    "path": "decks.mtgjson-WretchedRanks_FDC.removal_count",
+    "as": "int",
+    "context": "FDN wretchedranksremoval equals 3."
+  },
+  {
+    "text": "3",
+    "path": "decks.mtgjson-WretchedRanks_FDC.removal_count",
+    "as": "int",
+    "context": "FDN records wretchedranksremoval at 3."
+  },
+  {
+    "text": "3",
+    "path": "decks.mtgjson-WretchedRanks_FDC.removal_count",
+    "as": "int",
+    "context": "FDN wretchedranksremoval figure is 3."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-WretchedRanks_FDC.land_count",
+    "as": "int",
+    "context": "FDN wretchedrankslands equals 39."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-WretchedRanks_FDC.land_count",
+    "as": "int",
+    "context": "FDN records wretchedrankslands at 39."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-WretchedRanks_FDC.land_count",
+    "as": "int",
+    "context": "FDN wretchedrankslands figure is 39."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-WretchedRanks_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN wretchedranksnonlands equals 60."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-WretchedRanks_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN records wretchedranksnonlands at 60."
+  },
+  {
+    "text": "60",
+    "path": "decks.mtgjson-WretchedRanks_FDC.nonland_count",
+    "as": "int",
+    "context": "FDN wretchedranksnonlands figure is 60."
+  },
+  {
+    "text": "68",
+    "path": "decks.mtgjson-WretchedRanks_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN wretchedrankspriced equals 68."
+  },
+  {
+    "text": "68",
+    "path": "decks.mtgjson-WretchedRanks_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN records wretchedrankspriced at 68."
+  },
+  {
+    "text": "68",
+    "path": "decks.mtgjson-WretchedRanks_FDC.priced_cards",
+    "as": "int",
+    "context": "FDN wretchedrankspriced figure is 68."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-WretchedRanks_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN wretchedranksmainboard equals 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-WretchedRanks_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN records wretchedranksmainboard at 99."
+  },
+  {
+    "text": "99",
+    "path": "decks.mtgjson-WretchedRanks_FDC.mainboard_cards",
+    "as": "int",
+    "context": "FDN wretchedranksmainboard figure is 99."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-WretchedRanks_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN wretchedrankschangers equals 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-WretchedRanks_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN records wretchedrankschangers at 0."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-WretchedRanks_FDC.game_changer_copies",
+    "as": "int",
+    "context": "FDN wretchedrankschangers figure is 0."
+  },
+  {
+    "text": "$49.30",
+    "path": "decks.mtgjson-WretchedRanks_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN wretchedranksprice equals $49.30."
+  },
+  {
+    "text": "$49.30",
+    "path": "decks.mtgjson-WretchedRanks_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN records wretchedranksprice at $49.30."
+  },
+  {
+    "text": "$49.30",
+    "path": "decks.mtgjson-WretchedRanks_FDC.price_usd",
+    "as": "usd",
+    "context": "FDN wretchedranksprice figure is $49.30."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "FDN medianramp equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "FDN records medianramp at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "FDN medianramp figure is 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "FDN medianlands equals 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "FDN records medianlands at 38."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "FDN medianlands figure is 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "FDN mediandraw equals 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "FDN records mediandraw at 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "FDN mediandraw figure is 10."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "FDN medianremoval equals 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "FDN records medianremoval at 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "FDN medianremoval figure is 7."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "FDN preconcount equals 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "FDN records preconcount at 174."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "FDN preconcount figure is 174."
+  },
+  {
+    "text": "90",
+    "path": "sets.fdn.rarity.common",
+    "as": "int",
+    "context": "| common | 90 |"
+  },
+  {
+    "text": "101",
+    "path": "sets.fdn.rarity.uncommon",
+    "as": "int",
+    "context": "| uncommon | 101 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.fdn.rarity.rare",
+    "as": "int",
+    "context": "| rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.fdn.rarity.mythic",
+    "as": "int",
+    "context": "| mythic | 20 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.fdn.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 26 |"
+  },
+  {
+    "text": "26",
+    "path": "sets.fdn.curve.1",
+    "as": "int",
+    "context": "| 1 | 26 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 47 |"
+  },
+  {
+    "text": "47",
+    "path": "sets.fdn.curve.2",
+    "as": "int",
+    "context": "| 2 | 47 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.fdn.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 49 |"
+  },
+  {
+    "text": "49",
+    "path": "sets.fdn.curve.3",
+    "as": "int",
+    "context": "| 3 | 49 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 30 |"
+  },
+  {
+    "text": "30",
+    "path": "sets.fdn.curve.4",
+    "as": "int",
+    "context": "| 4 | 30 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 16 |"
+  },
+  {
+    "text": "16",
+    "path": "sets.fdn.curve.5",
+    "as": "int",
+    "context": "| 5 | 16 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 8 |"
+  },
+  {
+    "text": "8",
+    "path": "sets.fdn.curve.6",
+    "as": "int",
+    "context": "| 6 | 8 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.fdn.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 2 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve.7",
+    "as": "int",
+    "context": "| 7 | 2 |"
+  }
+]

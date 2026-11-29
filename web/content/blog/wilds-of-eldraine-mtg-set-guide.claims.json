@@ -321,37 +321,37 @@
     "text": "5",
     "path": "sets.woe.basics",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "10",
     "path": "decks.mtgjson-VirtueAndValor_WOC.draw_count",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "38",
     "path": "summary.lands.median",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "39",
     "path": "decks.mtgjson-VirtueAndValor_WOC.land_count",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "4",
     "path": "sets.woe.curve.6",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "$89.78",
     "path": "decks.mtgjson-VirtueAndValor_WOC.price_usd",
     "as": "usd",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "5",
