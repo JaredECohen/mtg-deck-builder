@@ -24,14 +24,15 @@ test("thin format and strategy hubs 301 to /blog and leave the nav and sitemap",
   assert.equal(isIndexableHub("formats"), false);
   assert.equal(isIndexableHub("strategy"), false);
   assert.equal(isIndexableHub("deck-archetypes"), true);
-  assert.deepEqual(nav, ["deck-archetypes"]);
+  assert.equal(isIndexableHub("sets"), true);
+  assert.deepEqual(nav, ["deck-archetypes", "sets"]);
   for (const rule of thinHubRedirects) {
     assert.equal(paths.includes(rule.source), false);
     assert.equal(nav.some((id) => rule.source === `/blog/${id}`), false);
   }
   assert.equal(paths.includes("/blog/deck-archetypes"), true);
   assert.equal(paths.includes("/blog/learn-to-play"), false);
-  assert.equal(paths.includes("/blog/sets"), false);
+  assert.equal(paths.includes("/blog/sets"), true);
   assert.equal(paths.includes("/terms"), true);
   assert.deepEqual(
     thinHubRedirects.map((rule) => rule.source).filter((source) => paths.includes(source)),

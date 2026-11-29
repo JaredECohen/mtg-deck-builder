@@ -1,0 +1,644 @@
+[
+  {
+    "text": "275",
+    "path": "sets.stx.cards",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "89",
+    "path": "sets.stx.color.multicolor",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "105",
+    "path": "sets.stx.rarity.common",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "80",
+    "path": "sets.stx.rarity.uncommon",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "69",
+    "path": "sets.stx.rarity.rare",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "21",
+    "path": "sets.stx.rarity.mythic",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "5",
+    "path": "sets.stx.curve.6",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "24",
+    "path": "sets.stx.keywords.0.count",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.stx.fixing_spells",
+    "as": "int",
+    "context": "Strixhaven is a gold sheet with a long common slot. The booster census is 275 cards. Multicolor accounts for 89 of them, more than any mono color on the sheet. Commons are 105, uncommons 80, rares 69, and mythics 21. Magic: The Gathering (MTG) premier sheets elsewhere in this batch are not this shape. This sheet is not that shape either. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are not the same keyword. Treasure is on 9."
+  },
+  {
+    "text": "23",
+    "path": "summary.ramp.highest.1.value",
+    "as": "int",
+    "context": "Prismari Performance, released 2021-04-23 and commanded by Zaffai, Thunder Conductor, removes with 3 cards. That 3 is the floor of the precon removal distribution. The [precon census](/blog/precon-lands-ramp-draw) names this list among the lowest. The same box ramps with 16, over the median of 10, and draws with 15, over the median of 10. The Scryfall sum is $49.68. Every precon is listed at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "3",
+    "path": "sets.stx.curve_labels.3",
+    "as": "int",
+    "context": "Prismari Performance, released 2021-04-23 and commanded by Zaffai, Thunder Conductor, removes with 3 cards. That 3 is the floor of the precon removal distribution. The [precon census](/blog/precon-lands-ramp-draw) names this list among the lowest. The same box ramps with 16, over the median of 10, and draws with 15, over the median of 10. The Scryfall sum is $49.68. Every precon is listed at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "16",
+    "path": "sets.stx.layouts.modal_dfc",
+    "as": "int",
+    "context": "Prismari Performance, released 2021-04-23 and commanded by Zaffai, Thunder Conductor, removes with 3 cards. That 3 is the floor of the precon removal distribution. The [precon census](/blog/precon-lands-ramp-draw) names this list among the lowest. The same box ramps with 16, over the median of 10, and draws with 15, over the median of 10. The Scryfall sum is $49.68. Every precon is listed at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "10",
+    "path": "sets.stx.removal_commons",
+    "as": "int",
+    "context": "Prismari Performance, released 2021-04-23 and commanded by Zaffai, Thunder Conductor, removes with 3 cards. That 3 is the floor of the precon removal distribution. The [precon census](/blog/precon-lands-ramp-draw) names this list among the lowest. The same box ramps with 16, over the median of 10, and draws with 15, over the median of 10. The Scryfall sum is $49.68. Every precon is listed at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-PrismariPerformance_C21.draw_count",
+    "as": "int",
+    "context": "Prismari Performance, released 2021-04-23 and commanded by Zaffai, Thunder Conductor, removes with 3 cards. That 3 is the floor of the precon removal distribution. The [precon census](/blog/precon-lands-ramp-draw) names this list among the lowest. The same box ramps with 16, over the median of 10, and draws with 15, over the median of 10. The Scryfall sum is $49.68. Every precon is listed at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "$49.68",
+    "path": "decks.mtgjson-PrismariPerformance_C21.price_usd",
+    "as": "usd",
+    "context": "Prismari Performance, released 2021-04-23 and commanded by Zaffai, Thunder Conductor, removes with 3 cards. That 3 is the floor of the precon removal distribution. The [precon census](/blog/precon-lands-ramp-draw) names this list among the lowest. The same box ramps with 16, over the median of 10, and draws with 15, over the median of 10. The Scryfall sum is $49.68. Every precon is listed at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "29",
+    "path": "sets.stx.color.white",
+    "as": "int",
+    "context": "| White | 29 |"
+  },
+  {
+    "text": "27",
+    "path": "sets.stx.color.blue",
+    "as": "int",
+    "context": "| Blue | 27 |"
+  },
+  {
+    "text": "28",
+    "path": "sets.stx.color.black",
+    "as": "int",
+    "context": "| Black | 28 |"
+  },
+  {
+    "text": "28",
+    "path": "sets.stx.color.red",
+    "as": "int",
+    "context": "| Red | 28 |"
+  },
+  {
+    "text": "28",
+    "path": "sets.stx.color.green",
+    "as": "int",
+    "context": "| Green | 28 |"
+  },
+  {
+    "text": "89",
+    "path": "sets.stx.color.multicolor",
+    "as": "int",
+    "context": "| Multicolor | 89 |"
+  },
+  {
+    "text": "46",
+    "path": "sets.stx.color.colorless",
+    "as": "int",
+    "context": "| Colorless | 46 |"
+  },
+  {
+    "text": "27",
+    "path": "sets.stx.color.blue",
+    "as": "int",
+    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color, mostly lessons and artifacts rather than a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+  },
+  {
+    "text": "29",
+    "path": "sets.stx.color.white",
+    "as": "int",
+    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color, mostly lessons and artifacts rather than a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+  },
+  {
+    "text": "89",
+    "path": "sets.stx.color.multicolor",
+    "as": "int",
+    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color, mostly lessons and artifacts rather than a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+  },
+  {
+    "text": "46",
+    "path": "sets.stx.color.colorless",
+    "as": "int",
+    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color, mostly lessons and artifacts rather than a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+  },
+  {
+    "text": "16",
+    "path": "sets.stx.layouts.modal_dfc",
+    "as": "int",
+    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color, mostly lessons and artifacts rather than a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+  },
+  {
+    "text": "259",
+    "path": "sets.stx.layouts.normal",
+    "as": "int",
+    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color, mostly lessons and artifacts rather than a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+  },
+  {
+    "text": "1",
+    "path": "sets.stx.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 18 |"
+  },
+  {
+    "text": "18",
+    "path": "sets.stx.curve.1",
+    "as": "int",
+    "context": "| 1 | 18 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.stx.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 61 |"
+  },
+  {
+    "text": "61",
+    "path": "sets.stx.curve.2",
+    "as": "int",
+    "context": "| 2 | 61 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.stx.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 47 |"
+  },
+  {
+    "text": "47",
+    "path": "sets.stx.curve.3",
+    "as": "int",
+    "context": "| 3 | 47 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.stx.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 26 |"
+  },
+  {
+    "text": "26",
+    "path": "sets.stx.curve.4",
+    "as": "int",
+    "context": "| 4 | 26 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.stx.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 17 |"
+  },
+  {
+    "text": "17",
+    "path": "sets.stx.curve.5",
+    "as": "int",
+    "context": "| 5 | 17 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.stx.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 5 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.stx.curve.6",
+    "as": "int",
+    "context": "| 6 | 5 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.stx.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 4 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.stx.curve.7",
+    "as": "int",
+    "context": "| 7 | 4 |"
+  },
+  {
+    "text": "178",
+    "path": "sets.stx.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "1",
+    "path": "sets.stx.per_oracle",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "18",
+    "path": "sets.stx.curve.1",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "one",
+    "path": "sets.stx.per_oracle",
+    "as": "words",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "2",
+    "path": "sets.stx.curve_labels.2",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "61",
+    "path": "sets.stx.curve.2",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "10",
+    "path": "sets.stx.removal_commons",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "33",
+    "path": "sets.stx.removal",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "21",
+    "path": "sets.stx.fixing",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "12",
+    "path": "sets.stx.fixing_lands",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 is only 18, which is a short one-drop column. Mana value 2 is 61. The sheet asks you to spend the second turn, not the first. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+  },
+  {
+    "text": "24",
+    "path": "sets.stx.keywords.0.count",
+    "as": "int",
+    "context": "Magecraft on 24 cards triggers when you cast or copy an instant or sorcery. Learn on 21 cards is the lesson mechanic. A card can have either keyword, or neither. Treasure on 9 is smaller than both. The [spellslinger guide](/blog/spellslinger-deck-guide) is the constructed shape magecraft is pointing at. It is not a count of lessons. The 105 commons are the count in the file, including the lessons."
+  },
+  {
+    "text": "21",
+    "path": "sets.stx.fixing",
+    "as": "int",
+    "context": "Magecraft on 24 cards triggers when you cast or copy an instant or sorcery. Learn on 21 cards is the lesson mechanic. A card can have either keyword, or neither. Treasure on 9 is smaller than both. The [spellslinger guide](/blog/spellslinger-deck-guide) is the constructed shape magecraft is pointing at. It is not a count of lessons. The 105 commons are the count in the file, including the lessons."
+  },
+  {
+    "text": "9",
+    "path": "sets.stx.fixing_spells",
+    "as": "int",
+    "context": "Magecraft on 24 cards triggers when you cast or copy an instant or sorcery. Learn on 21 cards is the lesson mechanic. A card can have either keyword, or neither. Treasure on 9 is smaller than both. The [spellslinger guide](/blog/spellslinger-deck-guide) is the constructed shape magecraft is pointing at. It is not a count of lessons. The 105 commons are the count in the file, including the lessons."
+  },
+  {
+    "text": "105",
+    "path": "sets.stx.rarity.common",
+    "as": "int",
+    "context": "Magecraft on 24 cards triggers when you cast or copy an instant or sorcery. Learn on 21 cards is the lesson mechanic. A card can have either keyword, or neither. Treasure on 9 is smaller than both. The [spellslinger guide](/blog/spellslinger-deck-guide) is the constructed shape magecraft is pointing at. It is not a count of lessons. The 105 commons are the count in the file, including the lessons."
+  },
+  {
+    "text": "69",
+    "path": "sets.stx.rarity.rare",
+    "as": "int",
+    "context": "Rares at 69 and mythics at 21 are the top of this sheet, not a borrowed template. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
+  },
+  {
+    "text": "21",
+    "path": "sets.stx.rarity.mythic",
+    "as": "int",
+    "context": "Rares at 69 and mythics at 21 are the top of this sheet, not a borrowed template. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
+  },
+  {
+    "text": "275",
+    "path": "sets.stx.cards",
+    "as": "int",
+    "context": "Rares at 69 and mythics at 21 are the top of this sheet, not a borrowed template. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.stx.curve.0",
+    "as": "int",
+    "context": "Rares at 69 and mythics at 21 are the top of this sheet, not a borrowed template. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-PrismariPerformance_C21.land_count",
+    "as": "int",
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON product printing, not that sum."
+  },
+  {
+    "text": "16",
+    "path": "sets.stx.layouts.modal_dfc",
+    "as": "int",
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON product printing, not that sum."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-PrismariPerformance_C21.draw_count",
+    "as": "int",
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON product printing, not that sum."
+  },
+  {
+    "text": "3",
+    "path": "sets.stx.curve_labels.3",
+    "as": "int",
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON product printing, not that sum."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON product printing, not that sum."
+  },
+  {
+    "text": "10",
+    "path": "sets.stx.removal_commons",
+    "as": "int",
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON product printing, not that sum."
+  },
+  {
+    "text": "$49.68",
+    "path": "decks.mtgjson-PrismariPerformance_C21.price_usd",
+    "as": "usd",
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON product printing, not that sum."
+  },
+  {
+    "text": "33",
+    "path": "sets.stx.removal",
+    "as": "int",
+    "context": "Zaffai, Thunder Conductor is the commander. Adding removal from the sheet's 33 removal cards would change the 3. Until that happens, the published list is a spell deck that expects the table to handle creatures. The 10 common removal spells on the booster sheet are draft tools. They are not secretly in the precon."
+  },
+  {
+    "text": "3",
+    "path": "sets.stx.curve_labels.3",
+    "as": "int",
+    "context": "Zaffai, Thunder Conductor is the commander. Adding removal from the sheet's 33 removal cards would change the 3. Until that happens, the published list is a spell deck that expects the table to handle creatures. The 10 common removal spells on the booster sheet are draft tools. They are not secretly in the precon."
+  },
+  {
+    "text": "10",
+    "path": "sets.stx.removal_commons",
+    "as": "int",
+    "context": "Zaffai, Thunder Conductor is the commander. Adding removal from the sheet's 33 removal cards would change the 3. Until that happens, the published list is a spell deck that expects the table to handle creatures. The 10 common removal spells on the booster sheet are draft tools. They are not secretly in the precon."
+  },
+  {
+    "text": "105",
+    "path": "sets.stx.rarity.common",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "46",
+    "path": "sets.stx.color.colorless",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "29",
+    "path": "sets.stx.color.white",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "27",
+    "path": "sets.stx.color.blue",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "24",
+    "path": "sets.stx.keywords.0.count",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "21",
+    "path": "sets.stx.fixing",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "18",
+    "path": "sets.stx.curve.1",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "1",
+    "path": "sets.stx.per_oracle",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "61",
+    "path": "sets.stx.curve.2",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "2",
+    "path": "sets.stx.curve_labels.2",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "3",
+    "path": "sets.stx.curve_labels.3",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "16",
+    "path": "sets.stx.layouts.modal_dfc",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-PrismariPerformance_C21.draw_count",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "$49.68",
+    "path": "decks.mtgjson-PrismariPerformance_C21.price_usd",
+    "as": "usd",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "33",
+    "path": "sets.stx.removal",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "10",
+    "path": "sets.stx.removal_commons",
+    "as": "int",
+    "context": "Lessons are why the common column is 105 and why colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance takes that spell plan and strips the answers. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is a fully priced list that still does not remove creatures. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box."
+  },
+  {
+    "text": "21",
+    "path": "sets.stx.fixing",
+    "as": "int",
+    "context": "- Treating learn and magecraft as a single keyword. The counts are 21 and 24."
+  },
+  {
+    "text": "24",
+    "path": "sets.stx.keywords.0.count",
+    "as": "int",
+    "context": "- Treating learn and magecraft as a single keyword. The counts are 21 and 24."
+  },
+  {
+    "text": "101",
+    "path": "sets.woe.rarity.common",
+    "as": "int",
+    "context": "- Shrinking the common count to a generic 101. This sheet has 105 commons."
+  },
+  {
+    "text": "105",
+    "path": "sets.stx.rarity.common",
+    "as": "int",
+    "context": "- Shrinking the common count to a generic 101. This sheet has 105 commons."
+  },
+  {
+    "text": "3",
+    "path": "sets.stx.curve_labels.3",
+    "as": "int",
+    "context": "- Calling Prismari Performance a balanced precon. Removal is 3. Ramp is 16."
+  },
+  {
+    "text": "16",
+    "path": "sets.stx.layouts.modal_dfc",
+    "as": "int",
+    "context": "- Calling Prismari Performance a balanced precon. Removal is 3. Ramp is 16."
+  },
+  {
+    "text": "275",
+    "path": "sets.stx.cards",
+    "as": "int",
+    "context": "- Folding the mystical archive into the 275. Archive cards are a different set code. This census is the Strixhaven code only."
+  },
+  {
+    "text": "29",
+    "path": "sets.stx.color.white",
+    "as": "int",
+    "context": "The mono columns are 29, 27, 28, 28, and 28. Multicolor is 89, which is larger than any single mono column and smaller than the sheet. The sentence to avoid is \"most of the sheet is gold.\" 89 of 275 is the gold share. Colorless is another 46."
+  },
+  {
+    "text": "27",
+    "path": "sets.stx.color.blue",
+    "as": "int",
+    "context": "The mono columns are 29, 27, 28, 28, and 28. Multicolor is 89, which is larger than any single mono column and smaller than the sheet. The sentence to avoid is \"most of the sheet is gold.\" 89 of 275 is the gold share. Colorless is another 46."
+  },
+  {
+    "text": "28",
+    "path": "sets.stx.color.red",
+    "as": "int",
+    "context": "The mono columns are 29, 27, 28, 28, and 28. Multicolor is 89, which is larger than any single mono column and smaller than the sheet. The sentence to avoid is \"most of the sheet is gold.\" 89 of 275 is the gold share. Colorless is another 46."
+  },
+  {
+    "text": "89",
+    "path": "sets.stx.color.multicolor",
+    "as": "int",
+    "context": "The mono columns are 29, 27, 28, 28, and 28. Multicolor is 89, which is larger than any single mono column and smaller than the sheet. The sentence to avoid is \"most of the sheet is gold.\" 89 of 275 is the gold share. Colorless is another 46."
+  },
+  {
+    "text": "275",
+    "path": "sets.stx.cards",
+    "as": "int",
+    "context": "The mono columns are 29, 27, 28, 28, and 28. Multicolor is 89, which is larger than any single mono column and smaller than the sheet. The sentence to avoid is \"most of the sheet is gold.\" 89 of 275 is the gold share. Colorless is another 46."
+  },
+  {
+    "text": "46",
+    "path": "sets.stx.color.colorless",
+    "as": "int",
+    "context": "The mono columns are 29, 27, 28, 28, and 28. Multicolor is 89, which is larger than any single mono column and smaller than the sheet. The sentence to avoid is \"most of the sheet is gold.\" 89 of 275 is the gold share. Colorless is another 46."
+  },
+  {
+    "text": "16",
+    "path": "sets.stx.layouts.modal_dfc",
+    "as": "int",
+    "context": "Modal double-faced cards are 16. Learn is a keyword on 21 cards. A lesson can be a modal card, and then it is in both counts. The totals are not required to match, and they do not."
+  },
+  {
+    "text": "21",
+    "path": "sets.stx.fixing",
+    "as": "int",
+    "context": "Modal double-faced cards are 16. Learn is a keyword on 21 cards. A lesson can be a modal card, and then it is in both counts. The totals are not required to match, and they do not."
+  },
+  {
+    "text": "$49.68",
+    "path": "decks.mtgjson-PrismariPerformance_C21.price_usd",
+    "as": "usd",
+    "context": "### What is the $49.68?"
+  },
+  {
+    "text": "11",
+    "path": "summary.color_identity.1.decks",
+    "as": "int",
+    "context": "The complete lowest English nonfoil Scryfall sum for Prismari Performance on the bulk of 2026-11-01. MTGJSON supplied the card list. The deck block uses the printing's retail file instead."
+  },
+  {
+    "text": "11",
+    "path": "summary.color_identity.1.decks",
+    "as": "int",
+    "context": "Scryfall default-cards dated 2026-11-01, restricted to English paper booster printings of this set code, a single oracle id, promos and tokens removed. 5 basics were counted and then excluded from the 275. The outside-booster remainder is 0. MTGJSON is the Prismari Performance list, scored with the precon census rules for ramp, draw, and removal. Keyword counts are a sort by size. A model did not decide that magecraft outnumbers learn. The [method page](/method) documents the removal rule."
+  },
+  {
+    "text": "5",
+    "path": "sets.stx.curve.6",
+    "as": "int",
+    "context": "Scryfall default-cards dated 2026-11-01, restricted to English paper booster printings of this set code, a single oracle id, promos and tokens removed. 5 basics were counted and then excluded from the 275. The outside-booster remainder is 0. MTGJSON is the Prismari Performance list, scored with the precon census rules for ramp, draw, and removal. Keyword counts are a sort by size. A model did not decide that magecraft outnumbers learn. The [method page](/method) documents the removal rule."
+  },
+  {
+    "text": "275",
+    "path": "sets.stx.cards",
+    "as": "int",
+    "context": "Scryfall default-cards dated 2026-11-01, restricted to English paper booster printings of this set code, a single oracle id, promos and tokens removed. 5 basics were counted and then excluded from the 275. The outside-booster remainder is 0. MTGJSON is the Prismari Performance list, scored with the precon census rules for ramp, draw, and removal. Keyword counts are a sort by size. A model did not decide that magecraft outnumbers learn. The [method page](/method) documents the removal rule."
+  },
+  {
+    "text": "0",
+    "path": "sets.stx.curve.0",
+    "as": "int",
+    "context": "Scryfall default-cards dated 2026-11-01, restricted to English paper booster printings of this set code, a single oracle id, promos and tokens removed. 5 basics were counted and then excluded from the 275. The outside-booster remainder is 0. MTGJSON is the Prismari Performance list, scored with the precon census rules for ramp, draw, and removal. Keyword counts are a sort by size. A model did not decide that magecraft outnumbers learn. The [method page](/method) documents the removal rule."
+  }
+]

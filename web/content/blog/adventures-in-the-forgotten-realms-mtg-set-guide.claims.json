@@ -1,0 +1,554 @@
+[
+  {
+    "text": "261",
+    "path": "sets.afr.cards",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "101",
+    "path": "sets.afr.rarity.common",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "80",
+    "path": "sets.afr.rarity.uncommon",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "60",
+    "path": "sets.afr.rarity.rare",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "20",
+    "path": "sets.afr.rarity.mythic",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "33",
+    "path": "sets.afr.keywords.0.count",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "12",
+    "path": "sets.afr.layouts.class",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "21",
+    "path": "sets.afr.fixing",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "8",
+    "path": "sets.afr.keywords.2.count",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.fixing_lands",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "5",
+    "path": "sets.afr.basics",
+    "as": "int",
+    "context": "Adventures in the Forgotten Realms has a normal premier rarity line and an abnormal mana-fixing line. The booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics. Magic: The Gathering (MTG) put venture into the dungeon on 33 of them. Classes are not that keyword. The class layout is 12 cards. Treasure is on 21. Pack tactics is on 8. Fixing lands are the odd column: 1 land in the whole census qualifies as fixing. The other 20 fixing cards are spells. 5 basics are outside the 261."
+  },
+  {
+    "text": "23",
+    "path": "summary.ramp.highest.1.value",
+    "as": "int",
+    "context": "Aura of Courage, released 2021-07-23 and commanded by Galea, Kindler of Hope, draws with 15 cards. The precon draw median is 10, in the [precon census](/blog/precon-lands-ramp-draw). This box is the draw-heavy box. Its removal is 9 and its ramp is 8. The Scryfall sum is $88.32. Stats for every precon, including this list, are at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "15",
+    "path": "sets.afr.removal_commons",
+    "as": "int",
+    "context": "Aura of Courage, released 2021-07-23 and commanded by Galea, Kindler of Hope, draws with 15 cards. The precon draw median is 10, in the [precon census](/blog/precon-lands-ramp-draw). This box is the draw-heavy box. Its removal is 9 and its ramp is 8. The Scryfall sum is $88.32. Stats for every precon, including this list, are at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Aura of Courage, released 2021-07-23 and commanded by Galea, Kindler of Hope, draws with 15 cards. The precon draw median is 10, in the [precon census](/blog/precon-lands-ramp-draw). This box is the draw-heavy box. Its removal is 9 and its ramp is 8. The Scryfall sum is $88.32. Stats for every precon, including this list, are at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "9",
+    "path": "sets.afr.curve.6",
+    "as": "int",
+    "context": "Aura of Courage, released 2021-07-23 and commanded by Galea, Kindler of Hope, draws with 15 cards. The precon draw median is 10, in the [precon census](/blog/precon-lands-ramp-draw). This box is the draw-heavy box. Its removal is 9 and its ramp is 8. The Scryfall sum is $88.32. Stats for every precon, including this list, are at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "8",
+    "path": "sets.afr.keywords.2.count",
+    "as": "int",
+    "context": "Aura of Courage, released 2021-07-23 and commanded by Galea, Kindler of Hope, draws with 15 cards. The precon draw median is 10, in the [precon census](/blog/precon-lands-ramp-draw). This box is the draw-heavy box. Its removal is 9 and its ramp is 8. The Scryfall sum is $88.32. Stats for every precon, including this list, are at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "$88.32",
+    "path": "decks.mtgjson-AuraOfCourage_AFC.price_usd",
+    "as": "usd",
+    "context": "Aura of Courage, released 2021-07-23 and commanded by Galea, Kindler of Hope, draws with 15 cards. The precon draw median is 10, in the [precon census](/blog/precon-lands-ramp-draw). This box is the draw-heavy box. Its removal is 9 and its ramp is 8. The Scryfall sum is $88.32. Stats for every precon, including this list, are at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "33",
+    "path": "sets.afr.keywords.0.count",
+    "as": "int",
+    "context": "| Venture into the dungeon | 33 |"
+  },
+  {
+    "text": "21",
+    "path": "sets.afr.fixing",
+    "as": "int",
+    "context": "| Treasure | 21 |"
+  },
+  {
+    "text": "12",
+    "path": "sets.afr.layouts.class",
+    "as": "int",
+    "context": "| Class layout | 12 |"
+  },
+  {
+    "text": "8",
+    "path": "sets.afr.keywords.2.count",
+    "as": "int",
+    "context": "| Pack tactics | 8 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.fixing_lands",
+    "as": "int",
+    "context": "| Fixing lands | 1 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.afr.rarity.mythic",
+    "as": "int",
+    "context": "| Fixing spells | 20 |"
+  },
+  {
+    "text": "8",
+    "path": "sets.afr.keywords.2.count",
+    "as": "int",
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+  },
+  {
+    "text": "33",
+    "path": "sets.afr.keywords.0.count",
+    "as": "int",
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+  },
+  {
+    "text": "21",
+    "path": "sets.afr.fixing",
+    "as": "int",
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.fixing_lands",
+    "as": "int",
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+  },
+  {
+    "text": "20",
+    "path": "sets.afr.rarity.mythic",
+    "as": "int",
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+  },
+  {
+    "text": "261",
+    "path": "sets.afr.cards",
+    "as": "int",
+    "context": "Removal on the 261 is 24 cards, and 15 of those are commons. That common-removal count is high next to the other premier sheets here. Dragon's Fire is among the 15. Kick in the Door is a common venture card at mana value 1. The ordinary layout is 249 cards. Classes are the other 12."
+  },
+  {
+    "text": "24",
+    "path": "sets.afr.curve.4",
+    "as": "int",
+    "context": "Removal on the 261 is 24 cards, and 15 of those are commons. That common-removal count is high next to the other premier sheets here. Dragon's Fire is among the 15. Kick in the Door is a common venture card at mana value 1. The ordinary layout is 249 cards. Classes are the other 12."
+  },
+  {
+    "text": "15",
+    "path": "sets.afr.removal_commons",
+    "as": "int",
+    "context": "Removal on the 261 is 24 cards, and 15 of those are commons. That common-removal count is high next to the other premier sheets here. Dragon's Fire is among the 15. Kick in the Door is a common venture card at mana value 1. The ordinary layout is 249 cards. Classes are the other 12."
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.per_oracle",
+    "as": "int",
+    "context": "Removal on the 261 is 24 cards, and 15 of those are commons. That common-removal count is high next to the other premier sheets here. Dragon's Fire is among the 15. Kick in the Door is a common venture card at mana value 1. The ordinary layout is 249 cards. Classes are the other 12."
+  },
+  {
+    "text": "249",
+    "path": "sets.afr.layouts.normal",
+    "as": "int",
+    "context": "Removal on the 261 is 24 cards, and 15 of those are commons. That common-removal count is high next to the other premier sheets here. Dragon's Fire is among the 15. Kick in the Door is a common venture card at mana value 1. The ordinary layout is 249 cards. Classes are the other 12."
+  },
+  {
+    "text": "12",
+    "path": "sets.afr.layouts.class",
+    "as": "int",
+    "context": "Removal on the 261 is 24 cards, and 15 of those are commons. That common-removal count is high next to the other premier sheets here. Dragon's Fire is among the 15. Kick in the Door is a common venture card at mana value 1. The ordinary layout is 249 cards. Classes are the other 12."
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 31 |"
+  },
+  {
+    "text": "31",
+    "path": "sets.afr.curve.1",
+    "as": "int",
+    "context": "| 1 | 31 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.afr.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 56 |"
+  },
+  {
+    "text": "56",
+    "path": "sets.afr.curve.2",
+    "as": "int",
+    "context": "| 2 | 56 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.afr.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 42 |"
+  },
+  {
+    "text": "42",
+    "path": "sets.afr.curve.3",
+    "as": "int",
+    "context": "| 3 | 42 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.afr.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 24 |"
+  },
+  {
+    "text": "24",
+    "path": "sets.afr.curve.4",
+    "as": "int",
+    "context": "| 4 | 24 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.afr.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 14 |"
+  },
+  {
+    "text": "14",
+    "path": "sets.afr.curve.5",
+    "as": "int",
+    "context": "| 5 | 14 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.afr.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 9 |"
+  },
+  {
+    "text": "9",
+    "path": "sets.afr.curve.6",
+    "as": "int",
+    "context": "| 6 | 9 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.afr.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 3 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.afr.curve.7",
+    "as": "int",
+    "context": "| 7 | 3 |"
+  },
+  {
+    "text": "179",
+    "path": "sets.afr.curve_cards",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.fixing_lands",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "2",
+    "path": "sets.afr.curve_labels.2",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "56",
+    "path": "sets.afr.curve.2",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "42",
+    "path": "sets.afr.curve.3",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "3",
+    "path": "sets.afr.curve.7",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "43",
+    "path": "sets.afr.color.red",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "24",
+    "path": "sets.afr.curve.4",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "22",
+    "path": "sets.afr.color.colorless",
+    "as": "int",
+    "context": "Those rows sum to 179 spells. Lands are excluded, so the 1 fixing land is not in the 179. The peak is mana value 2, at 56, with 42 at 3. Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22. Each mono color is 43. The sheet did not lean. Colorless at 22 is a normal artifact slice, not a cave slice."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-AuraOfCourage_AFC.land_count",
+    "as": "int",
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block shows the MTGJSON product printing instead."
+  },
+  {
+    "text": "8",
+    "path": "sets.afr.keywords.2.count",
+    "as": "int",
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block shows the MTGJSON product printing instead."
+  },
+  {
+    "text": "15",
+    "path": "sets.afr.removal_commons",
+    "as": "int",
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block shows the MTGJSON product printing instead."
+  },
+  {
+    "text": "9",
+    "path": "sets.afr.curve.6",
+    "as": "int",
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block shows the MTGJSON product printing instead."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block shows the MTGJSON product printing instead."
+  },
+  {
+    "text": "7",
+    "path": "sets.afr.curve_labels.7",
+    "as": "int",
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block shows the MTGJSON product printing instead."
+  },
+  {
+    "text": "$88.32",
+    "path": "decks.mtgjson-AuraOfCourage_AFC.price_usd",
+    "as": "usd",
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block shows the MTGJSON product printing instead."
+  },
+  {
+    "text": "11",
+    "path": "summary.color_identity.1.decks",
+    "as": "int",
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block shows the MTGJSON product printing instead."
+  },
+  {
+    "text": "33",
+    "path": "sets.afr.keywords.0.count",
+    "as": "int",
+    "context": "Galea, Kindler of Hope is an aura commander. The [voltron guide](/blog/voltron-commander-guide) is the combat shape, and it is not a count of venture cards. The booster sheet's 33 venture cards are draft material. They are not automatically in this precon. The published draw count, 15, is what the census found on the mainboard."
+  },
+  {
+    "text": "15",
+    "path": "sets.afr.removal_commons",
+    "as": "int",
+    "context": "Galea, Kindler of Hope is an aura commander. The [voltron guide](/blog/voltron-commander-guide) is the combat shape, and it is not a count of venture cards. The booster sheet's 33 venture cards are draft material. They are not automatically in this precon. The published draw count, 15, is what the census found on the mainboard."
+  },
+  {
+    "text": "33",
+    "path": "sets.afr.keywords.0.count",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "12",
+    "path": "sets.afr.layouts.class",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "56",
+    "path": "sets.afr.curve.2",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "2",
+    "path": "sets.afr.curve_labels.2",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.fixing_lands",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "20",
+    "path": "sets.afr.rarity.mythic",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "21",
+    "path": "sets.afr.fixing",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-AuraOfCourage_AFC.land_count",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "15",
+    "path": "sets.afr.removal_commons",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "$88.32",
+    "path": "decks.mtgjson-AuraOfCourage_AFC.price_usd",
+    "as": "usd",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "8",
+    "path": "sets.afr.keywords.2.count",
+    "as": "int",
+    "context": "Venture on 33 cards is a dungeon trip, which spends a turn and a card to move a marker. It is not a creature. The 12 classes are enchantments with a level cost, a different use of mana from the 56 spells at mana value 2. With 1 fixing land, a draft deck that splashes is leaning on the 20 fixing spells or on treasure, and treasure is on 21 cards. That is a real mana source, and it is a slow mana source. Aura of Courage does not have this problem in the same way: it plays 38 lands and 15 draw spells, and its sum is $88.32. The precon can find its colors because 38 lands and 15 draw spells give it time. The booster sheet mostly cannot, outside that 1 land and those 20 spells. A sealed pool from this sheet should count treasure, the 21 cards, before it counts on a second color from a land. Pack tactics on 8 cards will not fix the mana."
+  },
+  {
+    "text": "12",
+    "path": "sets.afr.layouts.class",
+    "as": "int",
+    "context": "- Calling classes a keyword with the same count as venture. Classes are a layout on 12 cards. Venture is a keyword on 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.afr.keywords.0.count",
+    "as": "int",
+    "context": "- Calling classes a keyword with the same count as venture. Classes are a layout on 12 cards. Venture is a keyword on 33."
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.fixing_lands",
+    "as": "int",
+    "context": "- Assuming this draft has a dual-land manabase. Fixing lands in this census: 1."
+  },
+  {
+    "text": "8",
+    "path": "sets.afr.keywords.2.count",
+    "as": "int",
+    "context": "- Treating pack tactics as the set. It is on 8 cards. Treasure is on 21. Venture is on 33."
+  },
+  {
+    "text": "21",
+    "path": "sets.afr.fixing",
+    "as": "int",
+    "context": "- Treating pack tactics as the set. It is on 8 cards. Treasure is on 21. Venture is on 33."
+  },
+  {
+    "text": "33",
+    "path": "sets.afr.keywords.0.count",
+    "as": "int",
+    "context": "- Treating pack tactics as the set. It is on 8 cards. Treasure is on 21. Venture is on 33."
+  },
+  {
+    "text": "15",
+    "path": "sets.afr.removal_commons",
+    "as": "int",
+    "context": "- Reading Aura of Courage as a low-draw precon. Draw is 15, against a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "- Reading Aura of Courage as a low-draw precon. Draw is 15, against a median of 10."
+  },
+  {
+    "text": "1",
+    "path": "sets.afr.fixing_lands",
+    "as": "int",
+    "context": "More than a single color in produced mana, multiple basic land types on the type line, or oracle text that adds mana of any color. Basics never count. Under that rule this sheet has 1 fixing land."
+  },
+  {
+    "text": "15",
+    "path": "sets.afr.removal_commons",
+    "as": "int",
+    "context": "### Are the 15 common removal spells all burn?"
+  },
+  {
+    "text": "$88.32",
+    "path": "decks.mtgjson-AuraOfCourage_AFC.price_usd",
+    "as": "usd",
+    "context": "### Is $88.32 the sealed deck?"
+  },
+  {
+    "text": "11",
+    "path": "summary.color_identity.1.decks",
+    "as": "int",
+    "context": "No. It is the sum of lowest English nonfoil prices for the list, Scryfall bulk 2026-11-01. The deck block is a different price file from MTGJSON."
+  },
+  {
+    "text": "11",
+    "path": "summary.color_identity.1.decks",
+    "as": "int",
+    "context": "Booster rows from the Scryfall default-cards bulk dated 2026-11-01. English paper only, promo and token rows dropped, alternate arts collapsed. The outside-booster count for this set code is 0. MTGJSON supplied Aura of Courage, and the draw, ramp, and removal figures are the precon census, not a fresh reading of the box. No model picked venture over pack tactics. The rule text is on the [method page](/method)."
+  },
+  {
+    "text": "0",
+    "path": "sets.afr.curve.0",
+    "as": "int",
+    "context": "Booster rows from the Scryfall default-cards bulk dated 2026-11-01. English paper only, promo and token rows dropped, alternate arts collapsed. The outside-booster count for this set code is 0. MTGJSON supplied Aura of Courage, and the draw, ramp, and removal figures are the precon census, not a fresh reading of the box. No model picked venture over pack tactics. The rule text is on the [method page](/method)."
+  }
+]

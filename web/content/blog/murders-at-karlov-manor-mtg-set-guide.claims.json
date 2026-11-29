@@ -1,0 +1,650 @@
+[
+  {
+    "text": "271",
+    "path": "sets.mkm.cards",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "81",
+    "path": "sets.mkm.rarity.common",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "100",
+    "path": "sets.mkm.rarity.uncommon",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "70",
+    "path": "sets.mkm.rarity.rare",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "20",
+    "path": "sets.mkm.rarity.mythic",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "5",
+    "path": "sets.mkm.basics",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "38",
+    "path": "sets.mkm.keywords.0.count",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "36",
+    "path": "sets.mkm.color.white",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "22",
+    "path": "sets.mkm.color.colorless",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "15",
+    "path": "sets.mkm.keywords.4.count",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "12",
+    "path": "sets.mkm.layouts.case",
+    "as": "int",
+    "context": "Murders at Karlov Manor is the premier sheet in this batch that printed more uncommons than commons. The booster census is 271 cards: 81 commons, 100 uncommons, 70 rares, and 20 mythics. Magic: The Gathering (MTG) usually puts the long pole of a draft sheet at common. Here the long pole is uncommon. 5 basics are outside the 271. Investigate is on 38 cards. Disguise is on 36. Surveil is on 22. Collect evidence is on 20. Suspect is on 15. Cases are a layout, on 12 cards, which is smaller than any of those keyword counts."
+  },
+  {
+    "text": "13",
+    "path": "sets.mkm.fixing_lands",
+    "as": "int",
+    "context": "Revenant Recon, released 2024-02-09 and commanded by Mirko, Obsessive Theorist, draws with 13 cards and removes with 5. The precon median for draw is 10 and the median for removal is 7, from the [precon census](/blog/precon-lands-ramp-draw). This box draws more than that median and removes less. The Scryfall sum is $96.45. The full precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "5",
+    "path": "sets.mkm.basics",
+    "as": "int",
+    "context": "Revenant Recon, released 2024-02-09 and commanded by Mirko, Obsessive Theorist, draws with 13 cards and removes with 5. The precon median for draw is 10 and the median for removal is 7, from the [precon census](/blog/precon-lands-ramp-draw). This box draws more than that median and removes less. The Scryfall sum is $96.45. The full precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Revenant Recon, released 2024-02-09 and commanded by Mirko, Obsessive Theorist, draws with 13 cards and removes with 5. The precon median for draw is 10 and the median for removal is 7, from the [precon census](/blog/precon-lands-ramp-draw). This box draws more than that median and removes less. The Scryfall sum is $96.45. The full precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "7",
+    "path": "sets.mkm.curve.7",
+    "as": "int",
+    "context": "Revenant Recon, released 2024-02-09 and commanded by Mirko, Obsessive Theorist, draws with 13 cards and removes with 5. The precon median for draw is 10 and the median for removal is 7, from the [precon census](/blog/precon-lands-ramp-draw). This box draws more than that median and removes less. The Scryfall sum is $96.45. The full precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "$96.45",
+    "path": "decks.mtgjson-RevenantRecon_MKC.price_usd",
+    "as": "usd",
+    "context": "Revenant Recon, released 2024-02-09 and commanded by Mirko, Obsessive Theorist, draws with 13 cards and removes with 5. The precon median for draw is 10 and the median for removal is 7, from the [precon census](/blog/precon-lands-ramp-draw). This box draws more than that median and removes less. The Scryfall sum is $96.45. The full precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "81",
+    "path": "sets.mkm.rarity.common",
+    "as": "int",
+    "context": "| Common | 81 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.mkm.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 100 |"
+  },
+  {
+    "text": "70",
+    "path": "sets.mkm.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 70 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.mkm.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "81",
+    "path": "sets.mkm.rarity.common",
+    "as": "int",
+    "context": "81 plus 100 plus 70 plus 20 is the 271. Rares at 70 are also wider than a 60-rare sheet. Mythics stay at 20. The inversion people feel in a pack is the 100 against the 81, not the mythic slot."
+  },
+  {
+    "text": "100",
+    "path": "sets.mkm.rarity.uncommon",
+    "as": "int",
+    "context": "81 plus 100 plus 70 plus 20 is the 271. Rares at 70 are also wider than a 60-rare sheet. Mythics stay at 20. The inversion people feel in a pack is the 100 against the 81, not the mythic slot."
+  },
+  {
+    "text": "70",
+    "path": "sets.mkm.rarity.rare",
+    "as": "int",
+    "context": "81 plus 100 plus 70 plus 20 is the 271. Rares at 70 are also wider than a 60-rare sheet. Mythics stay at 20. The inversion people feel in a pack is the 100 against the 81, not the mythic slot."
+  },
+  {
+    "text": "20",
+    "path": "sets.mkm.rarity.mythic",
+    "as": "int",
+    "context": "81 plus 100 plus 70 plus 20 is the 271. Rares at 70 are also wider than a 60-rare sheet. Mythics stay at 20. The inversion people feel in a pack is the 100 against the 81, not the mythic slot."
+  },
+  {
+    "text": "271",
+    "path": "sets.mkm.cards",
+    "as": "int",
+    "context": "81 plus 100 plus 70 plus 20 is the 271. Rares at 70 are also wider than a 60-rare sheet. Mythics stay at 20. The inversion people feel in a pack is the 100 against the 81, not the mythic slot."
+  },
+  {
+    "text": "60",
+    "path": "sets.woe.rarity.rare",
+    "as": "int",
+    "context": "81 plus 100 plus 70 plus 20 is the 271. Rares at 70 are also wider than a 60-rare sheet. Mythics stay at 20. The inversion people feel in a pack is the 100 against the 81, not the mythic slot."
+  },
+  {
+    "text": "36",
+    "path": "sets.mkm.color.white",
+    "as": "int",
+    "context": "| White | 36 |"
+  },
+  {
+    "text": "37",
+    "path": "sets.mkm.color.blue",
+    "as": "int",
+    "context": "| Blue | 37 |"
+  },
+  {
+    "text": "36",
+    "path": "sets.mkm.color.black",
+    "as": "int",
+    "context": "| Black | 36 |"
+  },
+  {
+    "text": "37",
+    "path": "sets.mkm.color.red",
+    "as": "int",
+    "context": "| Red | 37 |"
+  },
+  {
+    "text": "36",
+    "path": "sets.mkm.color.green",
+    "as": "int",
+    "context": "| Green | 36 |"
+  },
+  {
+    "text": "67",
+    "path": "sets.mkm.color.multicolor",
+    "as": "int",
+    "context": "| Multicolor | 67 |"
+  },
+  {
+    "text": "22",
+    "path": "sets.mkm.color.colorless",
+    "as": "int",
+    "context": "| Colorless | 22 |"
+  },
+  {
+    "text": "67",
+    "path": "sets.mkm.color.multicolor",
+    "as": "int",
+    "context": "Multicolor, 67, is the largest color bucket. The mono colors sit in a tight band from 36 to 37. This is a gold sheet with a small colorless tail, which is the opposite shape from a cave set whose colorless pile is the headline. Colorless here is 22."
+  },
+  {
+    "text": "36",
+    "path": "sets.mkm.color.white",
+    "as": "int",
+    "context": "Multicolor, 67, is the largest color bucket. The mono colors sit in a tight band from 36 to 37. This is a gold sheet with a small colorless tail, which is the opposite shape from a cave set whose colorless pile is the headline. Colorless here is 22."
+  },
+  {
+    "text": "37",
+    "path": "sets.mkm.color.red",
+    "as": "int",
+    "context": "Multicolor, 67, is the largest color bucket. The mono colors sit in a tight band from 36 to 37. This is a gold sheet with a small colorless tail, which is the opposite shape from a cave set whose colorless pile is the headline. Colorless here is 22."
+  },
+  {
+    "text": "22",
+    "path": "sets.mkm.color.colorless",
+    "as": "int",
+    "context": "Multicolor, 67, is the largest color bucket. The mono colors sit in a tight band from 36 to 37. This is a gold sheet with a small colorless tail, which is the opposite shape from a cave set whose colorless pile is the headline. Colorless here is 22."
+  },
+  {
+    "text": "1",
+    "path": "sets.mkm.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 29 |"
+  },
+  {
+    "text": "29",
+    "path": "sets.mkm.curve.1",
+    "as": "int",
+    "context": "| 1 | 29 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.mkm.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 54 |"
+  },
+  {
+    "text": "54",
+    "path": "sets.mkm.curve.2",
+    "as": "int",
+    "context": "| 2 | 54 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.mkm.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 29 |"
+  },
+  {
+    "text": "29",
+    "path": "sets.mkm.curve.3",
+    "as": "int",
+    "context": "| 3 | 29 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.mkm.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 27 |"
+  },
+  {
+    "text": "27",
+    "path": "sets.mkm.curve.4",
+    "as": "int",
+    "context": "| 4 | 27 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.mkm.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 23 |"
+  },
+  {
+    "text": "23",
+    "path": "sets.mkm.curve.5",
+    "as": "int",
+    "context": "| 5 | 23 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.mkm.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 8 |"
+  },
+  {
+    "text": "8",
+    "path": "sets.mkm.curve.6",
+    "as": "int",
+    "context": "| 6 | 8 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.mkm.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 7 |"
+  },
+  {
+    "text": "177",
+    "path": "sets.mkm.curve_cards",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "2",
+    "path": "sets.mkm.curve_labels.2",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "54",
+    "path": "sets.mkm.curve.2",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "3",
+    "path": "sets.mkm.curve_labels.3",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "29",
+    "path": "sets.mkm.curve.1",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.mkm.per_oracle",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "4",
+    "path": "sets.mkm.curve_labels.4",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "5",
+    "path": "sets.mkm.basics",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "27",
+    "path": "sets.mkm.curve.4",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "23",
+    "path": "sets.mkm.curve.5",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "7",
+    "path": "sets.mkm.curve.7",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "271",
+    "path": "sets.mkm.cards",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "11",
+    "path": "sets.mkm.removal_commons",
+    "as": "int",
+    "context": "The common and uncommon spells, lands excluded, are 177 cards. Mana value 2 is the peak at 54. Mana value 3 drops to 29, level with mana value 1. Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells. That is a thicker top end than a sheet whose 7 column is a single spell. Removal on the full 271 is 29 cards. Commons account for 11 of them. Murder and Shock are both in that common removal list. Novice Inspector is a common investigate card at mana value 1."
+  },
+  {
+    "text": "38",
+    "path": "sets.mkm.keywords.0.count",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "36",
+    "path": "sets.mkm.color.green",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "22",
+    "path": "sets.mkm.color.colorless",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "20",
+    "path": "sets.mkm.rarity.mythic",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "15",
+    "path": "sets.mkm.keywords.4.count",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "12",
+    "path": "sets.mkm.layouts.case",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "5",
+    "path": "sets.mkm.basics",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "1",
+    "path": "sets.mkm.per_oracle",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "253",
+    "path": "sets.mkm.layouts.normal",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.mkm.cards",
+    "as": "int",
+    "context": "Investigate on 38 cards is the largest keyword once flying and the other evergreens are set aside. Disguise on 36 is next, close enough that a draft article which names only disguise is dropping the bigger count. Surveil is 22. Collect evidence is 20. Suspect is 15. Those are separate words on the cards. A case is not among them: the case layout is 12 cards. Split cards are 5. An adventure layout shows up on 1 card. The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "19",
+    "path": "sets.mkm.fixing",
+    "as": "int",
+    "context": "Fixing is 19 cards, and 13 of those are lands. The sheet's mana fixing is mostly lands, not a cycle of cheap artifacts."
+  },
+  {
+    "text": "13",
+    "path": "sets.mkm.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 19 cards, and 13 of those are lands. The sheet's mana fixing is mostly lands, not a cycle of cheap artifacts."
+  },
+  {
+    "text": "37",
+    "path": "sets.mkm.color.red",
+    "as": "int",
+    "context": "Revenant Recon plays 37 lands, 7 ramp, 13 draw, and 5 removal. Every card had a Scryfall price, and the sum is $96.45 on the 2026-11-01 bulk. The deck block is the MTGJSON printing price, a different receipt. 13 draw spells against 5 removal spells is a graveyard-and-card list. The [reanimator guide](/blog/reanimator-deck-guide) is the neighboring article, and this is not a removal primer. Ramp at 7 sits under the median of 10. Lands at 37 sit next to the land median of 38."
+  },
+  {
+    "text": "7",
+    "path": "sets.mkm.curve.7",
+    "as": "int",
+    "context": "Revenant Recon plays 37 lands, 7 ramp, 13 draw, and 5 removal. Every card had a Scryfall price, and the sum is $96.45 on the 2026-11-01 bulk. The deck block is the MTGJSON printing price, a different receipt. 13 draw spells against 5 removal spells is a graveyard-and-card list. The [reanimator guide](/blog/reanimator-deck-guide) is the neighboring article, and this is not a removal primer. Ramp at 7 sits under the median of 10. Lands at 37 sit next to the land median of 38."
+  },
+  {
+    "text": "13",
+    "path": "sets.mkm.fixing_lands",
+    "as": "int",
+    "context": "Revenant Recon plays 37 lands, 7 ramp, 13 draw, and 5 removal. Every card had a Scryfall price, and the sum is $96.45 on the 2026-11-01 bulk. The deck block is the MTGJSON printing price, a different receipt. 13 draw spells against 5 removal spells is a graveyard-and-card list. The [reanimator guide](/blog/reanimator-deck-guide) is the neighboring article, and this is not a removal primer. Ramp at 7 sits under the median of 10. Lands at 37 sit next to the land median of 38."
+  },
+  {
+    "text": "5",
+    "path": "sets.mkm.basics",
+    "as": "int",
+    "context": "Revenant Recon plays 37 lands, 7 ramp, 13 draw, and 5 removal. Every card had a Scryfall price, and the sum is $96.45 on the 2026-11-01 bulk. The deck block is the MTGJSON printing price, a different receipt. 13 draw spells against 5 removal spells is a graveyard-and-card list. The [reanimator guide](/blog/reanimator-deck-guide) is the neighboring article, and this is not a removal primer. Ramp at 7 sits under the median of 10. Lands at 37 sit next to the land median of 38."
+  },
+  {
+    "text": "$96.45",
+    "path": "decks.mtgjson-RevenantRecon_MKC.price_usd",
+    "as": "usd",
+    "context": "Revenant Recon plays 37 lands, 7 ramp, 13 draw, and 5 removal. Every card had a Scryfall price, and the sum is $96.45 on the 2026-11-01 bulk. The deck block is the MTGJSON printing price, a different receipt. 13 draw spells against 5 removal spells is a graveyard-and-card list. The [reanimator guide](/blog/reanimator-deck-guide) is the neighboring article, and this is not a removal primer. Ramp at 7 sits under the median of 10. Lands at 37 sit next to the land median of 38."
+  },
+  {
+    "text": "11",
+    "path": "sets.mkm.removal_commons",
+    "as": "int",
+    "context": "Revenant Recon plays 37 lands, 7 ramp, 13 draw, and 5 removal. Every card had a Scryfall price, and the sum is $96.45 on the 2026-11-01 bulk. The deck block is the MTGJSON printing price, a different receipt. 13 draw spells against 5 removal spells is a graveyard-and-card list. The [reanimator guide](/blog/reanimator-deck-guide) is the neighboring article, and this is not a removal primer. Ramp at 7 sits under the median of 10. Lands at 37 sit next to the land median of 38."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Revenant Recon plays 37 lands, 7 ramp, 13 draw, and 5 removal. Every card had a Scryfall price, and the sum is $96.45 on the 2026-11-01 bulk. The deck block is the MTGJSON printing price, a different receipt. 13 draw spells against 5 removal spells is a graveyard-and-card list. The [reanimator guide](/blog/reanimator-deck-guide) is the neighboring article, and this is not a removal primer. Ramp at 7 sits under the median of 10. Lands at 37 sit next to the land median of 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.mkm.keywords.0.count",
+    "as": "int",
+    "context": "Revenant Recon plays 37 lands, 7 ramp, 13 draw, and 5 removal. Every card had a Scryfall price, and the sum is $96.45 on the 2026-11-01 bulk. The deck block is the MTGJSON printing price, a different receipt. 13 draw spells against 5 removal spells is a graveyard-and-card list. The [reanimator guide](/blog/reanimator-deck-guide) is the neighboring article, and this is not a removal primer. Ramp at 7 sits under the median of 10. Lands at 37 sit next to the land median of 38."
+  },
+  {
+    "text": "13",
+    "path": "sets.mkm.fixing_lands",
+    "as": "int",
+    "context": "Mirko, Obsessive Theorist is the commander. The 13 draw count is the mainboard under the census rule. A \"whenever you draw\" trigger is not inside that 13. If the box feels like it draws more than 13, some of that feeling is triggers the rule refuses to count."
+  },
+  {
+    "text": "100",
+    "path": "sets.mkm.rarity.uncommon",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "81",
+    "path": "sets.mkm.rarity.common",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "5",
+    "path": "sets.mkm.basics",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "23",
+    "path": "sets.mkm.curve.5",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "7",
+    "path": "sets.mkm.curve.7",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "54",
+    "path": "sets.mkm.curve.2",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "2",
+    "path": "sets.mkm.curve_labels.2",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "13",
+    "path": "sets.mkm.fixing_lands",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "29",
+    "path": "sets.mkm.curve.1",
+    "as": "int",
+    "context": "The 100 uncommons are why a pack feels unlike a normal draft. You will see the disguise and investigate cards at uncommon more often than a common-heavy format trains you to expect, and the 81 commons are the smaller pool. Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2. Revenant Recon's 13 draw spells are a constructed choice on top of that sheet. The sheet's 29 removal cards are what a draft deck uses. The precon's 5 removal cards are what the box shipped. Mixing those sentences is how a write-up invents a deck Wizards did not print."
+  },
+  {
+    "text": "81",
+    "path": "sets.mkm.rarity.common",
+    "as": "int",
+    "context": "- Describing the pack as common-heavy. Commons are 81. Uncommons are 100."
+  },
+  {
+    "text": "100",
+    "path": "sets.mkm.rarity.uncommon",
+    "as": "int",
+    "context": "- Describing the pack as common-heavy. Commons are 81. Uncommons are 100."
+  },
+  {
+    "text": "38",
+    "path": "sets.mkm.keywords.0.count",
+    "as": "int",
+    "context": "- Treating disguise as the only keyword. Investigate is on 38 cards. Disguise is on 36."
+  },
+  {
+    "text": "36",
+    "path": "sets.mkm.color.white",
+    "as": "int",
+    "context": "- Treating disguise as the only keyword. Investigate is on 38 cards. Disguise is on 36."
+  },
+  {
+    "text": "12",
+    "path": "sets.mkm.layouts.case",
+    "as": "int",
+    "context": "- Counting the 12 cases as if they were the investigate count. Cases are a layout."
+  },
+  {
+    "text": "5",
+    "path": "sets.mkm.basics",
+    "as": "int",
+    "context": "- Reading 5 removal on Revenant Recon as the sheet's removal. The sheet has 29 removal cards. The precon has 5."
+  },
+  {
+    "text": "29",
+    "path": "sets.mkm.curve.1",
+    "as": "int",
+    "context": "- Reading 5 removal on Revenant Recon as the sheet's removal. The sheet has 29 removal cards. The precon has 5."
+  },
+  {
+    "text": "100",
+    "path": "sets.mkm.rarity.uncommon",
+    "as": "int",
+    "context": "Because the booster printings, collapsed by oracle id, come out 100 uncommon and 81 common. The file does not apply a \"premier sets have more commons\" correction. This sheet does not."
+  },
+  {
+    "text": "81",
+    "path": "sets.mkm.rarity.common",
+    "as": "int",
+    "context": "Because the booster printings, collapsed by oracle id, come out 100 uncommon and 81 common. The file does not apply a \"premier sets have more commons\" correction. This sheet does not."
+  },
+  {
+    "text": "22",
+    "path": "sets.mkm.color.colorless",
+    "as": "int",
+    "context": "No. Surveil is on 22 cards. Investigate is on 38. They can share a deck and they are still separate keyword totals."
+  },
+  {
+    "text": "38",
+    "path": "sets.mkm.keywords.0.count",
+    "as": "int",
+    "context": "No. Surveil is on 22 cards. Investigate is on 38. They can share a deck and they are still separate keyword totals."
+  },
+  {
+    "text": "$96.45",
+    "path": "decks.mtgjson-RevenantRecon_MKC.price_usd",
+    "as": "usd",
+    "context": "### What does $96.45 buy?"
+  },
+  {
+    "text": "11",
+    "path": "sets.mkm.removal_commons",
+    "as": "int",
+    "context": "The sum of the lowest English nonfoil Scryfall prices for the cards in Revenant Recon, on the bulk dated 2026-11-01. It is not the sealed deck's shelf price and it is not the figure printed in the deck block."
+  },
+  {
+    "text": "11",
+    "path": "sets.mkm.removal_commons",
+    "as": "int",
+    "context": "Default-cards from Scryfall, bulk dated 2026-11-01, filtered to English paper booster printings and collapsed to a single oracle id. Promos stayed out, which is why a few preview legends are not in the 271. MTGJSON supplied Revenant Recon. Draw and removal follow the precon census, including the refusal to count a draw trigger as a draw spell. Nothing on this page was ordered by a model. The [method page](/method) has the rule text."
+  },
+  {
+    "text": "271",
+    "path": "sets.mkm.cards",
+    "as": "int",
+    "context": "Default-cards from Scryfall, bulk dated 2026-11-01, filtered to English paper booster printings and collapsed to a single oracle id. Promos stayed out, which is why a few preview legends are not in the 271. MTGJSON supplied Revenant Recon. Draw and removal follow the precon census, including the refusal to count a draw trigger as a draw spell. Nothing on this page was ordered by a model. The [method page](/method) has the rule text."
+  }
+]
