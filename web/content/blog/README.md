@@ -104,3 +104,16 @@ file, and at least 1,000 words.
   enforces the first mention.
 - Card names and game terms follow Wizards' capitalization (the battlefield,
   the stack, mana value, Commander, Limited).
+
+## Set census
+
+The nine reviewed set guides cite `web/src/data/set_facts.json`, which is
+computed from `web/src/data/set-cards.json`. To rebuild both from a Scryfall
+default-cards bulk, from `web/`:
+
+```
+node scripts/set-facts.mjs --extract /path/to/default-cards-YYYYMMDDHHMMSS.jsonl.gz
+```
+
+The bulk filename is the source URL and the timestamp. `node scripts/set-facts.mjs`
+with no flag rewrites only `set_facts.json` from the committed card file.

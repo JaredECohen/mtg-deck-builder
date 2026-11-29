@@ -1,0 +1,542 @@
+[
+  {
+    "text": "261",
+    "path": "sets.woe.cards",
+    "as": "int",
+    "context": "In Magic: The Gathering, the Wilds of Eldraine booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse. 5 basics are not in that 261. The Role token keyword, the marker for cards that create a Role token, is on 34 cards. Bargain, an optional extra cost, is on 20. Adventures are a layout, not that keyword: 50 cards use it."
+  },
+  {
+    "text": "101",
+    "path": "sets.woe.rarity.common",
+    "as": "int",
+    "context": "In Magic: The Gathering, the Wilds of Eldraine booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse. 5 basics are not in that 261. The Role token keyword, the marker for cards that create a Role token, is on 34 cards. Bargain, an optional extra cost, is on 20. Adventures are a layout, not that keyword: 50 cards use it."
+  },
+  {
+    "text": "80",
+    "path": "sets.woe.rarity.uncommon",
+    "as": "int",
+    "context": "In Magic: The Gathering, the Wilds of Eldraine booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse. 5 basics are not in that 261. The Role token keyword, the marker for cards that create a Role token, is on 34 cards. Bargain, an optional extra cost, is on 20. Adventures are a layout, not that keyword: 50 cards use it."
+  },
+  {
+    "text": "60",
+    "path": "sets.woe.rarity.rare",
+    "as": "int",
+    "context": "In Magic: The Gathering, the Wilds of Eldraine booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse. 5 basics are not in that 261. The Role token keyword, the marker for cards that create a Role token, is on 34 cards. Bargain, an optional extra cost, is on 20. Adventures are a layout, not that keyword: 50 cards use it."
+  },
+  {
+    "text": "20",
+    "path": "sets.woe.rarity.mythic",
+    "as": "int",
+    "context": "In Magic: The Gathering, the Wilds of Eldraine booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse. 5 basics are not in that 261. The Role token keyword, the marker for cards that create a Role token, is on 34 cards. Bargain, an optional extra cost, is on 20. Adventures are a layout, not that keyword: 50 cards use it."
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.basics",
+    "as": "int",
+    "context": "In Magic: The Gathering, the Wilds of Eldraine booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse. 5 basics are not in that 261. The Role token keyword, the marker for cards that create a Role token, is on 34 cards. Bargain, an optional extra cost, is on 20. Adventures are a layout, not that keyword: 50 cards use it."
+  },
+  {
+    "text": "34",
+    "path": "sets.woe.keywords.0.count",
+    "as": "int",
+    "context": "In Magic: The Gathering, the Wilds of Eldraine booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse. 5 basics are not in that 261. The Role token keyword, the marker for cards that create a Role token, is on 34 cards. Bargain, an optional extra cost, is on 20. Adventures are a layout, not that keyword: 50 cards use it."
+  },
+  {
+    "text": "50",
+    "path": "sets.woe.layouts.adventure",
+    "as": "int",
+    "context": "In Magic: The Gathering, the Wilds of Eldraine booster census is 261 cards: 101 commons, 80 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse. 5 basics are not in that 261. The Role token keyword, the marker for cards that create a Role token, is on 34 cards. Bargain, an optional extra cost, is on 20. Adventures are a layout, not that keyword: 50 cards use it."
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.basics",
+    "as": "int",
+    "context": "Virtue and Valor and Fae Dominion are the Wilds of Eldraine Commander decks in the snapshot. This page opens Virtue and Valor, released 2023-09-08 and commanded by Ellivere of the Wild Court. Its colors are green and white. It has 5 ramp cards. The count uses the same rules as the [precon census](/blog/precon-lands-ramp-draw). The median ramp count is 10, and this list has 5. It plays 39 lands, 10 draw, and 4 removal. The Scryfall sum is $89.78 on the 2026-11-01 bulk. The whole precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.draw_count",
+    "as": "int",
+    "context": "Virtue and Valor and Fae Dominion are the Wilds of Eldraine Commander decks in the snapshot. This page opens Virtue and Valor, released 2023-09-08 and commanded by Ellivere of the Wild Court. Its colors are green and white. It has 5 ramp cards. The count uses the same rules as the [precon census](/blog/precon-lands-ramp-draw). The median ramp count is 10, and this list has 5. It plays 39 lands, 10 draw, and 4 removal. The Scryfall sum is $89.78 on the 2026-11-01 bulk. The whole precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.land_count",
+    "as": "int",
+    "context": "Virtue and Valor and Fae Dominion are the Wilds of Eldraine Commander decks in the snapshot. This page opens Virtue and Valor, released 2023-09-08 and commanded by Ellivere of the Wild Court. Its colors are green and white. It has 5 ramp cards. The count uses the same rules as the [precon census](/blog/precon-lands-ramp-draw). The median ramp count is 10, and this list has 5. It plays 39 lands, 10 draw, and 4 removal. The Scryfall sum is $89.78 on the 2026-11-01 bulk. The whole precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "4",
+    "path": "sets.woe.curve.6",
+    "as": "int",
+    "context": "Virtue and Valor and Fae Dominion are the Wilds of Eldraine Commander decks in the snapshot. This page opens Virtue and Valor, released 2023-09-08 and commanded by Ellivere of the Wild Court. Its colors are green and white. It has 5 ramp cards. The count uses the same rules as the [precon census](/blog/precon-lands-ramp-draw). The median ramp count is 10, and this list has 5. It plays 39 lands, 10 draw, and 4 removal. The Scryfall sum is $89.78 on the 2026-11-01 bulk. The whole precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "$89.78",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.price_usd",
+    "as": "usd",
+    "context": "Virtue and Valor and Fae Dominion are the Wilds of Eldraine Commander decks in the snapshot. This page opens Virtue and Valor, released 2023-09-08 and commanded by Ellivere of the Wild Court. Its colors are green and white. It has 5 ramp cards. The count uses the same rules as the [precon census](/blog/precon-lands-ramp-draw). The median ramp count is 10, and this list has 5. It plays 39 lands, 10 draw, and 4 removal. The Scryfall sum is $89.78 on the 2026-11-01 bulk. The whole precon table is at [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "101",
+    "path": "sets.woe.rarity.common",
+    "as": "int",
+    "context": "| Common | 101 |"
+  },
+  {
+    "text": "80",
+    "path": "sets.woe.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 80 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.woe.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.woe.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "43",
+    "path": "sets.woe.color.white",
+    "as": "int",
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
+  },
+  {
+    "text": "42",
+    "path": "sets.woe.color.blue",
+    "as": "int",
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
+  },
+  {
+    "text": "46",
+    "path": "sets.woe.color.black",
+    "as": "int",
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
+  },
+  {
+    "text": "45",
+    "path": "sets.woe.color.red",
+    "as": "int",
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
+  },
+  {
+    "text": "22",
+    "path": "sets.woe.color.multicolor",
+    "as": "int",
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
+  },
+  {
+    "text": "20",
+    "path": "sets.woe.color.colorless",
+    "as": "int",
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20. Black is the largest mono slice. Multicolor is 22 and colorless 20, so this is not a guild set."
+  },
+  {
+    "text": "1",
+    "path": "sets.woe.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 27 |"
+  },
+  {
+    "text": "27",
+    "path": "sets.woe.curve.1",
+    "as": "int",
+    "context": "| 1 | 27 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.woe.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 52 |"
+  },
+  {
+    "text": "52",
+    "path": "sets.woe.curve.2",
+    "as": "int",
+    "context": "| 2 | 52 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.woe.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 49 |"
+  },
+  {
+    "text": "49",
+    "path": "sets.woe.curve.3",
+    "as": "int",
+    "context": "| 3 | 49 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.woe.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 31 |"
+  },
+  {
+    "text": "31",
+    "path": "sets.woe.curve.4",
+    "as": "int",
+    "context": "| 4 | 31 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 14 |"
+  },
+  {
+    "text": "14",
+    "path": "sets.woe.curve.5",
+    "as": "int",
+    "context": "| 5 | 14 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.woe.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 4 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.woe.curve.6",
+    "as": "int",
+    "context": "| 6 | 4 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.woe.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.woe.curve.7",
+    "as": "int",
+    "context": "| 7 | 1 |"
+  },
+  {
+    "text": "178",
+    "path": "sets.woe.curve_cards",
+    "as": "int",
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.basics",
+    "as": "int",
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
+  },
+  {
+    "text": "2",
+    "path": "sets.woe.curve_labels.2",
+    "as": "int",
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
+  },
+  {
+    "text": "3",
+    "path": "sets.woe.curve_labels.3",
+    "as": "int",
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
+  },
+  {
+    "text": "7",
+    "path": "sets.woe.fixing_lands",
+    "as": "int",
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
+  },
+  {
+    "text": "12",
+    "path": "sets.woe.removal_commons",
+    "as": "int",
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
+  },
+  {
+    "text": "31",
+    "path": "sets.woe.removal",
+    "as": "int",
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
+  },
+  {
+    "text": "1",
+    "path": "sets.woe.curve.7",
+    "as": "int",
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
+  },
+  {
+    "text": "18",
+    "path": "sets.woe.keywords.2.count",
+    "as": "int",
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+  },
+  {
+    "text": "9",
+    "path": "sets.woe.keywords.3.count",
+    "as": "int",
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+  },
+  {
+    "text": "50",
+    "path": "sets.woe.layouts.adventure",
+    "as": "int",
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+  },
+  {
+    "text": "20",
+    "path": "sets.woe.rarity.mythic",
+    "as": "int",
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+  },
+  {
+    "text": "34",
+    "path": "sets.woe.keywords.0.count",
+    "as": "int",
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+  },
+  {
+    "text": "8",
+    "path": "sets.woe.layouts.saga",
+    "as": "int",
+    "context": "Sagas are a smaller layout: 8 cards. They are not the role package. The ordinary layout is still 203 of the 261."
+  },
+  {
+    "text": "203",
+    "path": "sets.woe.layouts.normal",
+    "as": "int",
+    "context": "Sagas are a smaller layout: 8 cards. They are not the role package. The ordinary layout is still 203 of the 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.woe.cards",
+    "as": "int",
+    "context": "Sagas are a smaller layout: 8 cards. They are not the role package. The ordinary layout is still 203 of the 261."
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.basics",
+    "as": "int",
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.draw_count",
+    "as": "int",
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.land_count",
+    "as": "int",
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+  },
+  {
+    "text": "4",
+    "path": "sets.woe.curve.6",
+    "as": "int",
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+  },
+  {
+    "text": "$89.78",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.price_usd",
+    "as": "usd",
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.basics",
+    "as": "int",
+    "context": "A player who adds ramp from outside the box is changing the list. The published 5 is what Wizards put in the box, scored by the same ramp rule as all 174 unique precons. The [voltron guide](/blog/voltron-commander-guide) is the combat plan this aura commander is pointing at. It is not a count of role tokens."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "A player who adds ramp from outside the box is changing the list. The published 5 is what Wizards put in the box, scored by the same ramp rule as all 174 unique precons. The [voltron guide](/blog/voltron-commander-guide) is the combat plan this aura commander is pointing at. It is not a count of role tokens."
+  },
+  {
+    "text": "2",
+    "path": "sets.woe.curve_labels.2",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "52",
+    "path": "sets.woe.curve.2",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "3",
+    "path": "sets.woe.curve_labels.3",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "49",
+    "path": "sets.woe.curve.3",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "7",
+    "path": "sets.woe.fixing_lands",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "1",
+    "path": "sets.woe.curve.7",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "34",
+    "path": "sets.woe.keywords.0.count",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "31",
+    "path": "sets.woe.removal",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "20",
+    "path": "sets.woe.rarity.mythic",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "18",
+    "path": "sets.woe.keywords.2.count",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.basics",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.land_count",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "50",
+    "path": "sets.woe.layouts.adventure",
+    "as": "int",
+    "context": "- Adding the 50 adventures to the 34 role-token cards and calling that a single mechanic. A card can be in one group, both, or neither."
+  },
+  {
+    "text": "34",
+    "path": "sets.woe.keywords.0.count",
+    "as": "int",
+    "context": "- Adding the 50 adventures to the 34 role-token cards and calling that a single mechanic. A card can be in one group, both, or neither."
+  },
+  {
+    "text": "20",
+    "path": "sets.woe.rarity.mythic",
+    "as": "int",
+    "context": "- Treating Bargain as reminder text. It is on 20 cards, which is its own keyword count."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "- Quoting Virtue and Valor as a typical ramp precon. The median is 10. This list has 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.basics",
+    "as": "int",
+    "context": "- Quoting Virtue and Valor as a typical ramp precon. The median is 10. This list has 5."
+  },
+  {
+    "text": "$89.78",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.price_usd",
+    "as": "usd",
+    "context": "- Reading the deck block's product price as the $89.78 Scryfall sum. They are different files."
+  },
+  {
+    "text": "261",
+    "path": "sets.woe.cards",
+    "as": "int",
+    "context": "### Are the 261 cards the whole Wilds of Eldraine set code?"
+  },
+  {
+    "text": "261",
+    "path": "sets.woe.cards",
+    "as": "int",
+    "context": "No. The 261 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out. Another 15 paper cards in the set code are not booster printings. Promo rows were dropped before the count."
+  },
+  {
+    "text": "5",
+    "path": "sets.woe.basics",
+    "as": "int",
+    "context": "No. The 261 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out. Another 15 paper cards in the set code are not booster printings. Promo rows were dropped before the count."
+  },
+  {
+    "text": "15",
+    "path": "sets.woe.outside_booster",
+    "as": "int",
+    "context": "No. The 261 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out. Another 15 paper cards in the set code are not booster printings. Promo rows were dropped before the count."
+  },
+  {
+    "text": "178",
+    "path": "sets.woe.curve_cards",
+    "as": "int",
+    "context": "The 178 spells are commons and uncommons that are not lands. Scryfall's mana value on an adventure card is the main (non-Adventure) face. The adventure layout count, 50, is separate and includes every rarity."
+  },
+  {
+    "text": "50",
+    "path": "sets.woe.layouts.adventure",
+    "as": "int",
+    "context": "The 178 spells are commons and uncommons that are not lands. Scryfall's mana value on an adventure card is the main (non-Adventure) face. The adventure layout count, 50, is separate and includes every rarity."
+  },
+  {
+    "text": "$89.78",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.price_usd",
+    "as": "usd",
+    "context": "MTGJSON supplied the Virtue and Valor list. Ramp, draw, removal, and the $89.78 sum were already computed in the precon census from the Scryfall oracle bulk of 2026-11-01. This page did not rescore the deck with a different rule."
+  },
+  {
+    "text": "261",
+    "path": "sets.woe.cards",
+    "as": "int",
+    "context": "The booster rows came from the Scryfall default-cards bulk of 2026-11-01. A card stays when it has an English paper booster printing that is not a promo, a token, an art card, an oversized card, or a gold border. Basics are counted and then kept out of the 261. Removal matches the precon census, so blink is not removal. Fixing on this sheet is 19 cards, 7 of them lands. MTGJSON is the source of the commander list. No model ranked the keywords. The counting rules and the fan-content notice sit on the [method page](/method)."
+  },
+  {
+    "text": "19",
+    "path": "sets.woe.fixing",
+    "as": "int",
+    "context": "The booster rows came from the Scryfall default-cards bulk of 2026-11-01. A card stays when it has an English paper booster printing that is not a promo, a token, an art card, an oversized card, or a gold border. Basics are counted and then kept out of the 261. Removal matches the precon census, so blink is not removal. Fixing on this sheet is 19 cards, 7 of them lands. MTGJSON is the source of the commander list. No model ranked the keywords. The counting rules and the fan-content notice sit on the [method page](/method)."
+  },
+  {
+    "text": "7",
+    "path": "sets.woe.fixing_lands",
+    "as": "int",
+    "context": "The booster rows came from the Scryfall default-cards bulk of 2026-11-01. A card stays when it has an English paper booster printing that is not a promo, a token, an art card, an oversized card, or a gold border. Basics are counted and then kept out of the 261. Removal matches the precon census, so blink is not removal. Fixing on this sheet is 19 cards, 7 of them lands. MTGJSON is the source of the commander list. No model ranked the keywords. The counting rules and the fan-content notice sit on the [method page](/method)."
+  },
+  {
+    "text": "one",
+    "path": "sets.woe.per_oracle",
+    "as": "words",
+    "context": "- Adding the 50 adventures to the 34 role-token cards and calling that a single mechanic. A card can be in one group, both, or neither."
+  }
+]

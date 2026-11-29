@@ -387,10 +387,15 @@ test("an aggregate sentence does not inherit a different fact's metric", () => {
 test("outline similarity keeps shared headings, so look-alike skeletons fail", () => {
   const read = (name) => fs.readFileSync(path.join(root, "content/blog", name), "utf8").split("---").slice(2).join("---");
   const templated = similarityProblems([
+    { file: "alara-reborn-mtg-set-guide.mdx", body: read("alara-reborn-mtg-set-guide.mdx") },
+    { file: "innistrad-mtg-set-guide.mdx", body: read("innistrad-mtg-set-guide.mdx") },
+  ]);
+  assert.ok(templated.some((line) => line.includes("outline")));
+  const rewritten = similarityProblems([
     { file: "adventures-in-the-forgotten-realms-mtg-set-guide.mdx", body: read("adventures-in-the-forgotten-realms-mtg-set-guide.mdx") },
     { file: "alara-reborn-mtg-set-guide.mdx", body: read("alara-reborn-mtg-set-guide.mdx") },
   ]);
-  assert.ok(templated.some((line) => line.includes("outline")));
+  assert.equal(rewritten.some((line) => line.includes("outline")), false);
 
   const skeleton = (file, prose) => ({
     file,

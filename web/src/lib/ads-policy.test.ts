@@ -21,7 +21,7 @@ test("ads stay on reviewed guides and the guides index, and off the builder and 
   assert.equal(pageAllowsAds("/blog/formats"), false);
   assert.equal(pageAllowsAds("/blog/strategy"), false);
   assert.equal(pageAllowsAds("/blog/learn-to-play"), false);
-  assert.equal(pageAllowsAds("/blog/sets"), false);
+  assert.equal(pageAllowsAds("/blog/sets"), true);
   assert.equal(pageAllowsAds("/signin"), false);
   assert.equal(pageAllowsAds("/library"), false);
   assert.equal(pageAllowsAds("/auth/verify"), false);

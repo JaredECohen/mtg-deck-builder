@@ -27,6 +27,7 @@ import {
   type Post,
 } from "@/lib/blog";
 import { pageAllowsAds } from "@/lib/ads-policy";
+import { setGuideRows } from "@/lib/set-guide-census";
 import { DEFAULT_SOCIAL_IMAGE, documentTitle, metaDescription, socialTitle } from "@/lib/seo";
 
 // One dynamic segment serves both /blog/<category> hubs and /blog/<article>.
@@ -142,12 +143,54 @@ function CategoryHub({ category }: { category: CategoryId }) {
         <h1 className="headline">{meta.label}</h1>
         <p className="subhead">{meta.description}</p>
       </header>
+      {category === "sets" ? <SetCensus /> : null}
       <div className="blog-grid">
         {posts.map((post) => (
           <PostCard key={post.slug} post={post} />
         ))}
       </div>
     </main>
+  );
+}
+
+function SetCensus() {
+  const rows = setGuideRows();
+  return (
+    <div className="blog-table-wrap">
+      <table>
+        <caption className="muted">Booster census behind these guides. The precon column is the list the guide opens.</caption>
+        <thead>
+          <tr>
+            <th>Set</th>
+            <th>Cards</th>
+            <th>Common</th>
+            <th>Uncommon</th>
+            <th>Removal</th>
+            <th>Fixing</th>
+            <th>Top keyword</th>
+            <th>Precon opened</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr key={row.code}>
+              <td>
+                <Link href={`/blog/${row.slug}`}>{row.name}</Link>
+              </td>
+              <td>{row.cards}</td>
+              <td>{row.common}</td>
+              <td>{row.uncommon}</td>
+              <td>{row.removal}</td>
+              <td>{row.fixing}</td>
+              <td>
+                {row.keyword} ({row.keywordCount})
+              </td>
+              <td>{row.precons.map((precon) => precon.name).join(", ")}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   );
 }
 

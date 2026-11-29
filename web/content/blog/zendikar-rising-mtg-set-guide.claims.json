@@ -1,0 +1,758 @@
+[
+  {
+    "text": "265",
+    "path": "sets.znr.cards",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "36",
+    "path": "sets.znr.layouts.modal_dfc",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "229",
+    "path": "sets.znr.layouts.normal",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "101",
+    "path": "sets.znr.rarity.common",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "80",
+    "path": "sets.znr.rarity.uncommon",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "64",
+    "path": "sets.znr.rarity.rare",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "20",
+    "path": "sets.znr.modal_uncommon_spells",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.znr.basics",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "38",
+    "path": "sets.znr.keywords.0.count",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "25",
+    "path": "sets.znr.keywords.1.count",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "2",
+    "path": "sets.znr.curve_labels.2",
+    "as": "int",
+    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced. The other 229 use the ordinary layout. Rarity is 101 commons, 80 uncommons, 64 rares, and 20 mythics. 5 basics are outside the 265. Kicker is on 38 cards. Landfall is on 25. The next non-evergreen keyword is fight, on 2 cards."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-LandSWrath_ZNC.ramp_count",
+    "as": "int",
+    "context": "The Commander decks from 2020-09-25 are Land's Wrath and Sneak Attack. Land's Wrath, commanded by Obuun, Mul Daya Ancestor, is green, red, and white, and ramps with 14. Sneak Attack, commanded by Anowon, the Ruin Thief, is blue and black, ramps with 7, and is the mill-leaning list in the [mill guide](/blog/mill-deck-guide). Both rows are on [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "7",
+    "path": "sets.znr.curve_labels.7",
+    "as": "int",
+    "context": "The Commander decks from 2020-09-25 are Land's Wrath and Sneak Attack. Land's Wrath, commanded by Obuun, Mul Daya Ancestor, is green, red, and white, and ramps with 14. Sneak Attack, commanded by Anowon, the Ruin Thief, is blue and black, ramps with 7, and is the mill-leaning list in the [mill guide](/blog/mill-deck-guide). Both rows are on [commander precon stats](/commander-precons/stats)."
+  },
+  {
+    "text": "229",
+    "path": "sets.znr.layouts.normal",
+    "as": "int",
+    "context": "| Ordinary | 229 |"
+  },
+  {
+    "text": "36",
+    "path": "sets.znr.layouts.modal_dfc",
+    "as": "int",
+    "context": "| Modal double-faced | 36 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.znr.modal_both_land",
+    "as": "int",
+    "context": "6 of the 36 modal cards are lands on both faces. 20 uncommon modal cards are spells on the front face. They are not all rares. The rare count on the sheet is 64."
+  },
+  {
+    "text": "36",
+    "path": "sets.znr.layouts.modal_dfc",
+    "as": "int",
+    "context": "6 of the 36 modal cards are lands on both faces. 20 uncommon modal cards are spells on the front face. They are not all rares. The rare count on the sheet is 64."
+  },
+  {
+    "text": "20",
+    "path": "sets.znr.modal_uncommon_spells",
+    "as": "int",
+    "context": "6 of the 36 modal cards are lands on both faces. 20 uncommon modal cards are spells on the front face. They are not all rares. The rare count on the sheet is 64."
+  },
+  {
+    "text": "64",
+    "path": "sets.znr.rarity.rare",
+    "as": "int",
+    "context": "6 of the 36 modal cards are lands on both faces. 20 uncommon modal cards are spells on the front face. They are not all rares. The rare count on the sheet is 64."
+  },
+  {
+    "text": "1",
+    "path": "sets.znr.curve_labels.1",
+    "as": "int",
+    "context": "| 1 | 27 |"
+  },
+  {
+    "text": "27",
+    "path": "sets.znr.curve.1",
+    "as": "int",
+    "context": "| 1 | 27 |"
+  },
+  {
+    "text": "2",
+    "path": "sets.znr.curve_labels.2",
+    "as": "int",
+    "context": "| 2 | 57 |"
+  },
+  {
+    "text": "57",
+    "path": "sets.znr.curve.2",
+    "as": "int",
+    "context": "| 2 | 57 |"
+  },
+  {
+    "text": "3",
+    "path": "sets.znr.curve_labels.3",
+    "as": "int",
+    "context": "| 3 | 50 |"
+  },
+  {
+    "text": "50",
+    "path": "sets.znr.curve.3",
+    "as": "int",
+    "context": "| 3 | 50 |"
+  },
+  {
+    "text": "4",
+    "path": "sets.znr.curve_labels.4",
+    "as": "int",
+    "context": "| 4 | 20 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.znr.curve.4",
+    "as": "int",
+    "context": "| 4 | 20 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.znr.curve_labels.5",
+    "as": "int",
+    "context": "| 5 | 17 |"
+  },
+  {
+    "text": "17",
+    "path": "sets.znr.curve.5",
+    "as": "int",
+    "context": "| 5 | 17 |"
+  },
+  {
+    "text": "6",
+    "path": "sets.znr.curve_labels.6",
+    "as": "int",
+    "context": "| 6 | 8 |"
+  },
+  {
+    "text": "8",
+    "path": "sets.znr.curve.6",
+    "as": "int",
+    "context": "| 6 | 8 |"
+  },
+  {
+    "text": "7",
+    "path": "sets.znr.curve_labels.7",
+    "as": "int",
+    "context": "| 7 | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "sets.znr.curve.7",
+    "as": "int",
+    "context": "| 7 | 1 |"
+  },
+  {
+    "text": "180",
+    "path": "sets.znr.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "57",
+    "path": "sets.znr.curve.2",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "2",
+    "path": "sets.znr.curve_labels.2",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "50",
+    "path": "sets.znr.curve.3",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "3",
+    "path": "sets.znr.curve_labels.3",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "20",
+    "path": "sets.znr.modal_uncommon_spells",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "4",
+    "path": "sets.znr.curve_labels.4",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "1",
+    "path": "decks.mtgjson-LandSWrath_ZNC.removal_cards.0.quantity",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "13",
+    "path": "sets.znr.removal_commons",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "27",
+    "path": "sets.znr.removal",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "14",
+    "path": "sets.znr.fixing",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "8",
+    "path": "sets.znr.fixing_lands",
+    "as": "int",
+    "context": "Common and uncommon spells, lands excluded, total 180. The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4. A common kicker spell at mana value 1 is Blood Beckoning. Feed the Swarm is among the 13 common removal spells. The sheet's removal total is 27. Fixing is 14 cards, 8 of them lands, so lands are part of the fixing and not all of it."
+  },
+  {
+    "text": "265",
+    "path": "sets.znr.cards",
+    "as": "int",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+  },
+  {
+    "text": "44",
+    "path": "sets.znr.color.red",
+    "as": "int",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+  },
+  {
+    "text": "43",
+    "path": "sets.znr.color.green",
+    "as": "int",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+  },
+  {
+    "text": "23",
+    "path": "sets.znr.color.colorless",
+    "as": "int",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+  },
+  {
+    "text": "6",
+    "path": "sets.znr.modal_both_land",
+    "as": "int",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+  },
+  {
+    "text": "38",
+    "path": "sets.znr.keywords.0.count",
+    "as": "int",
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
+  },
+  {
+    "text": "25",
+    "path": "sets.znr.keywords.1.count",
+    "as": "int",
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
+  },
+  {
+    "text": "0",
+    "path": "sets.znr.curve.0",
+    "as": "int",
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
+  },
+  {
+    "text": "265",
+    "path": "sets.znr.cards",
+    "as": "int",
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
+  },
+  {
+    "text": "5",
+    "path": "sets.znr.basics",
+    "as": "int",
+    "context": "Kicker on 38 cards is the draft mechanic you will see. Landfall on 25 is the pay-off mechanic, smaller by a wide margin, not a synonym for kicker. A card can be neither. The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone. This set code does not also hide a pile of commander-only reprints the way Battle for Baldur's Gate does."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-LandSWrath_ZNC.land_count",
+    "as": "int",
+    "context": "Land's Wrath plays 37 lands, 14 ramp, 9 draw, and 8 removal. The Scryfall sum is $30.35, fully priced. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of a ramp plan. The deck block is the MTGJSON price, not $30.35."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-LandSWrath_ZNC.ramp_count",
+    "as": "int",
+    "context": "Land's Wrath plays 37 lands, 14 ramp, 9 draw, and 8 removal. The Scryfall sum is $30.35, fully priced. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of a ramp plan. The deck block is the MTGJSON price, not $30.35."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-LandSWrath_ZNC.draw_count",
+    "as": "int",
+    "context": "Land's Wrath plays 37 lands, 14 ramp, 9 draw, and 8 removal. The Scryfall sum is $30.35, fully priced. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of a ramp plan. The deck block is the MTGJSON price, not $30.35."
+  },
+  {
+    "text": "8",
+    "path": "sets.znr.fixing_lands",
+    "as": "int",
+    "context": "Land's Wrath plays 37 lands, 14 ramp, 9 draw, and 8 removal. The Scryfall sum is $30.35, fully priced. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of a ramp plan. The deck block is the MTGJSON price, not $30.35."
+  },
+  {
+    "text": "$30.35",
+    "path": "decks.mtgjson-LandSWrath_ZNC.price_usd",
+    "as": "usd",
+    "context": "Land's Wrath plays 37 lands, 14 ramp, 9 draw, and 8 removal. The Scryfall sum is $30.35, fully priced. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of a ramp plan. The deck block is the MTGJSON price, not $30.35."
+  },
+  {
+    "text": "38",
+    "path": "sets.znr.keywords.0.count",
+    "as": "int",
+    "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
+  },
+  {
+    "text": "7",
+    "path": "sets.znr.curve_labels.7",
+    "as": "int",
+    "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-SneakAttack_ZNC.draw_count",
+    "as": "int",
+    "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
+  },
+  {
+    "text": "5",
+    "path": "sets.znr.basics",
+    "as": "int",
+    "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
+  },
+  {
+    "text": "$41.70",
+    "path": "decks.mtgjson-SneakAttack_ZNC.price_usd",
+    "as": "usd",
+    "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-LandSWrath_ZNC.draw_count",
+    "as": "int",
+    "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-LandSWrath_ZNC.ramp_count",
+    "as": "int",
+    "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
+  },
+  {
+    "text": "8",
+    "path": "sets.znr.fixing_lands",
+    "as": "int",
+    "context": "Sneak Attack plays 38 lands, 7 ramp, 11 draw, and 5 removal. The Scryfall sum is $41.70, also complete. Draw at 11 is higher than Land's Wrath's 9. Ramp is half the land deck's 14, at 7. Removal is 5 against 8. The mill guide is where Anowon's combat-mill text is discussed. This page only pins the census counts so both boxes are not described as a single product."
+  },
+  {
+    "text": "38",
+    "path": "sets.znr.keywords.0.count",
+    "as": "int",
+    "context": "The land median across unique precons is 38, from the [precon census](/blog/precon-lands-ramp-draw). Land's Wrath is at 37. Sneak Attack is at 38. The lists separate on ramp and on price, not on the land column."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-LandSWrath_ZNC.land_count",
+    "as": "int",
+    "context": "The land median across unique precons is 38, from the [precon census](/blog/precon-lands-ramp-draw). Land's Wrath is at 37. Sneak Attack is at 38. The lists separate on ramp and on price, not on the land column."
+  },
+  {
+    "text": "38",
+    "path": "sets.znr.keywords.0.count",
+    "as": "int",
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+  },
+  {
+    "text": "25",
+    "path": "sets.znr.keywords.1.count",
+    "as": "int",
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+  },
+  {
+    "text": "6",
+    "path": "sets.znr.modal_both_land",
+    "as": "int",
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+  },
+  {
+    "text": "23",
+    "path": "sets.znr.color.colorless",
+    "as": "int",
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-LandSWrath_ZNC.ramp_count",
+    "as": "int",
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+  },
+  {
+    "text": "$30.35",
+    "path": "decks.mtgjson-LandSWrath_ZNC.price_usd",
+    "as": "usd",
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+  },
+  {
+    "text": "7",
+    "path": "sets.znr.curve_labels.7",
+    "as": "int",
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+  },
+  {
+    "text": "$41.70",
+    "path": "decks.mtgjson-SneakAttack_ZNC.price_usd",
+    "as": "usd",
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+  },
+  {
+    "text": "180",
+    "path": "sets.znr.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "1",
+    "path": "decks.mtgjson-LandSWrath_ZNC.draw_cards.0.quantity",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "27",
+    "path": "sets.znr.removal",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "2",
+    "path": "sets.znr.curve_labels.2",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "57",
+    "path": "sets.znr.curve.2",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "3",
+    "path": "sets.znr.curve_labels.3",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "50",
+    "path": "sets.znr.curve.3",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "4",
+    "path": "sets.znr.curve_labels.4",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "20",
+    "path": "sets.znr.modal_uncommon_spells",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "5",
+    "path": "sets.znr.basics",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "17",
+    "path": "sets.znr.curve.5",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "6",
+    "path": "sets.znr.modal_both_land",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "8",
+    "path": "sets.znr.fixing_lands",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "7",
+    "path": "sets.znr.curve_labels.7",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "13",
+    "path": "sets.znr.removal_commons",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "14",
+    "path": "sets.znr.fixing",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "229",
+    "path": "sets.znr.layouts.normal",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-LandSWrath_ZNC.commander_draw",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-LandSWrath_ZNC.land_count",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-LandSWrath_ZNC.draw_count",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "38",
+    "path": "sets.znr.keywords.0.count",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-SneakAttack_ZNC.draw_count",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "43",
+    "path": "sets.znr.color.green",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "23",
+    "path": "sets.znr.color.multicolor",
+    "as": "int",
+    "context": "Common and uncommon spells total 180. Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1. Removal is 27 cards, and 13 of those are commons. Fixing is 14 cards, and 8 of those are lands. The ordinary layout is 229 cards. Outside-booster cards are 0. Land's Wrath plays 37 lands, draws with 9, and removes with 8. Sneak Attack plays 38 lands, draws with 11, and removes with 5. Green is 43. Multicolor is 23. Basics are 5. The 180 figure leaves lands out."
+  },
+  {
+    "text": "36",
+    "path": "sets.znr.layouts.modal_dfc",
+    "as": "int",
+    "context": "- Calling all 36 modal cards rares. Rares are 64. Modal cards are 36. Those are different columns."
+  },
+  {
+    "text": "64",
+    "path": "sets.znr.rarity.rare",
+    "as": "int",
+    "context": "- Calling all 36 modal cards rares. Rares are 64. Modal cards are 36. Those are different columns."
+  },
+  {
+    "text": "25",
+    "path": "sets.znr.keywords.1.count",
+    "as": "int",
+    "context": "- Using landfall as the name for kicker. The counts are 25 and 38."
+  },
+  {
+    "text": "38",
+    "path": "sets.znr.keywords.0.count",
+    "as": "int",
+    "context": "- Using landfall as the name for kicker. The counts are 25 and 38."
+  },
+  {
+    "text": "23",
+    "path": "sets.znr.color.colorless",
+    "as": "int",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+  },
+  {
+    "text": "44",
+    "path": "sets.znr.color.red",
+    "as": "int",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+  },
+  {
+    "text": "43",
+    "path": "sets.znr.color.green",
+    "as": "int",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+  },
+  {
+    "text": "$30.35",
+    "path": "decks.mtgjson-LandSWrath_ZNC.price_usd",
+    "as": "usd",
+    "context": "- Quoting a single price for both precons. Land's Wrath is $30.35. Sneak Attack is $41.70."
+  },
+  {
+    "text": "$41.70",
+    "path": "decks.mtgjson-SneakAttack_ZNC.price_usd",
+    "as": "usd",
+    "context": "- Quoting a single price for both precons. Land's Wrath is $30.35. Sneak Attack is $41.70."
+  },
+  {
+    "text": "180",
+    "path": "sets.znr.curve_cards",
+    "as": "int",
+    "context": "### Do the 180 spells include the modal cards?"
+  },
+  {
+    "text": "20",
+    "path": "sets.znr.modal_uncommon_spells",
+    "as": "int",
+    "context": "The 20 uncommon modal cards are spells on the front face, so they are in the 180. The 6 cards that are lands on both faces are not."
+  },
+  {
+    "text": "180",
+    "path": "sets.znr.curve_cards",
+    "as": "int",
+    "context": "The 20 uncommon modal cards are spells on the front face, so they are in the 180. The 6 cards that are lands on both faces are not."
+  },
+  {
+    "text": "6",
+    "path": "sets.znr.modal_both_land",
+    "as": "int",
+    "context": "The 20 uncommon modal cards are spells on the front face, so they are in the 180. The 6 cards that are lands on both faces are not."
+  },
+  {
+    "text": "64",
+    "path": "sets.znr.rarity.rare",
+    "as": "int",
+    "context": "### Why is the rare count 64?"
+  },
+  {
+    "text": "64",
+    "path": "sets.znr.rarity.rare",
+    "as": "int",
+    "context": "The booster file has 64 cards at rare after alternate printings collapse. The 36 modal cards are a different count. 6 of them are lands on both faces."
+  },
+  {
+    "text": "36",
+    "path": "sets.znr.layouts.modal_dfc",
+    "as": "int",
+    "context": "The booster file has 64 cards at rare after alternate printings collapse. The 36 modal cards are a different count. 6 of them are lands on both faces."
+  },
+  {
+    "text": "6",
+    "path": "sets.znr.modal_both_land",
+    "as": "int",
+    "context": "The booster file has 64 cards at rare after alternate printings collapse. The 36 modal cards are a different count. 6 of them are lands on both faces."
+  },
+  {
+    "text": "$30.35",
+    "path": "decks.mtgjson-LandSWrath_ZNC.price_usd",
+    "as": "usd",
+    "context": "No. $30.35 and $41.70 are Scryfall sums from 2026-11-01. Each deck block is the MTGJSON price."
+  },
+  {
+    "text": "$41.70",
+    "path": "decks.mtgjson-SneakAttack_ZNC.price_usd",
+    "as": "usd",
+    "context": "No. $30.35 and $41.70 are Scryfall sums from 2026-11-01. Each deck block is the MTGJSON price."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-LandSWrath_ZNC.commander_ramp",
+    "as": "int",
+    "context": "Scryfall default-cards, 2026-11-01, English paper booster printings, a single oracle id, promos and tokens removed. Zendikar Rising had no leftover non-booster paper cards under that rule, which is the 0 outside the booster flag. MTGJSON supplied Land's Wrath and Sneak Attack. Removal, ramp, and draw use the precon census rules. Keywords were counted, not ranked by a model. The ordinary layout is 229 of the 265. Fight is on 2 cards. Rules for those counts are on the [method page](/method)."
+  },
+  {
+    "text": "6",
+    "path": "sets.znr.modal_both_land",
+    "as": "int",
+    "context": "- Calling the modal cards colorless. Only the 6 that are lands on both faces are."
+  },
+  {
+    "text": "229",
+    "path": "sets.znr.layouts.normal",
+    "as": "int",
+    "context": "Scryfall default-cards, 2026-11-01, English paper booster printings, a single oracle id, promos and tokens removed. Zendikar Rising had no leftover non-booster paper cards under that rule, which is the 0 outside the booster flag. MTGJSON supplied Land's Wrath and Sneak Attack. Removal, ramp, and draw use the precon census rules. Keywords were counted, not ranked by a model. The ordinary layout is 229 of the 265. Fight is on 2 cards. Rules for those counts are on the [method page](/method)."
+  },
+  {
+    "text": "265",
+    "path": "sets.znr.cards",
+    "as": "int",
+    "context": "Scryfall default-cards, 2026-11-01, English paper booster printings, a single oracle id, promos and tokens removed. Zendikar Rising had no leftover non-booster paper cards under that rule, which is the 0 outside the booster flag. MTGJSON supplied Land's Wrath and Sneak Attack. Removal, ramp, and draw use the precon census rules. Keywords were counted, not ranked by a model. The ordinary layout is 229 of the 265. Fight is on 2 cards. Rules for those counts are on the [method page](/method)."
+  },
+  {
+    "text": "2",
+    "path": "sets.znr.keywords.2.count",
+    "as": "int",
+    "context": "Scryfall default-cards, 2026-11-01, English paper booster printings, a single oracle id, promos and tokens removed. Zendikar Rising had no leftover non-booster paper cards under that rule, which is the 0 outside the booster flag. MTGJSON supplied Land's Wrath and Sneak Attack. Removal, ramp, and draw use the precon census rules. Keywords were counted, not ranked by a model. The ordinary layout is 229 of the 265. Fight is on 2 cards. Rules for those counts are on the [method page](/method)."
+  }
+]
