@@ -135,31 +135,31 @@
     "text": "8",
     "path": "sets.afr.keywords.2.count",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "33",
     "path": "sets.afr.keywords.0.count",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "21",
     "path": "sets.afr.fixing",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "1",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "20",
     "path": "sets.afr.rarity.mythic",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure at 21 is the mana object the sheet actually printed, which matters because fixing lands stopped at 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. A class card can also venture, and then it is in both rows. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "261",
@@ -339,43 +339,43 @@
     "text": "38",
     "path": "decks.mtgjson-AuraOfCourage_AFC.land_count",
     "as": "int",
-    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON total for the printing in the box, kept separate on purpose."
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "8",
     "path": "sets.afr.keywords.2.count",
     "as": "int",
-    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON total for the printing in the box, kept separate on purpose."
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "15",
     "path": "sets.afr.removal_commons",
     "as": "int",
-    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON total for the printing in the box, kept separate on purpose."
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "9",
     "path": "sets.afr.curve.6",
     "as": "int",
-    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON total for the printing in the box, kept separate on purpose."
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON total for the printing in the box, kept separate on purpose."
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "7",
     "path": "sets.afr.curve_labels.7",
     "as": "int",
-    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON total for the printing in the box, kept separate on purpose."
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "$88.32",
     "path": "decks.mtgjson-AuraOfCourage_AFC.price_usd",
     "as": "usd",
-    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON total for the printing in the box, kept separate on purpose."
+    "context": "Aura of Courage plays 38 lands, 8 ramp, 15 draw, and 9 removal. Lands match the median of 38. Ramp at 8 is under the median of 10. Draw at 15 is well over the median of 10. Removal at 9 is over the median of 7. The $88.32 sum is complete: every card had a nonfoil Scryfall price on 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "33",
@@ -393,55 +393,103 @@
     "text": "33",
     "path": "sets.afr.keywords.0.count",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
   },
   {
     "text": "12",
     "path": "sets.afr.layouts.class",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
   },
   {
     "text": "56",
     "path": "sets.afr.curve.2",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
   },
   {
     "text": "2",
     "path": "sets.afr.curve_labels.2",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
   },
   {
     "text": "1",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
   },
   {
     "text": "20",
     "path": "sets.afr.rarity.mythic",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
   },
   {
     "text": "21",
     "path": "sets.afr.fixing",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-AuraOfCourage_AFC.land_count",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
   },
   {
     "text": "8",
     "path": "sets.afr.keywords.2.count",
     "as": "int",
-    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands, so its green, white, and blue mana is in the deck. The booster sheet has that 1 fixing land and those 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. A dungeon move from venture also does not produce a color, so the 33 venture cards are not a substitute for the missing dual lands."
+    "context": "Venture on 33 cards is a keyword action that moves you through a dungeon. It is not a creature type. The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2. With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards. Treasure makes mana, and it takes a spell or a trigger to do it. Aura of Courage plays 38 lands. Its colors are green, white, and blue. The booster sheet has 1 fixing land and 20 fixing spells. Pack tactics, on 8 cards, does not fix mana. The 33 venture cards do not produce a color."
+  },
+  {
+    "text": "43",
+    "path": "sets.afr.color.red",
+    "as": "int",
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+  },
+  {
+    "text": "24",
+    "path": "sets.afr.removal",
+    "as": "int",
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+  },
+  {
+    "text": "22",
+    "path": "sets.afr.color.colorless",
+    "as": "int",
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+  },
+  {
+    "text": "249",
+    "path": "sets.afr.layouts.normal",
+    "as": "int",
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+  },
+  {
+    "text": "15",
+    "path": "sets.afr.removal_commons",
+    "as": "int",
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+  },
+  {
+    "text": "8",
+    "path": "sets.afr.keywords.2.count",
+    "as": "int",
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+  },
+  {
+    "text": "9",
+    "path": "sets.afr.curve.6",
+    "as": "int",
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.afr.basics",
+    "as": "int",
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "12",
@@ -513,7 +561,7 @@
     "text": "$88.32",
     "path": "decks.mtgjson-AuraOfCourage_AFC.price_usd",
     "as": "usd",
-    "context": "No. $88.32 is the Scryfall nonfoil sum for the list on 2026-11-01. The deck block reads the MTGJSON price of the printing instead."
+    "context": "No. $88.32 is the Scryfall nonfoil sum for the list on 2026-11-01. The deck block is the MTGJSON price."
   },
   {
     "text": "0",

@@ -225,79 +225,79 @@
     "text": "178",
     "path": "sets.woe.curve_cards",
     "as": "int",
-    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1, which is why the keyword is not a rare-only bonus."
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
   },
   {
     "text": "5",
     "path": "sets.woe.basics",
     "as": "int",
-    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1, which is why the keyword is not a rare-only bonus."
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
   },
   {
     "text": "2",
     "path": "sets.woe.curve_labels.2",
     "as": "int",
-    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1, which is why the keyword is not a rare-only bonus."
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
   },
   {
     "text": "3",
     "path": "sets.woe.curve_labels.3",
     "as": "int",
-    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1, which is why the keyword is not a rare-only bonus."
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
   },
   {
     "text": "7",
     "path": "sets.woe.fixing_lands",
     "as": "int",
-    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1, which is why the keyword is not a rare-only bonus."
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
   },
   {
     "text": "12",
     "path": "sets.woe.removal_commons",
     "as": "int",
-    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1, which is why the keyword is not a rare-only bonus."
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
   },
   {
     "text": "31",
     "path": "sets.woe.removal",
     "as": "int",
-    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1, which is why the keyword is not a rare-only bonus."
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
   },
   {
     "text": "1",
     "path": "sets.woe.curve.7",
     "as": "int",
-    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1, which is why the keyword is not a rare-only bonus."
+    "context": "That curve is 178 spells. Lands are left out, including the 5 basics. The pile sits on 2 and 3. A 7-drop shows up once in the common and uncommon spells. Torch the Tower is among the 12 common removal spells. The whole sheet has 31 removal spells under the precon rule: destroy, exile, damage, a toughness hit, a fight, or a sacrifice, and not a blink. Not Dead After All is a common with the role-token keyword at mana value 1."
   },
   {
     "text": "18",
     "path": "sets.woe.keywords.2.count",
     "as": "int",
-    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates, usually an Aura, not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
   },
   {
     "text": "9",
     "path": "sets.woe.keywords.3.count",
     "as": "int",
-    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates, usually an Aura, not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
   },
   {
     "text": "50",
     "path": "sets.woe.layouts.adventure",
     "as": "int",
-    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates, usually an Aura, not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
   },
   {
     "text": "20",
     "path": "sets.woe.rarity.mythic",
     "as": "int",
-    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates, usually an Aura, not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
   },
   {
     "text": "34",
     "path": "sets.woe.keywords.0.count",
     "as": "int",
-    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates, usually an Aura, not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
+    "context": "Role token, bargain, food, and celebration are the keywords that clear the evergreen list. Food is on 18 cards. Celebration is on 9. Those keyword totals are not interchangeable. A Role is a token the card creates. Roles are always Auras. A Role is not a keyword printed on the creature that receives it. An adventure is the layout on 50 cards, so a card can be an adventure, a Role-token card, both, or neither. Bargain on 20 cards is optional: you may pay the extra cost, and you may cast the spell without it. Adding 34, 20, and 50 treats separate counts as a single mechanic. The sheet does not."
   },
   {
     "text": "8",
@@ -321,121 +321,121 @@
     "text": "5",
     "path": "sets.woe.basics",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block above is what the printed cards in the box cost on the MTGJSON file. Use that block when you mean the product, and $89.78 when you mean this census."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
   },
   {
     "text": "10",
     "path": "decks.mtgjson-VirtueAndValor_WOC.draw_count",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block above is what the printed cards in the box cost on the MTGJSON file. Use that block when you mean the product, and $89.78 when you mean this census."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
   },
   {
     "text": "38",
     "path": "summary.lands.median",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block above is what the printed cards in the box cost on the MTGJSON file. Use that block when you mean the product, and $89.78 when you mean this census."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
   },
   {
     "text": "39",
     "path": "decks.mtgjson-VirtueAndValor_WOC.land_count",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block above is what the printed cards in the box cost on the MTGJSON file. Use that block when you mean the product, and $89.78 when you mean this census."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
   },
   {
     "text": "4",
     "path": "sets.woe.curve.6",
     "as": "int",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block above is what the printed cards in the box cost on the MTGJSON file. Use that block when you mean the product, and $89.78 when you mean this census."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
   },
   {
     "text": "$89.78",
     "path": "decks.mtgjson-VirtueAndValor_WOC.price_usd",
     "as": "usd",
-    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block above is what the printed cards in the box cost on the MTGJSON file. Use that block when you mean the product, and $89.78 when you mean this census."
+    "context": "Ellivere of the Wild Court leads Virtue and Valor. The list's 5 ramp cards are the fact to read before the aura plan. The census median is 10 ramp and 38 lands. This box has 39 lands and 5 ramp, with 10 draw and 4 removal. Draw matches the median. Ramp does not. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. The deck block is the MTGJSON price. $89.78 is the Scryfall sum."
   },
   {
     "text": "5",
     "path": "sets.woe.basics",
     "as": "int",
-    "context": "A player who adds ramp from outside the box is changing the list. The published 5 is what Wizards put in the box, scored by the same ramp rule as the other 174 unique precons. The [voltron guide](/blog/voltron-commander-guide) is the combat plan this aura commander is pointing at. It is not a count of role tokens."
+    "context": "A player who adds ramp from outside the box is changing the list. The published 5 is what Wizards put in the box, scored by the same ramp rule as all 174 unique precons. The [voltron guide](/blog/voltron-commander-guide) is the combat plan this aura commander is pointing at. It is not a count of role tokens."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "A player who adds ramp from outside the box is changing the list. The published 5 is what Wizards put in the box, scored by the same ramp rule as the other 174 unique precons. The [voltron guide](/blog/voltron-commander-guide) is the combat plan this aura commander is pointing at. It is not a count of role tokens."
+    "context": "A player who adds ramp from outside the box is changing the list. The published 5 is what Wizards put in the box, scored by the same ramp rule as all 174 unique precons. The [voltron guide](/blog/voltron-commander-guide) is the combat plan this aura commander is pointing at. It is not a count of role tokens."
   },
   {
     "text": "2",
     "path": "sets.woe.curve_labels.2",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
-  },
-  {
-    "text": "3",
-    "path": "sets.woe.curve_labels.3",
-    "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "52",
     "path": "sets.woe.curve.2",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
+  },
+  {
+    "text": "3",
+    "path": "sets.woe.curve_labels.3",
+    "as": "int",
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "49",
     "path": "sets.woe.curve.3",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "7",
     "path": "sets.woe.fixing_lands",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "1",
     "path": "sets.woe.curve.7",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "34",
     "path": "sets.woe.keywords.0.count",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "31",
     "path": "sets.woe.removal",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "20",
     "path": "sets.woe.rarity.mythic",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "18",
     "path": "sets.woe.keywords.2.count",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "5",
     "path": "sets.woe.basics",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "39",
     "path": "decks.mtgjson-VirtueAndValor_WOC.land_count",
     "as": "int",
-    "context": "A limited deck built from this sheet should expect the 2-drop and 3-drop columns, 52 and 49 spells, to be where the games are decided. The 7 column having 1 spell means a common bomb at that mana value is not the format. Role tokens at 34 cards change combat math after blocks, which is a different skill from counting the 31 removal spells. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food, which is on 18 cards, is something you can sacrifice. If you do not pay, you still cast the spell. Virtue and Valor's 5 ramp cards will not reproduce the 52-spell low end of the booster curve. The precon is an aura list with 39 lands. It is not a draft deck with the sheet's mana."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. Food is on 18 cards. If you do not pay, you still cast the spell. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "50",
@@ -501,13 +501,13 @@
     "text": "178",
     "path": "sets.woe.curve_cards",
     "as": "int",
-    "context": "The 178 spells are commons and uncommons that are not lands. Scryfall's mana value on an adventure card is the creature face. The adventure layout count, 50, is separate and includes every rarity."
+    "context": "The 178 spells are commons and uncommons that are not lands. Scryfall's mana value on an adventure card is the main (non-Adventure) face. The adventure layout count, 50, is separate and includes every rarity."
   },
   {
     "text": "50",
     "path": "sets.woe.layouts.adventure",
     "as": "int",
-    "context": "The 178 spells are commons and uncommons that are not lands. Scryfall's mana value on an adventure card is the creature face. The adventure layout count, 50, is separate and includes every rarity."
+    "context": "The 178 spells are commons and uncommons that are not lands. Scryfall's mana value on an adventure card is the main (non-Adventure) face. The adventure layout count, 50, is separate and includes every rarity."
   },
   {
     "text": "$89.78",

@@ -177,13 +177,43 @@ function faceText(card) {
   return (card.card_faces || []).map((face) => face.oracle_text || "").filter(Boolean);
 }
 
+/** Parent list when it has entries, otherwise the front face. Empty arrays are missing. */
+function faceList(card, key) {
+  const own = card[key];
+  if (Array.isArray(own) && own.length) return own;
+  const face = card.card_faces?.[0]?.[key];
+  if (Array.isArray(face) && face.length) return face;
+  return [];
+}
+
+/** Scryfall leaves colors empty on double-faced cards and stores them on the front face. */
+export function printingColors(card) {
+  return faceList(card, "colors");
+}
+
+/** Same fallback as colors. A parent color identity is kept when Scryfall filled it in. */
+export function printingColorIdentity(card) {
+  return faceList(card, "color_identity");
+}
+
+function typeFaces(typeLine) {
+  return String(typeLine || "")
+    .split("//")
+    .map((face) => face.trim());
+}
+
+function faceIsLand(face) {
+  const line = face.split("—")[0].split("–")[0];
+  return line.split(/\s+/).includes("Land");
+}
+
 export function compactPrinting(card) {
   return {
     name: card.name,
     oracle_id: card.oracle_id,
     collector_number: card.collector_number,
     rarity: card.rarity,
-    colors: card.colors || [],
+    colors: printingColors(card),
     cmc: card.cmc,
     type_line: card.type_line || "",
     oracle_text: card.oracle_text || "",
@@ -236,7 +266,7 @@ export function analyzeSet(set) {
 
   for (const card of census) {
     if (Object.prototype.hasOwnProperty.call(rarity, card.rarity)) rarity[card.rarity] += 1;
-    color[colorBucket(card.colors)] += 1;
+    color[colorBucket(printingColors(card))] += 1;
     layouts[card.layout] = (layouts[card.layout] || 0) + 1;
     const text = oracleOf(card);
     if (isRemoval(card.type_line, text)) {
@@ -257,6 +287,17 @@ export function analyzeSet(set) {
       if (EVERGREEN.has(keyword)) continue;
       keywords.set(keyword, (keywords.get(keyword) || 0) + 1);
     }
+  }
+
+  let modalBothLand = 0;
+  let modalUncommonSpells = 0;
+  for (const card of census) {
+    if (card.layout !== "modal_dfc") continue;
+    const faces = typeFaces(card.type_line);
+    const frontLand = faceIsLand(faces[0] || "");
+    const bothLand = faces.length > 1 && faces.every((face) => faceIsLand(face));
+    if (bothLand) modalBothLand += 1;
+    if (card.rarity === "uncommon" && !frontLand) modalUncommonSpells += 1;
   }
 
   const keywordRows = [...keywords.entries()]
@@ -288,6 +329,8 @@ export function analyzeSet(set) {
     fixing_lands: fixingLands,
     fixing_spells: fixing - fixingLands,
     layouts,
+    modal_both_land: modalBothLand,
+    modal_uncommon_spells: modalUncommonSpells,
     keywords: keywordRows,
     common_spells: spellCommons.length,
   };

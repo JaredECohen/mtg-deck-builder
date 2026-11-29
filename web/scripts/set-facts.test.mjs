@@ -4,7 +4,7 @@ import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { analyzeSets, isFixing, isRemoval, sourceFromBulkPath } from "./set-facts.mjs";
+import { analyzeSet, analyzeSets, isFixing, isRemoval, printingColorIdentity, printingColors, sourceFromBulkPath } from "./set-facts.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cards = JSON.parse(fs.readFileSync(path.join(root, "src/data/set-cards.json"), "utf8"));
@@ -13,7 +13,7 @@ const stored = JSON.parse(fs.readFileSync(path.join(root, "src/data/set_facts.js
 test("set facts recompute from the pinned Scryfall rows", () => {
   const facts = analyzeSets(cards);
   assert.equal(facts.source, "https://data.scryfall.io/default-cards/default-cards-20261101220628.jsonl.gz");
-  assert.equal(facts.updated_at, "2026-11-01T22:06:28.662+00:00");
+  assert.equal(facts.updated_at, "2026-11-01T22:06:28+00:00");
   assert.deepEqual(facts.sets, stored.sets);
 });
 
@@ -54,7 +54,13 @@ test("each set's booster census stays pinned", () => {
 
   const lci = facts.lci;
   assert.equal(lci.cards, 286);
-  assert.equal(lci.color.colorless, 72);
+  assert.equal(lci.color.white, 44);
+  assert.equal(lci.color.blue, 43);
+  assert.equal(lci.color.black, 44);
+  assert.equal(lci.color.red, 43);
+  assert.equal(lci.color.green, 45);
+  assert.equal(lci.color.multicolor, 26);
+  assert.equal(lci.color.colorless, 41);
   assert.equal(lci.layouts.transform, 35);
   assert.equal(lci.keywords.find((row) => row.name === "Discover").count, 22);
   assert.equal(lci.removal_commons, 10);
@@ -80,6 +86,10 @@ test("each set's booster census stays pinned", () => {
   const znr = facts.znr;
   assert.equal(znr.cards, 265);
   assert.equal(znr.layouts.modal_dfc, 36);
+  assert.equal(znr.modal_both_land, 6);
+  assert.equal(znr.modal_uncommon_spells, 20);
+  assert.equal(znr.color.white, 44);
+  assert.equal(znr.color.colorless, 23);
   assert.equal(znr.rarity.rare, 64);
   assert.equal(znr.keywords.find((row) => row.name === "Kicker").count, 38);
   assert.equal(znr.keywords.find((row) => row.name === "Landfall").count, 25);
@@ -102,7 +112,9 @@ test("each set's booster census stays pinned", () => {
   const stx = facts.stx;
   assert.equal(stx.cards, 275);
   assert.equal(stx.rarity.common, 105);
-  assert.equal(stx.color.multicolor, 89);
+  assert.equal(stx.color.white, 32);
+  assert.equal(stx.color.multicolor, 90);
+  assert.equal(stx.color.colorless, 31);
   assert.equal(stx.keywords.find((row) => row.name === "Learn").count, 21);
   assert.equal(stx.keywords.find((row) => row.name === "Magecraft").count, 24);
 
@@ -125,6 +137,34 @@ test("each set's booster census stays pinned", () => {
     const curveSum = Object.values(set.curve).reduce((sum, count) => sum + count, 0);
     assert.equal(curveSum, set.curve_cards, set.code);
   }
+});
+
+test("a double-faced spell counts as its front-face color", () => {
+  const card = {
+    name: "Agadeem's Awakening",
+    booster: true,
+    basic: false,
+    rarity: "mythic",
+    colors: [],
+    color_identity: [],
+    card_faces: [
+      { name: "Agadeem's Awakening", colors: ["B"], color_identity: ["B"] },
+      { name: "Agadeem, the Undercrypt", colors: [], color_identity: ["B"] },
+    ],
+    cmc: 3,
+    type_line: "Sorcery // Land",
+    oracle_text: "",
+    keywords: [],
+    layout: "modal_dfc",
+  };
+  assert.deepEqual(printingColors(card), ["B"]);
+  assert.deepEqual(printingColorIdentity(card), ["B"]);
+  const facts = analyzeSet({ code: "znr", name: "Zendikar Rising", cards: [card] });
+  assert.equal(facts.color.black, 1);
+  assert.equal(facts.color.colorless, 0);
+  const stored = cards.sets.znr.cards.find((row) => row.name === "Agadeem's Awakening // Agadeem, the Undercrypt");
+  assert.ok(stored, "pinned census includes Agadeem's Awakening");
+  assert.deepEqual(printingColors(stored), ["B"]);
 });
 
 test("a bulk filename supplies the source URL and the timestamp", () => {

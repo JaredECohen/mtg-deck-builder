@@ -13,7 +13,7 @@
   },
   {
     "text": "0",
-    "path": "sets.clb.basics",
+    "path": "sets.clb.modal_uncommon_spells",
     "as": "int",
     "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
   },
@@ -249,103 +249,103 @@
     "text": "251",
     "path": "sets.clb.curve_cards",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "3",
     "path": "sets.clb.curve_labels.3",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "82",
     "path": "sets.clb.curve.3",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "2",
     "path": "sets.clb.curve_labels.2",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "7",
     "path": "sets.clb.curve_labels.7",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "11",
     "path": "sets.clb.curve.7",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "28",
     "path": "sets.clb.removal",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "12",
     "path": "sets.clb.removal_commons",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "46",
     "path": "sets.clb.fixing",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "15",
     "path": "sets.clb.fixing_lands",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. A premier sheet in this batch peaks at 2. This draft sheet peaks a mana value later, which matches a commander-draft pack full of 3-drops. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. Backgrounds add a color in play without the card itself being multicolor, which is why the multicolor column stays at 33 while the background keyword sits at 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
   },
   {
     "text": "52",
     "path": "sets.clb.color.white",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. Backgrounds add a color in play without the card itself being multicolor, which is why the multicolor column stays at 33 while the background keyword sits at 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
   },
   {
     "text": "53",
     "path": "sets.clb.color.red",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. Backgrounds add a color in play without the card itself being multicolor, which is why the multicolor column stays at 33 while the background keyword sits at 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
   },
   {
     "text": "33",
     "path": "sets.clb.color.multicolor",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. Backgrounds add a color in play without the card itself being multicolor, which is why the multicolor column stays at 33 while the background keyword sits at 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
   },
   {
     "text": "66",
     "path": "sets.clb.color.colorless",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. Backgrounds add a color in play without the card itself being multicolor, which is why the multicolor column stays at 33 while the background keyword sits at 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
   },
   {
     "text": "28",
     "path": "sets.clb.removal",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. Backgrounds add a color in play without the card itself being multicolor, which is why the multicolor column stays at 33 while the background keyword sits at 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
   },
   {
     "text": "28",
@@ -379,7 +379,7 @@
   },
   {
     "text": "0",
-    "path": "sets.clb.basics",
+    "path": "sets.clb.modal_both_land",
     "as": "int",
     "context": "Booster basics are 0. This draft list does not add a basic-land cycle on the side."
   },
@@ -387,37 +387,37 @@
     "text": "38",
     "path": "decks.mtgjson-MindFlayarrrs_CLB.land_count",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block uses the MTGJSON price for the printing in the box. A mill article can quote that box price. This page quotes the Scryfall sum. Both can be right."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
   },
   {
     "text": "9",
     "path": "sets.clb.keywords.3.count",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block uses the MTGJSON price for the printing in the box. A mill article can quote that box price. This page quotes the Scryfall sum. Both can be right."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
   },
   {
     "text": "6",
     "path": "sets.clb.curve_labels.6",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block uses the MTGJSON price for the printing in the box. A mill article can quote that box price. This page quotes the Scryfall sum. Both can be right."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
   },
   {
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block uses the MTGJSON price for the printing in the box. A mill article can quote that box price. This page quotes the Scryfall sum. Both can be right."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
   },
   {
     "text": "7",
     "path": "sets.clb.curve_labels.7",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block uses the MTGJSON price for the printing in the box. A mill article can quote that box price. This page quotes the Scryfall sum. Both can be right."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
   },
   {
     "text": "$155.32",
     "path": "decks.mtgjson-MindFlayarrrs_CLB.price_usd",
     "as": "usd",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block uses the MTGJSON price for the printing in the box. A mill article can quote that box price. This page quotes the Scryfall sum. Both can be right."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
   },
   {
     "text": "361",

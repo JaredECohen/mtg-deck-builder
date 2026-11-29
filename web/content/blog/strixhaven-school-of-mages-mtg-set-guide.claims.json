@@ -3,55 +3,55 @@
     "text": "275",
     "path": "sets.stx.cards",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
-    "text": "89",
+    "text": "90",
     "path": "sets.stx.color.multicolor",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
     "text": "105",
     "path": "sets.stx.rarity.common",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
     "text": "80",
     "path": "sets.stx.rarity.uncommon",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
     "text": "69",
     "path": "sets.stx.rarity.rare",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
     "text": "21",
     "path": "sets.stx.rarity.mythic",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
     "text": "5",
     "path": "sets.stx.basics",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
     "text": "24",
     "path": "sets.stx.keywords.0.count",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
     "text": "9",
     "path": "sets.stx.fixing_spells",
     "as": "int",
-    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 89 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
+    "context": "In Magic: The Gathering, Strixhaven's booster census is 275 cards, and 90 of them are multicolor, more than any single mono color. Commons are 105, uncommons 80, rares 69, and mythics 21. 5 basics sit outside the 275. Learn is on 21 cards. Magecraft is on 24. They are different keywords. Treasure is on 9."
   },
   {
     "text": "3",
@@ -84,82 +84,82 @@
     "context": "That release shipped Prismari Performance, Lorehold Legacies, Quantum Quandrix, Silverquill Statement, and Witherbloom Witchcraft. This page opens Prismari Performance, released 2021-04-23 and commanded by Zaffai, Thunder Conductor. Its colors are red and blue. It removes with 3 cards, fewer than the other Strixhaven Commander decks. The comparison is the [precon census](/blog/precon-lands-ramp-draw). The same box ramps with 16, over the median of 10, and draws with 15, over that same median. The Scryfall sum is $49.68. The full table is at [commander precon stats](/commander-precons/stats)."
   },
   {
-    "text": "29",
+    "text": "32",
     "path": "sets.stx.color.white",
     "as": "int",
-    "context": "| White | 29 |"
+    "context": "| White | 32 |"
   },
   {
-    "text": "27",
+    "text": "30",
     "path": "sets.stx.color.blue",
     "as": "int",
-    "context": "| Blue | 27 |"
+    "context": "| Blue | 30 |"
   },
   {
-    "text": "28",
+    "text": "30",
     "path": "sets.stx.color.black",
     "as": "int",
-    "context": "| Black | 28 |"
+    "context": "| Black | 30 |"
   },
   {
-    "text": "28",
+    "text": "31",
     "path": "sets.stx.color.red",
     "as": "int",
-    "context": "| Red | 28 |"
+    "context": "| Red | 31 |"
   },
   {
-    "text": "28",
+    "text": "31",
     "path": "sets.stx.color.green",
     "as": "int",
-    "context": "| Green | 28 |"
+    "context": "| Green | 31 |"
   },
   {
-    "text": "89",
+    "text": "90",
     "path": "sets.stx.color.multicolor",
     "as": "int",
-    "context": "| Multicolor | 89 |"
+    "context": "| Multicolor | 90 |"
   },
   {
-    "text": "46",
+    "text": "31",
     "path": "sets.stx.color.colorless",
     "as": "int",
-    "context": "| Colorless | 46 |"
+    "context": "| Colorless | 31 |"
   },
   {
-    "text": "27",
+    "text": "30",
     "path": "sets.stx.color.blue",
     "as": "int",
-    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color. That bucket is not a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+    "context": "Mono colors sit between 30 and 32. Multicolor is 90. Colorless is 31, below white at 32. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
   },
   {
-    "text": "29",
+    "text": "32",
     "path": "sets.stx.color.white",
     "as": "int",
-    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color. That bucket is not a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+    "context": "Mono colors sit between 30 and 32. Multicolor is 90. Colorless is 31, below white at 32. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
   },
   {
-    "text": "89",
+    "text": "90",
     "path": "sets.stx.color.multicolor",
     "as": "int",
-    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color. That bucket is not a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+    "context": "Mono colors sit between 30 and 32. Multicolor is 90. Colorless is 31, below white at 32. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
   },
   {
-    "text": "46",
+    "text": "31",
     "path": "sets.stx.color.colorless",
     "as": "int",
-    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color. That bucket is not a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+    "context": "Mono colors sit between 30 and 32. Multicolor is 90. Colorless is 31, below white at 32. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
   },
   {
     "text": "16",
     "path": "sets.stx.layouts.modal_dfc",
     "as": "int",
-    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color. That bucket is not a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+    "context": "Mono colors sit between 30 and 32. Multicolor is 90. Colorless is 31, below white at 32. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
   },
   {
     "text": "259",
     "path": "sets.stx.layouts.normal",
     "as": "int",
-    "context": "Mono colors sit between 27 and 29. Multicolor at 89 is the college structure showing up as gold cards. Colorless at 46 is the next bucket, larger than any mono color. That bucket is not a land theme. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
+    "context": "Mono colors sit between 30 and 32. Multicolor is 90. Colorless is 31, below white at 32. Modal double-faced cards are 16. The ordinary layout is 259. There is no transform pile."
   },
   {
     "text": "1",
@@ -249,55 +249,55 @@
     "text": "178",
     "path": "sets.stx.curve_cards",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "1",
     "path": "sets.stx.per_oracle",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "18",
     "path": "sets.stx.curve.1",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "2",
     "path": "sets.stx.curve_labels.2",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "61",
     "path": "sets.stx.curve.2",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "10",
     "path": "sets.stx.removal_commons",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "33",
     "path": "sets.stx.removal",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "21",
     "path": "sets.stx.fixing",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "12",
     "path": "sets.stx.fixing_lands",
     "as": "int",
-    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61, so most of the cheap play starts there. Eager First-Year is a common magecraft card at mana value 2, so the keyword shows up where the curve is thickest. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands, so the campus does have dual lands. That is a different mana story from a sheet whose fixing lands stopped at a single land."
+    "context": "Common and uncommon spells, lands excluded, are 178. Mana value 1 has 18 spells. Mana value 2 has 61. Eager First-Year is a common magecraft card at mana value 2. Introduction to Annihilation is among the 10 common removal spells. The sheet's removal total is 33. Fixing is 21 cards, 12 of them lands."
   },
   {
     "text": "24",
@@ -327,67 +327,67 @@
     "text": "69",
     "path": "sets.stx.rarity.rare",
     "as": "int",
-    "context": "Rares at 69 and mythics at 21 are the top of this sheet, not a borrowed template. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
+    "context": "Rares are 69 and mythics are 21. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
   },
   {
     "text": "21",
     "path": "sets.stx.rarity.mythic",
     "as": "int",
-    "context": "Rares at 69 and mythics at 21 are the top of this sheet, not a borrowed template. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
+    "context": "Rares are 69 and mythics are 21. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
   },
   {
     "text": "275",
     "path": "sets.stx.cards",
     "as": "int",
-    "context": "Rares at 69 and mythics at 21 are the top of this sheet, not a borrowed template. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
+    "context": "Rares are 69 and mythics are 21. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
   },
   {
     "text": "0",
     "path": "sets.stx.curve.0",
     "as": "int",
-    "context": "Rares at 69 and mythics at 21 are the top of this sheet, not a borrowed template. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
+    "context": "Rares are 69 and mythics are 21. The mystical archive was a different set code and is not inside this 275. Outside-booster paper cards in the Strixhaven code, under this filter, are 0."
   },
   {
     "text": "37",
     "path": "decks.mtgjson-PrismariPerformance_C21.land_count",
     "as": "int",
-    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the retail total for the printing Wizards put in the box."
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON price."
   },
   {
     "text": "16",
     "path": "sets.stx.layouts.modal_dfc",
     "as": "int",
-    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the retail total for the printing Wizards put in the box."
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON price."
   },
   {
     "text": "15",
     "path": "decks.mtgjson-PrismariPerformance_C21.draw_count",
     "as": "int",
-    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the retail total for the printing Wizards put in the box."
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON price."
   },
   {
     "text": "3",
     "path": "sets.stx.curve_labels.3",
     "as": "int",
-    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the retail total for the printing Wizards put in the box."
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON price."
   },
   {
     "text": "38",
     "path": "summary.lands.median",
     "as": "int",
-    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the retail total for the printing Wizards put in the box."
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON price."
   },
   {
     "text": "10",
     "path": "sets.stx.removal_commons",
     "as": "int",
-    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the retail total for the printing Wizards put in the box."
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON price."
   },
   {
     "text": "$49.68",
     "path": "decks.mtgjson-PrismariPerformance_C21.price_usd",
     "as": "usd",
-    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the retail total for the printing Wizards put in the box."
+    "context": "Prismari Performance plays 37 lands, 16 ramp, 15 draw, and 3 removal. Lands at 37 sit next to the median of 38. Ramp at 16 and draw at 15 are both over the median of 10. Removal at 3 is the number that defines the box. The Scryfall sum is $49.68 and every card was priced. The deck block is the MTGJSON price."
   },
   {
     "text": "33",
@@ -411,97 +411,229 @@
     "text": "105",
     "path": "sets.stx.rarity.common",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
-    "text": "46",
+    "text": "31",
     "path": "sets.stx.color.colorless",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
-    "text": "29",
+    "text": "32",
     "path": "sets.stx.color.white",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
-  },
-  {
-    "text": "27",
-    "path": "sets.stx.color.blue",
-    "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "24",
     "path": "sets.stx.keywords.0.count",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "21",
     "path": "sets.stx.fixing",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "18",
     "path": "sets.stx.curve.1",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "1",
     "path": "sets.stx.per_oracle",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "61",
     "path": "sets.stx.curve.2",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "2",
     "path": "sets.stx.curve_labels.2",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "3",
     "path": "sets.stx.curve_labels.3",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "16",
     "path": "sets.stx.layouts.modal_dfc",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "15",
     "path": "decks.mtgjson-PrismariPerformance_C21.draw_count",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "$49.68",
     "path": "decks.mtgjson-PrismariPerformance_C21.price_usd",
     "as": "usd",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "33",
     "path": "sets.stx.removal",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
   },
   {
     "text": "10",
     "path": "sets.stx.removal_commons",
     "as": "int",
-    "context": "The common column is 105, and colorless is 46, larger than white at 29 or blue at 27. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+    "context": "The common column is 105. Colorless is 31, below white at 32. Magecraft on 24 cards wants instants and sorceries, which is a different deck from a lesson deck that just wants the 21 learn cards. The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2. Prismari Performance follows that spell plan and then prints almost no removal. Removal is 3. Ramp is 16. Draw is 15. The $49.68 sum is complete, and the list still has those 3 removal spells. Draft removal, 33 cards on the sheet and 10 of them common, is not in the box. Learn and magecraft can share a deck, and they still are not the same 21 or 24 cards."
+  },
+  {
+    "text": "178",
+    "path": "sets.stx.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "1",
+    "path": "sets.stx.per_oracle",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "18",
+    "path": "sets.stx.curve.1",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "2",
+    "path": "sets.stx.curve_labels.2",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "61",
+    "path": "sets.stx.curve.2",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "3",
+    "path": "sets.stx.curve_labels.3",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "47",
+    "path": "sets.stx.curve.3",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "4",
+    "path": "sets.stx.curve.7",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "26",
+    "path": "sets.stx.curve.4",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "5",
+    "path": "sets.stx.basics",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "17",
+    "path": "sets.stx.curve.5",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "6",
+    "path": "sets.stx.curve_labels.6",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "7",
+    "path": "sets.stx.curve_labels.7",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "33",
+    "path": "sets.stx.removal",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "10",
+    "path": "sets.stx.removal_commons",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "21",
+    "path": "sets.stx.fixing",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "12",
+    "path": "sets.stx.fixing_lands",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "259",
+    "path": "sets.stx.layouts.normal",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-PrismariPerformance_C21.land_count",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "16",
+    "path": "sets.stx.layouts.modal_dfc",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-PrismariPerformance_C21.draw_count",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "30",
+    "path": "sets.stx.color.blue",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
+  },
+  {
+    "text": "31",
+    "path": "sets.stx.color.red",
+    "as": "int",
+    "context": "Common and uncommon spells total 178. Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4. Removal on the sheet is 33 cards, and 10 of those are commons. Fixing is 21 cards, and 12 of those are lands. The ordinary layout is 259 cards. Prismari Performance plays 37 lands, ramps with 16, draws with 15, and removes with 3. Blue and black are 30 each. Red and green are 31 each."
   },
   {
     "text": "21",
@@ -540,52 +672,34 @@
     "context": "- Folding the mystical archive into the 275. Archive cards are a different set code. This census is the Strixhaven code only."
   },
   {
-    "text": "89",
+    "text": "90",
     "path": "sets.stx.color.multicolor",
     "as": "int",
-    "context": "No. Multicolor is 89, which is larger than each mono column: 29, 27, 28, 28, and 28. The sheet is 275 cards. Colorless is another 46. Gold is the biggest color bucket, and it is not the whole sheet."
+    "context": "No. Multicolor is 90, larger than each mono column: 32, 30, 30, 31, and 31. The sheet is 275 cards. Colorless is 31, below white at 32. Gold is the biggest color bucket, and it is not the whole sheet."
   },
   {
-    "text": "29",
+    "text": "32",
     "path": "sets.stx.color.white",
     "as": "int",
-    "context": "No. Multicolor is 89, which is larger than each mono column: 29, 27, 28, 28, and 28. The sheet is 275 cards. Colorless is another 46. Gold is the biggest color bucket, and it is not the whole sheet."
+    "context": "No. Multicolor is 90, larger than each mono column: 32, 30, 30, 31, and 31. The sheet is 275 cards. Colorless is 31, below white at 32. Gold is the biggest color bucket, and it is not the whole sheet."
   },
   {
-    "text": "27",
+    "text": "30",
     "path": "sets.stx.color.blue",
     "as": "int",
-    "context": "No. Multicolor is 89, which is larger than each mono column: 29, 27, 28, 28, and 28. The sheet is 275 cards. Colorless is another 46. Gold is the biggest color bucket, and it is not the whole sheet."
+    "context": "No. Multicolor is 90, larger than each mono column: 32, 30, 30, 31, and 31. The sheet is 275 cards. Colorless is 31, below white at 32. Gold is the biggest color bucket, and it is not the whole sheet."
   },
   {
-    "text": "28",
-    "path": "sets.stx.color.red",
+    "text": "31",
+    "path": "sets.stx.color.colorless",
     "as": "int",
-    "context": "No. Multicolor is 89, which is larger than each mono column: 29, 27, 28, 28, and 28. The sheet is 275 cards. Colorless is another 46. Gold is the biggest color bucket, and it is not the whole sheet."
+    "context": "No. Multicolor is 90, larger than each mono column: 32, 30, 30, 31, and 31. The sheet is 275 cards. Colorless is 31, below white at 32. Gold is the biggest color bucket, and it is not the whole sheet."
   },
   {
     "text": "275",
     "path": "sets.stx.cards",
     "as": "int",
-    "context": "No. Multicolor is 89, which is larger than each mono column: 29, 27, 28, 28, and 28. The sheet is 275 cards. Colorless is another 46. Gold is the biggest color bucket, and it is not the whole sheet."
-  },
-  {
-    "text": "46",
-    "path": "sets.stx.color.colorless",
-    "as": "int",
-    "context": "No. Multicolor is 89, which is larger than each mono column: 29, 27, 28, 28, and 28. The sheet is 275 cards. Colorless is another 46. Gold is the biggest color bucket, and it is not the whole sheet."
-  },
-  {
-    "text": "16",
-    "path": "sets.stx.layouts.modal_dfc",
-    "as": "int",
-    "context": "Modal double-faced cards are 16. Learn is a keyword on 21 cards. A lesson can be a modal card, and then it is in both counts. The totals are not required to match, and they do not."
-  },
-  {
-    "text": "21",
-    "path": "sets.stx.fixing",
-    "as": "int",
-    "context": "Modal double-faced cards are 16. Learn is a keyword on 21 cards. A lesson can be a modal card, and then it is in both counts. The totals are not required to match, and they do not."
+    "context": "No. Multicolor is 90, larger than each mono column: 32, 30, 30, 31, and 31. The sheet is 275 cards. Colorless is 31, below white at 32. Gold is the biggest color bucket, and it is not the whole sheet."
   },
   {
     "text": "$49.68",
