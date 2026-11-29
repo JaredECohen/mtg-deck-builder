@@ -273,31 +273,31 @@
     "text": "265",
     "path": "sets.znr.cards",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
   },
   {
     "text": "44",
     "path": "sets.znr.color.red",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
   },
   {
     "text": "43",
     "path": "sets.znr.color.green",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
   },
   {
     "text": "23",
     "path": "sets.znr.color.colorless",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
   },
   {
     "text": "6",
     "path": "sets.znr.modal_both_land",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
   },
   {
     "text": "38",
@@ -423,49 +423,49 @@
     "text": "38",
     "path": "sets.znr.keywords.0.count",
     "as": "int",
-    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. The both-faced modal land count is 6. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
   },
   {
     "text": "25",
     "path": "sets.znr.keywords.1.count",
     "as": "int",
-    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. The both-faced modal land count is 6. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
   },
   {
     "text": "6",
     "path": "sets.znr.modal_both_land",
     "as": "int",
-    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. The both-faced modal land count is 6. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
   },
   {
     "text": "23",
     "path": "sets.znr.color.colorless",
     "as": "int",
-    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. The both-faced modal land count is 6. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-LandSWrath_ZNC.ramp_count",
     "as": "int",
-    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. The both-faced modal land count is 6. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
   },
   {
     "text": "$30.35",
     "path": "decks.mtgjson-LandSWrath_ZNC.price_usd",
     "as": "usd",
-    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. The both-faced modal land count is 6. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
   },
   {
     "text": "7",
     "path": "sets.znr.curve_labels.7",
     "as": "int",
-    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. The both-faced modal land count is 6. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
   },
   {
     "text": "$41.70",
     "path": "decks.mtgjson-SneakAttack_ZNC.price_usd",
     "as": "usd",
-    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. 6 modal cards are lands on both faces. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
+    "context": "Kicker on 38 cards is an optional extra cost you can pay while casting the spell. Landfall on 25 cards cares that a land entered. The both-faced modal land count is 6. Colorless on the sheet is 23. Land's Wrath ramps with 14 and sums to $30.35. Sneak Attack ramps with 7 and sums to $41.70. The landfall list is the cheaper Scryfall sum. The mill list costs more and ramps less."
   },
   {
     "text": "180",
@@ -639,19 +639,19 @@
     "text": "23",
     "path": "sets.znr.color.colorless",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
   },
   {
     "text": "44",
     "path": "sets.znr.color.red",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
   },
   {
     "text": "43",
     "path": "sets.znr.color.green",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
   },
   {
     "text": "$30.35",

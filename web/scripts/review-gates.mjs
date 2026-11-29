@@ -641,6 +641,222 @@ export function sourcedClaimProblems({ file, body, claims }) {
   return problems;
 }
 
+/**
+ * Restated numbers. Sentences that share a numeric literal are compared on
+ * content tokens: lowercase, punctuation and the literal removed, and this
+ * closed list of restatement words dropped. Jaccard at or above
+ * RESTATEMENT_JACCARD, with at least RESTATEMENT_MIN_SHARED_TOKENS in common,
+ * is a near-copy. Only the shared literal is masked, so a count that fills a
+ * different slot is not a restatement. That catches "DFT cards equals 271",
+ * "DFT records cards at 271", and "DFT cards figure is 271". Dates and
+ * four-digit years are not the shared literal. Do not lower these.
+ */
+export const RESTATEMENT_JACCARD = 0.8;
+export const RESTATEMENT_MIN_SHARED_TOKENS = 2;
+const RESTATEMENT_DROP = new Set([
+  "a", "an", "the", "of", "and", "or", "to", "in", "on", "at", "for", "with", "by", "from",
+  "is", "are", "was", "were", "be", "been", "being",
+  "equals", "equal", "equaling",
+  "records", "record", "recorded",
+  "figure", "figures",
+  "its", "it", "this", "that", "these", "those",
+  "has", "have", "had",
+]);
+
+/**
+ * Set-code subjects. A sentence opens on a set code when its first token is a
+ * 3–5 character all-caps code (a letter plus letters or digits) outside the
+ * acronym allowlist. More than MAX_SET_CODE_SUBJECTS sentences may not open on
+ * the same code. Do not raise this.
+ */
+export const MAX_SET_CODE_SUBJECTS = 3;
+const SET_CODE_ACRONYMS = new Set([
+  "MTG", "FAQ", "CMC", "USD", "EDH", "TCG", "API", "JSON", "HTML", "CSS", "RNG", "PDF", "URL",
+  "WOTC", "DCI", "WUBRG", "MVP", "PTQ", "RCQ",
+]);
+
+/** Public mixed-case names. Internal identifiers such as curvelabel1 are not on this list. */
+const MIXED_CASE_ALLOW = new Set(["tcgplayer", "allpricestoday", "manapool"]);
+const GLUED_FIELDS = new Set([
+  "peroracle", "commonremoval", "fixlands", "fixspells", "curvecards", "spellcommons", "colorsum",
+  "preconcount", "modallands", "modalspells", "medianramp", "medianlands", "mediandraw", "medianremoval",
+]);
+const GLUED_SUFFIX = /^[a-z]{6,}(?:ramp|draw|removal|lands|nonlands|priced|mainboard|changers|price|count)$/;
+const FILE_NAME = /^[A-Za-z0-9][\w.-]*\.(?:json|jsonl|mdx|mjs|js|txt|csv|gz)$/i;
+const SNAKE = /[A-Za-z0-9]_[A-Za-z0-9]/;
+const CAMEL = /[a-z][A-Z]/;
+
+function gateProse(body) {
+  return String(body)
+    .replace(/```[\s\S]*?```/g, " ")
+    .replace(/`/g, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/^\|.*$/gm, " ")
+    .replace(/^#{1,6} .+$/gm, " ");
+}
+
+function sentencesOf(body) {
+  return gateProse(body)
+    .split(/\n+|(?<=[.!?])\s+/)
+    .map((sentence) => sentence.replace(/\s+/g, " ").trim())
+    .filter(Boolean);
+}
+
+function contentTokens(sentence, literal) {
+  const escaped = String(literal).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  // Mask only the shared literal. Other numbers stay, so "draw is 7 and removal
+  // is 9" is not the same sentence as "draw is 9 and removal is 8".
+  const masked = sentence
+    .replace(/\b20\d{2}-\d{2}-\d{2}\b/g, " ")
+    .replace(new RegExp(`\\$${escaped}(?!\\d)|(?<![\\d.])${escaped}(?!\\d)(?!\\.\\d)%?`, "g"), " ")
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ");
+  return masked.split(/\s+/).filter((token) => token && !RESTATEMENT_DROP.has(token));
+}
+
+function numericLiterals(sentence) {
+  const stripped = sentence.replace(/\b20\d{2}-\d{2}-\d{2}\b/g, " ");
+  const found = new Set();
+  const pattern = /\$(\d{1,3}(?:,\d{3})*(?:\.\d+)?)|(\d{1,3}(?:,\d{3})*(?:\.\d+)?)%|\b(\d{1,3}(?:,\d{3})*(?:\.\d+)?)\b/g;
+  for (const match of stripped.matchAll(pattern)) {
+    const raw = (match[1] || match[2] || match[3]).replace(/,/g, "");
+    if (/^(?:19|20)\d{2}$/.test(raw)) continue;
+    found.add(raw);
+  }
+  return found;
+}
+
+function tokenJaccard(left, right) {
+  if (!left.length || !right.length) return 0;
+  const a = new Set(left);
+  const b = new Set(right);
+  let shared = 0;
+  for (const token of a) if (b.has(token)) shared += 1;
+  if (shared < RESTATEMENT_MIN_SHARED_TOKENS) return 0;
+  const union = a.size + b.size - shared;
+  return union ? shared / union : 0;
+}
+
+/** Same number, near-identical sentences. */
+export function repeatedNumberProblems({ file, body }) {
+  const groups = new Map();
+  for (const sentence of sentencesOf(body)) {
+    for (const literal of numericLiterals(sentence)) {
+      const group = groups.get(literal) ?? [];
+      group.push(contentTokens(sentence, literal));
+      groups.set(literal, group);
+    }
+  }
+  const problems = [];
+  for (const [literal, group] of groups) {
+    let worst = 0;
+    for (let i = 0; i < group.length; i += 1) {
+      for (let j = i + 1; j < group.length; j += 1) {
+        worst = Math.max(worst, tokenJaccard(group[i], group[j]));
+      }
+    }
+    if (worst >= RESTATEMENT_JACCARD) {
+      problems.push(
+        `${file}: number ${literal} is restated in near-identical sentences (Jaccard ${worst.toFixed(3)} >= ${RESTATEMENT_JACCARD})`,
+      );
+    }
+  }
+  return problems;
+}
+
+function cardAllow(oracle) {
+  const allowed = new Set(MIXED_CASE_ALLOW);
+  for (const name of oracle?.byLower?.keys() ?? []) {
+    allowed.add(String(name).toLowerCase());
+    for (const part of String(name).toLowerCase().split(/[^a-z0-9]+/)) {
+      if (part) allowed.add(part);
+    }
+  }
+  return allowed;
+}
+
+function keywordField(token) {
+  if (!/^keyword/i.test(token)) return false;
+  const rest = token.slice("keyword".length);
+  return /^[A-Za-z0-9]+$/.test(rest) && !/^s$/i.test(rest);
+}
+
+function layoutField(token) {
+  if (!/^layout/i.test(token)) return false;
+  const rest = token.slice("layout".length);
+  return /^[A-Za-z0-9]+$/.test(rest) && !/^s$/i.test(rest);
+}
+
+function internalToken(token) {
+  if (FILE_NAME.test(token)) return true;
+  if (SNAKE.test(token) || CAMEL.test(token)) return true;
+  if (/^curvelabel\d+$/i.test(token) || /^curve\d+$/i.test(token)) return true;
+  if (keywordField(token) || layoutField(token)) return true;
+  const lower = token.toLowerCase();
+  if (GLUED_FIELDS.has(lower) || GLUED_SUFFIX.test(lower) || /^[a-z]{5,}\d+$/.test(lower)) return true;
+  return false;
+}
+
+/**
+ * camelCase, snake_case, glued field names, and file names in prose.
+ * Real card names and MIXED_CASE_ALLOW (TCGplayer, AllPricesToday, ManaPool) stay.
+ */
+export function internalTokenProblems({ file, body, oracle }) {
+  const allowed = cardAllow(oracle);
+  const problems = [];
+  const seen = new Set();
+  const prose = gateProse(body);
+  const push = (token) => {
+    if (!token || seen.has(token) || allowed.has(token.toLowerCase())) return;
+    seen.add(token);
+    problems.push(`${file}: internal token in prose: ${token}`);
+  };
+  for (const match of prose.matchAll(/\b[\w.-]+\.(?:json|jsonl|mdx|mjs|js|txt|csv|gz)\b/gi)) push(match[0]);
+  for (const token of prose.split(/[^\w]+/)) {
+    if (token.length < 3 || allowed.has(token.toLowerCase())) continue;
+    if (!internalToken(token)) continue;
+    push(token);
+  }
+  return problems;
+}
+
+function setCodeSubject(sentence) {
+  const cleaned = sentence.replace(/^[-*\d.)\s"'(]+/, "");
+  const match = cleaned.match(/^([A-Z0-9]{3,5})\b/);
+  if (!match) return null;
+  const code = match[1];
+  if (!/[A-Z]/.test(code) || code !== code.toUpperCase()) return null;
+  if (SET_CODE_ACRONYMS.has(code)) return null;
+  return code;
+}
+
+/** Too many sentences that open on the same set code. */
+export function setCodeSubjectProblems({ file, body }) {
+  const counts = new Map();
+  for (const sentence of sentencesOf(body)) {
+    const code = setCodeSubject(sentence);
+    if (!code) continue;
+    counts.set(code, (counts.get(code) ?? 0) + 1);
+  }
+  const problems = [];
+  for (const [code, count] of [...counts.entries()].sort(([left], [right]) => left.localeCompare(right))) {
+    if (count > MAX_SET_CODE_SUBJECTS) {
+      problems.push(`${file}: ${count} sentences begin with set code ${code} (max ${MAX_SET_CODE_SUBJECTS})`);
+    }
+  }
+  return problems;
+}
+
+export function proseGateProblems({ file, body, oracle }) {
+  return [
+    ...repeatedNumberProblems({ file, body }),
+    ...internalTokenProblems({ file, body, oracle }),
+    ...setCodeSubjectProblems({ file, body }),
+  ];
+}
+
 export function reviewGateProblems({ file, body, oracle, rules, catalog, deckNames, claims, cardFacts }) {
   const problems = [];
   const words = wordCount(body);
@@ -653,6 +869,7 @@ export function reviewGateProblems({ file, body, oracle, rules, catalog, deckNam
   problems.push(...sourcedClaimProblems({ file, body, claims }));
   problems.push(...dataTableProblems({ file, body, claims, catalog }));
   problems.push(...manaValueTableProblems({ file, body, cardFacts }));
+  problems.push(...proseGateProblems({ file, body, oracle }));
   return problems;
 }
 
