@@ -43,7 +43,7 @@
   },
   {
     "text": "25",
-    "path": "sets.dsk.keywords.1.count",
+    "path": "sets.dsk.keyword_counts.Manifest dread",
     "as": "int",
     "context": "Manifest dread is on 25 cards."
   },
@@ -121,19 +121,19 @@
   },
   {
     "text": "15",
-    "path": "sets.dsk.keywords.3.count",
+    "path": "sets.dsk.keyword_counts.Eerie",
     "as": "int",
     "context": "Eerie is on 15 cards."
   },
   {
     "text": "13",
-    "path": "sets.dsk.keywords.4.count",
+    "path": "sets.dsk.keyword_counts.Survival",
     "as": "int",
     "context": "Survival is an ability word, on 13 cards."
   },
   {
     "text": "20",
-    "path": "sets.dsk.keywords.2.count",
+    "path": "sets.dsk.keyword_counts.Delirium",
     "as": "int",
     "context": "Delirium is on 20 cards."
   },
@@ -181,19 +181,13 @@
   },
   {
     "text": "5",
-    "path": "sets.dsk.keywords.7.count",
+    "path": "sets.dsk.keyword_counts.Impending",
     "as": "int",
     "context": "Impending is a smaller keyword, on 5 cards."
   },
   {
-    "text": "25",
-    "path": "sets.dsk.keywords.1.count",
-    "as": "int",
-    "context": "Manifest dread is on 25 cards."
-  },
-  {
     "text": "12",
-    "path": "sets.dsk.keywords.5.count",
+    "path": "sets.dsk.keyword_counts.Surveil",
     "as": "int",
     "context": "Surveil, further down the keyword list, is on 12 cards."
   },
@@ -319,7 +313,7 @@
   },
   {
     "text": "15",
-    "path": "sets.dsk.keywords.3.count",
+    "path": "sets.dsk.keyword_counts.Eerie",
     "as": "int",
     "context": "Eerie, on 15 cards, is the ability that looks for a full unlock."
   },
@@ -373,7 +367,7 @@
   },
   {
     "text": "15",
-    "path": "sets.dsk.keywords.3.count",
+    "path": "sets.dsk.keyword_counts.Eerie",
     "as": "int",
     "context": "Eerie is on 15 cards, and the eerie ability triggers when an enchantment you control enters and when you fully unlock a Room."
   },

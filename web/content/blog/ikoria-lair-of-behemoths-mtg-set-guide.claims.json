@@ -3,157 +3,187 @@
     "text": "259",
     "path": "sets.iko.cards",
     "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "111",
-    "path": "sets.iko.rarity.common",
-    "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "80",
-    "path": "sets.iko.rarity.uncommon",
-    "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "53",
-    "path": "sets.iko.rarity.rare",
-    "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "15",
-    "path": "sets.iko.rarity.mythic",
-    "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "46",
-    "path": "sets.iko.keywords.0.count",
-    "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "30",
-    "path": "sets.iko.layouts.mutate",
-    "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "10",
-    "path": "sets.iko.fixing_spells",
-    "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "5",
-    "path": "sets.iko.basics",
-    "as": "int",
-    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics. Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see. The mutate layout is also 30, which means the keyword and the layout are the same pile. Companion is on 10 cards. 5 basics sit outside the 259. Fight is on 5 cards, well behind cycling."
-  },
-  {
-    "text": "14",
-    "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
-    "as": "int",
-    "context": "Arcane Maelstrom, released 2020-04-17 and commanded by Kalamax, the Stormsire, is green, red, and blue. Players call that Temur. It is not only red and blue. The same release also shipped Enhanced Evolution, Ruthless Regiment, Symbiotic Swarm, and Timeless Wisdom. This page opens Arcane Maelstrom. It draws with 14, ramps with 11, and removes with 7. Removal at 7 matches the precon median of 7. The Scryfall sum is $132.04. The [spellslinger guide](/blog/spellslinger-deck-guide) is the spell plan, and the row is on [commander precon stats](/commander-precons/stats)."
-  },
-  {
-    "text": "11",
-    "path": "decks.mtgjson-ArcaneMaelstrom_C20.ramp_count",
-    "as": "int",
-    "context": "Arcane Maelstrom, released 2020-04-17 and commanded by Kalamax, the Stormsire, is green, red, and blue. Players call that Temur. It is not only red and blue. The same release also shipped Enhanced Evolution, Ruthless Regiment, Symbiotic Swarm, and Timeless Wisdom. This page opens Arcane Maelstrom. It draws with 14, ramps with 11, and removes with 7. Removal at 7 matches the precon median of 7. The Scryfall sum is $132.04. The [spellslinger guide](/blog/spellslinger-deck-guide) is the spell plan, and the row is on [commander precon stats](/commander-precons/stats)."
-  },
-  {
-    "text": "7",
-    "path": "sets.iko.curve_labels.7",
-    "as": "int",
-    "context": "Arcane Maelstrom, released 2020-04-17 and commanded by Kalamax, the Stormsire, is green, red, and blue. Players call that Temur. It is not only red and blue. The same release also shipped Enhanced Evolution, Ruthless Regiment, Symbiotic Swarm, and Timeless Wisdom. This page opens Arcane Maelstrom. It draws with 14, ramps with 11, and removes with 7. Removal at 7 matches the precon median of 7. The Scryfall sum is $132.04. The [spellslinger guide](/blog/spellslinger-deck-guide) is the spell plan, and the row is on [commander precon stats](/commander-precons/stats)."
-  },
-  {
-    "text": "$132.04",
-    "path": "decks.mtgjson-ArcaneMaelstrom_C20.price_usd",
-    "as": "usd",
-    "context": "Arcane Maelstrom, released 2020-04-17 and commanded by Kalamax, the Stormsire, is green, red, and blue. Players call that Temur. It is not only red and blue. The same release also shipped Enhanced Evolution, Ruthless Regiment, Symbiotic Swarm, and Timeless Wisdom. This page opens Arcane Maelstrom. It draws with 14, ramps with 11, and removes with 7. Removal at 7 matches the precon median of 7. The Scryfall sum is $132.04. The [spellslinger guide](/blog/spellslinger-deck-guide) is the spell plan, and the row is on [commander precon stats](/commander-precons/stats)."
-  },
-  {
-    "text": "46",
-    "path": "sets.iko.keywords.0.count",
-    "as": "int",
-    "context": "| Cycling | 46 |"
-  },
-  {
-    "text": "30",
-    "path": "sets.iko.layouts.mutate",
-    "as": "int",
-    "context": "| Mutate | 30 |"
-  },
-  {
-    "text": "10",
-    "path": "sets.iko.fixing_spells",
-    "as": "int",
-    "context": "| Companion | 10 |"
-  },
-  {
-    "text": "5",
-    "path": "sets.iko.basics",
-    "as": "int",
-    "context": "| Fight | 5 |"
-  },
-  {
-    "text": "46",
-    "path": "sets.iko.keywords.0.count",
-    "as": "int",
-    "context": "46 cycling cards against 30 mutate cards is the draft reality. A pack note that leads with mutate is leading with the smaller keyword. Companions are a 10-card list, small enough to name as a cycle rather than as the format. The mutate layout matching the mutate keyword at 30 means there is no hidden pile of mutate cards filed under a different layout. Ordinary cards are 229 of the 259."
-  },
-  {
-    "text": "30",
-    "path": "sets.iko.layouts.mutate",
-    "as": "int",
-    "context": "46 cycling cards against 30 mutate cards is the draft reality. A pack note that leads with mutate is leading with the smaller keyword. Companions are a 10-card list, small enough to name as a cycle rather than as the format. The mutate layout matching the mutate keyword at 30 means there is no hidden pile of mutate cards filed under a different layout. Ordinary cards are 229 of the 259."
-  },
-  {
-    "text": "10",
-    "path": "sets.iko.fixing_spells",
-    "as": "int",
-    "context": "46 cycling cards against 30 mutate cards is the draft reality. A pack note that leads with mutate is leading with the smaller keyword. Companions are a 10-card list, small enough to name as a cycle rather than as the format. The mutate layout matching the mutate keyword at 30 means there is no hidden pile of mutate cards filed under a different layout. Ordinary cards are 229 of the 259."
-  },
-  {
-    "text": "229",
-    "path": "sets.iko.layouts.normal",
-    "as": "int",
-    "context": "46 cycling cards against 30 mutate cards is the draft reality. A pack note that leads with mutate is leading with the smaller keyword. Companions are a 10-card list, small enough to name as a cycle rather than as the format. The mutate layout matching the mutate keyword at 30 means there is no hidden pile of mutate cards filed under a different layout. Ordinary cards are 229 of the 259."
+    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics."
   },
   {
     "text": "259",
     "path": "sets.iko.cards",
     "as": "int",
-    "context": "46 cycling cards against 30 mutate cards is the draft reality. A pack note that leads with mutate is leading with the smaller keyword. Companions are a 10-card list, small enough to name as a cycle rather than as the format. The mutate layout matching the mutate keyword at 30 means there is no hidden pile of mutate cards filed under a different layout. Ordinary cards are 229 of the 259."
+    "context": "5 basics sit outside the 259."
   },
   {
     "text": "111",
     "path": "sets.iko.rarity.common",
     "as": "int",
-    "context": "Commons are 111, more than any other premier sheet in this batch. Rares are 53 and mythics are 15. Uncommons stay at 80."
-  },
-  {
-    "text": "53",
-    "path": "sets.iko.rarity.rare",
-    "as": "int",
-    "context": "Commons are 111, more than any other premier sheet in this batch. Rares are 53 and mythics are 15. Uncommons stay at 80."
-  },
-  {
-    "text": "15",
-    "path": "sets.iko.rarity.mythic",
-    "as": "int",
-    "context": "Commons are 111, more than any other premier sheet in this batch. Rares are 53 and mythics are 15. Uncommons stay at 80."
+    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics."
   },
   {
     "text": "80",
     "path": "sets.iko.rarity.uncommon",
     "as": "int",
-    "context": "Commons are 111, more than any other premier sheet in this batch. Rares are 53 and mythics are 15. Uncommons stay at 80."
+    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics."
+  },
+  {
+    "text": "53",
+    "path": "sets.iko.rarity.rare",
+    "as": "int",
+    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics."
+  },
+  {
+    "text": "15",
+    "path": "sets.iko.rarity.mythic",
+    "as": "int",
+    "context": "In Magic: The Gathering, Ikoria's booster census is 259 cards: 111 commons, 80 uncommons, 53 rares, and 15 mythics."
+  },
+  {
+    "text": "46",
+    "path": "sets.iko.keyword_counts.Cycling",
+    "as": "int",
+    "context": "Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see."
+  },
+  {
+    "text": "30",
+    "path": "sets.iko.keyword_counts.Mutate",
+    "as": "int",
+    "context": "Cycling is on 46 cards and mutate is on 30, so cycling is the larger keyword a drafter will actually see."
+  },
+  {
+    "text": "30",
+    "path": "sets.iko.layouts.mutate",
+    "as": "int",
+    "context": "The mutate layout is also 30, which means the keyword and the layout are the same pile."
+  },
+  {
+    "text": "10",
+    "path": "sets.iko.keyword_counts.Companion",
+    "as": "int",
+    "context": "Companion is on 10 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.iko.basics",
+    "as": "int",
+    "context": "5 basics sit outside the 259."
+  },
+  {
+    "text": "5",
+    "path": "sets.iko.keyword_counts.Fight",
+    "as": "int",
+    "context": "Fight is on 5 cards, well behind cycling."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
+    "as": "int",
+    "context": "It draws with 14, ramps with 11, and removes with 7."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.ramp_count",
+    "as": "int",
+    "context": "It draws with 14, ramps with 11, and removes with 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "as": "int",
+    "context": "It draws with 14, ramps with 11, and removes with 7."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "as": "int",
+    "context": "Removal at 7 matches the precon median of 7."
+  },
+  {
+    "text": "$132.04",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.price_usd",
+    "as": "usd",
+    "context": "The Scryfall sum is $132.04."
+  },
+  {
+    "text": "46",
+    "path": "sets.iko.keyword_counts.Cycling",
+    "as": "int",
+    "context": "| Cycling | 46 |"
+  },
+  {
+    "text": "30",
+    "path": "sets.iko.keyword_counts.Mutate",
+    "as": "int",
+    "context": "| Mutate | 30 |"
+  },
+  {
+    "text": "10",
+    "path": "sets.iko.keyword_counts.Companion",
+    "as": "int",
+    "context": "| Companion | 10 |"
+  },
+  {
+    "text": "5",
+    "path": "sets.iko.keyword_counts.Fight",
+    "as": "int",
+    "context": "| Fight | 5 |"
+  },
+  {
+    "text": "46",
+    "path": "sets.iko.keyword_counts.Cycling",
+    "as": "int",
+    "context": "46 cycling cards against 30 mutate cards is the draft reality."
+  },
+  {
+    "text": "30",
+    "path": "sets.iko.keyword_counts.Mutate",
+    "as": "int",
+    "context": "46 cycling cards against 30 mutate cards is the draft reality."
+  },
+  {
+    "text": "30",
+    "path": "sets.iko.keyword_counts.Mutate",
+    "as": "int",
+    "context": "The mutate layout matching the mutate keyword at 30 means there is no hidden pile of mutate cards filed under a different layout."
+  },
+  {
+    "text": "10",
+    "path": "sets.iko.fixing_spells",
+    "as": "int",
+    "context": "Companions are a 10-card list, small enough to name as a cycle rather than as the format."
+  },
+  {
+    "text": "229",
+    "path": "sets.iko.layouts.normal",
+    "as": "int",
+    "context": "Ordinary cards are 229 of the 259."
+  },
+  {
+    "text": "259",
+    "path": "sets.iko.cards",
+    "as": "int",
+    "context": "Ordinary cards are 229 of the 259."
+  },
+  {
+    "text": "111",
+    "path": "sets.iko.rarity.common",
+    "as": "int",
+    "context": "Commons are 111, more than any other premier sheet in this batch."
+  },
+  {
+    "text": "53",
+    "path": "sets.iko.rarity.rare",
+    "as": "int",
+    "context": "Rares are 53 and mythics are 15."
+  },
+  {
+    "text": "15",
+    "path": "sets.iko.rarity.mythic",
+    "as": "int",
+    "context": "Rares are 53 and mythics are 15."
+  },
+  {
+    "text": "80",
+    "path": "sets.iko.rarity.uncommon",
+    "as": "int",
+    "context": "Uncommons stay at 80."
   },
   {
     "text": "35",
@@ -201,55 +231,55 @@
     "text": "57",
     "path": "sets.iko.color.multicolor",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "Multicolor at 57 is the largest bucket."
   },
   {
     "text": "34",
     "path": "sets.iko.color.blue",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "The mono colors are nearly tied, 34 or 35."
   },
   {
     "text": "35",
     "path": "sets.iko.color.red",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "The mono colors are nearly tied, 34 or 35."
   },
   {
     "text": "29",
     "path": "sets.iko.color.colorless",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "Colorless is 29."
   },
   {
     "text": "25",
     "path": "sets.iko.fixing",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "Fixing is 25 cards and 15 of them are lands."
   },
   {
     "text": "15",
     "path": "sets.iko.fixing_lands",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "Fixing is 25 cards and 15 of them are lands."
   },
   {
     "text": "33",
     "path": "sets.iko.removal",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "Removal on the sheet is 33, with 12 commons."
   },
   {
     "text": "12",
     "path": "sets.iko.removal_commons",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "Removal on the sheet is 33, with 12 commons."
   },
   {
     "text": "2",
     "path": "sets.iko.curve_labels.2",
     "as": "int",
-    "context": "Multicolor at 57 is the largest bucket. The mono colors are nearly tied, 34 or 35. Colorless is 29. This is a multicolor set, not a colorless-artifact set. Fixing is 25 cards and 15 of them are lands. Removal on the sheet is 33, with 12 commons. Go for Blood is a common that both cycles and removes. Drannith Healer is a common cycling card at mana value 2."
+    "context": "Drannith Healer is a common cycling card at mana value 2."
   },
   {
     "text": "1",
@@ -339,359 +369,431 @@
     "text": "180",
     "path": "sets.iko.curve_cards",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
+    "context": "The spell pile is 180 commons and uncommons that are not lands."
   },
   {
     "text": "2",
     "path": "sets.iko.curve_labels.2",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
+    "context": "Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48."
   },
   {
     "text": "3",
     "path": "sets.iko.curve_labels.3",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
+    "context": "Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48."
   },
   {
     "text": "52",
     "path": "sets.iko.curve.3",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
+    "context": "Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48."
   },
   {
     "text": "48",
     "path": "sets.iko.curve.2",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
+    "context": "Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48."
   },
   {
     "text": "7",
     "path": "sets.iko.curve_labels.7",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
+    "context": "The 7 column is 4 spells."
   },
   {
     "text": "4",
     "path": "sets.iko.curve.7",
     "as": "int",
-    "context": "The spell pile is 180 commons and uncommons that are not lands. Unlike the premier sheets that peak at mana value 2, this sheet peaks at 3, with 52 spells, and mana value 2 has 48. The 7 column is 4 spells."
+    "context": "The 7 column is 4 spells."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.land_count",
     "as": "int",
-    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal. Lands match the median of 38 in the [precon census](/blog/precon-lands-ramp-draw). Removal matches the median of 7. Ramp at 11 is just over the median of 10. Draw at 14 is over the median of 10. The $132.04 sum includes every card that had a nonfoil price. The deck block is the MTGJSON price."
+    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "Lands match the median of 38 in the [precon census](/blog/precon-lands-ramp-draw)."
   },
   {
     "text": "11",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.ramp_count",
     "as": "int",
-    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal. Lands match the median of 38 in the [precon census](/blog/precon-lands-ramp-draw). Removal matches the median of 7. Ramp at 11 is just over the median of 10. Draw at 14 is over the median of 10. The $132.04 sum includes every card that had a nonfoil price. The deck block is the MTGJSON price."
+    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.ramp_count",
+    "as": "int",
+    "context": "Ramp at 11 is just over the median of 10."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
     "as": "int",
-    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal. Lands match the median of 38 in the [precon census](/blog/precon-lands-ramp-draw). Removal matches the median of 7. Ramp at 11 is just over the median of 10. Draw at 14 is over the median of 10. The $132.04 sum includes every card that had a nonfoil price. The deck block is the MTGJSON price."
+    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
+    "as": "int",
+    "context": "Draw at 14 is over the median of 10."
   },
   {
     "text": "7",
-    "path": "sets.iko.curve_labels.7",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
     "as": "int",
-    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal. Lands match the median of 38 in the [precon census](/blog/precon-lands-ramp-draw). Removal matches the median of 7. Ramp at 11 is just over the median of 10. Draw at 14 is over the median of 10. The $132.04 sum includes every card that had a nonfoil price. The deck block is the MTGJSON price."
+    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "as": "int",
+    "context": "Removal matches the median of 7."
   },
   {
     "text": "10",
-    "path": "sets.iko.fixing_spells",
+    "path": "summary.ramp.median",
     "as": "int",
-    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal. Lands match the median of 38 in the [precon census](/blog/precon-lands-ramp-draw). Removal matches the median of 7. Ramp at 11 is just over the median of 10. Draw at 14 is over the median of 10. The $132.04 sum includes every card that had a nonfoil price. The deck block is the MTGJSON price."
+    "context": "Ramp at 11 is just over the median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Draw at 14 is over the median of 10."
   },
   {
     "text": "$132.04",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.price_usd",
     "as": "usd",
-    "context": "Arcane Maelstrom plays 38 lands, 11 ramp, 14 draw, and 7 removal. Lands match the median of 38 in the [precon census](/blog/precon-lands-ramp-draw). Removal matches the median of 7. Ramp at 11 is just over the median of 10. Draw at 14 is over the median of 10. The $132.04 sum includes every card that had a nonfoil price. The deck block is the MTGJSON price."
+    "context": "The $132.04 sum includes every card that had a nonfoil price."
   },
   {
     "text": "30",
-    "path": "sets.iko.layouts.mutate",
+    "path": "sets.iko.keyword_counts.Mutate",
     "as": "int",
-    "context": "The 30 mutate cards are a count of the booster sheet. They are not a count of cards in Arcane Maelstrom. Adding them to the precon would change the list, and the published 7 removal is the list as printed. Draw at 14 is how many cards the census called draw. It is not a cycling total."
+    "context": "The 30 mutate cards are a count of the booster sheet."
   },
   {
     "text": "7",
-    "path": "sets.iko.curve_labels.7",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
     "as": "int",
-    "context": "The 30 mutate cards are a count of the booster sheet. They are not a count of cards in Arcane Maelstrom. Adding them to the precon would change the list, and the published 7 removal is the list as printed. Draw at 14 is how many cards the census called draw. It is not a cycling total."
+    "context": "Adding them to the precon would change the list, and the published 7 removal is the list as printed."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
     "as": "int",
-    "context": "The 30 mutate cards are a count of the booster sheet. They are not a count of cards in Arcane Maelstrom. Adding them to the precon would change the list, and the published 7 removal is the list as printed. Draw at 14 is how many cards the census called draw. It is not a cycling total."
+    "context": "Draw at 14 is how many cards the census called draw."
   },
   {
     "text": "46",
-    "path": "sets.iko.keywords.0.count",
+    "path": "sets.iko.keyword_counts.Cycling",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards."
+  },
+  {
+    "text": "46",
+    "path": "sets.iko.keyword_counts.Cycling",
+    "as": "int",
+    "context": "This page does not split that 46 by rarity."
   },
   {
     "text": "111",
     "path": "sets.iko.rarity.common",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "The common count is 111."
   },
   {
     "text": "3",
     "path": "sets.iko.curve_labels.3",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Common and uncommon spells at mana value 3: 52."
   },
   {
     "text": "52",
     "path": "sets.iko.curve.3",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Common and uncommon spells at mana value 3: 52."
   },
   {
     "text": "30",
-    "path": "sets.iko.layouts.mutate",
+    "path": "sets.iko.keyword_counts.Mutate",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Mutate is on 30 cards."
   },
   {
     "text": "10",
     "path": "sets.iko.fixing_spells",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Companions are on 10 cards."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Arcane Maelstrom has 14 draw spells and 7 removal spells."
   },
   {
     "text": "7",
-    "path": "sets.iko.curve_labels.7",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Arcane Maelstrom has 14 draw spells and 7 removal spells."
   },
   {
     "text": "$132.04",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.price_usd",
     "as": "usd",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Arcane Maelstrom's nonfoil sum is $132.04."
   },
   {
     "text": "15",
     "path": "sets.iko.fixing_lands",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Fixing lands are 15."
   },
   {
     "text": "57",
     "path": "sets.iko.color.multicolor",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Multicolor cards are 57."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.land_count",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "The precon plays 38 lands."
   },
   {
     "text": "180",
     "path": "sets.iko.curve_cards",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180."
   },
   {
     "text": "1",
-    "path": "sets.iko.per_oracle",
+    "path": "sets.iko.curve_labels.1",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "23",
     "path": "sets.iko.curve.1",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "2",
     "path": "sets.iko.curve_labels.2",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "48",
     "path": "sets.iko.curve.2",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "3",
     "path": "sets.iko.curve_labels.3",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "52",
     "path": "sets.iko.curve.3",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "4",
-    "path": "sets.iko.curve.7",
+    "path": "sets.iko.curve_labels.4",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "29",
     "path": "sets.iko.color.colorless",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
+  },
+  {
+    "text": "5",
+    "path": "sets.iko.curve_labels.5",
+    "as": "int",
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "5",
     "path": "sets.iko.basics",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Basics are 5."
+  },
+  {
+    "text": "5",
+    "path": "sets.iko.keyword_counts.Fight",
+    "as": "int",
+    "context": "Fight is on 5 cards."
   },
   {
     "text": "15",
     "path": "sets.iko.fixing_lands",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "6",
     "path": "sets.iko.curve_labels.6",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "9",
     "path": "sets.iko.curve.6",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
   {
     "text": "7",
     "path": "sets.iko.curve_labels.7",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "as": "int",
+    "context": "Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7."
   },
   {
     "text": "33",
     "path": "sets.iko.removal",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "The sheet's removal total is 33, including 12 commons among those cards."
   },
   {
     "text": "12",
     "path": "sets.iko.removal_commons",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "The sheet's removal total is 33, including 12 commons among those cards."
   },
   {
     "text": "229",
     "path": "sets.iko.layouts.normal",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "The ordinary layout is 229 cards."
   },
   {
     "text": "30",
     "path": "sets.iko.layouts.mutate",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "The mutate layout is 30."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.land_count",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7."
   },
   {
     "text": "11",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.ramp_count",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7."
   },
   {
     "text": "35",
     "path": "sets.iko.color.red",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "White is 35."
+  },
+  {
+    "text": "35",
+    "path": "sets.iko.color.red",
+    "as": "int",
+    "context": "Red is 35."
+  },
+  {
+    "text": "35",
+    "path": "sets.iko.color.red",
+    "as": "int",
+    "context": "Green is 35."
   },
   {
     "text": "34",
     "path": "sets.iko.color.blue",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Blue is 34."
+  },
+  {
+    "text": "34",
+    "path": "sets.iko.color.blue",
+    "as": "int",
+    "context": "Black is 34."
   },
   {
     "text": "57",
     "path": "sets.iko.color.multicolor",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Multicolor is 57."
   },
   {
     "text": "0",
-    "path": "sets.iko.modal_uncommon_spells",
+    "path": "sets.iko.outside_booster",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Outside-booster cards are 0."
   },
   {
     "text": "46",
-    "path": "sets.iko.keywords.0.count",
+    "path": "sets.iko.keyword_counts.Cycling",
     "as": "int",
-    "context": "- Leading with mutate. The cycling keyword total is 46. Mutate is on 30."
+    "context": "The cycling keyword total is 46."
   },
   {
     "text": "30",
-    "path": "sets.iko.layouts.mutate",
+    "path": "sets.iko.keyword_counts.Mutate",
     "as": "int",
-    "context": "- Leading with mutate. The cycling keyword total is 46. Mutate is on 30."
+    "context": "Mutate is on 30."
   },
   {
     "text": "10",
     "path": "sets.iko.fixing_spells",
     "as": "int",
-    "context": "- Treating the 10 companions as the format. They are a short list next to cycling."
+    "context": "- Treating the 10 companions as the format."
   },
   {
     "text": "53",
     "path": "sets.iko.rarity.rare",
     "as": "int",
-    "context": "- Rounding the rare slot. This sheet has 53 rares and 15 mythics."
+    "context": "This sheet has 53 rares and 15 mythics."
   },
   {
     "text": "15",
     "path": "sets.iko.rarity.mythic",
     "as": "int",
-    "context": "- Rounding the rare slot. This sheet has 53 rares and 15 mythics."
+    "context": "This sheet has 53 rares and 15 mythics."
   },
   {
     "text": "7",
     "path": "sets.iko.curve_labels.7",
     "as": "int",
-    "context": "- Calling Arcane Maelstrom removal-light. It has 7, which is the median, not a sparse box."
+    "context": "It has 7, which is the median, not a sparse box."
   },
   {
     "text": "30",
-    "path": "sets.iko.layouts.mutate",
+    "path": "sets.iko.keyword_counts.Mutate",
     "as": "int",
     "context": "### Do the 30 mutate cards include the keyword and the layout twice?"
   },
@@ -699,7 +801,7 @@
     "text": "30",
     "path": "sets.iko.layouts.mutate",
     "as": "int",
-    "context": "No. The keyword count is 30 and the layout count is 30. They agree on this bulk. A card is not added twice inside the keyword total."
+    "context": "The keyword count is 30 and the layout count is 30."
   },
   {
     "text": "111",
@@ -711,13 +813,19 @@
     "text": "111",
     "path": "sets.iko.rarity.common",
     "as": "int",
-    "context": "Alternate printings that share an oracle id are collapsed, and the remaining commons are 111. Cycling is a separate count, 46 cards across the whole census. Rarity is not broken out for that 46."
+    "context": "Alternate printings that share an oracle id are collapsed, and the remaining commons are 111."
   },
   {
     "text": "46",
-    "path": "sets.iko.keywords.0.count",
+    "path": "sets.iko.keyword_counts.Cycling",
     "as": "int",
-    "context": "Alternate printings that share an oracle id are collapsed, and the remaining commons are 111. Cycling is a separate count, 46 cards across the whole census. Rarity is not broken out for that 46."
+    "context": "Cycling is a separate count, 46 cards across the whole census."
+  },
+  {
+    "text": "46",
+    "path": "sets.iko.keyword_counts.Cycling",
+    "as": "int",
+    "context": "Rarity is not broken out for that 46."
   },
   {
     "text": "$132.04",
@@ -729,24 +837,24 @@
     "text": "$132.04",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.price_usd",
     "as": "usd",
-    "context": "No. $132.04 adds the cheapest English nonfoil Scryfall price for each card in Arcane Maelstrom on 2026-11-01. The deck block is the MTGJSON price."
+    "context": "$132.04 adds the cheapest English nonfoil Scryfall price for each card in Arcane Maelstrom on 2026-11-01."
   },
   {
     "text": "5",
     "path": "sets.iko.basics",
     "as": "int",
-    "context": "The Scryfall default-cards bulk of 2026-11-01, English paper, booster printings only, a single row per oracle id. Basics, 5 of them, are excluded from the 259. Outside-booster cards besides that are 0. MTGJSON supplied Arcane Maelstrom. Ramp, draw, and removal are the precon census rules. Cycling outranking mutate is the sort order of the keyword counts, not a model. The [method page](/method) has the removal definition."
+    "context": "Basics, 5 of them, are excluded from the 259."
   },
   {
     "text": "259",
     "path": "sets.iko.cards",
     "as": "int",
-    "context": "The Scryfall default-cards bulk of 2026-11-01, English paper, booster printings only, a single row per oracle id. Basics, 5 of them, are excluded from the 259. Outside-booster cards besides that are 0. MTGJSON supplied Arcane Maelstrom. Ramp, draw, and removal are the precon census rules. Cycling outranking mutate is the sort order of the keyword counts, not a model. The [method page](/method) has the removal definition."
+    "context": "Basics, 5 of them, are excluded from the 259."
   },
   {
     "text": "0",
     "path": "sets.iko.curve.0",
     "as": "int",
-    "context": "The Scryfall default-cards bulk of 2026-11-01, English paper, booster printings only, a single row per oracle id. Basics, 5 of them, are excluded from the 259. Outside-booster cards besides that are 0. MTGJSON supplied Arcane Maelstrom. Ramp, draw, and removal are the precon census rules. Cycling outranking mutate is the sort order of the keyword counts, not a model. The [method page](/method) has the removal definition."
+    "context": "Outside-booster cards besides that are 0."
   }
 ]

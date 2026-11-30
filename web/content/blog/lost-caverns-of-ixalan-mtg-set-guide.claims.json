@@ -3,97 +3,109 @@
     "text": "286",
     "path": "sets.lci.cards",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards."
+  },
+  {
+    "text": "286",
+    "path": "sets.lci.cards",
+    "as": "int",
+    "context": "5 basics sit outside the 286."
   },
   {
     "text": "108",
     "path": "sets.lci.rarity.common",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics."
   },
   {
     "text": "92",
     "path": "sets.lci.rarity.uncommon",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics."
   },
   {
     "text": "64",
     "path": "sets.lci.rarity.rare",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics."
   },
   {
     "text": "22",
     "path": "sets.lci.rarity.mythic",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics."
+  },
+  {
+    "text": "22",
+    "path": "sets.lci.keyword_counts.Discover",
+    "as": "int",
+    "context": "Discover is on 22, craft on 19, and descend on 16."
   },
   {
     "text": "5",
     "path": "sets.lci.basics",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "5 basics sit outside the 286."
   },
   {
     "text": "25",
-    "path": "sets.lci.keywords.0.count",
+    "path": "sets.lci.keyword_counts.Explore",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Explore, the largest non-evergreen keyword, is on 25 cards."
   },
   {
     "text": "19",
-    "path": "sets.lci.keywords.2.count",
+    "path": "sets.lci.keyword_counts.Craft",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Discover is on 22, craft on 19, and descend on 16."
   },
   {
     "text": "16",
-    "path": "sets.lci.curve.5",
+    "path": "sets.lci.keyword_counts.Descend",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Discover is on 22, craft on 19, and descend on 16."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Transform is a layout on 35 cards."
   },
   {
     "text": "45",
     "path": "sets.lci.color.green",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Green is 45."
   },
   {
     "text": "41",
     "path": "sets.lci.color.colorless",
     "as": "int",
-    "context": "In Magic: The Gathering, the Lost Caverns of Ixalan booster census is 286 cards. Rarity is 108 commons, 92 uncommons, 64 rares, and 22 mythics. 5 basics sit outside the 286. Explore, the largest non-evergreen keyword, is on 25 cards. Discover is on 22, craft on 19, and descend on 16. Transform is a layout on 35 cards. Those are the double-faced cards, not another keyword next to descend. Green is 45. Colorless is 41."
+    "context": "Colorless is 41."
   },
   {
     "text": "14",
-    "path": "sets.lci.fixing_spells",
+    "path": "decks.mtgjson-VelociRampTor_LCC.ramp_count",
     "as": "int",
-    "context": "The 2023-11-17 Commander release in this snapshot is Veloci-Ramp-Tor, Blood Rites, Explorers of the Deep, and Ahoy Mateys. This page opens Veloci-Ramp-Tor and Blood Rites. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, is green, red, and white. It ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, is black and white. It ramps with 8 and draws with 9. Both rows are on the [commander precon stats](/commander-precons/stats) table. Ramp is scored the way the [precon land census](/blog/precon-lands-ramp-draw) scores it."
+    "context": "It ramps with 14 cards and draws with 7."
   },
   {
     "text": "7",
     "path": "decks.mtgjson-VelociRampTor_LCC.draw_count",
     "as": "int",
-    "context": "The 2023-11-17 Commander release in this snapshot is Veloci-Ramp-Tor, Blood Rites, Explorers of the Deep, and Ahoy Mateys. This page opens Veloci-Ramp-Tor and Blood Rites. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, is green, red, and white. It ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, is black and white. It ramps with 8 and draws with 9. Both rows are on the [commander precon stats](/commander-precons/stats) table. Ramp is scored the way the [precon land census](/blog/precon-lands-ramp-draw) scores it."
+    "context": "It ramps with 14 cards and draws with 7."
   },
   {
     "text": "8",
     "path": "decks.mtgjson-BloodRites_LCC.ramp_count",
     "as": "int",
-    "context": "The 2023-11-17 Commander release in this snapshot is Veloci-Ramp-Tor, Blood Rites, Explorers of the Deep, and Ahoy Mateys. This page opens Veloci-Ramp-Tor and Blood Rites. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, is green, red, and white. It ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, is black and white. It ramps with 8 and draws with 9. Both rows are on the [commander precon stats](/commander-precons/stats) table. Ramp is scored the way the [precon land census](/blog/precon-lands-ramp-draw) scores it."
+    "context": "It ramps with 8 and draws with 9."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-BloodRites_LCC.draw_count",
     "as": "int",
-    "context": "The 2023-11-17 Commander release in this snapshot is Veloci-Ramp-Tor, Blood Rites, Explorers of the Deep, and Ahoy Mateys. This page opens Veloci-Ramp-Tor and Blood Rites. Veloci-Ramp-Tor, led by Pantlaza, Sun-Favored, is green, red, and white. It ramps with 14 cards and draws with 7. Blood Rites, led by Clavileño, First of the Blessed, is black and white. It ramps with 8 and draws with 9. Both rows are on the [commander precon stats](/commander-precons/stats) table. Ramp is scored the way the [precon land census](/blog/precon-lands-ramp-draw) scores it."
+    "context": "It ramps with 8 and draws with 9."
   },
   {
     "text": "35",
@@ -147,31 +159,31 @@
     "text": "45",
     "path": "sets.lci.color.green",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color."
   },
   {
     "text": "41",
     "path": "sets.lci.color.colorless",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
+    "context": "Colorless is 41, smaller than each mono color."
   },
   {
     "text": "26",
     "path": "sets.lci.color.multicolor",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
+    "context": "Multicolor is 26."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
+    "context": "The transform layout covers 35 cards."
   },
   {
     "text": "1",
-    "path": "sets.lci.per_oracle",
+    "path": "sets.lci.layouts.adventure",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
+    "context": "An adventure layout shows up on 1 card."
   },
   {
     "text": "1",
@@ -261,451 +273,469 @@
     "text": "189",
     "path": "sets.lci.curve_cards",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "Commons and uncommons that are not lands: 189 spells."
   },
   {
     "text": "2",
     "path": "sets.lci.curve_labels.2",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "The spike is mana value 2, with 63 spells."
   },
   {
     "text": "63",
     "path": "sets.lci.curve.2",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "The spike is mana value 2, with 63 spells."
   },
   {
     "text": "6",
     "path": "sets.lci.curve_labels.6",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "Mana value 6 still has 11, so the top of the common-uncommon pile is not empty."
   },
   {
     "text": "11",
     "path": "sets.lci.curve.6",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "Mana value 6 still has 11, so the top of the common-uncommon pile is not empty."
   },
   {
     "text": "26",
     "path": "sets.lci.removal",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "Removal on the whole sheet is 26 cards, and 10 of those are commons."
   },
   {
     "text": "10",
     "path": "sets.lci.removal_commons",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "Removal on the whole sheet is 26 cards, and 10 of those are commons."
+  },
+  {
+    "text": "10",
+    "path": "sets.lci.removal_commons",
+    "as": "int",
+    "context": "Fixing is 24 cards, and 10 of those are lands."
   },
   {
     "text": "1",
-    "path": "sets.lci.per_oracle",
+    "path": "sets.lci.curve_labels.1",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "Miner's Guidewing is a common explore card at mana value 1."
   },
   {
     "text": "24",
     "path": "sets.lci.fixing",
     "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
+    "context": "Fixing is 24 cards, and 10 of those are lands."
   },
   {
     "text": "25",
-    "path": "sets.lci.keywords.0.count",
+    "path": "sets.lci.keyword_counts.Explore",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
+    "context": "Explore is on 25 cards."
   },
   {
     "text": "22",
-    "path": "sets.lci.rarity.mythic",
+    "path": "sets.lci.keyword_counts.Discover",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
+    "context": "Discover is on 22."
   },
   {
     "text": "19",
-    "path": "sets.lci.keywords.2.count",
+    "path": "sets.lci.keyword_counts.Craft",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
+    "context": "Craft is on 19."
   },
   {
     "text": "16",
-    "path": "sets.lci.curve.5",
+    "path": "sets.lci.keyword_counts.Descend",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
+    "context": "Descend is on 16."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
+    "context": "A card can carry any of those and also be in the 35 transform layouts."
   },
   {
     "text": "250",
     "path": "sets.lci.layouts.normal",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
+    "context": "The ordinary layout is still 250 of the 286."
   },
   {
     "text": "286",
     "path": "sets.lci.cards",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
+    "context": "The ordinary layout is still 250 of the 286."
   },
   {
     "text": "15",
-    "path": "sets.lci.keywords.4.count",
+    "path": "sets.lci.keyword_counts.Treasure",
     "as": "int",
-    "context": "Explore is on 25 cards. Discover is on 22. Craft is on 19. Descend is on 16. A card can carry any of those and also be in the 35 transform layouts. Adding the keyword counts to the transform count double-counts any card that has both a keyword and a transform face. The ordinary layout is still 250 of the 286. Treasure, the next keyword down, is on 15 cards."
+    "context": "Treasure, the next keyword down, is on 15 cards."
   },
   {
     "text": "108",
     "path": "sets.lci.rarity.common",
     "as": "int",
-    "context": "The 108 commons are more than the 92 uncommons. This sheet did not invert that pair the way a later mystery set did. Rares are 64 and mythics are 22, so the rare slot is wide for a draft sheet."
+    "context": "The 108 commons are more than the 92 uncommons."
   },
   {
     "text": "92",
     "path": "sets.lci.rarity.uncommon",
     "as": "int",
-    "context": "The 108 commons are more than the 92 uncommons. This sheet did not invert that pair the way a later mystery set did. Rares are 64 and mythics are 22, so the rare slot is wide for a draft sheet."
+    "context": "The 108 commons are more than the 92 uncommons."
   },
   {
     "text": "64",
     "path": "sets.lci.rarity.rare",
     "as": "int",
-    "context": "The 108 commons are more than the 92 uncommons. This sheet did not invert that pair the way a later mystery set did. Rares are 64 and mythics are 22, so the rare slot is wide for a draft sheet."
+    "context": "Rares are 64 and mythics are 22, so the rare slot is wide for a draft sheet."
   },
   {
     "text": "22",
     "path": "sets.lci.rarity.mythic",
     "as": "int",
-    "context": "The 108 commons are more than the 92 uncommons. This sheet did not invert that pair the way a later mystery set did. Rares are 64 and mythics are 22, so the rare slot is wide for a draft sheet."
+    "context": "Rares are 64 and mythics are 22, so the rare slot is wide for a draft sheet."
   },
   {
     "text": "39",
     "path": "decks.mtgjson-VelociRampTor_LCC.land_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal."
   },
   {
     "text": "14",
-    "path": "sets.lci.fixing_spells",
+    "path": "decks.mtgjson-VelociRampTor_LCC.ramp_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-VelociRampTor_LCC.ramp_count",
+    "as": "int",
+    "context": "14 ramp cards makes it a dedicated ramp deck."
   },
   {
     "text": "7",
     "path": "decks.mtgjson-VelociRampTor_LCC.draw_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-VelociRampTor_LCC.removal_count",
     "as": "int",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
+    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal."
   },
   {
     "text": "$107.34",
     "path": "decks.mtgjson-VelociRampTor_LCC.price_usd",
     "as": "usd",
-    "context": "Veloci-Ramp-Tor plays 39 lands, 14 ramp, 7 draw, and 9 removal. The Scryfall sum is $107.34, and the list had a price on every card. 14 ramp cards makes it a dedicated ramp deck. The [ramp guide](/blog/mtg-ramp-deck-guide) is the general version of it. The deck block is the MTGJSON price."
+    "context": "The Scryfall sum is $107.34, and the list had a price on every card."
   },
   {
     "text": "37",
     "path": "decks.mtgjson-BloodRites_LCC.land_count",
     "as": "int",
-    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal. The Scryfall sum is $135.91, also complete. The vampire list costs more and ramps less. 8 ramp against 14 is the comparison. Draw flips the other way: 9 on Blood Rites, 7 on Veloci-Ramp-Tor. Removal is close, 8 against 9. If a table story says both cavern precons are the same product with different sleeves, the ramp column disagrees."
+    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal."
   },
   {
     "text": "8",
     "path": "decks.mtgjson-BloodRites_LCC.ramp_count",
     "as": "int",
-    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal. The Scryfall sum is $135.91, also complete. The vampire list costs more and ramps less. 8 ramp against 14 is the comparison. Draw flips the other way: 9 on Blood Rites, 7 on Veloci-Ramp-Tor. Removal is close, 8 against 9. If a table story says both cavern precons are the same product with different sleeves, the ramp column disagrees."
+    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-BloodRites_LCC.ramp_count",
+    "as": "int",
+    "context": "8 ramp against 14 is the comparison."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-BloodRites_LCC.removal_count",
+    "as": "int",
+    "context": "Removal is close, 8 against 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-BloodRites_LCC.draw_count",
+    "as": "int",
+    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-VelociRampTor_LCC.removal_count",
     "as": "int",
-    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal. The Scryfall sum is $135.91, also complete. The vampire list costs more and ramps less. 8 ramp against 14 is the comparison. Draw flips the other way: 9 on Blood Rites, 7 on Veloci-Ramp-Tor. Removal is close, 8 against 9. If a table story says both cavern precons are the same product with different sleeves, the ramp column disagrees."
+    "context": "Draw flips the other way: 9 on Blood Rites, 7 on Veloci-Ramp-Tor."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-VelociRampTor_LCC.removal_count",
+    "as": "int",
+    "context": "Removal is close, 8 against 9."
   },
   {
     "text": "$135.91",
     "path": "decks.mtgjson-BloodRites_LCC.price_usd",
     "as": "usd",
-    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal. The Scryfall sum is $135.91, also complete. The vampire list costs more and ramps less. 8 ramp against 14 is the comparison. Draw flips the other way: 9 on Blood Rites, 7 on Veloci-Ramp-Tor. Removal is close, 8 against 9. If a table story says both cavern precons are the same product with different sleeves, the ramp column disagrees."
+    "context": "The Scryfall sum is $135.91, also complete."
   },
   {
     "text": "14",
     "path": "sets.lci.fixing_spells",
     "as": "int",
-    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal. The Scryfall sum is $135.91, also complete. The vampire list costs more and ramps less. 8 ramp against 14 is the comparison. Draw flips the other way: 9 on Blood Rites, 7 on Veloci-Ramp-Tor. Removal is close, 8 against 9. If a table story says both cavern precons are the same product with different sleeves, the ramp column disagrees."
+    "context": "8 ramp against 14 is the comparison."
   },
   {
     "text": "7",
     "path": "decks.mtgjson-VelociRampTor_LCC.draw_count",
     "as": "int",
-    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal. The Scryfall sum is $135.91, also complete. The vampire list costs more and ramps less. 8 ramp against 14 is the comparison. Draw flips the other way: 9 on Blood Rites, 7 on Veloci-Ramp-Tor. Removal is close, 8 against 9. If a table story says both cavern precons are the same product with different sleeves, the ramp column disagrees."
+    "context": "Draw flips the other way: 9 on Blood Rites, 7 on Veloci-Ramp-Tor."
   },
   {
     "text": "2",
     "path": "sets.lci.curve_labels.2",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "Common and uncommon spells at mana value 2: 63."
   },
   {
     "text": "63",
     "path": "sets.lci.curve.2",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "Common and uncommon spells at mana value 2: 63."
   },
   {
     "text": "22",
-    "path": "sets.lci.rarity.mythic",
+    "path": "sets.lci.keyword_counts.Discover",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
-  },
-  {
-    "text": "45",
-    "path": "sets.lci.color.green",
-    "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
-  },
-  {
-    "text": "41",
-    "path": "sets.lci.color.colorless",
-    "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "Discover is on 22 cards."
   },
   {
     "text": "14",
-    "path": "sets.lci.fixing_spells",
+    "path": "decks.mtgjson-VelociRampTor_LCC.ramp_count",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "Veloci-Ramp-Tor ramps with 14."
   },
   {
     "text": "26",
     "path": "sets.lci.removal",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "The booster's removal is 26 cards, 10 of them commons."
   },
   {
     "text": "10",
     "path": "sets.lci.removal_commons",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "The booster's removal is 26 cards, 10 of them commons."
   },
   {
     "text": "7",
     "path": "sets.lci.curve_labels.7",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "Common and uncommon spells at mana value 7: 3."
   },
   {
     "text": "3",
     "path": "sets.lci.curve.7",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "Common and uncommon spells at mana value 7: 3."
   },
   {
     "text": "8",
     "path": "decks.mtgjson-BloodRites_LCC.ramp_count",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "Blood Rites ramps with 8 and sums to $135.91."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-BloodRites_LCC.removal_count",
+    "as": "int",
+    "context": "Blood Rites plays 37 lands, draws with 9, and removes with 8."
   },
   {
     "text": "$135.91",
     "path": "decks.mtgjson-BloodRites_LCC.price_usd",
     "as": "usd",
-    "context": "Common and uncommon spells at mana value 2: 63. Discover is on 22 cards. Green is 45. Colorless is 41. Veloci-Ramp-Tor ramps with 14. The booster's removal is 26 cards, 10 of them commons. Common and uncommon spells at mana value 7: 3. Blood Rites ramps with 8 and sums to $135.91."
+    "context": "Blood Rites ramps with 8 and sums to $135.91."
   },
   {
     "text": "44",
     "path": "sets.lci.color.white",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44."
+  },
+  {
+    "text": "44",
+    "path": "sets.lci.color.white",
+    "as": "int",
+    "context": "Black is 44."
   },
   {
     "text": "43",
     "path": "sets.lci.color.red",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Blue is 43."
+  },
+  {
+    "text": "43",
+    "path": "sets.lci.color.red",
+    "as": "int",
+    "context": "Red is 43."
   },
   {
     "text": "250",
     "path": "sets.lci.layouts.normal",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "The ordinary layout is 250 cards."
   },
   {
     "text": "15",
-    "path": "sets.lci.keywords.4.count",
+    "path": "sets.lci.keyword_counts.Treasure",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Treasure is on 15 cards."
   },
   {
     "text": "24",
     "path": "sets.lci.fixing",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "The fixing total is 24, with 10 lands in it."
+  },
+  {
+    "text": "24",
+    "path": "sets.lci.fixing",
+    "as": "int",
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "10",
     "path": "sets.lci.fixing_lands",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "The fixing total is 24, with 10 lands in it."
   },
   {
     "text": "189",
     "path": "sets.lci.curve_cards",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Common and uncommon spells total 189."
   },
   {
     "text": "1",
-    "path": "sets.lci.per_oracle",
+    "path": "sets.lci.curve_labels.1",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "30",
     "path": "sets.lci.curve.1",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "2",
     "path": "sets.lci.curve_labels.2",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "63",
     "path": "sets.lci.curve.2",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "3",
-    "path": "sets.lci.curve.7",
+    "path": "sets.lci.curve_labels.3",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "42",
     "path": "sets.lci.curve.3",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "4",
     "path": "sets.lci.curve_labels.4",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "5",
-    "path": "sets.lci.basics",
+    "path": "sets.lci.curve_labels.5",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "16",
     "path": "sets.lci.curve.5",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "6",
     "path": "sets.lci.curve_labels.6",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "11",
     "path": "sets.lci.curve.6",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "7",
     "path": "sets.lci.curve_labels.7",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
-  },
-  {
-    "text": "41",
-    "path": "sets.lci.color.colorless",
-    "as": "int",
-    "context": "- Calling colorless the biggest bucket. Colorless is 41. Green is 45. Multicolor is 26."
-  },
-  {
-    "text": "45",
-    "path": "sets.lci.color.green",
-    "as": "int",
-    "context": "- Calling colorless the biggest bucket. Colorless is 41. Green is 45. Multicolor is 26."
-  },
-  {
-    "text": "26",
-    "path": "sets.lci.color.multicolor",
-    "as": "int",
-    "context": "- Calling colorless the biggest bucket. Colorless is 41. Green is 45. Multicolor is 26."
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "22",
     "path": "sets.lci.rarity.mythic",
     "as": "int",
-    "context": "- Folding discover, explore, craft, and descend into a single mechanic. The counts are 22, 25, 19, and 16."
+    "context": "The counts are 22, 25, 19, and 16."
   },
   {
     "text": "25",
-    "path": "sets.lci.keywords.0.count",
+    "path": "sets.lci.keyword_counts.Explore",
     "as": "int",
-    "context": "- Folding discover, explore, craft, and descend into a single mechanic. The counts are 22, 25, 19, and 16."
+    "context": "The counts are 22, 25, 19, and 16."
   },
   {
     "text": "19",
-    "path": "sets.lci.keywords.2.count",
+    "path": "sets.lci.keyword_counts.Craft",
     "as": "int",
-    "context": "- Folding discover, explore, craft, and descend into a single mechanic. The counts are 22, 25, 19, and 16."
+    "context": "The counts are 22, 25, 19, and 16."
   },
   {
     "text": "16",
     "path": "sets.lci.curve.5",
     "as": "int",
-    "context": "- Folding discover, explore, craft, and descend into a single mechanic. The counts are 22, 25, 19, and 16."
+    "context": "The counts are 22, 25, 19, and 16."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "- Using the transform layout as a fifth keyword. It is 35 cards of layout, and some of them also have a keyword."
+    "context": "It is 35 cards of layout, and some of them also have a keyword."
   },
   {
     "text": "$135.91",
     "path": "decks.mtgjson-BloodRites_LCC.price_usd",
     "as": "usd",
-    "context": "- Pricing both precons off Veloci-Ramp-Tor. Blood Rites is $135.91. Veloci-Ramp-Tor is $107.34."
+    "context": "Blood Rites is $135.91."
   },
   {
     "text": "$107.34",
     "path": "decks.mtgjson-VelociRampTor_LCC.price_usd",
     "as": "usd",
-    "context": "- Pricing both precons off Veloci-Ramp-Tor. Blood Rites is $135.91. Veloci-Ramp-Tor is $107.34."
-  },
-  {
-    "text": "41",
-    "path": "sets.lci.color.colorless",
-    "as": "int",
-    "context": "No. Colorless is 41. Green is 45. A double-faced card is counted with the colors on its front face."
-  },
-  {
-    "text": "45",
-    "path": "sets.lci.color.green",
-    "as": "int",
-    "context": "No. Colorless is 41. Green is 45. A double-faced card is counted with the colors on its front face."
+    "context": "Veloci-Ramp-Tor is $107.34."
   },
   {
     "text": "189",
@@ -714,45 +744,57 @@
     "context": "### Do the 189 spells include the double-faced cards?"
   },
   {
-    "text": "189",
-    "path": "sets.lci.curve_cards",
-    "as": "int",
-    "context": "Commons and uncommons that are not lands: 189 spells. The spike is mana value 2, with 63 spells. Mana value 6 still has 11, so the top of the common-uncommon pile is not empty. Removal on the whole sheet is 26 cards, and 10 of those are commons. Abrade is among those commons. Miner's Guidewing is a common explore card at mana value 1. Fixing is 24 cards, and 10 of those are lands."
-  },
-  {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "They include a common or uncommon that is not a land, at whatever mana value Scryfall stored. No transform card here is a land on its front face. The 35 transform count is every rarity."
+    "context": "The 35 transform count is every rarity."
   },
   {
     "text": "5",
     "path": "sets.lci.basics",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
+    "context": "Basics, 5 of them, are reported and excluded from the 286."
+  },
+  {
+    "text": "5",
+    "path": "sets.lci.basics",
+    "as": "int",
+    "context": "Basics are 5."
   },
   {
     "text": "286",
     "path": "sets.lci.cards",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
+    "context": "Basics, 5 of them, are reported and excluded from the 286."
+  },
+  {
+    "text": "286",
+    "path": "sets.lci.cards",
+    "as": "int",
+    "context": "The ordinary layout is 250 of the 286."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-VelociRampTor_LCC.removal_count",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
+    "context": "Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-BloodRites_LCC.draw_count",
+    "as": "int",
+    "context": "Blood Rites plays 37 lands, draws with 9, and removes with 8."
   },
   {
     "text": "250",
     "path": "sets.lci.layouts.normal",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
+    "context": "The ordinary layout is 250 of the 286."
   },
   {
     "text": "0",
     "path": "sets.lci.outside_booster",
     "as": "int",
-    "context": "Scryfall default-cards from 2026-11-01, English paper, booster true, promos and tokens dropped, a single row per oracle id. Basics, 5 of them, are reported and excluded from the 286. Removal and the precon ramp counts use the census rules, so a blink spell is not removal and a land is not ramp. MTGJSON named the Commander decks, including Explorers of the Deep and Ahoy Mateys. Keyword order is a sort, not a model grade. Veloci-Ramp-Tor plays 39 lands, draws with 7, and removes with 9. Blood Rites plays 37 lands, draws with 9, and removes with 8. The ordinary layout is 250 of the 286. Basics are 5. The outside-booster count is 0. Method notes are on the [method page](/method)."
+    "context": "The outside-booster count is 0."
   }
 ]

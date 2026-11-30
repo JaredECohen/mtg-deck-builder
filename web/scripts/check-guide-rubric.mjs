@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
 
 import { factNames, similarityProblems } from "./guide-claims.mjs";
-import { loadCardFacts, loadOracle, loadRules, outlineGateProblems, reviewGateProblems } from "./review-gates.mjs";
+import { loadCardFacts, loadOracle, loadRules, outlineGateProblems, reviewGateProblems, rulesFactProblems } from "./review-gates.mjs";
 import { loadExampleIds, loadPosts, reviewPost } from "./guide-rubric.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -25,10 +25,13 @@ const exampleIds = loadExampleIds(catalogPath);
 const catalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
 const cardFactsPath = path.join(root, "src", "data", "example-card-oracle.json");
 const cardFacts = loadCardFacts(cardFactsPath);
+const rulesFactsPath = path.join(root, "content", "rules-facts.json");
+const rulesFacts = fs.existsSync(rulesFactsPath) ? JSON.parse(fs.readFileSync(rulesFactsPath, "utf8")) : null;
 const preconFacts = fs.existsSync(factsPath) ? JSON.parse(fs.readFileSync(factsPath, "utf8")) : null;
 const setFacts = fs.existsSync(setFactsPath) ? JSON.parse(fs.readFileSync(setFactsPath, "utf8")) : null;
 // Set census lives beside the precon census. Claim paths use either root.
-const facts = preconFacts && setFacts?.sets ? { ...preconFacts, sets: setFacts.sets } : preconFacts;
+const { sources: _rulesSources, ...rulesValues } = rulesFacts ?? {};
+const facts = preconFacts && setFacts?.sets ? { ...preconFacts, sets: setFacts.sets, rules: rulesValues } : preconFacts;
 const oracle = fs.existsSync(oraclePath) ? loadOracle(oraclePath) : null;
 const rules = fs.existsSync(rulesPath) ? loadRules(rulesPath) : null;
 const deckNames = [
@@ -66,7 +69,7 @@ export function reviewFailures() {
       const problems = reviewPost({ ...post, exampleIds, claims, facts, catalog: claims ? null : catalog, deckCards });
       if (problems.length) failures.push(...problems);
       else passed.push(post.slug);
-      const gate = reviewGateProblems({ file: post.file, body: post.body, oracle, rules, catalog, deckNames, claims, cardFacts });
+      const gate = reviewGateProblems({ file: post.file, body: post.body, oracle, rules, catalog, deckNames, claims, cardFacts, facts });
       if (gate.length) gateBySlug.set(post.slug, gate);
       continue;
     }
@@ -137,6 +140,7 @@ function report() {
     return;
   }
   const { failures, passed, excluded, gateSlugs, reviewed } = reviewFailures();
+  for (const line of rulesFactProblems({ rulesFacts, rules, oracleCards: cardFacts })) failures.push(line);
   console.log(`Reviewed guides passing: ${passed.length}`);
   for (const slug of [...passed].sort()) console.log(`  PASS ${slug}`);
   console.log(`Excluded from publishing/sitemap: ${excluded.length}`);

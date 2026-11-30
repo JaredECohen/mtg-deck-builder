@@ -7,6 +7,7 @@
 import fs from "node:fs";
 
 import { similarityProblems } from "./guide-claims.mjs";
+import { nounKindProblems } from "./claim-kinds.mjs";
 import { wordCount } from "./guide-rubric.mjs";
 
 export const MIN_REVIEWED_WORDS = 1000;
@@ -91,7 +92,7 @@ export function loadRules(file) {
     if (match) numbers.add(match[1]);
   }
   const effective = text.slice(0, 400).match(/effective as of ([A-Za-z]+ \d{1,2}, \d{4})/)?.[1] ?? "";
-  return { effective, numbers, source: file };
+  return { effective, numbers, source: file, text };
 }
 
 /** Pinned Scryfall subset used to check printed mana values. A missing file is a failed gate. */
@@ -863,7 +864,69 @@ export function proseGateProblems({ file, body, oracle }) {
   ];
 }
 
-export function reviewGateProblems({ file, body, oracle, rules, catalog, deckNames, claims, cardFacts }) {
+const NUMBER_WORDS = {
+  zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
+};
+
+function ruleBody(text, id) {
+  const lines = String(text || "").split(/\n/);
+  const start = lines.findIndex((line) => line.startsWith(`${id} `) || line.startsWith(`${id}\t`));
+  if (start < 0) return "";
+  const chunk = [lines[start]];
+  for (let i = start + 1; i < lines.length; i += 1) {
+    if (/^\d{3}(?:\.\d+)?[a-z]?\b/.test(lines[i])) break;
+    chunk.push(lines[i]);
+  }
+  return chunk.join("\n");
+}
+
+function numbersInQuote(quote) {
+  const found = new Set();
+  for (const match of String(quote).matchAll(/\d+/g)) found.add(Number(match[0]));
+  for (const match of String(quote).toLowerCase().matchAll(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten)\b/g)) {
+    found.add(NUMBER_WORDS[match[1]]);
+  }
+  return found;
+}
+
+/** Each rules-fact value is the number in its cited rule or oracle text. */
+export function rulesFactProblems({ rulesFacts, rules, oracleCards }) {
+  if (!rulesFacts?.sources) return ["rules-facts.json is missing"];
+  const rows = Object.entries(rulesFacts.sources);
+  if (!rows.length) return ["rules-facts.json has no sourced numbers"];
+  const problems = [];
+  for (const [factPath, row] of rows) {
+    const quote = String(row.quote || "");
+    const label = `rules.${factPath}`;
+    if (!quote) {
+      problems.push(`${label} has no quote`);
+      continue;
+    }
+    if (row.type === "rule") {
+      const body = ruleBody(rules?.text, row.id);
+      if (!rules?.numbers?.has(row.id)) {
+        problems.push(`${label} cites ${row.id}, which is not in the pinned Comprehensive Rules`);
+      } else if (!body.toLowerCase().includes(quote.toLowerCase())) {
+        problems.push(`${label} quote is not in rule ${row.id}`);
+      }
+    } else if (row.type === "oracle") {
+      const card = oracleCards?.cards?.[row.card];
+      const text = card?.oracle_text || "";
+      if (!card) problems.push(`${label} cites ${row.card}, which is not in the pinned oracle extract`);
+      else if (!text.toLowerCase().includes(quote.toLowerCase())) {
+        problems.push(`${label} quote is not in ${row.card}'s oracle text`);
+      }
+    } else {
+      problems.push(`${label} has no rule or oracle source`);
+    }
+    if (!numbersInQuote(quote).has(row.value)) {
+      problems.push(`${label} value ${row.value} is not the number in its quote`);
+    }
+  }
+  return problems;
+}
+
+export function reviewGateProblems({ file, body, oracle, rules, catalog, deckNames, claims, cardFacts, facts = null }) {
   const problems = [];
   const words = wordCount(body);
   if (words < MIN_REVIEWED_WORDS) problems.push(`${file}: ${words} words (reviewed guides need at least ${MIN_REVIEWED_WORDS})`);
@@ -876,6 +939,9 @@ export function reviewGateProblems({ file, body, oracle, rules, catalog, deckNam
   problems.push(...dataTableProblems({ file, body, claims, catalog }));
   problems.push(...manaValueTableProblems({ file, body, cardFacts }));
   problems.push(...proseGateProblems({ file, body, oracle }));
+  if (Array.isArray(claims) && claims.length && facts) {
+    problems.push(...nounKindProblems({ file, body, claims, facts }));
+  }
   return problems;
 }
 

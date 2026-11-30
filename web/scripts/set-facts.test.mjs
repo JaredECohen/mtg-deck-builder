@@ -96,6 +96,9 @@ test("each set's booster census stays pinned", () => {
 
   const afr = facts.afr;
   assert.equal(afr.keywords.find((row) => row.name === "Venture into the dungeon").count, 33);
+  assert.equal(afr.keyword_counts["Venture into the dungeon"], 33);
+  assert.equal(afr.keyword_counts.Treasure, 21);
+  assert.equal(afr.color_each_mono, 43);
   assert.equal(afr.layouts.class, 12);
   assert.equal(afr.fixing_lands, 1);
   assert.equal(afr.removal_commons, 15);
@@ -106,6 +109,8 @@ test("each set's booster census stays pinned", () => {
   assert.equal(clb.basics, 0);
   assert.equal(clb.rarity.special, 1);
   assert.equal(clb.keywords.find((row) => row.name === "Choose a background").count, 28);
+  assert.equal(clb.keyword_counts["Choose a background"], 28);
+  assert.equal(clb.layout_keyword.adventure.Treasure, 1);
   assert.equal(clb.fixing, 46);
   assert.ok(clb.removal_common_names.includes("Lightning Bolt"));
 

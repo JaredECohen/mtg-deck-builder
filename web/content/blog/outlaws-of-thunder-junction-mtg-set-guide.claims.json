@@ -49,19 +49,19 @@
   },
   {
     "text": "37",
-    "path": "sets.otj.keywords.0.count",
+    "path": "sets.otj.keyword_counts.Plot",
     "as": "int",
     "context": "Plot is the large keyword, on 37 cards."
   },
   {
     "text": "21",
-    "path": "sets.otj.keywords.1.count",
+    "path": "sets.otj.keyword_counts.Spree",
     "as": "int",
     "context": "Spree is on 21."
   },
   {
     "text": "17",
-    "path": "sets.otj.keywords.2.count",
+    "path": "sets.otj.keyword_counts.Saddle",
     "as": "int",
     "context": "Saddle is on 17."
   },
@@ -163,13 +163,13 @@
   },
   {
     "text": "15",
-    "path": "sets.otj.keywords.3.count",
+    "path": "sets.otj.keyword_counts.Treasure",
     "as": "int",
     "context": "Treasure, under the headline keywords, is on 15 cards."
   },
   {
     "text": "9",
-    "path": "sets.otj.keywords.4.count",
+    "path": "sets.otj.keyword_counts.Surveil",
     "as": "int",
     "context": "Surveil is on 9."
   },
@@ -289,7 +289,7 @@
   },
   {
     "text": "2",
-    "path": "sets.otj.keywords.5.count",
+    "path": "sets.otj.keyword_counts.Crew",
     "as": "int",
     "context": "Crew, a different keyword from saddle, is on 2 cards."
   },
@@ -307,25 +307,25 @@
   },
   {
     "text": "37",
-    "path": "sets.otj.keywords.0.count",
+    "path": "sets.otj.keyword_counts.Plot",
     "as": "int",
     "context": "It is not a count of plot cards, and plot's 37 is a booster keyword, not a count of cards in the precon."
   },
   {
     "text": "37",
-    "path": "sets.otj.keywords.0.count",
+    "path": "sets.otj.keyword_counts.Plot",
     "as": "int",
     "context": "The counts are 37, 21, and 17."
   },
   {
     "text": "21",
-    "path": "sets.otj.keywords.1.count",
+    "path": "sets.otj.keyword_counts.Spree",
     "as": "int",
     "context": "The counts are 37, 21, and 17."
   },
   {
     "text": "17",
-    "path": "sets.otj.keywords.2.count",
+    "path": "sets.otj.keyword_counts.Saddle",
     "as": "int",
     "context": "The counts are 37, 21, and 17."
   },
@@ -384,20 +384,14 @@
     "context": "The 271 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
   },
   {
-    "text": "0",
-    "path": "sets.otj.outside_booster",
-    "as": "int",
-    "context": "The outside-booster count is 0."
-  },
-  {
     "text": "17",
-    "path": "sets.otj.keywords.2.count",
+    "path": "sets.otj.keyword_counts.Saddle",
     "as": "int",
     "context": "Saddle is on 17 cards."
   },
   {
     "text": "37",
-    "path": "sets.otj.keywords.0.count",
+    "path": "sets.otj.keyword_counts.Plot",
     "as": "int",
     "context": "Plot, on 37, exiles a card from your hand instead."
   },

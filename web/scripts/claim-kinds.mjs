@@ -1,0 +1,810 @@
+// Noun-kind check for numeric claims.
+// A claim may bind a number only to a fact that measures the words next to it.
+// Keyword paths name the keyword. A list index is not a name.
+// No model is called.
+
+const COLOR_WORDS = ["white", "blue", "black", "red", "green", "multicolor", "colorless"];
+
+const LAYOUT_PHRASES = [
+  ["class layout", "class"],
+  ["classes", "class"],
+  ["ordinary-layout", "normal"],
+  ["ordinary layout", "normal"],
+  ["normal layout", "normal"],
+  ["adventure layout", "adventure"],
+  ["adventures", "adventure"],
+  ["saga layout", "saga"],
+  ["sagas", "saga"],
+  ["transform layout", "transform"],
+  ["mutate layout", "mutate"],
+  ["mutates", "mutate"],
+  ["modal dfc", "modal_dfc"],
+  ["case layout", "case"],
+  ["split layout", "split"],
+];
+
+function norm(text) {
+  return String(text)
+    .toLowerCase()
+    .replace(/[’‘]/g, "'")
+    .replace(/[-]+/g, " ")
+    .replace(/\s+/g, " ");
+}
+
+function findPhrase(haystack, phrase) {
+  const source = norm(haystack);
+  const needle = norm(phrase);
+  if (!needle) return -1;
+  return source.indexOf(needle);
+}
+
+export function spansOf(haystack, needle) {
+  const positions = [];
+  const text = String(haystack);
+  const raw = String(needle);
+  if (!raw) return positions;
+  if (raw.startsWith("$") || raw.endsWith("%")) {
+    let from = 0;
+    while (from <= text.length) {
+      const index = text.indexOf(raw, from);
+      if (index < 0) break;
+      positions.push(index);
+      from = index + raw.length;
+    }
+    return positions;
+  }
+  const escaped = raw.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const word = /[a-z]/i.test(raw) ? "(?![a-z])" : "";
+  const re = new RegExp(`(?<![\\d.a-z])${escaped}(?!\\d)(?!\\.\\d)${word}`, "gi");
+  for (const match of text.matchAll(re)) positions.push(match.index);
+  return positions;
+}
+
+function cellsOf(line) {
+  return String(line)
+    .trim()
+    .replace(/^\|/, "")
+    .replace(/\|$/, "")
+    .split("|")
+    .map((cell) => cell.trim());
+}
+
+function cellIndexAt(line, index) {
+  let cursor = 0;
+  const parts = String(line).split("|");
+  for (let i = 0; i < parts.length; i += 1) {
+    const start = cursor;
+    const end = cursor + parts[i].length;
+    if (index >= start && index < end) {
+      // Leading and trailing empties from the outer pipes are not cells.
+      const cell = i === 0 || i === parts.length - 1 ? null : i - 1;
+      return cell;
+    }
+    cursor = end + 1;
+  }
+  return null;
+}
+
+function headerBefore(body, row) {
+  const trimmed = row.trim();
+  const at = String(body).indexOf(trimmed);
+  if (at < 0) return null;
+  const lines = String(body).slice(0, at).split("\n");
+  for (let i = lines.length - 1; i >= 0; i -= 1) {
+    if (/^\s*\|?\s*:?-{3,}/.test(lines[i])) {
+      const header = lines[i - 1];
+      return header && /^\s*\|/.test(header) ? cellsOf(header) : null;
+    }
+    if (!/^\s*\|/.test(lines[i]) && lines[i].trim()) return null;
+  }
+  return null;
+}
+
+export function sentenceBounds(text, index) {
+  let start = 0;
+  for (const breakAt of [text.lastIndexOf("\n", index - 1), text.lastIndexOf(". ", index - 1)]) {
+    if (breakAt >= start) start = breakAt < 0 ? start : breakAt + 1;
+  }
+  let end = text.length;
+  const lineEnd = text.indexOf("\n", index);
+  const sentenceEnd = text.indexOf(". ", index);
+  if (lineEnd >= 0) end = Math.min(end, lineEnd);
+  if (sentenceEnd >= 0) end = Math.min(end, sentenceEnd + 1);
+  return { start, end, sentence: text.slice(start, end) };
+}
+
+function keywordNames(facts, setCode) {
+  const counts = facts?.sets?.[setCode]?.keyword_counts;
+  if (!counts) return [];
+  return Object.keys(counts).sort((left, right) => right.length - left.length);
+}
+
+function deckRecords(facts) {
+  return Object.entries(facts?.decks ?? {}).map(([id, deck]) => ({
+    id,
+    name: deck?.name || id,
+  }));
+}
+
+function uniqueAliases(decks) {
+  const counts = new Map();
+  for (const deck of decks) {
+    for (const part of deck.name.split(/\s+/)) {
+      if (part.length < 5) continue;
+      const key = part.toLowerCase();
+      counts.set(key, (counts.get(key) || 0) + 1);
+    }
+  }
+  const aliases = [];
+  for (const deck of decks) {
+    const parts = deck.name.split(/\s+/);
+    const last = parts[parts.length - 1];
+    if (last && last.length >= 5 && counts.get(last.toLowerCase()) === 1) {
+      aliases.push({ alias: last, name: deck.name, id: deck.id });
+    }
+  }
+  return aliases.sort((left, right) => right.alias.length - left.alias.length);
+}
+
+function push(list, item) {
+  if (item) list.push(item);
+}
+
+function nearestDeck(context, index, decks, aliases) {
+  const bounds = sentenceBounds(context, index);
+  const windowStart = bounds.start;
+  const windowEnd = bounds.end;
+  const slice = context.slice(windowStart, windowEnd);
+  const found = [];
+  for (const deck of decks) {
+    const hit = closestPhrase(slice, deck.name, index - windowStart);
+    if (hit) found.push({ name: deck.name, id: deck.id, at: windowStart + hit.at, length: deck.name.length });
+  }
+  if (!found.length) {
+    for (const alias of aliases) {
+      const hit = closestPhrase(slice, alias.alias, index - windowStart);
+      if (hit && hit.distance <= 40) found.push({ name: alias.name, id: alias.id, at: windowStart + hit.at, length: alias.alias.length });
+    }
+  }
+  if (!found.length) {
+    const prevStart = Math.max(0, bounds.start - 450);
+    const prev = context.slice(prevStart, bounds.start);
+    let best = null;
+    for (const deck of decks) {
+      const hit = closestPhrase(prev, deck.name, prev.length);
+      if (!hit) continue;
+      if (!best || hit.distance < best.distance || (hit.distance === best.distance && deck.name.length > best.name.length)) {
+        best = { name: deck.name, id: deck.id, distance: hit.distance };
+      }
+    }
+    return best ? [{ name: best.name, id: best.id }] : [];
+  }
+  found.sort((left, right) => Math.abs(left.at - index) - Math.abs(right.at - index) || right.length - left.length);
+  return [{ name: found[0].name, id: found[0].id }];
+}
+
+function labelNoun(label, keywords) {
+  const text = String(label || "").trim();
+  const lowered = norm(text);
+  if (!text) return null;
+  if (/^commons?$/.test(lowered)) return { kind: "commons", phrase: text };
+  if (/^uncommons?$/.test(lowered)) return { kind: "uncommons", phrase: text };
+  if (/^rares?$/.test(lowered)) return { kind: "rares", phrase: text };
+  if (/^mythics?$/.test(lowered)) return { kind: "mythics", phrase: text };
+  if (lowered === "special") return { kind: "special", phrase: text };
+  if (/^fixing lands?$/.test(lowered) || lowered === "fixing land") return { kind: "fixing_lands", phrase: text };
+  if (/^fixing spells?$/.test(lowered)) return { kind: "fixing_spells", phrase: text };
+  if (lowered === "basics" || lowered === "basic lands") return { kind: "basics", phrase: text };
+  for (const [phrase, name] of LAYOUT_PHRASES) {
+    if (lowered === norm(phrase) || lowered.includes(norm(phrase))) return { kind: "layout", name, phrase: text };
+  }
+  if (lowered === "class" || lowered.endsWith(" class")) return { kind: "layout", name: "class", phrase: text };
+  for (const name of keywords) {
+    if (norm(text) === norm(name)) return { kind: "keyword", name, phrase: text };
+  }
+  for (const name of keywords) {
+    if (norm(text).includes(norm(name))) return { kind: "keyword", name, phrase: text };
+  }
+  return { kind: "label", phrase: text };
+}
+
+function tableNoun({ context, index, body, keywords }) {
+  const lineStart = context.lastIndexOf("\n", index - 1) + 1;
+  const lineEndBreak = context.indexOf("\n", index);
+  const line = context.slice(lineStart, lineEndBreak < 0 ? context.length : lineEndBreak);
+  if (!/^\s*\|/.test(line)) return null;
+  const local = index - lineStart;
+  const cell = cellIndexAt(line, local);
+  if (cell == null || cell < 0) return null;
+  const row = cellsOf(line);
+  const header = headerBefore(body || context, line);
+  const head = norm(header?.[cell] || "");
+  const card = row[0] && !/^\$?\d/.test(row[0]) ? row[0] : null;
+  if (header) {
+    const head = norm(header[cell] || "");
+    const decks = card ? [card] : [];
+    if (/^lands?$/.test(head)) return { kind: "deck_lands", decks, phrase: header[cell] };
+    if (head === "ramp") return { kind: "deck_ramp", decks, phrase: header[cell] };
+    if (head === "draw") return { kind: "deck_draw", decks, phrase: header[cell] };
+    if (head === "removal") return { kind: "deck_removal", decks, phrase: header[cell] };
+    if (/one-drops?/.test(head)) return { kind: "deck_curve", mv: "1", decks, phrase: header[cell] };
+    if (/sum|price/.test(head)) return { kind: "price", decks, phrase: header[cell] };
+    if (head === "precons" || head === "decks") return { kind: "card_precons", card, phrase: card || header[cell] };
+  }
+  if (card && row.some((item) => item.startsWith("$"))) {
+    const priced = row.findIndex((item) => item.startsWith("$"));
+    if (cell === priced) return { kind: "price", card, phrase: card };
+    if (/^\d/.test(row[cell] || "")) return { kind: "card_precons", card, phrase: card };
+  }
+  if (header && /mana value/.test(norm(header[0] || "")) && /^\d+$/.test(row[0] || "")) {
+    if (cell === 0) return { kind: "curve_label", mv: row[0], phrase: header[0] };
+    if (/spell|card/.test(head)) return { kind: "curve", mv: row[0], scope: "set", phrase: header[cell] || "spells" };
+  }
+  if (cell > 0) {
+    const labeled = labelNoun(row[0], keywords);
+    if (labeled && labeled.kind !== "label") return labeled;
+  }
+  return null;
+}
+
+function closestPhrase(haystack, phrase, index) {
+  const source = haystack.toLowerCase().replace(/[’‘]/g, "'");
+  const forms = [phrase.toLowerCase(), phrase.toLowerCase().replace(/-/g, " "), phrase.toLowerCase().replace(/ /g, "-")];
+  let best = null;
+  for (const form of forms) {
+    const needle = form.replace(/[’‘]/g, "'");
+    const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const re = new RegExp(`(?<![a-z0-9])${escaped}(?![a-z0-9])`, "g");
+    for (const match of source.matchAll(re)) {
+      const distance = Math.min(Math.abs(match.index - index), Math.abs(match.index + needle.length - index));
+      if (!best || distance < best.distance) best = { at: match.index, distance };
+    }
+  }
+  return best;
+}
+
+function phraseGap(at, phraseLength, index, numberLength) {
+  const phraseEnd = at + phraseLength;
+  const numberEnd = index + numberLength;
+  if (phraseEnd <= index) return index - phraseEnd;
+  if (at >= numberEnd) return at - numberEnd;
+  return 0;
+}
+
+function addPhrase(found, context, index, phrase, noun, specificity, numberLength) {
+  const hit = closestPhrase(context, phrase, index);
+  if (!hit) return;
+  const distance = phraseGap(hit.at, phrase.length, index, numberLength);
+  if (distance > 16) return;
+  const numberEnd = index + numberLength;
+  const after = hit.at >= numberEnd;
+  if (after && noun.kind === "keyword" && distance > 1) return;
+  if (after && ["commons", "uncommons", "rares", "mythics", "special", "color"].includes(noun.kind) && distance > 2) return;
+  found.push({ ...noun, phrase, specificity, distance });
+}
+
+/**
+ * The words that tell what a number is counting, at one occurrence.
+ * `index` is the start of the number inside `context`.
+ */
+export function nounAt(context, index, hints = {}) {
+  const text = String(context);
+  const keywords = hints.keywords || [];
+  const table = tableNoun({ context: text, index, body: hints.body || text, keywords });
+  if (table) return table;
+
+  const bounds = sentenceBounds(text, index);
+  const sentence = bounds.sentence;
+  const localStart = Math.max(bounds.start, index - 80);
+  const localEnd = Math.min(bounds.end, index + 42);
+  const local = text.slice(localStart, localEnd);
+  const numberLength = (text.slice(index).match(/^\$?\d+(?:\.\d+)?%?|^[A-Za-z]+(?:-[A-Za-z]+)?/) || ["0"])[0].length || 1;
+  const found = [];
+  let decks = nearestDeck(text, index, hints.decks || [], hints.aliases || []);
+  if (!decks.length && hints.body && hints.body !== text) {
+    const anchor = text.slice(Math.max(0, index - 24), index + 12);
+    const at = hints.body.indexOf(anchor);
+    if (at >= 0) decks = nearestDeck(hints.body, at + Math.min(24, index), hints.decks || [], hints.aliases || []);
+  }
+  const deckNames = decks.map((deck) => deck.name);
+
+  const consider = (phrase, noun, specificity) => addPhrase(found, local, index - localStart, phrase, noun, specificity, numberLength);
+
+  if (/per oracle|row per oracle|single row per oracle/.test(norm(sentence))) {
+    consider("oracle", { kind: "per_oracle" }, 100);
+  }
+  if (/one group, both, or neither/.test(norm(sentence))) {
+    consider("one group", { kind: "membership" }, 100);
+  }
+
+  for (const name of keywords) {
+    consider(name, { kind: "keyword", name }, 96);
+    const first = name.split(/\s+/)[0];
+    if (first.length >= 7 && keywords.filter((item) => norm(item).startsWith(norm(first))).length === 1) {
+      consider(first, { kind: "keyword", name }, 90);
+    }
+  }
+  if (/adventure/.test(norm(local)) && /treasure/.test(norm(local))) {
+    consider("adventure", { kind: "layout_keyword", layout: "adventure", name: "Treasure" }, 110);
+  }
+
+  consider("fixing lands", { kind: "fixing_lands" }, 94);
+  consider("fixing land", { kind: "fixing_lands" }, 94);
+  consider("fixing-land", { kind: "fixing_lands" }, 94);
+  consider("fixing spells", { kind: "fixing_spells" }, 94);
+  consider("fixing spell", { kind: "fixing_spells" }, 94);
+  consider("fixing cards are spells", { kind: "fixing_spells" }, 94);
+  consider("common removal", { kind: "removal_commons" }, 92);
+  consider("removal commons", { kind: "removal_commons" }, 92);
+  if (/of those are commons/.test(norm(sentence)) && /removal/.test(norm(sentence))) {
+    consider("commons", { kind: "removal_commons" }, 88);
+  }
+
+  for (const [phrase, name] of LAYOUT_PHRASES) consider(phrase, { kind: "layout", name }, 86);
+  if (/double-faced|double faced/.test(norm(sentence))) {
+    const name = hints.layouts?.transform ? "transform" : hints.layouts?.modal_dfc ? "modal_dfc" : null;
+    if (name) consider("double-faced", { kind: "layout", name }, 92);
+  }
+  if (/\bmodal\b/.test(norm(local)) && !/uncommon/.test(norm(local))) {
+    consider("modal", { kind: "layout", name: "modal_dfc" }, 80);
+  }
+  consider("both faces are lands", { kind: "modal_lands" }, 90);
+  consider("both faces land", { kind: "modal_lands" }, 90);
+  consider("modal lands", { kind: "modal_lands" }, 90);
+  consider("modal uncommon", { kind: "modal_spells" }, 90);
+
+  if (/each mono color|each color column|are each\b|each color is/.test(norm(sentence))) {
+    consider("each", { kind: "color", name: "each_mono" }, 84);
+  }
+  for (const color of COLOR_WORDS) {
+    consider(color, { kind: "color", name: color }, 78);
+  }
+
+  if (/mana value\s*$/i.test(text.slice(Math.max(0, index - 16), index))) {
+    found.push({ kind: "curve_label", mv: readMv(text, index), phrase: "mana value", specificity: 120, distance: 1 });
+  }
+  consider("one-drop", { kind: "deck_curve", mv: "1", decks: deckNames }, 88);
+  consider("one-drops", { kind: "deck_curve", mv: "1", decks: deckNames }, 88);
+
+  const curveCount = curveCountNoun(sentence, index - bounds.start);
+  if (curveCount) found.push({ ...curveCount, specificity: 92, distance: 8 });
+
+  consider("outside-booster", { kind: "outside" }, 88);
+  consider("outside booster", { kind: "outside" }, 88);
+  consider("outside the booster", { kind: "outside" }, 84);
+  if (/basics are absent|basics were counted|basics kept out|basics are outside/.test(norm(sentence))) {
+    consider("basics", { kind: "basics" }, 90);
+  }
+  consider("basics", { kind: "basics" }, 76);
+  consider("mythic rares", { kind: "mythics" }, 80);
+  consider("mythics", { kind: "mythics" }, 80);
+  consider("mythic", { kind: "mythics" }, 74);
+  consider("rares", { kind: "rares" }, 78);
+  consider("uncommons", { kind: "uncommons" }, 78);
+  consider("commons", { kind: "commons" }, 72);
+  consider("special", { kind: "special" }, 84);
+
+  const median = medianNoun(sentence, index - bounds.start);
+  if (median) found.push({ ...median, specificity: 91, distance: 6, decks: deckNames });
+
+  const metric = metricNoun(sentence, index - bounds.start, deckNames);
+  if (metric) found.push({ ...metric, specificity: metric.specificity || 75, distance: metric.distance || 20 });
+
+  const plus = plusNoun(sentence, index - bounds.start);
+  if (plus) return plus;
+  const justBefore = text.slice(Math.max(0, index - 16), index);
+  if (/census[^.]{0,20}is\s+$/i.test(text.slice(Math.max(0, index - 40), index))) {
+    found.push({ kind: "cards", phrase: "census", specificity: 92, distance: 1 });
+  }
+  if (/is on\s+$/i.test(justBefore)) {
+    const head = text.slice(Math.max(0, index - 90), index).replace(/is on\s+$/i, "");
+    let best = null;
+    for (const name of keywords) {
+      const hit = closestPhrase(head, name, head.length);
+      if (!hit) continue;
+      const before = head.slice(Math.max(0, hit.at - 6), hit.at);
+      if (/from\s+$/i.test(before)) continue;
+      if (!best || hit.distance < best.distance) best = { name, distance: hit.distance };
+    }
+    if (best && best.distance <= 48) {
+      found.push({ kind: "keyword", name: best.name, phrase: best.name, specificity: 120, distance: 1 });
+    }
+  }
+  if (/outside the\s+$/i.test(justBefore) || /on the\s+$/i.test(justBefore)) {
+    found.push({ kind: "cards", phrase: "the census", specificity: 88, distance: 1 });
+  }
+  if (/among the\s+$/i.test(justBefore) && /removal|commons/.test(norm(text.slice(Math.max(0, index - 180), index)))) {
+    found.push({ kind: "removal_commons", phrase: "among the", specificity: 86, distance: 1 });
+  }
+  if (/shows up on\s+$/i.test(text.slice(Math.max(0, index - 24), index))) {
+    const prior = norm(sentence.slice(0, index - bounds.start));
+    const layout = LAYOUT_PHRASES.find(([phrase]) => prior.includes(norm(phrase)));
+    if (layout) found.push({ kind: "layout", name: layout[1], phrase: layout[0], specificity: 94, distance: 1 });
+  }
+  if (/layout,? on\s+$/i.test(justBefore)) {
+    const prior = norm(sentence.slice(0, index - bounds.start));
+    const layout = LAYOUT_PHRASES.find(([phrase]) => prior.includes(norm(phrase)));
+    if (layout) found.push({ kind: "layout", name: layout[1], phrase: layout[0], specificity: 94, distance: 1 });
+  }
+  consider("ordinary", { kind: "layout", name: "normal" }, 86);
+  consider("commander products", { kind: "products" }, 90);
+  consider("anthology", { kind: "reprints" }, 88);
+  consider("partner decks", { kind: "partner_decks" }, 90);
+  consider("99-card", { kind: "mainboard_99" }, 90);
+  consider("98 cards", { kind: "partner_decks" }, 88);
+  consider("core floor", { kind: "bracket", bracket: "2" }, 92);
+  consider("upgraded floor", { kind: "bracket", bracket: "3" }, 92);
+  consider("optimized floor", { kind: "bracket", bracket: "4" }, 92);
+  consider("game changer", { kind: "game_changer_list" }, 70);
+  consider("booster census", { kind: "cards" }, 70);
+  consider("census", { kind: "cards" }, 58);
+  consider("spells", { kind: "curve_cards" }, 55);
+  consider("cards", { kind: "cards" }, 40);
+  consider("precons", { kind: "precons" }, 70);
+  consider("lists", { kind: "precons" }, 50);
+
+  if (text[index] === "$") {
+    return { kind: "price", decks: deckNames, phrase: "price" };
+  }
+  if (!found.length) return { kind: "unspecified", phrase: local.trim() };
+  found.sort((left, right) => left.distance - right.distance || right.specificity - left.specificity);
+  const nearest = found[0];
+  const generic = new Set(["cards", "precons", "curve_cards"]);
+  let chosen = nearest;
+  if (generic.has(nearest.kind) && nearest.specificity < 85) {
+    const specific = found.find(
+      (item) => !generic.has(item.kind) && item.specificity >= 80 && item.distance <= nearest.distance + 14 && item.distance <= 18,
+    );
+    if (specific) chosen = specific;
+  }
+  // Only a close, specific phrase is allowed to reject a fact. A distant or
+  // generic word does not prove the binding is wrong.
+  if (chosen.distance > 12 || chosen.specificity < 80) return { kind: "unspecified", phrase: chosen.phrase };
+  return chosen;
+}
+
+function readMv(text, index) {
+  const after = text.slice(index, index + 8);
+  const before = text.slice(Math.max(0, index - 16), index);
+  const ahead = after.match(/^\s*(\d+)/);
+  if (/mana value\s*$/i.test(before) && ahead) return ahead[1];
+  const self = text.slice(index).match(/^(\d+)/);
+  return self ? self[1] : null;
+}
+
+function curveCountNoun(sentence, index) {
+  const at = sentence.match(/(\d+)\s+at\s+(\d+)/g);
+  if (!at && !/mana value/.test(norm(sentence))) return null;
+  const here = sentence.slice(index);
+  const self = here.match(/^(\d+)/);
+  if (!self) return null;
+  const value = self[1];
+  const after = sentence.slice(index + value.length);
+  const before = sentence.slice(0, index);
+  const spellsAt = after.match(/^\s+spells at mana value\s+(\d+)\b/i);
+  if (spellsAt) return { kind: "curve", mv: spellsAt[1], scope: "set", phrase: `spells at mana value ${spellsAt[1]}` };
+  const atMv = after.match(/^\s+at\s+(\d+)\b/);
+  if (atMv) return { kind: "curve", mv: atMv[1], scope: "set", phrase: `at ${atMv[1]}` };
+  if (/at\s*$/i.test(before) && /^[1-7]$/.test(value)) {
+    const countBefore = before.match(/(\d+)\s+at\s*$/);
+    if (countBefore && Number(countBefore[1]) > Number(value)) {
+      return { kind: "curve_label", mv: value, phrase: `at ${value}` };
+    }
+  }
+  const mvBefore = before.match(/mana value\s+(\d+)\s*,\s*at\s*$/i);
+  if (mvBefore) return { kind: "curve", mv: mvBefore[1], scope: "set", phrase: `mana value ${mvBefore[1]}` };
+  return null;
+}
+
+function plusNoun(sentence, index) {
+  const match = sentence.match(/(\d+)\s+plus\s+(\d+)\s+plus\s+(\d+)\s+plus\s+(\d+)\s+plus\s+(\d+)\s+is\s+(\d+)/i);
+  if (!match || match.index == null) return null;
+  const kinds = ["commons", "uncommons", "rares", "mythics", "special", "cards"];
+  let cursor = match.index;
+  for (let i = 1; i <= 6; i += 1) {
+    const at = sentence.indexOf(match[i], cursor);
+    if (at === index) return { kind: kinds[i - 1], phrase: "rarity sum", specificity: 100, distance: 0 };
+    cursor = at + match[i].length;
+  }
+  return null;
+}
+
+function medianNoun(sentence, index) {
+  const before = norm(sentence.slice(Math.max(0, index - 32), index));
+  if (!/median(?:\s+is|\s+of)?\s*$/.test(before)) return null;
+  const source = norm(sentence.slice(0, index));
+  const metric = ["draw", "ramp", "removal", "land"].find((name) => source.includes(name));
+  if (!metric) return null;
+  const key = metric === "land" ? "lands" : metric;
+  return { kind: "median", metric: key, phrase: `${key} median` };
+}
+
+function metricNoun(sentence, index, deckNames) {
+  const source = sentence;
+  const lowered = norm(sentence);
+  const scopeSet = /\b(sheet|census|booster)\b/.test(lowered) && !/\b(plays|ramps with|draws with|removes with)\b/.test(lowered);
+  const before = source.slice(0, index);
+  const beforeChunk = norm(before.split(/[,;:]/).pop()).replace(/\d+/g, " ").trim();
+  const afterChunk = norm(source.slice(index).replace(/^[^\s]*\s*/, "").split(/[,.;]/)[0]).trim();
+  const pair = (kind, phrase, specificity) => ({ kind, phrase, specificity, distance: 1, decks: deckNames, scope: scopeSet ? "set" : "deck" });
+  if (/draws with$|draw count$|draw at$|draw is$|draw$/.test(beforeChunk) || /^(cards|spells)$/.test(afterChunk) && /draw/.test(beforeChunk)) {
+    return pair("deck_draw", "draw", 82);
+  }
+  if (/^draw\b/.test(afterChunk)) return pair("deck_draw", "draw", 82);
+  if (/ramps with$|ramp at$|ramp is$|ramp$/.test(beforeChunk) || /^ramp\b/.test(afterChunk)) {
+    return pair("deck_ramp", "ramp", 82);
+  }
+  if (/of those are commons/.test(afterChunk)) return pair("removal_commons", "commons", 88);
+  if (/removes with$|removal at$|removal is$|removal total$|removal$/.test(beforeChunk) || /^removal\b/.test(afterChunk) || (/\bremoval\b/.test(beforeChunk) && beforeChunk.length < 48)) {
+    if (/commons/.test(afterChunk) || (/common/.test(beforeChunk) && /sheet|census|booster/.test(lowered))) {
+      return pair("removal_commons", "removal", 86);
+    }
+    return pair(scopeSet ? "removal" : "deck_removal", "removal", 82);
+  }
+  if (/plays$/.test(beforeChunk) && /lands?/.test(afterChunk)) return pair("deck_lands", "lands", 84);
+  if (/^lands?$/.test(afterChunk)) return pair(scopeSet ? "cards" : "deck_lands", "lands", 80);
+  if (/fixing is$|fixing on$|fixing$/.test(beforeChunk)) {
+    if (/^lands?/.test(afterChunk)) return pair("fixing_lands", "fixing lands", 90);
+    return pair("fixing", "fixing", 80);
+  }
+  return null;
+}
+
+export function factDescriptor(path, facts) {
+  const parts = String(path || "").split(".");
+  if (parts[0] === "sets" && parts.length >= 3) return setDescriptor(parts.slice(2));
+  if (parts[0] === "decks" && parts.length >= 3) return deckDescriptor(parts, facts);
+  if (parts[0] === "summary") return summaryDescriptor(parts.slice(1), facts);
+  if (parts[0] === "game_changers") return changerDescriptor(parts, facts);
+  if (parts[0] === "rules") return rulesDescriptor(parts.slice(1), facts);
+  return { kind: "unknown", path };
+}
+
+function setDescriptor(rest) {
+  const [head, second, third] = rest;
+  if (head === "keywords" && /^\d+$/.test(second || "")) return { kind: "keyword_index" };
+  if (head === "cards") return { kind: "cards" };
+  if (head === "basics") return { kind: "basics" };
+  if (head === "outside_booster") return { kind: "outside" };
+  if (head === "rarity" && second === "common") return { kind: "commons" };
+  if (head === "rarity" && second === "uncommon") return { kind: "uncommons" };
+  if (head === "rarity" && second === "rare") return { kind: "rares" };
+  if (head === "rarity" && second === "mythic") return { kind: "mythics" };
+  if (head === "rarity" && second === "special") return { kind: "special" };
+  if (head === "color" && second) return { kind: "color", name: second };
+  if (head === "color_each_mono") return { kind: "color", name: "each_mono" };
+  if (head === "curve" && second != null) return { kind: "curve", mv: second, scope: "set" };
+  if (head === "curve_labels" && second != null) return { kind: "curve_label", mv: second };
+  if (head === "curve_cards") return { kind: "curve_cards" };
+  if (head === "per_oracle") return { kind: "per_oracle" };
+  if (head === "removal") return { kind: "removal", scope: "set" };
+  if (head === "removal_commons") return { kind: "removal_commons" };
+  if (head === "fixing") return { kind: "fixing" };
+  if (head === "fixing_lands") return { kind: "fixing_lands" };
+  if (head === "fixing_spells") return { kind: "fixing_spells" };
+  if (head === "layouts" && second) return { kind: "layout", name: second };
+  if (head === "keyword_counts" && second) return { kind: "keyword", name: rest.slice(1).join(".") };
+  if (head === "layout_keyword" && second && third) return { kind: "layout_keyword", layout: second, name: rest.slice(2).join(".") };
+  if (head === "modal_both_land") return { kind: "modal_lands" };
+  if (head === "modal_uncommon_spells") return { kind: "modal_spells" };
+  if (head === "common_spells") return { kind: "common_spells" };
+  return { kind: "unknown", path: rest.join(".") };
+}
+
+function deckDescriptor(parts, facts) {
+  const id = parts[1];
+  const deck = facts?.decks?.[id];
+  const name = deck?.name || "";
+  const rest = parts.slice(2);
+  const [head, second, third] = rest;
+  if (head === "land_count") return { kind: "deck_lands", deck: name };
+  if (head === "ramp_count") return { kind: "deck_ramp", deck: name };
+  if (head === "draw_count") return { kind: "deck_draw", deck: name };
+  if (head === "removal_count") return { kind: "deck_removal", deck: name };
+  if (head === "nonland_count") return { kind: "deck_nonlands", deck: name };
+  if (head === "price_usd") return { kind: "price", deck: name };
+  if (head === "mana_curve" && third === "card_count") return { kind: "deck_curve", mv: second, deck: name };
+  if (head === "mana_curve" && third === "mana_value") return { kind: "curve_label", mv: second, deck: name };
+  if (head === "removal_cards" && third === "quantity") {
+    const card = deck?.removal_cards?.[Number(second)]?.name || "";
+    return { kind: "card_quantity", card, deck: name };
+  }
+  return { kind: "unknown", path: rest.join(".") };
+}
+
+function summaryDescriptor(rest, facts) {
+  const [metric, stat, index, leaf] = rest;
+  if (metric === "commander_precons") return { kind: "precons" };
+  if (metric === "commander_products") return { kind: "products" };
+  if (metric === "pioneer_challenger") return { kind: "challenger" };
+  if (metric === "duplicate_reprint_count") return { kind: "reprints" };
+  if (metric === "game_changer_list_size") return { kind: "game_changer_list" };
+  if (metric === "game_changers_found_in_precons") return { kind: "game_changers_found" };
+  if (metric === "precons_fully_priced") return { kind: "priced_precons" };
+  if (metric === "precons_with_a_game_changer") return { kind: "precons_with_game_changer" };
+  if (metric === "precons_with_unpriced") return { kind: "unpriced_precons" };
+  if (metric === "precons_with_foil_commander") return { kind: "foil_commanders" };
+  if (metric === "precons_with_99_card_mainboard") return { kind: "mainboard_99" };
+  if (metric === "partner_decks_98") return { kind: "partner_decks" };
+  if (metric === "decks_at_100_cards") return { kind: "hundred_card_decks" };
+  if (metric === "official_decks") return { kind: "official_decks" };
+  if (["lands", "ramp", "draw", "removal", "price", "price_complete"].includes(metric)) {
+    const key = metric === "price_complete" ? "price" : metric;
+    if (stat === "median") return { kind: "median", metric: key };
+    if (["min", "max", "mean", "p25", "p75"].includes(stat)) return { kind: "stat", metric: key, stat };
+    if (stat === "in_middle_half") return { kind: "middle", metric: key };
+    if (stat === "in_middle_half_pct") return { kind: "middle_pct", metric: key };
+    if ((stat === "lowest" || stat === "highest") && leaf === "value") {
+      const row = facts?.summary?.[metric]?.[stat]?.[Number(index)];
+      return { kind: "extreme", metric: key, which: stat === "lowest" ? "min" : "max", deck: row?.name || "" };
+    }
+  }
+  if (metric === "color_identity" && stat != null && (index === "decks" || rest[2] === "decks" || rest[2] === "pct")) {
+    const row = facts?.summary?.color_identity?.[Number(secondOf(rest))];
+    const field = rest[rest.length - 1];
+    return { kind: field === "pct" ? "identity_pct" : "identity_decks", identity: row?.identity || "" };
+  }
+  if (metric === "bracket_floors" && stat != null) return { kind: "bracket", bracket: stat };
+  return { kind: "unknown", path: rest.join(".") };
+}
+
+function secondOf(rest) {
+  return rest[1];
+}
+
+function changerDescriptor(parts, facts) {
+  const index = Number(parts[1]);
+  const row = facts?.game_changers?.[index];
+  const card = row?.name || "";
+  if (parts[2] === "usd") return { kind: "price", card };
+  if (parts[2] === "precon_count") return { kind: "card_precons", card };
+  return { kind: "unknown", path: parts.join(".") };
+}
+
+function rulesDescriptor(rest, facts) {
+  let node = facts?.rules;
+  for (const part of rest) node = node?.[part];
+  const parent = rest.slice(0, -1).reduce((current, part) => current?.[part], facts?.rules);
+  const nouns = parent?.nouns || node?.nouns || [];
+  return { kind: "rules", id: rest.join("."), nouns };
+}
+
+function sameName(left, right) {
+  if (!left || !right) return true;
+  return norm(left) === norm(right);
+}
+
+function deckListed(factDeck, nounDecks) {
+  if (!factDeck) return true;
+  if (!nounDecks?.length) return true;
+  return nounDecks.some((name) => norm(name) === norm(factDeck) || norm(name).includes(norm(factDeck)) || norm(factDeck).includes(norm(name)));
+}
+
+/** A fact kind agrees with the noun beside the number. Index keyword paths never agree. */
+export function descriptorsMatch(fact, noun) {
+  if (!fact || !noun) return false;
+  if (fact.kind === "keyword_index") return false;
+  if (noun.kind === "unspecified") return fact.kind !== "keyword_index" && fact.kind !== "unknown";
+  if (fact.kind === "unknown") return false;
+  if (noun.kind === "unknown" || noun.kind === "membership") return false;
+  if (fact.kind === "rules") {
+    return (fact.nouns || []).some((item) => norm(noun.phrase || "").includes(norm(item)) || norm(noun.kind).includes(norm(item)));
+  }
+  if ((fact.kind === "curve_label" || fact.kind === "deck_curve" || fact.kind === "curve") && fact.deck && !noun.decks?.length) return false;
+  if (fact.kind === "price" && noun.kind === "price") {
+    if (noun.card || fact.card) return sameName(fact.card, noun.card);
+    if (noun.decks?.length) return deckListed(fact.deck, noun.decks);
+    return Boolean(fact.deck);
+  }
+  if (fact.kind !== noun.kind) {
+    if (fact.kind === "deck_curve" && noun.kind === "curve" && sameName(fact.mv, noun.mv)) return deckListed(fact.deck, noun.decks);
+    if (fact.kind === "extreme" && noun.kind === "stat" && fact.metric === noun.metric && fact.which === noun.stat) return deckListed(fact.deck, noun.decks);
+    if (fact.kind === "deck_lands" && noun.kind === "extreme" && noun.metric === "lands") return deckListed(fact.deck, noun.decks);
+    if (fact.kind === "stat" && noun.kind === "extreme" && fact.metric === noun.metric && fact.stat === noun.which) return true;
+    return false;
+  }
+  if (fact.name && noun.name && !sameName(fact.name, noun.name)) return false;
+  if (fact.layout && noun.layout && fact.layout !== noun.layout) return false;
+  if (fact.mv != null && noun.mv != null && String(fact.mv) !== String(noun.mv)) return false;
+  if (fact.metric && noun.metric && fact.metric !== noun.metric) return false;
+  if (fact.stat && noun.stat && fact.stat !== noun.stat) return false;
+  if (fact.card && noun.card && !sameName(fact.card, noun.card)) return false;
+  if (fact.identity && noun.identity && fact.identity !== noun.identity) return false;
+  if (fact.bracket && noun.bracket && String(fact.bracket) !== String(noun.bracket)) return false;
+  if (!deckListed(fact.deck, noun.decks)) return false;
+  if (fact.scope === "set" && noun.scope === "deck") return false;
+  if (fact.kind === "removal" && noun.scope === "deck") return false;
+  if (fact.kind === "deck_removal" && noun.scope === "set") return false;
+  return true;
+}
+
+export function describeKind(descriptor) {
+  if (!descriptor) return "unknown";
+  if (descriptor.kind === "keyword_index") return "keyword list index";
+  if (descriptor.kind === "keyword") return `keyword ${descriptor.name}`;
+  if (descriptor.kind === "layout") return `layout ${descriptor.name}`;
+  if (descriptor.kind === "layout_keyword") return `${descriptor.layout} ${descriptor.name}`;
+  if (descriptor.kind === "color") return descriptor.name === "each_mono" ? "each mono color" : `${descriptor.name} cards`;
+  if (descriptor.kind === "curve") return `spells at mana value ${descriptor.mv}`;
+  if (descriptor.kind === "curve_label") return `mana value ${descriptor.mv}`;
+  if (descriptor.kind === "deck_curve") return `mana value ${descriptor.mv} cards`;
+  if (descriptor.kind === "price") return descriptor.card ? `${descriptor.card} price` : "price";
+  if (descriptor.kind === "card_precons") return `${descriptor.card} precons`;
+  if (descriptor.kind === "median") return `${descriptor.metric} median`;
+  if (descriptor.kind === "per_oracle") return "one row per oracle";
+  if (descriptor.kind === "deck_removal") return "deck removal";
+  if (descriptor.kind === "deck_ramp") return "deck ramp";
+  if (descriptor.kind === "deck_draw") return "deck draw";
+  if (descriptor.kind === "deck_lands") return "deck lands";
+  if (descriptor.kind === "removal_commons") return "common removal";
+  if (descriptor.kind === "fixing_lands") return "fixing lands";
+  if (descriptor.kind === "fixing_spells") return "fixing spells";
+  return descriptor.phrase || descriptor.kind;
+}
+
+function hintsFor(claims, facts, body) {
+  const setCode = claims.map((claim) => String(claim.path || "").match(/^sets\.([a-z0-9]+)\./)?.[1]).find(Boolean) || null;
+  const decks = deckRecords(facts);
+  return {
+    body,
+    keywords: keywordNames(facts, setCode),
+    layouts: facts?.sets?.[setCode]?.layouts || {},
+    decks,
+    aliases: uniqueAliases(decks),
+    setCode,
+  };
+}
+
+/**
+ * Every occurrence of a claim's number, inside the context it cites, has to
+ * agree with the fact. A keyword path that uses a list index fails here.
+ */
+export function nounKindProblems({ file, body, claims, facts }) {
+  if (!Array.isArray(claims) || !claims.length) return [];
+  if (!facts) return [`${file}: claims have no facts to check noun kinds`];
+  const hints = hintsFor(claims, facts, body || "");
+  const problems = [];
+  for (const claim of claims) {
+    if (/\.keywords\.\d+\./.test(String(claim.path))) {
+      problems.push(`${file}: claim ${claim.text} addresses a keyword by list index (${claim.path})`);
+      continue;
+    }
+    const fact = factDescriptor(claim.path, facts);
+    const context = String(claim.context || "");
+    const positions = spansOf(context, claim.text);
+    const nouns = positions
+      .map((index) => nounAt(context, index, hints))
+      .filter((noun) => noun.kind !== "unspecified");
+    if (!nouns.length) continue;
+    if (nouns.some((noun) => descriptorsMatch(fact, noun))) continue;
+    const noun = nouns[0];
+    if (!kindConflict(fact, noun)) continue;
+    problems.push(
+      `${file}: claim ${claim.text} (${claim.path}) is a ${describeKind(fact)} fact, but the words next to it are ${describeKind(noun)}`,
+    );
+  }
+  return problems;
+}
+
+const RARITY = new Set(["commons", "uncommons", "rares", "mythics", "special"]);
+
+/** High-confidence conflicts. A distant or generic word does not count. */
+function kindConflict(fact, noun) {
+  if (!fact || !noun || noun.kind === "unspecified" || noun.kind === "unknown") return false;
+  if (noun.kind === "keyword") return fact.kind !== "keyword" || !sameName(fact.name, noun.name);
+  if (noun.kind === "fixing_lands" || noun.kind === "fixing_spells" || noun.kind === "per_oracle") return fact.kind !== noun.kind;
+  if (noun.kind === "curve_label") return fact.kind !== "curve_label" || (noun.mv && fact.mv && String(noun.mv) !== String(fact.mv));
+  if (fact.kind === "per_oracle") return noun.kind !== "per_oracle";
+  if (fact.kind === "curve_label" && ["removal", "deck_removal", "basics", "median", "deck_draw", "deck_ramp", "deck_lands", "removal_commons"].includes(noun.kind)) {
+    return true;
+  }
+  if (RARITY.has(noun.kind) && RARITY.has(fact.kind)) return noun.kind !== fact.kind;
+  if (noun.kind === "color" && fact.kind === "color") return !sameName(fact.name, noun.name);
+  if (noun.kind === "membership") return true;
+  if (noun.kind === "layout" && fact.kind === "layout") return !sameName(fact.name, noun.name);
+  return false;
+}
+
+export function claimHints(claims, facts, body) {
+  return hintsFor(claims, facts, body);
+}
