@@ -1,0 +1,450 @@
+[
+  {
+    "file": "adventures-in-the-forgotten-realms-mtg-set-guide.mdx",
+    "text": "43",
+    "from": "sets.afr.color.red",
+    "to": "sets.afr.color.black",
+    "context": "Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22."
+  },
+  {
+    "file": "adventures-in-the-forgotten-realms-mtg-set-guide.mdx",
+    "text": "43",
+    "from": "sets.afr.color.red",
+    "to": "sets.afr.color.blue",
+    "context": "Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22."
+  },
+  {
+    "file": "adventures-in-the-forgotten-realms-mtg-set-guide.mdx",
+    "text": "43",
+    "from": "sets.afr.color.red",
+    "to": "sets.afr.color.green",
+    "context": "Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22."
+  },
+  {
+    "file": "adventures-in-the-forgotten-realms-mtg-set-guide.mdx",
+    "text": "43",
+    "from": "sets.afr.color.red",
+    "to": "sets.afr.color.white",
+    "context": "Color is flat: white 43, blue 43, black 43, red 43, green 43, multicolor 24, colorless 22."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "41",
+    "from": "sets.blb.color.green",
+    "to": "sets.blb.color.blue",
+    "context": "Green, red, and blue are the largest mono colors, each at 41."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "41",
+    "from": "sets.blb.color.green",
+    "to": "sets.blb.color.red",
+    "context": "Green, red, and blue are the largest mono colors, each at 41."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "40",
+    "from": "sets.blb.color.white",
+    "to": "sets.blb.color.black",
+    "context": "White and black are 40."
+  },
+  {
+    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
+    "text": "6",
+    "from": "decks.mtgjson-MindFlayarrrs_CLB.draw_count",
+    "to": "decks.mtgjson-MindFlayarrrs_CLB.removal_count",
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal."
+  },
+  {
+    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
+    "text": "53",
+    "from": "sets.clb.color.red",
+    "to": "sets.clb.color.blue",
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
+  },
+  {
+    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
+    "text": "52",
+    "from": "sets.clb.color.white",
+    "to": "sets.clb.color.black",
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
+  },
+  {
+    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
+    "text": "52",
+    "from": "sets.clb.color.white",
+    "to": "sets.clb.color.green",
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
+  },
+  {
+    "file": "commander-precon-game-changers.mdx",
+    "text": "4",
+    "from": "game_changers.0.precon_count",
+    "to": "game_changers.1.precon_count",
+    "context": "18 of 174 unique lists have a flagged card, and the names that repeat are Farewell and Seedborn Muse, each in 4 lists."
+  },
+  {
+    "file": "duskmourn-mtg-set-guide.mdx",
+    "text": "42",
+    "from": "sets.dsk.color.black",
+    "to": "sets.dsk.color.green",
+    "context": "Black and green are tied at 42, the largest mono colors."
+  },
+  {
+    "file": "foundations-mtg-set-guide.mdx",
+    "text": "6",
+    "from": "sets.fdn.keyword_counts.Flashback",
+    "to": "sets.fdn.keyword_counts.Landfall",
+    "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
+  },
+  {
+    "file": "foundations-mtg-set-guide.mdx",
+    "text": "6",
+    "from": "sets.fdn.keyword_counts.Landfall",
+    "to": "sets.fdn.keyword_counts.Flashback",
+    "context": "Adding raid, flashback, and landfall into a shared mechanic. The counts are 9 raid, 6 flashback, and 6 landfall."
+  },
+  {
+    "file": "foundations-mtg-set-guide.mdx",
+    "text": "6",
+    "from": "sets.fdn.keyword_counts.Landfall",
+    "to": "sets.fdn.keyword_counts.Flashback",
+    "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
+  },
+  {
+    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
+    "text": "4",
+    "from": "sets.iko.curve_labels.4",
+    "to": "sets.iko.curve.7",
+    "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
+  },
+  {
+    "file": "lost-caverns-of-ixalan-mtg-set-guide.mdx",
+    "text": "8",
+    "from": "decks.mtgjson-BloodRites_LCC.ramp_count",
+    "to": "decks.mtgjson-BloodRites_LCC.removal_count",
+    "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal."
+  },
+  {
+    "file": "lost-caverns-of-ixalan-mtg-set-guide.mdx",
+    "text": "3",
+    "from": "sets.lci.curve_labels.3",
+    "to": "sets.lci.curve.7",
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "sets.mkm.curve_labels.7",
+    "to": "sets.mkm.curve.7",
+    "context": "| 7 | 7 |"
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "sets.mkm.curve_labels.7",
+    "to": "sets.mkm.curve.7",
+    "context": "Mana value 5 still has 23 common and uncommon spells, and mana value 7 has 7, so the format does not end at the 54 spells of mana value 2."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "sets.mkm.curve.7",
+    "to": "sets.mkm.curve_labels.7",
+    "context": "Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells."
+  },
+  {
+    "file": "outlaws-of-thunder-junction-mtg-set-guide.mdx",
+    "text": "37",
+    "from": "sets.otj.color.red",
+    "to": "sets.otj.color.green",
+    "context": "Red and green are 37."
+  },
+  {
+    "file": "outlaws-of-thunder-junction-mtg-set-guide.mdx",
+    "text": "38",
+    "from": "sets.otj.color.white",
+    "to": "sets.otj.color.black",
+    "context": "White and black are 38."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "261",
+    "from": "sets.one.cards",
+    "to": "sets.one.layouts.normal",
+    "context": "None of the 261 booster cards used a special layout in this bulk."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "261",
+    "from": "sets.one.cards",
+    "to": "sets.one.layouts.normal",
+    "context": "The layout column agrees: all 261 cards use the ordinary layout."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "39",
+    "from": "sets.one.color.red",
+    "to": "sets.one.color.black",
+    "context": "White, blue, black, red, and green each have 39."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "39",
+    "from": "sets.one.color.red",
+    "to": "sets.one.color.blue",
+    "context": "White, blue, black, red, and green each have 39."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "39",
+    "from": "sets.one.color.red",
+    "to": "sets.one.color.green",
+    "context": "White, blue, black, red, and green each have 39."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "39",
+    "from": "sets.one.color.red",
+    "to": "sets.one.color.white",
+    "context": "White, blue, black, red, and green each have 39."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "39",
+    "from": "sets.one.color.white",
+    "to": "sets.one.color_each_mono",
+    "context": "Each mono color column on the sheet is 39."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "2",
+    "from": "sets.one.curve_labels.2",
+    "to": "sets.one.curve.7",
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "6",
+    "from": "sets.one.curve_labels.6",
+    "to": "sets.one.curve.6",
+    "context": "| 6 | 6 |"
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "6",
+    "from": "sets.one.curve_labels.6",
+    "to": "sets.one.curve.6",
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "0",
+    "from": "decks.mtgjson-AzoriusSpirits_Q06.ramp_count",
+    "to": "decks.mtgjson-AzoriusSpirits_Q06.removal_count",
+    "context": "| Azorius Spirits | 23 | 0 | 4 | 0 | 8 | $16.20 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "8",
+    "from": "decks.mtgjson-DimirControl_Q08.mana_curve.1.card_count",
+    "to": "decks.mtgjson-DimirControl_Q08.mana_curve.3.card_count",
+    "context": "| Dimir Control | 26 | 0 | 4 | 12 | 8 | $29.21 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "8",
+    "from": "decks.mtgjson-GruulStompy_Q08.mana_curve.1.card_count",
+    "to": "decks.mtgjson-GruulStompy_Q08.mana_curve.3.card_count",
+    "context": "| Gruul Stompy | 25 | 10 | 0 | 13 | 8 | $34.70 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "8",
+    "from": "decks.mtgjson-LotusFieldCombo_Q06.draw_count",
+    "to": "decks.mtgjson-LotusFieldCombo_Q06.mana_curve.1.card_count",
+    "context": "| Lotus Field Combo | 24 | 4 | 8 | 0 | 8 | $43.67 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "20",
+    "from": "decks.mtgjson-MonoRedBurn_Q06.land_count",
+    "to": "decks.mtgjson-MonoRedBurn_Q06.mana_curve.1.card_count",
+    "context": "| Mono-Red Burn | 20 | 0 | 4 | 16 | 20 | $24.76 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "0",
+    "from": "decks.mtgjson-OrzhovAuras_Q06.ramp_count",
+    "to": "decks.mtgjson-OrzhovAuras_Q06.removal_count",
+    "context": "| Orzhov Auras | 19 | 0 | 8 | 0 | 31 | $34.75 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "0",
+    "from": "decks.mtgjson-OrzhovHumans_Q08.ramp_count",
+    "to": "decks.mtgjson-OrzhovHumans_Q08.draw_count",
+    "context": "| Orzhov Humans | 22 | 0 | 0 | 6 | 16 | $38.56 |"
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "10",
+    "from": "summary.draw.median",
+    "to": "summary.ramp.median",
+    "context": "Across the unique lists, the median is 38 lands, 10 ramp cards, and 10 draw cards."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "10",
+    "from": "summary.draw.median",
+    "to": "summary.ramp.median",
+    "context": "Start a new Commander list at the medians: about 38 lands, 10 ramp pieces, and 10 draw pieces."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "10",
+    "from": "summary.ramp.median",
+    "to": "summary.draw.median",
+    "context": "Across the unique lists, the median is 38 lands, 10 ramp cards, and 10 draw cards."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "10",
+    "from": "summary.ramp.median",
+    "to": "summary.draw.median",
+    "context": "Start a new Commander list at the medians: about 38 lands, 10 ramp pieces, and 10 draw pieces."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "30",
+    "from": "sets.stx.color.black",
+    "to": "sets.stx.color.blue",
+    "context": "Multicolor is 90, larger than each mono column: white 32, blue 30, black 30, red 31, and green 31."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "30",
+    "from": "sets.stx.color.blue",
+    "to": "sets.stx.color.black",
+    "context": "Blue and black are 30 each."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "30",
+    "from": "sets.stx.color.blue",
+    "to": "sets.stx.color.black",
+    "context": "Multicolor is 90, larger than each mono column: white 32, blue 30, black 30, red 31, and green 31."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "31",
+    "from": "sets.stx.color.green",
+    "to": "sets.stx.color.red",
+    "context": "Multicolor is 90, larger than each mono column: white 32, blue 30, black 30, red 31, and green 31."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "31",
+    "from": "sets.stx.color.red",
+    "to": "sets.stx.color.green",
+    "context": "Multicolor is 90, larger than each mono column: white 32, blue 30, black 30, red 31, and green 31."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "31",
+    "from": "sets.stx.color.red",
+    "to": "sets.stx.color.green",
+    "context": "Red and green are 31 each."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "4",
+    "from": "sets.stx.curve_labels.4",
+    "to": "sets.stx.curve.7",
+    "context": "Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "5",
+    "from": "sets.stx.curve_labels.5",
+    "to": "sets.stx.curve.6",
+    "context": "Mana value 1 has 18, mana value 2 has 61, mana value 3 has 47, mana value 4 has 26, mana value 5 has 17, mana value 6 has 5, and mana value 7 has 4."
+  },
+  {
+    "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
+    "text": "9",
+    "from": "decks.mtgjson-MarduSurge_TDC.draw_count",
+    "to": "decks.mtgjson-MarduSurge_TDC.ramp_count",
+    "context": "Mardu Surge has 9 draw cards and 9 ramp cards."
+  },
+  {
+    "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
+    "text": "12",
+    "from": "sets.tdm.keyword_counts.Mobilize",
+    "to": "sets.tdm.keyword_counts.Renew",
+    "context": "- Adding mobilize and renew because both sit at 12."
+  },
+  {
+    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
+    "text": "43",
+    "from": "sets.woe.color.white",
+    "to": "sets.woe.color.green",
+    "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "23",
+    "from": "sets.znr.color.colorless",
+    "to": "sets.znr.color.multicolor",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "44",
+    "from": "sets.znr.color.red",
+    "to": "sets.znr.color.black",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "44",
+    "from": "sets.znr.color.red",
+    "to": "sets.znr.color.black",
+    "context": "White, blue, black, and red are tied at 44."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "44",
+    "from": "sets.znr.color.red",
+    "to": "sets.znr.color.blue",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "44",
+    "from": "sets.znr.color.red",
+    "to": "sets.znr.color.blue",
+    "context": "White, blue, black, and red are tied at 44."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "44",
+    "from": "sets.znr.color.red",
+    "to": "sets.znr.color.white",
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "44",
+    "from": "sets.znr.color.red",
+    "to": "sets.znr.color.white",
+    "context": "White, blue, black, and red are tied at 44."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "1",
+    "from": "sets.znr.curve_labels.1",
+    "to": "sets.znr.curve.7",
+    "context": "Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1."
+  }
+]

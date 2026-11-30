@@ -66,16 +66,10 @@
     "context": "It has 5 ramp cards."
   },
   {
-    "text": "5",
-    "path": "decks.mtgjson-VirtueAndValor_WOC.ramp_count",
-    "as": "int",
-    "context": "The median ramp count is 10, and this list has 5 ramp cards."
-  },
-  {
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "The median ramp count is 10, and this list has 5 ramp cards."
+    "context": "The median ramp count is 10, and this list sits under it."
   },
   {
     "text": "10",

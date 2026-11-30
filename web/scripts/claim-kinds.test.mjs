@@ -4,7 +4,8 @@ import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { nounKindProblems } from "./claim-kinds.mjs";
+import { nounKindProblems, unreadableAllowKey } from "./claim-kinds.mjs";
+import { formatFact } from "./guide-claims.mjs";
 import { loadCardFacts, loadRules, rulesFactProblems } from "./review-gates.mjs";
 
 const fixtureDir = path.join(path.dirname(fileURLToPath(import.meta.url)), "fixtures", "claim-kinds");
@@ -143,4 +144,138 @@ test("swapping a correct claim for another fact with the same value fails in thr
     });
     assert.ok(broken.length > 0, `${slug} swapped path ${wrongPath} should fail`);
   }
+});
+
+const roundTwoProbes = [
+  ["afr treasure", "probe.mdx", "With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards.", "21", "sets.afr.keyword_counts.Treasure", "sets.afr.fixing"],
+  ["znr colorless", "probe.mdx", "Colorless is 23, the same size as multicolor.", "23", "sets.znr.color.colorless", "sets.znr.color.multicolor"],
+  ["afr fixing lands", "probe.mdx", "Fixing lands in this census: 1.", "1", "sets.afr.fixing_lands", "sets.afr.keyword_counts.Fight"],
+  ["lci basics", "probe.mdx", "Basics, 5 of them, are reported and excluded from the 286.", "5", "sets.lci.basics", "sets.lci.keyword_counts.Typecycling"],
+  ["woe sagas", "probe.mdx", "Sagas are a smaller layout: 8 cards.", "8", "sets.woe.layouts.saga", "sets.woe.keyword_counts.Treasure"],
+  ["clb column", "probe.mdx", "The multicolor column is 33.", "33", "sets.clb.color.multicolor", "sets.clb.curve.5"],
+  ["znr modal", "probe.mdx", "Only the 6 that are lands on both faces are.", "6", "sets.znr.modal_both_land", "sets.znr.fixing_spells"],
+  ["dsk count", "duskmourn-mtg-set-guide.mdx", "The count is 16, against a median of 10.", "16", "decks.mtgjson-JumpScare_DSC.ramp_count", "sets.dsk.fixing_lands"],
+  ["blb draw", "probe.mdx", "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal.", "9", "decks.mtgjson-AnimatedArmy_BLC.draw_count", "sets.blb.removal_commons"],
+  ["tdm median", "probe.mdx", "Ramp, at 14, is above the median ramp count of 10, but ramp is not why this page opens the deck.", "10", "summary.ramp.median", "sets.tdm.layout_keyword.normal.Endure"],
+];
+
+test("the ten round-two probes fail on the wrong fact and pass on the right one", () => {
+  for (const [name, file, sentence, text, rightPath, wrongPath] of roundTwoProbes) {
+    const wrongProblems = nounKindProblems({
+      file,
+      body: sentence,
+      claims: [{ text, path: wrongPath, as: "int", context: sentence }],
+      facts: publishedFacts,
+    });
+    assert.ok(wrongProblems.length > 0, `${name} should reject ${wrongPath}`);
+    const rightProblems = nounKindProblems({
+      file,
+      body: sentence,
+      claims: [{ text, path: rightPath, as: "int", context: sentence }],
+      facts: publishedFacts,
+    });
+    assert.deepEqual(rightProblems, [], `${name} should accept ${rightPath}: ${rightProblems.join("; ")}`);
+  }
+});
+
+function blogBody(file) {
+  const raw = fs.readFileSync(path.join(webRoot, "content/blog", file), "utf8");
+  const parts = raw.split(/^---\s*$/m);
+  return parts.length >= 3 ? parts.slice(2).join("---") : raw;
+}
+
+function factLeaves(node, prefix, out = []) {
+  if (!node || typeof node !== "object") return out;
+  if (Array.isArray(node)) {
+    node.forEach((item, index) => factLeaves(item, `${prefix}.${index}`, out));
+    return out;
+  }
+  for (const [key, value] of Object.entries(node)) {
+    if (key === "sources" || key === "name" || key === "id") continue;
+    const next = prefix ? `${prefix}.${key}` : key;
+    if (typeof value === "number") out.push([next, value]);
+    else if (value && typeof value === "object") factLeaves(value, next, out);
+  }
+  return out;
+}
+
+test("an unreadable noun is reported unless the claim is on the reviewed allowlist", () => {
+  const allowlist = JSON.parse(fs.readFileSync(path.join(fixtureDir, "unreadable-allowlist.json"), "utf8"));
+  const live = [];
+  for (const file of fs.readdirSync(path.join(webRoot, "content/blog")).filter((name) => name.endsWith(".claims.json")).sort()) {
+    const claims = JSON.parse(fs.readFileSync(path.join(webRoot, "content/blog", file), "utf8"));
+    const mdx = file.replace(/\.claims\.json$/, ".mdx");
+    const body = blogBody(mdx);
+    const problems = nounKindProblems({ file: mdx, body, claims, facts: publishedFacts });
+    assert.deepEqual(problems.filter((line) => !line.includes("fragment of a date")), [], problems.join("\n"));
+    for (const claim of claims) {
+      const alone = nounKindProblems({
+        file: mdx,
+        body,
+        claims: [claim],
+        facts: publishedFacts,
+        ignoreAllowlist: true,
+      });
+      if (!alone.some((line) => line.includes("no readable noun"))) continue;
+      assert.equal(formatFact(factAt(publishedFacts, claim.path), claim.as), claim.text, `${mdx} ${claim.path}`);
+      assert.ok(body.includes(claim.context), `${mdx} context is not in the guide`);
+      live.push({ file: mdx, text: claim.text, path: claim.path, context: claim.context });
+    }
+  }
+  const key = (row) => unreadableAllowKey(row);
+  live.sort((left, right) => key(left).localeCompare(key(right)));
+  const listed = [...allowlist].sort((left, right) => key(left).localeCompare(key(right)));
+  assert.deepEqual(listed.map(key), live.map(key));
+});
+
+function factAt(facts, factPath) {
+  return String(factPath).split(".").reduce((node, part) => node?.[part], facts);
+}
+
+test("same-value swaps miss nothing outside the reviewed equivalent readings", () => {
+  const reviewed = JSON.parse(fs.readFileSync(path.join(fixtureDir, "swap-equivalents.json"), "utf8"));
+  const sets = Object.fromEntries(Object.entries(publishedFacts.sets).map(([code, set]) => [code, factLeaves(set, `sets.${code}`)]));
+  const decks = Object.fromEntries(Object.entries(publishedFacts.decks || {}).map(([id, deck]) => [id, factLeaves(deck, `decks.${id}`)]));
+  const summary = factLeaves(publishedFacts.summary, "summary");
+  const changers = factLeaves(publishedFacts.game_changers, "game_changers");
+  const scopeOf = (factPath) => {
+    const set = factPath.match(/^sets\.([^.]+)\./);
+    if (set) return sets[set[1]] || [];
+    const deck = factPath.match(/^decks\.([^.]+)\./);
+    if (deck) return decks[deck[1]] || [];
+    if (factPath.startsWith("summary.")) return summary;
+    if (factPath.startsWith("game_changers.")) return changers;
+    return [];
+  };
+  const misses = [];
+  let pairs = 0;
+  for (const file of fs.readdirSync(path.join(webRoot, "content/blog")).filter((name) => name.endsWith(".claims.json"))) {
+    const claims = JSON.parse(fs.readFileSync(path.join(webRoot, "content/blog", file), "utf8"));
+    const mdx = file.replace(/\.claims\.json$/, ".mdx");
+    const body = blogBody(mdx);
+    for (const claim of claims) {
+      if (claim.as !== "int") continue;
+      for (const [other, value] of scopeOf(claim.path)) {
+        if (other === claim.path || formatFact(value, "int") !== claim.text) continue;
+        pairs += 1;
+        const problems = nounKindProblems({
+          file: mdx,
+          body,
+          claims: [{ ...claim, path: other }],
+          facts: publishedFacts,
+        });
+        if (problems.length === 0) {
+          misses.push({ file: mdx, text: claim.text, from: claim.path, to: other, context: claim.context });
+        }
+      }
+    }
+  }
+  const key = (row) => [row.file, row.text, row.from, row.to, row.context].join("\n");
+  const missKeys = new Set(misses.map(key));
+  const reviewedKeys = new Set(reviewed.map(key));
+  const unexpected = misses.filter((row) => !reviewedKeys.has(key(row)));
+  const stale = reviewed.filter((row) => !missKeys.has(key(row)));
+  assert.deepEqual(unexpected, [], `unexpected same-value misses: ${unexpected.length} of ${pairs}`);
+  assert.deepEqual(stale, [], `reviewed swap entries the gate now catches: ${stale.length}`);
+  assert.equal(misses.length, reviewed.length);
 });

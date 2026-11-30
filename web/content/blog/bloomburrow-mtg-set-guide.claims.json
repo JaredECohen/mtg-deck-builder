@@ -339,7 +339,13 @@
     "text": "27",
     "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
     "as": "int",
-    "context": "Its 27 ramp cards are not the median ramp count of 10."
+    "context": "Its 27 ramp cards are far above the median ramp count of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Its 27 ramp cards are far above the median ramp count of 10."
   },
   {
     "text": "261",

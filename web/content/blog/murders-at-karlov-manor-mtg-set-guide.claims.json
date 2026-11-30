@@ -91,7 +91,7 @@
   },
   {
     "text": "10",
-    "path": "summary.ramp.median",
+    "path": "summary.draw.median",
     "as": "int",
     "context": "The precon median for draw is 10 and the median for removal is 7, from the [precon census](/blog/precon-lands-ramp-draw)."
   },
@@ -357,7 +357,7 @@
     "text": "29",
     "path": "sets.mkm.removal",
     "as": "int",
-    "context": "Removal on the census of 271 is 29 cards."
+    "context": "Removal across the 271-card census is 29 cards."
   },
   {
     "text": "1",
@@ -405,7 +405,7 @@
     "text": "271",
     "path": "sets.mkm.cards",
     "as": "int",
-    "context": "Removal on the census of 271 is 29 cards."
+    "context": "Removal across the 271-card census is 29 cards."
   },
   {
     "text": "11",
