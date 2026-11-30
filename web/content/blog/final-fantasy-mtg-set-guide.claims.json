@@ -219,7 +219,7 @@
     "text": "5",
     "path": "sets.fin.keyword_counts.Landcycling",
     "as": "int",
-    "context": "They are the same cards: landcycling and typecycling are each on 5 cards, and Scryfall also tags each of them with cycling, so they already sit inside the cycling row."
+    "context": "Landcycling and typecycling are each on 5 cards, and they are the same cards."
   },
   {
     "text": "37",
