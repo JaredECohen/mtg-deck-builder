@@ -240,12 +240,6 @@
     "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
   },
   {
-    "text": "34",
-    "path": "summary.lands.lowest.0.value",
-    "as": "num",
-    "context": "If a new Commander list is creeping toward 34 lands, it is at the edge of what Wizards has actually shipped, not at a secret smarter number."
-  },
-  {
     "text": "44",
     "path": "summary.lands.highest.0.value",
     "as": "num",

@@ -289,18 +289,6 @@
   },
   {
     "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "37",
-    "path": "sets.mkm.color.red",
-    "context": "The mono colors sit from 36 to 37."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "36",
-    "path": "sets.mkm.color.white",
-    "context": "The mono colors sit from 36 to 37."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
     "text": "4",
     "path": "sets.mkm.curve_labels.4",
     "context": "Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells."
@@ -594,18 +582,6 @@
     "context": "The mystical archive was a different set code and is not inside this 275."
   },
   {
-    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
-    "text": "30",
-    "path": "sets.stx.color.blue",
-    "context": "Mono colors sit between 30 and 32."
-  },
-  {
-    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
-    "text": "32",
-    "path": "sets.stx.color.white",
-    "context": "Mono colors sit between 30 and 32."
-  },
-  {
     "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
     "text": "271",
     "path": "sets.tdm.cards",
@@ -694,12 +670,6 @@
     "text": "174",
     "path": "summary.commander_precons",
     "context": "The published 5 ramp cards are what Wizards put in the box, scored by the same ramp rule as all 174 unique precons."
-  },
-  {
-    "file": "zendikar-rising-mtg-set-guide.mdx",
-    "text": "38",
-    "path": "decks.mtgjson-SneakAttack_ZNC.land_count",
-    "context": "Sneak Attack is at 38."
   },
   {
     "file": "zendikar-rising-mtg-set-guide.mdx",

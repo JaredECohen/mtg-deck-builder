@@ -130,19 +130,32 @@ function deckRecords(facts) {
   }));
 }
 
-function subjectDecks(before, decks) {
-  const window = String(before).slice(Math.max(0, String(before).length - 80));
+const DECK_STOP = new Set([
+  "white", "blue", "black", "green", "red", "colorless",
+  "deck", "list", "cards", "card", "draw", "ramp", "removal", "land", "lands",
+  "mana", "median", "mainboard", "census", "count", "call",
+]);
+const SHORT_DECK_ALIASES = new Set(["burn", "dimir", "gruul"]);
+const FUNCTION_WORDS = new Set(["of", "the", "and", "a", "an", "in", "on", "for", "to", "with", "from", "by", "at", "its"]);
+
+function subjectDecks(before, decks, lookback = 80) {
+  const window = String(before).slice(Math.max(0, String(before).length - lookback));
   let best = null;
   for (const deck of decks) {
     const parts = String(deck.name || "").split(/\s+/).filter(Boolean);
     for (let size = Math.min(parts.length, 4); size >= 1; size -= 1) {
       for (let start = 0; start + size <= parts.length; start += 1) {
         const phrase = parts.slice(start, start + size).join(" ");
-        if (phrase.length < 4) continue;
+        if (phrase.length < 4 || DECK_STOP.has(phrase.toLowerCase())) continue;
+        const lastWord = parts[parts.length - 1];
+        if (size === 1 && phrase !== lastWord && !SHORT_DECK_ALIASES.has(phrase.toLowerCase())) continue;
+        if (size === 1 && phrase.length < 5 && !SHORT_DECK_ALIASES.has(phrase.toLowerCase())) continue;
+        if (parts.slice(start, start + size).every((word) => FUNCTION_WORDS.has(word.toLowerCase()))) continue;
         const escaped = phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
         const matches = [...window.matchAll(new RegExp(`(?<![A-Za-z0-9])${escaped}(?![A-Za-z0-9])`, "gi"))];
-        if (!matches.length) continue;
-        const match = matches[matches.length - 1];
+        const usable = matches.filter((match) => /[A-Z]/.test(window[match.index] || ""));
+        if (!usable.length) continue;
+        const match = usable[usable.length - 1];
         const end = match.index + phrase.length;
         if (!best || end > best.end || (end === best.end && phrase.length > best.length)) {
           best = { end, length: phrase.length, names: [deck.name] };
@@ -155,8 +168,54 @@ function subjectDecks(before, decks) {
   return best?.names || [];
 }
 
+function deckAfter(after, decks) {
+  const window = String(after).replace(/^\s*\d+\s*/, "").slice(0, 48);
+  return subjectDecks(` ${window}`, decks, window.length + 1);
+}
+
+function carriedDeck(body, sentence, decks) {
+  if (!body || !sentence || body === sentence) return [];
+  const at = String(body).indexOf(sentence);
+  if (at <= 0) return [];
+  const prior = String(body).slice(Math.max(0, at - 800), at);
+  const heading = prior.lastIndexOf("\n#");
+  const window = heading >= 0 ? prior.slice(heading) : prior;
+  return subjectDecks(window, decks, window.length);
+}
+
+function paragraphDecks(body, sentence, decks) {
+  if (!body || !sentence) return [];
+  const at = String(body).indexOf(sentence);
+  if (at < 0) return [];
+  const start = String(body).lastIndexOf("\n", at);
+  const end = String(body).indexOf("\n", at + sentence.length);
+  const paragraph = String(body).slice(start + 1, end < 0 ? undefined : end);
+  const names = [];
+  const window = paragraph;
+  for (const deck of decks) {
+    if (new RegExp(`(?<![A-Za-z0-9])${String(deck.name).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z0-9])`).test(window)) {
+      names.push(deck.name);
+    }
+  }
+  return names;
+}
+
+function attachDeck(noun, text, index, hints, sentence) {
+  if (!noun || !["deck_lands", "deck_ramp", "deck_draw", "deck_removal", "deck_curve"].includes(noun.kind)) return noun;
+  if (noun.decks?.length) return noun;
+  if (/\bagainst\b|land deck/i.test(sentence)) {
+    const compared = paragraphDecks(hints.body, sentence, hints.decks || []);
+    if (compared.length) return { ...noun, decks: compared };
+  }
+  const local = subjectDecks(text.slice(Math.max(0, index - 90), index + 1), hints.decks || []);
+  if (local.length) return { ...noun, decks: local };
+  const carried = carriedDeck(hints.body, sentence, hints.decks || []);
+  return carried.length ? { ...noun, decks: carried } : noun;
+}
+
 function metricWord(text) {
-  const found = closestMetric(norm(text));
+  const plain = String(text).replace(/\[[^\]]*\]\([^)]*\)/g, " ").replace(/\/[A-Za-z0-9_./-]+/g, " ");
+  const found = closestMetric(norm(plain));
   return found === "land" ? "lands" : found;
 }
 
@@ -397,11 +456,36 @@ function structuralNoun(text, index, sentence, hints) {
   if (/^\s+companions\b/i.test(after)) return { kind: "keyword", name: "Companion", phrase: "companions" };
   if (/^\s+cases\b/i.test(after)) return { kind: "layout", name: "case", phrase: "cases" };
   if (/^\s+non-booster\b/i.test(after)) return { kind: "outside", phrase: "non-booster" };
+  if (/mono colors sit (?:from|between)\s+$/i.test(before) || (/mono colors/.test(norm(sentence)) && (/from\s+\d+\s+to\s+$/i.test(before) || /between\s+\d+\s+and\s+$/i.test(before)))) {
+    return { kind: "color", phrase: "mono color range", monoRange: true };
+  }
   if (/The sheet is\s+$/i.test(before) && !/on the sheet is\s+$/i.test(before) && /^\s+cards\b/i.test(after)) {
     return { kind: "cards", phrase: "sheet" };
   }
   if (/^\s+cards in the top mana-value bucket\b/i.test(after)) {
     return { kind: "deck_curve", phrase: "top mana-value bucket", decks: deckNames };
+  }
+  if (/^-lands?\b/i.test(after)) return { kind: "deck_lands", phrase: "lands", decks: deckNames };
+  if (/\bland counts run from\b/i.test(sentence)) {
+    const named = deckAfter(after, hints.decks || []);
+    if (named.length) return { kind: "deck_lands", phrase: "land count", decks: named };
+  }
+  if (/^\s+on\b/i.test(after)) {
+    const named = deckAfter(after, hints.decks || []);
+    const metric = metricWord(sentence.slice(0, index));
+    const kind = { lands: "deck_lands", ramp: "deck_ramp", draw: "deck_draw", removal: "deck_removal" }[metric];
+    if (named.length && kind) return { kind, phrase: metric, decks: named };
+  }
+  if (/^the\s+$/i.test(before) && /same (ramp|draw|removal|land) rule/i.test(sentence)) {
+    const metric = sentence.match(/same (ramp|draw|removal|land) rule/i)[1].toLowerCase();
+    const kind = { ramp: "deck_ramp", draw: "deck_draw", removal: "deck_removal", land: "deck_lands" }[metric];
+    return { kind, phrase: `${metric} rule`, decks: deckNames };
+  }
+  if (/is at\s+$/i.test(before)) {
+    const named = subjectDecks(before, hints.decks || []);
+    const metric = metricBeforeSentence(hints.body, sentence);
+    const kind = { lands: "deck_lands", ramp: "deck_ramp", draw: "deck_draw", removal: "deck_removal" }[metric];
+    if (named.length && kind) return { kind, phrase: metric, decks: named };
   }
   const counted = before.match(/\b(draws|removes|ramps|plays)\s+$/i);
   if (counted) {
@@ -441,7 +525,7 @@ function structuralNoun(text, index, sentence, hints) {
 
   if (/median is\s+$/i.test(before) && /^\s+ramp\b/i.test(after)) return { kind: "median", metric: "ramp", phrase: "ramp median" };
   if (/median is\s+$/i.test(before) && /^\s+lands?\b/i.test(after)) return { kind: "median", metric: "lands", phrase: "land median" };
-  if ((/median of\s+$/i.test(before) || /median(?: \w+){0,4} is\s+$/i.test(before)) && text[index] !== "$") {
+  if ((/median of\s+$/i.test(before) || /median(?: \w+){0,4} (?:is|of)\s+$/i.test(before)) && text[index] !== "$") {
     const at = sentence.toLowerCase().lastIndexOf(number);
     let metric = medianMetric(sentence, at < 0 ? sentence.length : at);
     if (!metric) metric = metricWord(sentence.slice(0, index));
@@ -494,7 +578,24 @@ function structuralNoun(text, index, sentence, hints) {
   }
   if (/\blists?\s+$/i.test(before.slice(-16)) || /^\s+lists?\b/i.test(after)) return { kind: "precons", phrase: "lists" };
   if (/draw count,\s+$/i.test(before)) return { kind: "deck_draw", phrase: "draw count", decks: deckNames };
-  if (/^\s+ramp\b/i.test(after)) return { kind: "deck_ramp", phrase: "ramp", decks: deckNames };
+  if (/ramp against\s+$/i.test(before) || /^\s+ramp against\b/i.test(after)) {
+    return { kind: "deck_ramp", phrase: "ramp", decks: deckNames };
+  }
+  if (/^ramp is\b/i.test(sentence) && /, at\s+$/i.test(before)) {
+    return { kind: "deck_ramp", phrase: "ramp", decks: deckNames };
+  }
+  if (/land deck's\s+$/i.test(before)) return { kind: "deck_ramp", phrase: "ramp", decks: deckNames };
+  if (/^draw at\b/i.test(sentence) && /['’]s\s+$/i.test(before)) {
+    return { kind: "deck_draw", phrase: "draw", decks: subjectDecks(before, hints.decks || []) };
+  }
+  if (/removal is close,/i.test(sentence)) return { kind: "deck_removal", phrase: "removal", decks: deckNames };
+  if (/inside that\s+$/i.test(before) && /\bdraw\b/i.test(sentence)) {
+    return { kind: "deck_draw", phrase: "draw", decks: deckNames };
+  }
+  if (/^\s+ramp\b/i.test(after)) {
+    if (/median is|the medians|at the medians/i.test(sentence)) return { kind: "median", metric: "ramp", phrase: "ramp median" };
+    return { kind: "deck_ramp", phrase: "ramp", decks: deckNames };
+  }
   if (/^\s+removal cards\b/i.test(after)) return { kind: "deck_removal", phrase: "removal", decks: deckNames };
   const keywordWord = before.match(/([A-Za-z]{4,})\s+(?:keywords?\s+is\s+on|are\s+on)\s+$/i);
   if (keywordWord) {
@@ -676,7 +777,8 @@ export function nounAt(context, index, hints = {}) {
   consider("lists", { kind: "precons" }, 50);
 
   if (text[index] === "$") {
-    return { kind: "price", decks: deckNames, phrase: "price" };
+    const card = text.slice(Math.max(0, index - 48), index).match(/([A-Z][^($\n]{1,40}?)\s+\($/);
+    return { kind: "price", card: card?.[1]?.trim(), decks: deckNames, phrase: "price" };
   }
   if (!found.length) return { kind: "unspecified", phrase: local.trim() };
   found.sort((left, right) => left.distance - right.distance || right.specificity - left.specificity);
@@ -778,18 +880,30 @@ function metricNoun(sentence, index, deckNames) {
   const deckHere = deckNames.some((name) => lowered.includes(norm(name)));
   const scopeSet = mentionsSet && !deckHere && !deckLine && !/\b(plays|ramps with|draws with|removes with|precon)\b/.test(lowered);
   const before = source.slice(0, index);
-  const beforeChunk = norm(before.split(/[,;:]/).pop()).replace(/\d+/g, " ").trim();
+  const segments = before.split(/[,;:]/);
+  let beforeChunk = norm(segments.pop() || "").replace(/\d+/g, " ").trim();
+  if (beforeChunk === "at" && segments.length) {
+    beforeChunk = `${norm(segments.pop() || "").replace(/\d+/g, " ").trim()} at`.trim();
+  }
   const afterChunk = norm(source.slice(index).replace(/^[^\s]*\s*/, "").split(/[,.;]/)[0]).trim();
   const pair = (kind, phrase, specificity) => ({ kind, phrase, specificity, distance: 1, decks: deckNames, scope: scopeSet ? "set" : "deck" });
-  if (/draws with$|draw count$|draw at$|draw is$|draw$/.test(beforeChunk) || /^(cards|spells)$/.test(afterChunk) && /draw/.test(beforeChunk)) {
+  const medianObject = /median is|the medians|at the medians/.test(lowered);
+  if (/draws with$|draw count$|draw count is$|draw count of$|draw at$|draw is$|draw$/.test(beforeChunk) || /^(cards|spells)$/.test(afterChunk) && /draw/.test(beforeChunk)) {
     return pair("deck_draw", "draw", 82);
   }
-  if (/^draw\b/.test(afterChunk)) return pair("deck_draw", "draw", 82);
-  if (/ramps with$|ramp at$|ramp is$|ramp$/.test(beforeChunk) || /^ramp\b/.test(afterChunk)) {
+  if (/^draw\b/.test(afterChunk)) {
+    if (medianObject) return { kind: "median", metric: "draw", phrase: "draw median", specificity: 90, distance: 1, decks: [] };
+    return pair("deck_draw", "draw", 82);
+  }
+  if (/ramps with$|ramp count(?: is| of)?$|ramp count matches at$|ramp at$|ramp is$|ramp$/.test(beforeChunk)) {
+    return pair("deck_ramp", "ramp", 82);
+  }
+  if (/^ramp\b/.test(afterChunk)) {
+    if (medianObject) return { kind: "median", metric: "ramp", phrase: "ramp median", specificity: 90, distance: 1, decks: [] };
     return pair("deck_ramp", "ramp", 82);
   }
   if (/of those are commons/.test(afterChunk)) return pair("removal_commons", "commons", 88);
-  if (/removes with$|removal at$|removal is$|removal total$|removal$/.test(beforeChunk) || /^removal\b/.test(afterChunk) || (/\bremoval\b/.test(beforeChunk) && beforeChunk.length < 48)) {
+  if (/removes with$|removal count(?: is| of)?$|removal at$|removal is$|removal is close$|removal total$|removal$/.test(beforeChunk) || /^removal\b/.test(afterChunk) || (/\bremoval\b/.test(beforeChunk) && beforeChunk.length < 48)) {
     if (/removal is on$/.test(beforeChunk)) {
       return { kind: "removal", phrase: "removal", specificity: 86, distance: 1, decks: [], scope: "set" };
     }
@@ -800,6 +914,10 @@ function metricNoun(sentence, index, deckNames) {
     return pair(scopeSet ? "removal" : "deck_removal", "removal", 82);
   }
   if (/plays$/.test(beforeChunk) && /lands?/.test(afterChunk)) return pair("deck_lands", "lands", 84);
+  if (/modal land/.test(beforeChunk)) return { kind: "modal_lands", phrase: "modal lands", specificity: 90, distance: 1, decks: [] };
+  if (/lands? counts? (?:run )?from$|lands? at$|land count is$|lands than$|lands? count matches at$/.test(beforeChunk)) {
+    return pair("deck_lands", "lands", 84);
+  }
   if (/^lands?$/.test(afterChunk)) {
     if (deckLine || deckHere) return pair("deck_lands", "lands", 84);
     if (/median/.test(lowered)) return { kind: "median", metric: "lands", phrase: "lands", specificity: 88, distance: 1, decks: deckNames };
@@ -902,7 +1020,7 @@ function summaryDescriptor(rest, facts) {
     if (stat === "in_middle_half_pct") return { kind: "middle_pct", metric: key };
     if ((stat === "lowest" || stat === "highest") && leaf === "value") {
       const row = facts?.summary?.[metric]?.[stat]?.[Number(index)];
-      return { kind: "extreme", metric: key, which: stat === "lowest" ? "min" : "max", deck: row?.name || "" };
+      return { kind: "extreme", metric: key, which: stat === "lowest" ? "min" : "max", rank: Number(index), deck: row?.name || "" };
     }
   }
   if (metric === "color_identity" && stat != null && (index === "decks" || rest[2] === "decks" || rest[2] === "pct")) {
@@ -964,10 +1082,17 @@ export function descriptorsMatch(fact, noun) {
   }
   if (fact.kind !== noun.kind) {
     if (fact.kind === "deck_curve" && noun.kind === "curve" && sameName(fact.mv, noun.mv)) return deckListed(fact.deck, noun.decks);
-    if (fact.kind === "extreme" && noun.kind === "stat" && fact.metric === noun.metric && (!noun.stat || fact.which === noun.stat)) return deckListed(fact.deck, noun.decks);
+    if (fact.kind === "extreme" && noun.kind === "stat" && fact.metric === noun.metric && (!noun.stat || fact.which === noun.stat)) {
+      if (fact.rank != null && fact.rank !== 0) return false;
+      return deckListed(fact.deck, noun.decks);
+    }
     if (fact.kind === "deck_lands" && noun.kind === "extreme" && noun.metric === "lands") return deckListed(fact.deck, noun.decks);
-    if (fact.kind === "stat" && noun.kind === "extreme" && fact.metric === noun.metric && fact.stat === noun.which) return true;
+    if (fact.kind === "stat" && noun.kind === "extreme" && fact.metric === noun.metric && fact.stat === noun.which) {
+      if (noun.rank != null && noun.rank !== 0) return false;
+      return true;
+    }
     if (noun.kind === "lands" && ["deck_lands", "median", "stat", "extreme"].includes(fact.kind) && (!fact.metric || fact.metric === "lands")) {
+      if (fact.kind === "extreme" && fact.rank != null && fact.rank !== 0) return false;
       return deckListed(fact.deck, noun.decks);
     }
     if ((fact.kind === "median" || fact.kind === "stat" || fact.kind === "extreme") && fact.metric === "lands" && noun.kind === "stat" && noun.metric === "lands" && !noun.stat) return true;
@@ -976,6 +1101,9 @@ export function descriptorsMatch(fact, noun) {
     if ((fact.kind === "median" || fact.kind === "stat") && fact.metric === "price" && noun.kind === "price") return true;
     if (fact.kind === "mainboard_99" && noun.kind === "mainboard_99") return deckListed(fact.deck, noun.decks);
     return false;
+  }
+  if (noun.monoRange && fact.kind === "color") {
+    return ["white", "blue", "black", "red", "green", "each_mono"].includes(fact.name);
   }
   if (fact.name && noun.name && !sameName(fact.name, noun.name)) return false;
   if (fact.layout && noun.layout && fact.layout !== noun.layout) return false;
@@ -1029,32 +1157,51 @@ function hintsFor(claims, facts, body) {
   };
 }
 
+function statesBoth(text) {
+  const lowered = text.toLowerCase();
+  if (/not (?:that|the|sitting on that) median|under the median|above the median|over the median|below the median|far above/.test(lowered)) return false;
+  return /cards, the median|matches the (?:precon )?median|which is the median|is the median/.test(lowered);
+}
+
+function sameMetric(fact, noun) {
+  const deckMetric = {
+    deck_lands: "lands",
+    deck_ramp: "ramp",
+    deck_draw: "draw",
+    deck_removal: "removal",
+  }[fact.kind] || {
+    deck_lands: "lands",
+    deck_ramp: "ramp",
+    deck_draw: "draw",
+    deck_removal: "removal",
+  }[noun.kind];
+  if (!deckMetric) return false;
+  return fact.metric === deckMetric || noun.metric === deckMetric;
+}
+
 function sameMeasure(fact, noun, context) {
   const text = context.toLowerCase();
+  if (fact.kind === "extreme" && fact.rank != null && fact.rank !== 0 && fact.deck && text.includes(fact.deck.toLowerCase())) {
+    const nounMetric = noun.metric || { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal", lands: "lands" }[noun.kind];
+    if (nounMetric === fact.metric && (!noun.stat || noun.stat === fact.which)) return true;
+  }
   if (fact.deck && text.includes(fact.deck.toLowerCase()) && (fact.kind === noun.kind || (fact.kind === "price" && noun.kind === "price"))) return true;
   if (fact.kind === "price" && noun.kind === "price" && (text.includes("sum") || text.includes("price") || text.includes("$"))) return true;
-  const census = /low|high|median|quartile|between|mean|end is/.test(text);
   const deckNoun = { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal" }[noun.kind];
-  if (!noun.strict && deckNoun && ["stat", "extreme", "median"].includes(fact.kind) && fact.metric && (fact.metric === deckNoun || (fact.metric === "lands" && deckNoun === "lands")) && census) {
-    return true;
+  const deckFact = ["deck_lands", "deck_ramp", "deck_draw", "deck_removal"].includes(fact.kind);
+  const censusFact = ["stat", "extreme", "median"].includes(fact.kind);
+  const censusNoun = ["stat", "extreme", "median"].includes(noun.kind);
+  if (statesBoth(text) && sameMetric(fact, noun) && ((deckNoun && censusFact) || (deckFact && censusNoun))) {
+    return deckListed(fact.deck, noun.decks);
   }
   if (noun.kind === "commons" && fact.kind === "removal_commons" && /removal/.test(text) && /common/.test(text)) return true;
   if (noun.kind === "removal" && fact.kind === "deck_removal" && /precon|plays|list has|removal cards|removal measured|removal on/.test(text)) return true;
-  if (noun.kind === "median" && !noun.strict && /^deck_/.test(fact.kind) && fact.kind.includes(noun.metric === "lands" ? "lands" : noun.metric) && /median/.test(text)) return true;
-  if (noun.kind === "median" && noun.strict && /^deck_/.test(fact.kind) && /matches the median|is the median/.test(text)) {
-    const metric = noun.metric === "lands" ? "lands" : noun.metric;
-    if (metric && fact.kind.includes(metric)) return deckListed(fact.deck, noun.decks);
-  }
   if (noun.kind === "precons" && (fact.kind === "middle" || fact.kind === "middle_pct") && /between|middle/.test(text)) return true;
   if (noun.kind === "precons" && fact.kind === "identity_decks" && /identity/.test(text)) return true;
   if (noun.kind === "precons" && fact.kind === "unpriced_precons" && /price/.test(text)) return true;
   if (noun.kind === "precons" && fact.kind === "card_precons" && fact.card && text.includes(fact.card.toLowerCase())) return true;
   if (fact.kind === "removal" && noun.kind === "deck_removal" && /sheet|census|booster|on the \d+/.test(text)) return true;
   if (noun.kind === "removal_commons" && fact.kind === "deck_removal" && /precon/.test(text)) return true;
-  if (!noun.strict && (noun.kind === "deck_ramp" || noun.kind === "deck_draw" || noun.kind === "deck_removal" || noun.kind === "deck_lands") && fact.kind === "median" && fact.metric && text.includes("median")) {
-    const metric = noun.kind.replace("deck_", "").replace("lands", "land");
-    if (fact.metric === metric || fact.metric.startsWith(metric)) return true;
-  }
   return false;
 }
 
@@ -1070,7 +1217,7 @@ function wordNear(context, index, phrase) {
  * Used only when no noun is readable. Generic words (cards, column, $,
  * and the substrings low, high, and end) are not cues.
  */
-function factCueNear(fact, context, index) {
+function factCueNear(fact, context, index, hints = {}) {
   if (!fact || fact.kind === "unknown" || fact.kind === "keyword_index") return false;
   const cues = [];
   if (fact.kind === "keyword" && fact.name) {
@@ -1097,10 +1244,19 @@ function factCueNear(fact, context, index) {
   }
   if (fact.kind === "stat" || fact.kind === "extreme") cues.push("quartile", "mean");
   if (fact.kind === "mainboard_99") cues.push("mainboard");
-  if (fact.kind === "deck_ramp") cues.push("ramp");
-  if (fact.kind === "deck_draw") cues.push("draw");
-  if (fact.kind === "deck_lands") cues.push("land", "lands");
-  if (fact.kind === "deck_removal" || fact.kind === "removal" || fact.kind === "removal_commons") cues.push("removal");
+  if (fact.kind === "deck_ramp" || fact.kind === "deck_draw" || fact.kind === "deck_lands" || fact.kind === "deck_removal") {
+    const word = { deck_ramp: "ramp", deck_draw: "draw", deck_lands: "lands?", deck_removal: "removal" }[fact.kind];
+    const before = context.slice(Math.max(0, index - 32), index);
+    const after = context.slice(index, index + 18);
+    const attached = new RegExp(`(?:${word}(?:\\s+count)?|${word}s)\\s+$`, "i").test(before)
+      || new RegExp(`^\\s*${word}\\b`, "i").test(after.replace(/^\d+\s*/, " "));
+    if (!attached) return false;
+    const named = [...subjectDecks(before, hints.decks || []), ...carriedDeck(hints.body, context, hints.decks || [])];
+    if (fact.deck && named.length && !named.some((name) => deckListed(fact.deck, [name]))) return false;
+    if (fact.deck && !named.length) return false;
+    return true;
+  }
+  if (fact.kind === "removal" || fact.kind === "removal_commons") cues.push("removal");
   if (fact.kind === "layout" && fact.name) cues.push(fact.name, "layout");
   if (fact.kind === "fixing" || fact.kind === "fixing_lands" || fact.kind === "fixing_spells") cues.push("fixing");
   if (fact.kind === "cards") cues.push("census", "booster");
@@ -1170,7 +1326,7 @@ export function nounKindProblems({ file, body, claims, facts, ignoreAllowlist = 
       continue;
     }
     const positions = spansOf(context, claim.text);
-    const nouns = positions.map((index) => nounAt(context, index, hints));
+    const nouns = positions.map((index) => attachDeck(nounAt(context, index, hints), context, index, hints, context));
     const readable = nouns.filter((noun) => noun.kind !== "unspecified" && noun.kind !== "unknown");
     if (readable.length) {
       if (readable.some((noun) => descriptorsMatch(fact, noun) || sameMeasure(fact, noun, context))) continue;
@@ -1180,7 +1336,7 @@ export function nounKindProblems({ file, body, claims, facts, ignoreAllowlist = 
       );
       continue;
     }
-    if (positions.some((index) => factCueNear(fact, context, index))) continue;
+    if (positions.some((index) => factCueNear(fact, context, index, hints))) continue;
     if (!ignoreAllowlist && unreadableAllowlist().has(unreadableAllowKey({ file, text: claim.text, path: claim.path, context }))) continue;
     const phrase = String(nouns[0]?.phrase || "").replace(/\s+/g, " ").trim().slice(0, 80);
     problems.push(`${file}: claim ${claim.text} (${claim.path}) has no readable noun${phrase ? `: ${phrase}` : ""}`);

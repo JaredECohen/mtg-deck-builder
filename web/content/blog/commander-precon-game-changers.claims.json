@@ -352,5 +352,71 @@
     "path": "decks.mtgjson-SneakAttack_ZNC.price_usd",
     "as": "usd",
     "context": "Sneak Attack's Scryfall sum is $41.70."
+  },
+  {
+    "text": "$3.31",
+    "path": "game_changers.0.usd",
+    "as": "usd",
+    "context": "Farewell ($3.31) is in Timey-Wimey"
+  },
+  {
+    "text": "$16.09",
+    "path": "game_changers.1.usd",
+    "as": "usd",
+    "context": "Seedborn Muse ($16.09) is in Faceless Menace"
+  },
+  {
+    "text": "$38.68",
+    "path": "game_changers.2.usd",
+    "as": "usd",
+    "context": "Jeska's Will ($38.68) is in Exit from Exile"
+  },
+  {
+    "text": "$1.75",
+    "path": "game_changers.3.usd",
+    "as": "usd",
+    "context": "Notion Thief ($1.75) is in Sneak Attack"
+  },
+  {
+    "text": "$17.95",
+    "path": "game_changers.4.usd",
+    "as": "usd",
+    "context": "Aura Shards ($17.95) is in Counterpunch"
+  },
+  {
+    "text": "$3.35",
+    "path": "game_changers.5.usd",
+    "as": "usd",
+    "context": "Crop Rotation ($3.35) is in Arcane Maelstrom"
+  },
+  {
+    "text": "$30.20",
+    "path": "game_changers.6.usd",
+    "as": "usd",
+    "context": "Cyclonic Rift ($30.20) is in Peer Through Time"
+  },
+  {
+    "text": "$62.99",
+    "path": "game_changers.7.usd",
+    "as": "usd",
+    "context": "Fierce Guardianship ($62.99) is in Timeless Wisdom"
+  },
+  {
+    "text": "$15.18",
+    "path": "game_changers.8.usd",
+    "as": "usd",
+    "context": "Gamble ($15.18) is in Heads I Win"
+  },
+  {
+    "text": "$0.91",
+    "path": "game_changers.9.usd",
+    "as": "usd",
+    "context": "Narset, Parter of Veils ($0.91) is in Planeswalker Party"
+  },
+  {
+    "text": "$36.89",
+    "path": "game_changers.10.usd",
+    "as": "usd",
+    "context": "Teferi's Protection ($36.89) is in Vampiric Bloodlust"
   }
 ]

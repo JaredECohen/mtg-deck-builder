@@ -235,6 +235,31 @@ const roundFourMisses = [
   ["tarkir-dragonstorm-mtg-set-guide.mdx", "The median land count is 38, and this list plays 37, close to the middle while the draw column is not.", "37", "summary.lands.p25"],
 ];
 
+test("a mono-color range does not accept colorless or multicolor", () => {
+  const cases = [
+    ["tarkir-dragonstorm-mtg-set-guide.mdx", "The mono colors sit from 34 to 35.", "35", "sets.tdm.color.colorless", "sets.tdm.color.white"],
+    ["tarkir-dragonstorm-mtg-set-guide.mdx", "The mono colors sit from 34 to 35.", "34", "sets.tdm.color.multicolor", "sets.tdm.color_each_mono"],
+    ["strixhaven-school-of-mages-mtg-set-guide.mdx", "Mono colors sit between 30 and 32.", "32", "sets.stx.color.colorless", "sets.stx.color.white"],
+    ["strixhaven-school-of-mages-mtg-set-guide.mdx", "Mono colors sit between 30 and 32.", "30", "sets.stx.color.multicolor", "sets.stx.color.blue"],
+  ];
+  for (const [file, context, text, wrongPath, rightPath] of cases) {
+    const wrong = nounKindProblems({
+      file,
+      body: context,
+      claims: [{ text, path: wrongPath, as: "int", context }],
+      facts: publishedFacts,
+    });
+    assert.ok(wrong.length > 0, `${context} should reject ${wrongPath}`);
+    const right = nounKindProblems({
+      file,
+      body: context,
+      claims: [{ text, path: rightPath, as: "int", context }],
+      facts: publishedFacts,
+    });
+    assert.deepEqual(right, [], `${context} should accept ${rightPath}: ${right.join("; ")}`);
+  }
+});
+
 test("the fourteen round-four same-value misses fail", () => {
   assert.equal(roundFourMisses.length, 14);
   for (const [file, context, text, wrongPath] of roundFourMisses) {
@@ -307,6 +332,17 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
   const reviewed = JSON.parse(fs.readFileSync(path.join(fixtureDir, "swap-equivalents.json"), "utf8"));
   const sets = Object.fromEntries(Object.entries(publishedFacts.sets).map(([code, set]) => [code, factLeaves(set, `sets.${code}`)]));
   const decks = Object.fromEntries(Object.entries(publishedFacts.decks || {}).map(([id, deck]) => [id, factLeaves(deck, `decks.${id}`)]));
+  const deckCounts = Object.fromEntries(Object.entries(publishedFacts.decks || {}).map(([id, deck]) => [
+    id,
+    ["land_count", "ramp_count", "draw_count", "removal_count"]
+      .filter((key) => typeof deck[key] === "number")
+      .map((key) => [`decks.${id}.${key}`, deck[key]]),
+  ]));
+  const summaryStats = ["lands", "ramp", "draw", "removal"].flatMap((metric) =>
+    ["min", "max", "median", "p25", "p75"]
+      .filter((stat) => typeof publishedFacts.summary?.[metric]?.[stat] === "number")
+      .map((stat) => [`summary.${metric}.${stat}`, publishedFacts.summary[metric][stat]]),
+  );
   const summary = factLeaves(publishedFacts.summary, "summary");
   const changers = factLeaves(publishedFacts.game_changers, "game_changers");
   const scopeOf = (factPath) => {
@@ -324,9 +360,19 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     const claims = JSON.parse(fs.readFileSync(path.join(webRoot, "content/blog", file), "utf8"));
     const mdx = file.replace(/\.claims\.json$/, ".mdx");
     const body = blogBody(mdx);
+    const referenced = [...new Set(claims.map((claim) => claim.path.match(/^decks\.([^.]+)\./)?.[1]).filter(Boolean))];
+    const referencedCounts = referenced.flatMap((id) => deckCounts[id] || []);
     for (const claim of claims) {
-      if (claim.as !== "int") continue;
-      for (const [other, value] of scopeOf(claim.path)) {
+      if (formatFact(factAt(publishedFacts, claim.path), "int") !== claim.text) continue;
+      const pool = new Map(scopeOf(claim.path));
+      if (claim.path.startsWith("summary.")) {
+        for (const row of referencedCounts) pool.set(row[0], row[1]);
+      }
+      if (claim.path.startsWith("decks.") || claim.path.startsWith("sets.")) {
+        for (const row of referencedCounts) pool.set(row[0], row[1]);
+        for (const row of summaryStats) pool.set(row[0], row[1]);
+      }
+      for (const [other, value] of pool) {
         if (other === claim.path || formatFact(value, "int") !== claim.text) continue;
         pairs += 1;
         const problems = nounKindProblems({
