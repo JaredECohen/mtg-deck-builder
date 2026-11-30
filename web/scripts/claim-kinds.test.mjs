@@ -307,6 +307,17 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
   const reviewed = JSON.parse(fs.readFileSync(path.join(fixtureDir, "swap-equivalents.json"), "utf8"));
   const sets = Object.fromEntries(Object.entries(publishedFacts.sets).map(([code, set]) => [code, factLeaves(set, `sets.${code}`)]));
   const decks = Object.fromEntries(Object.entries(publishedFacts.decks || {}).map(([id, deck]) => [id, factLeaves(deck, `decks.${id}`)]));
+  const deckCounts = Object.fromEntries(Object.entries(publishedFacts.decks || {}).map(([id, deck]) => [
+    id,
+    ["land_count", "ramp_count", "draw_count", "removal_count"]
+      .filter((key) => typeof deck[key] === "number")
+      .map((key) => [`decks.${id}.${key}`, deck[key]]),
+  ]));
+  const summaryStats = ["lands", "ramp", "draw", "removal"].flatMap((metric) =>
+    ["min", "max", "median", "p25", "p75"]
+      .filter((stat) => typeof publishedFacts.summary?.[metric]?.[stat] === "number")
+      .map((stat) => [`summary.${metric}.${stat}`, publishedFacts.summary[metric][stat]]),
+  );
   const summary = factLeaves(publishedFacts.summary, "summary");
   const changers = factLeaves(publishedFacts.game_changers, "game_changers");
   const scopeOf = (factPath) => {
@@ -324,9 +335,19 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     const claims = JSON.parse(fs.readFileSync(path.join(webRoot, "content/blog", file), "utf8"));
     const mdx = file.replace(/\.claims\.json$/, ".mdx");
     const body = blogBody(mdx);
+    const referenced = [...new Set(claims.map((claim) => claim.path.match(/^decks\.([^.]+)\./)?.[1]).filter(Boolean))];
+    const referencedCounts = referenced.flatMap((id) => deckCounts[id] || []);
     for (const claim of claims) {
       if (claim.as !== "int") continue;
-      for (const [other, value] of scopeOf(claim.path)) {
+      const pool = new Map(scopeOf(claim.path));
+      if (claim.path.startsWith("summary.")) {
+        for (const row of referencedCounts) pool.set(row[0], row[1]);
+      }
+      if (claim.path.startsWith("decks.") || claim.path.startsWith("sets.")) {
+        for (const row of referencedCounts) pool.set(row[0], row[1]);
+        for (const row of summaryStats) pool.set(row[0], row[1]);
+      }
+      for (const [other, value] of pool) {
         if (other === claim.path || formatFact(value, "int") !== claim.text) continue;
         pairs += 1;
         const problems = nounKindProblems({

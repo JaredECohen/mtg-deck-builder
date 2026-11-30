@@ -439,5 +439,82 @@
     "from": "sets.znr.curve_labels.1",
     "to": "sets.znr.curve.7",
     "context": "Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "10",
+    "from": "decks.mtgjson-FamilyMatters_BLC.ramp_count",
+    "to": "summary.ramp.median",
+    "context": "Family Matters has 10 ramp cards, the median, and 13 draw cards."
+  },
+  {
+    "file": "duskmourn-mtg-set-guide.mdx",
+    "text": "10",
+    "from": "decks.mtgjson-MiracleWorker_DSC.ramp_count",
+    "to": "summary.ramp.median",
+    "context": "Miracle Worker has 10 ramp cards, the median, and 13 draw cards, the most draw of these commander decks."
+  },
+  {
+    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "to": "summary.removal.median",
+    "context": "Removal at 7 matches the precon median of 7."
+  },
+  {
+    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "to": "summary.removal.median",
+    "context": "Removal matches the median of 7."
+  },
+  {
+    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "to": "summary.removal.median",
+    "context": "It has 7 removal cards, which is the median, not a sparse box."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "36",
+    "from": "sets.mkm.color.white",
+    "to": "sets.mkm.color.black",
+    "context": "The mono colors sit from 36 to 37."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "36",
+    "from": "sets.mkm.color.white",
+    "to": "sets.mkm.color.green",
+    "context": "The mono colors sit from 36 to 37."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "37",
+    "from": "sets.mkm.color.red",
+    "to": "sets.mkm.color.blue",
+    "context": "The mono colors sit from 36 to 37."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "38",
+    "from": "summary.lands.median",
+    "to": "decks.mtgjson-RebellionRising_ONC.land_count",
+    "context": "The land count matches the precon median of 38."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "10",
+    "from": "summary.draw.median",
+    "to": "decks.mtgjson-RebellionRising_ONC.draw_count",
+    "context": "Draw matches the median of 10."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "30",
+    "from": "sets.stx.color.blue",
+    "to": "sets.stx.color.black",
+    "context": "Mono colors sit between 30 and 32."
   }
 ]
