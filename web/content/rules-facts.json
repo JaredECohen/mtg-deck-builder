@@ -1,0 +1,52 @@
+{
+  "spree": { "modes": 1 },
+  "mobilize": { "token_size": 1 },
+  "endure": { "counter_size": 1 },
+  "offspring": { "token_size": 1 },
+  "delirium": { "card_types": 4 },
+  "manifest_dread": { "cards": 2 },
+  "sources": {
+    "spree.modes": {
+      "value": 1,
+      "nouns": ["mode", "modes"],
+      "type": "rule",
+      "id": "702.172a",
+      "quote": "Choose one or more modes"
+    },
+    "mobilize.token_size": {
+      "value": 1,
+      "nouns": ["token", "warrior"],
+      "type": "rule",
+      "id": "702.181a",
+      "quote": "1/1 red Warrior"
+    },
+    "endure.counter_size": {
+      "value": 1,
+      "nouns": ["counter", "counters"],
+      "type": "rule",
+      "id": "701.63a",
+      "quote": "+1/+1 counters"
+    },
+    "offspring.token_size": {
+      "value": 1,
+      "nouns": ["token"],
+      "type": "rule",
+      "id": "702.175a",
+      "quote": "1/1"
+    },
+    "delirium.card_types": {
+      "value": 4,
+      "nouns": ["card type", "card types", "types"],
+      "type": "oracle",
+      "card": "Invasive Surgery",
+      "quote": "four or more card types"
+    },
+    "manifest_dread.cards": {
+      "value": 2,
+      "nouns": ["card", "cards"],
+      "type": "rule",
+      "id": "701.62a",
+      "quote": "top two cards"
+    }
+  }
+}

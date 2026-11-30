@@ -43,7 +43,7 @@
   },
   {
     "text": "34",
-    "path": "sets.tdm.color.white",
+    "path": "sets.tdm.color_each_mono",
     "as": "int",
     "context": "Each mono color is 34."
   },
@@ -61,7 +61,7 @@
   },
   {
     "text": "12",
-    "path": "sets.tdm.keywords.0.count",
+    "path": "sets.tdm.keyword_counts.Mobilize",
     "as": "int",
     "context": "Mobilize and renew lead the keywords, each on 12 cards."
   },
@@ -91,7 +91,7 @@
   },
   {
     "text": "34",
-    "path": "sets.tdm.color.white",
+    "path": "sets.tdm.color_each_mono",
     "as": "int",
     "context": "The mono columns sit at 34."
   },
@@ -193,37 +193,37 @@
   },
   {
     "text": "12",
-    "path": "sets.tdm.keywords.1.count",
+    "path": "sets.tdm.keyword_counts.Renew",
     "as": "int",
     "context": "Renew is also on 12 cards, and it is not mobilize."
   },
   {
     "text": "10",
-    "path": "sets.tdm.keywords.2.count",
+    "path": "sets.tdm.keyword_counts.Endure",
     "as": "int",
     "context": "Endure is on 10 cards."
   },
   {
     "text": "10",
-    "path": "sets.tdm.keywords.3.count",
+    "path": "sets.tdm.keyword_counts.Harmonize",
     "as": "int",
     "context": "Harmonize is on 10 cards."
   },
   {
     "text": "9",
-    "path": "sets.tdm.keywords.4.count",
+    "path": "sets.tdm.keyword_counts.Flurry",
     "as": "int",
     "context": "Flurry is an ability word, on 9 cards."
   },
   {
     "text": "6",
-    "path": "sets.tdm.keywords.6.count",
+    "path": "sets.tdm.keyword_counts.Behold",
     "as": "int",
     "context": "Behold is further down, on 6 cards."
   },
   {
     "text": "8",
-    "path": "sets.tdm.keywords.5.count",
+    "path": "sets.tdm.keyword_counts.Surveil",
     "as": "int",
     "context": "Surveil is on 8 cards."
   },
@@ -336,12 +336,6 @@
     "context": "Mardu Surge has 9 draw cards and 9 ramp cards."
   },
   {
-    "text": "9",
-    "path": "decks.mtgjson-MarduSurge_TDC.ramp_count",
-    "as": "int",
-    "context": "Mardu Surge has 9 draw cards and 9 ramp cards."
-  },
-  {
     "text": "$77.84",
     "path": "decks.mtgjson-AbzanArmor_TDC.price_usd",
     "as": "usd",
@@ -367,7 +361,7 @@
   },
   {
     "text": "12",
-    "path": "sets.tdm.keywords.0.count",
+    "path": "sets.tdm.keyword_counts.Mobilize",
     "as": "int",
     "context": "- Adding mobilize and renew because both sit at 12."
   },
@@ -385,7 +379,7 @@
   },
   {
     "text": "9",
-    "path": "sets.tdm.keywords.4.count",
+    "path": "sets.tdm.keyword_counts.Flurry",
     "as": "int",
     "context": "It is an ability word on 9 cards."
   },
@@ -414,20 +408,14 @@
     "context": "The booster census found no basics to exclude, so all 271 are nonbasic English paper booster cards, collapsed to a single oracle id."
   },
   {
-    "text": "1",
-    "path": "sets.tdm.outside_booster",
-    "as": "int",
-    "context": "The set code has 1 paper card outside boosters."
-  },
-  {
     "text": "10",
-    "path": "sets.tdm.keywords.3.count",
+    "path": "sets.tdm.keyword_counts.Harmonize",
     "as": "int",
     "context": "Harmonize is on 10 cards, and the reminder lets you tap a creature to reduce the graveyard cost by that creature's power, then exiles the spell."
   },
   {
     "text": "10",
-    "path": "sets.tdm.keywords.2.count",
+    "path": "sets.tdm.keyword_counts.Endure",
     "as": "int",
     "context": "Endure, also on 10 cards, does not cast anything from the graveyard."
   },

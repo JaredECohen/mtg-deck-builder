@@ -49,13 +49,13 @@
   },
   {
     "text": "22",
-    "path": "sets.blb.keywords.0.count",
+    "path": "sets.blb.keyword_counts.Gift",
     "as": "int",
     "context": "Gift, an optional extra as you cast a spell, is on 22 cards."
   },
   {
     "text": "17",
-    "path": "sets.blb.keywords.1.count",
+    "path": "sets.blb.keyword_counts.Offspring",
     "as": "int",
     "context": "Offspring is on 17."
   },
@@ -109,31 +109,31 @@
   },
   {
     "text": "7",
-    "path": "sets.blb.keywords.5.count",
+    "path": "sets.blb.keyword_counts.Forage",
     "as": "int",
     "context": "Forage is smaller, on 7 cards."
   },
   {
     "text": "10",
-    "path": "sets.blb.keywords.3.count",
+    "path": "sets.blb.keyword_counts.Food",
     "as": "int",
     "context": "Food, which Scryfall tags on cards that make a Food token, is on 10 cards."
   },
   {
     "text": "9",
-    "path": "sets.blb.keywords.4.count",
+    "path": "sets.blb.keyword_counts.Valiant",
     "as": "int",
     "context": "Valiant is an ability word, on 9 cards."
   },
   {
     "text": "7",
-    "path": "sets.blb.keywords.6.count",
+    "path": "sets.blb.keyword_counts.Threshold",
     "as": "int",
     "context": "Threshold, another ability word, is on 7 cards."
   },
   {
     "text": "11",
-    "path": "sets.blb.keywords.2.count",
+    "path": "sets.blb.keyword_counts.Surveil",
     "as": "int",
     "context": "Surveil is on 11 cards."
   },
@@ -313,25 +313,19 @@
   },
   {
     "text": "22",
-    "path": "sets.blb.keywords.0.count",
+    "path": "sets.blb.keyword_counts.Gift",
     "as": "int",
     "context": "Gift is on 22 cards."
   },
   {
-    "text": "17",
-    "path": "sets.blb.keywords.1.count",
-    "as": "int",
-    "context": "Offspring is on 17."
-  },
-  {
     "text": "7",
-    "path": "sets.blb.keywords.5.count",
+    "path": "sets.blb.keyword_counts.Forage",
     "as": "int",
     "context": "Forage is on 7 cards."
   },
   {
     "text": "10",
-    "path": "sets.blb.keywords.3.count",
+    "path": "sets.blb.keyword_counts.Food",
     "as": "int",
     "context": "Food is on 10."
   },
@@ -339,13 +333,19 @@
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "The median is 10."
+    "context": "The median ramp count is 10."
   },
   {
     "text": "27",
     "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
     "as": "int",
-    "context": "This list has 27."
+    "context": "Its 27 ramp cards are far above the median ramp count of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Its 27 ramp cards are far above the median ramp count of 10."
   },
   {
     "text": "261",
@@ -373,13 +373,13 @@
   },
   {
     "text": "22",
-    "path": "sets.blb.keywords.0.count",
+    "path": "sets.blb.keyword_counts.Gift",
     "as": "int",
     "context": "The 22 is the keyword, not a Food tally."
   },
   {
     "text": "10",
-    "path": "sets.blb.keywords.3.count",
+    "path": "sets.blb.keyword_counts.Food",
     "as": "int",
     "context": "Food itself is a separate Scryfall tag, on 10 cards."
   },

@@ -49,7 +49,7 @@
   },
   {
     "text": "9",
-    "path": "sets.fdn.keywords.0.count",
+    "path": "sets.fdn.keyword_counts.Raid",
     "as": "int",
     "context": "The biggest non-evergreen keyword on the booster sheet is raid, on 9 cards."
   },
@@ -85,7 +85,7 @@
   },
   {
     "text": "43",
-    "path": "sets.fdn.color.white",
+    "path": "sets.afr.color_each_mono",
     "as": "int",
     "context": "White, black, red, and green are each 43."
   },
@@ -193,49 +193,55 @@
   },
   {
     "text": "9",
-    "path": "sets.fdn.keywords.0.count",
+    "path": "sets.fdn.keyword_counts.Raid",
     "as": "int",
     "context": "Raid is an ability word on 9 cards."
   },
   {
     "text": "6",
-    "path": "sets.fdn.keywords.1.count",
+    "path": "sets.fdn.keyword_counts.Flashback",
     "as": "int",
     "context": "Flashback is on 6 cards."
   },
   {
     "text": "6",
-    "path": "sets.fdn.keywords.2.count",
+    "path": "sets.fdn.keyword_counts.Landfall",
     "as": "int",
     "context": "Landfall is on 6 cards."
   },
   {
     "text": "6",
-    "path": "sets.fdn.keywords.3.count",
+    "path": "sets.fdn.keyword_counts.Surveil",
     "as": "int",
     "context": "Surveil is on 6 cards."
   },
   {
     "text": "6",
-    "path": "sets.fdn.keywords.4.count",
+    "path": "sets.fdn.keyword_counts.Treasure",
     "as": "int",
     "context": "Treasure is on 6 cards."
   },
   {
     "text": "5",
-    "path": "sets.fdn.keywords.5.count",
+    "path": "sets.fdn.keyword_counts.Kicker",
     "as": "int",
     "context": "Kicker is on 5 cards."
   },
   {
     "text": "5",
-    "path": "sets.fdn.keywords.6.count",
+    "path": "sets.fdn.keyword_counts.Morbid",
     "as": "int",
-    "context": "Morbid and threshold are smaller ability words, each on 5 cards."
+    "context": "Morbid is on 5 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keyword_counts.Threshold",
+    "as": "int",
+    "context": "Threshold is on 5 cards."
   },
   {
     "text": "4",
-    "path": "sets.fdn.keywords.8.count",
+    "path": "sets.fdn.keyword_counts.Food",
     "as": "int",
     "context": "Food is on 4 cards."
   },
@@ -247,7 +253,7 @@
   },
   {
     "text": "9",
-    "path": "sets.fdn.keywords.0.count",
+    "path": "sets.fdn.keyword_counts.Raid",
     "as": "int",
     "context": "A card that exists only in the 241 is not inside the raid count of 9."
   },
@@ -409,21 +415,21 @@
   },
   {
     "text": "9",
-    "path": "sets.fdn.keywords.0.count",
+    "path": "sets.fdn.keyword_counts.Raid",
     "as": "int",
-    "context": "The counts are 9, 6, and 6."
+    "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
   },
   {
     "text": "6",
-    "path": "sets.fdn.keywords.1.count",
+    "path": "sets.fdn.keyword_counts.Flashback",
     "as": "int",
-    "context": "The counts are 9, 6, and 6."
+    "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
   },
   {
     "text": "6",
-    "path": "sets.fdn.keywords.2.count",
+    "path": "sets.fdn.keyword_counts.Landfall",
     "as": "int",
-    "context": "The counts are 9, 6, and 6."
+    "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
   },
   {
     "text": "7",
@@ -439,7 +445,7 @@
   },
   {
     "text": "9",
-    "path": "sets.fdn.keywords.0.count",
+    "path": "sets.fdn.keyword_counts.Raid",
     "as": "int",
     "context": "### Do the 9 raid cards include the 241 outside boosters?"
   },
@@ -451,7 +457,7 @@
   },
   {
     "text": "6",
-    "path": "sets.fdn.keywords.1.count",
+    "path": "sets.fdn.keyword_counts.Flashback",
     "as": "int",
     "context": "Flashback's 6 is the same kind of count."
   },
@@ -478,5 +484,11 @@
     "path": "sets.fdn.cards",
     "as": "int",
     "context": "Basics are counted and then kept out of the 271."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keyword_counts.Landfall",
+    "as": "int",
+    "context": "Adding raid, flashback, and landfall into a shared mechanic. The counts are 9 raid, 6 flashback, and 6 landfall."
   }
 ]

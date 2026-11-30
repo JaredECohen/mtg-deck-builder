@@ -3,95 +3,107 @@
     "text": "261",
     "path": "sets.one.cards",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards."
+  },
+  {
+    "text": "261",
+    "path": "sets.one.cards",
+    "as": "int",
+    "context": "5 basics are not in the 261."
   },
   {
     "text": "39",
     "path": "sets.one.color.red",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "White, blue, black, red, and green each have 39."
   },
   {
     "text": "26",
     "path": "sets.one.color.multicolor",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "Multicolor is 26."
   },
   {
     "text": "40",
     "path": "sets.one.color.colorless",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "Colorless is 40, larger than each mono color."
   },
   {
     "text": "101",
     "path": "sets.one.rarity.common",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics."
   },
   {
     "text": "80",
     "path": "sets.one.rarity.uncommon",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics."
   },
   {
     "text": "60",
     "path": "sets.one.rarity.rare",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics."
   },
   {
     "text": "20",
     "path": "sets.one.rarity.mythic",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "In Magic: The Gathering, this Phyrexia booster census is 261 cards. White, blue, black, red, and green each have 39. Multicolor is 26. Colorless is 40, larger than each mono color. Rarity is 101 commons, 80 uncommons, 60 rares, and 20 mythics. 5 basics are not in the 261."
+    "context": "5 basics are not in the 261."
   },
   {
     "text": "33",
-    "path": "sets.one.keywords.0.count",
+    "path": "sets.one.keyword_counts.Proliferate",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
+    "context": "Proliferate is on 33 cards."
   },
   {
     "text": "32",
-    "path": "sets.one.keywords.1.count",
+    "path": "sets.one.keyword_counts.Toxic",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
+    "context": "Toxic is on 32."
   },
   {
     "text": "17",
-    "path": "sets.one.keywords.2.count",
+    "path": "sets.one.keyword_counts.Corrupted",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
+    "context": "Corrupted is on 17."
   },
   {
     "text": "10",
-    "path": "sets.one.keywords.3.count",
+    "path": "sets.one.keyword_counts.For Mirrodin!",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
+    "context": "For Mirrodin! is on 10."
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "sets.one.keyword_counts.Compleated",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
+    "context": "Compleated is on 5."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
+    "as": "int",
+    "context": "This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-RebellionRising_ONC.ramp_count",
     "as": "int",
-    "context": "Proliferate is on 33 cards. Toxic is on 32. Corrupted is on 17. For Mirrodin! is on 10. Compleated is on 5. The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence. Corrupting Influence is black, green, and white. This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp. Token play is the [tokens guide](/blog/mtg-tokens-deck-guide). The list is on [commander precon stats](/commander-precons/stats)."
+    "context": "This page opens Rebellion Rising, commanded by Neyali, Suns' Vanguard, red and white, with 5 removal and 9 ramp."
   },
   {
     "text": "39",
-    "path": "sets.one.color.red",
+    "path": "sets.one.color_each_mono",
     "as": "int",
     "context": "## Each mono color is 39"
   },
@@ -141,19 +153,25 @@
     "text": "26",
     "path": "sets.one.color.multicolor",
     "as": "int",
-    "context": "Add the 26 multicolor cards and the 40 colorless cards to the mono columns and the total is 261. Colorless is the largest single bucket. Multicolor is the small bucket. A drafter looking for a wedge theme will not find it in the color totals. The layout column agrees: all 261 cards use the ordinary layout. There is no adventure row and no transform row in this census."
+    "context": "Add the 26 multicolor cards and the 40 colorless cards to the mono columns and the total is 261."
   },
   {
     "text": "40",
     "path": "sets.one.color.colorless",
     "as": "int",
-    "context": "Add the 26 multicolor cards and the 40 colorless cards to the mono columns and the total is 261. Colorless is the largest single bucket. Multicolor is the small bucket. A drafter looking for a wedge theme will not find it in the color totals. The layout column agrees: all 261 cards use the ordinary layout. There is no adventure row and no transform row in this census."
+    "context": "Add the 26 multicolor cards and the 40 colorless cards to the mono columns and the total is 261."
   },
   {
     "text": "261",
     "path": "sets.one.cards",
     "as": "int",
-    "context": "Add the 26 multicolor cards and the 40 colorless cards to the mono columns and the total is 261. Colorless is the largest single bucket. Multicolor is the small bucket. A drafter looking for a wedge theme will not find it in the color totals. The layout column agrees: all 261 cards use the ordinary layout. There is no adventure row and no transform row in this census."
+    "context": "Add the 26 multicolor cards and the 40 colorless cards to the mono columns and the total is 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.one.cards",
+    "as": "int",
+    "context": "The layout column agrees: all 261 cards use the ordinary layout."
   },
   {
     "text": "1",
@@ -237,355 +255,409 @@
     "text": "175",
     "path": "sets.one.curve_cards",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "Those 175 spells leave lands out."
+  },
+  {
+    "text": "2",
+    "path": "sets.one.curve_labels.2",
+    "as": "int",
+    "context": "The curve peaks at 2, with 50 spells, then 42 at 3."
   },
   {
     "text": "2",
     "path": "sets.one.curve.7",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "The 7 column is 2 spells."
   },
   {
     "text": "50",
     "path": "sets.one.curve.2",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "The curve peaks at 2, with 50 spells, then 42 at 3."
   },
   {
     "text": "42",
     "path": "sets.one.curve.3",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "The curve peaks at 2, with 50 spells, then 42 at 3."
   },
   {
     "text": "3",
     "path": "sets.one.curve_labels.3",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "The curve peaks at 2, with 50 spells, then 42 at 3."
   },
   {
     "text": "7",
-    "path": "sets.one.fixing_spells",
+    "path": "sets.one.curve_labels.7",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "The 7 column is 2 spells."
   },
   {
     "text": "35",
     "path": "sets.one.removal",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons."
   },
   {
     "text": "12",
     "path": "sets.one.removal_commons",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons."
   },
   {
     "text": "1",
-    "path": "sets.one.per_oracle",
+    "path": "sets.one.curve_labels.1",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "Whisper of the Dross is a common that both removes and proliferates, at mana value 1."
   },
   {
     "text": "15",
     "path": "sets.one.fixing",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "Fixing is 15 cards, 8 of them lands."
   },
   {
     "text": "8",
     "path": "sets.one.fixing_lands",
     "as": "int",
-    "context": "Those 175 spells leave lands out. The curve peaks at 2, with 50 spells, then 42 at 3. The 7 column is 2 spells. Removal is 35 cards on the sheet, which is a high removal count next to the other premier sheets in this batch, and 12 of them are commons. Whisper of the Dross is a common that both removes and proliferates, at mana value 1. Thirsting Roots is a common proliferate card at the same mana value. Fixing is 15 cards, 8 of them lands."
+    "context": "Fixing is 15 cards, 8 of them lands."
   },
   {
     "text": "33",
-    "path": "sets.one.keywords.0.count",
+    "path": "sets.one.keyword_counts.Proliferate",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size."
   },
   {
     "text": "32",
-    "path": "sets.one.keywords.1.count",
+    "path": "sets.one.keyword_counts.Toxic",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "33 proliferate cards and 32 toxic cards are almost the same size."
   },
   {
     "text": "17",
-    "path": "sets.one.keywords.2.count",
+    "path": "sets.one.keyword_counts.Corrupted",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards."
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "sets.one.keyword_counts.Compleated",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "Compleated is on 5 cards."
   },
   {
     "text": "10",
-    "path": "sets.one.keywords.3.count",
+    "path": "sets.one.keyword_counts.For Mirrodin!",
     "as": "int",
-    "context": "33 proliferate cards and 32 toxic cards are almost the same size. Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards. Compleated is on 5 cards. For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates. That is an equipment plan, separate from toxic."
+    "context": "For Mirrodin! is on 10 cards: Equipment that enters the battlefield attached to a Rebel token it creates."
   },
   {
     "text": "12",
     "path": "sets.one.removal_commons",
     "as": "int",
-    "context": "The 12 common removal spells include Volt Charge and Vraska's Fall as well as Whisper of the Dross. Common removal is not only black."
+    "context": "The 12 common removal spells include Volt Charge and Vraska's Fall as well as Whisper of the Dross."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-RebellionRising_ONC.land_count",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "The land count matches the precon median of 38."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-RebellionRising_ONC.ramp_count",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-RebellionRising_ONC.ramp_count",
+    "as": "int",
+    "context": "Ramp at 9 is next to the median of 10."
   },
   {
     "text": "10",
-    "path": "sets.one.keywords.3.count",
+    "path": "decks.mtgjson-RebellionRising_ONC.draw_count",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Draw matches the median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Ramp at 9 is next to the median of 10."
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
+    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
+    "as": "int",
+    "context": "Removal at 5 is under the median of 7."
   },
   {
     "text": "7",
-    "path": "sets.one.fixing_spells",
+    "path": "summary.removal.median",
     "as": "int",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
+    "context": "Removal at 5 is under the median of 7."
   },
   {
     "text": "$75.53",
     "path": "decks.mtgjson-RebellionRising_ONC.price_usd",
     "as": "usd",
-    "context": "Rebellion Rising plays 38 lands, 9 ramp, 10 draw, and 5 removal. The land count matches the precon median of 38. Draw matches the median of 10. Ramp at 9 is next to the median of 10. Removal at 5 is under the median of 7. The Scryfall sum is $75.53 and the list is fully priced. The number in the deck block is the MTGJSON price of the printing, not this sum."
+    "context": "The Scryfall sum is $75.53 and the list is fully priced."
   },
   {
     "text": "32",
-    "path": "sets.one.keywords.1.count",
+    "path": "sets.one.keyword_counts.Toxic",
     "as": "int",
-    "context": "Rebellion Rising's colors are red and white. The [precon census](/blog/precon-lands-ramp-draw) scores its lands, ramp, draw, and removal. It does not score toxic. Moving the sheet's 32 toxic cards into the box would be a new list. The printed removal count stays 5 until the list changes."
+    "context": "Moving the sheet's 32 toxic cards into the box would be a new list."
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
     "as": "int",
-    "context": "Rebellion Rising's colors are red and white. The [precon census](/blog/precon-lands-ramp-draw) scores its lands, ramp, draw, and removal. It does not score toxic. Moving the sheet's 32 toxic cards into the box would be a new list. The printed removal count stays 5 until the list changes."
+    "context": "The printed removal count stays 5 until the list changes."
   },
   {
     "text": "39",
-    "path": "sets.one.color.white",
+    "path": "sets.one.color_each_mono",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39."
   },
   {
     "text": "50",
     "path": "sets.one.curve.2",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "The curve has 50 spells at mana value 2 and 42 at mana value 3."
   },
   {
     "text": "2",
-    "path": "sets.one.curve.7",
+    "path": "sets.one.curve_labels.2",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "The curve has 50 spells at mana value 2 and 42 at mana value 3."
   },
   {
     "text": "42",
     "path": "sets.one.curve.3",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "The curve has 50 spells at mana value 2 and 42 at mana value 3."
   },
   {
     "text": "3",
     "path": "sets.one.curve_labels.3",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "The curve has 50 spells at mana value 2 and 42 at mana value 3."
   },
   {
     "text": "32",
-    "path": "sets.one.keywords.1.count",
+    "path": "sets.one.keyword_counts.Toxic",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Toxic is on 32 cards and proliferate is on 33."
   },
   {
     "text": "33",
-    "path": "sets.one.keywords.0.count",
+    "path": "sets.one.keyword_counts.Proliferate",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Toxic is on 32 cards and proliferate is on 33."
   },
   {
     "text": "17",
-    "path": "sets.one.keywords.2.count",
+    "path": "sets.one.keyword_counts.Corrupted",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters."
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
+    "as": "int",
+    "context": "Rebellion Rising's removal stays at 5."
   },
   {
     "text": "35",
     "path": "sets.one.removal",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-RebellionRising_ONC.land_count",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "The precon is a 38-land token list at $75.53."
   },
   {
     "text": "$75.53",
     "path": "decks.mtgjson-RebellionRising_ONC.price_usd",
     "as": "usd",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "The precon is a 38-land token list at $75.53."
   },
   {
     "text": "15",
     "path": "sets.one.fixing",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Fixing on the booster sheet is 15 cards, and 8 of them are lands."
   },
   {
     "text": "8",
     "path": "sets.one.fixing_lands",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Fixing on the booster sheet is 15 cards, and 8 of them are lands."
   },
   {
     "text": "12",
     "path": "sets.one.removal_commons",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "The sheet has 12 common removal spells."
   },
   {
     "text": "175",
     "path": "sets.one.curve_cards",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Common and uncommon spells total 175."
   },
   {
     "text": "1",
-    "path": "sets.one.per_oracle",
+    "path": "sets.one.curve_labels.1",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "31",
     "path": "sets.one.curve.1",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "2",
-    "path": "sets.one.curve.7",
+    "path": "sets.one.curve_labels.2",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "50",
     "path": "sets.one.curve.2",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "3",
     "path": "sets.one.curve_labels.3",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "42",
     "path": "sets.one.curve.3",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "4",
     "path": "sets.one.curve_labels.4",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "28",
     "path": "sets.one.curve.4",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
+  },
+  {
+    "text": "5",
+    "path": "sets.one.curve_labels.5",
+    "as": "int",
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
+  },
+  {
+    "text": "5",
+    "path": "sets.one.outside_booster",
+    "as": "int",
+    "context": "Outside-booster cards are 5."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Basics are 5."
   },
   {
     "text": "16",
     "path": "sets.one.curve.5",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "6",
-    "path": "sets.one.curve.6",
+    "path": "sets.one.curve_labels.6",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "7",
-    "path": "sets.one.fixing_spells",
+    "path": "sets.one.curve_labels.7",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
   },
   {
     "text": "261",
-    "path": "sets.one.cards",
+    "path": "sets.one.layouts.normal",
     "as": "int",
-    "context": "Common and uncommon spells total 175. Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2. The ordinary layout is 261 cards. Outside-booster cards are 5. Basics are 5."
+    "context": "The ordinary layout is 261 cards."
   },
   {
     "text": "39",
-    "path": "sets.one.color.red",
+    "path": "sets.one.color_each_mono",
     "as": "int",
-    "context": "- Averaging the colors and then saying a single color is the set. Each mono color is 39."
+    "context": "Each mono color is 39."
   },
   {
     "text": "32",
-    "path": "sets.one.keywords.1.count",
+    "path": "sets.one.keyword_counts.Toxic",
     "as": "int",
-    "context": "- Adding the 32 toxic cards to the 33 proliferate cards and calling the total a single mechanic. A card can be both, so the addition double-counts."
+    "context": "- Adding the 32 toxic cards to the 33 proliferate cards and calling the total a single mechanic."
   },
   {
     "text": "33",
-    "path": "sets.one.keywords.0.count",
+    "path": "sets.one.keyword_counts.Proliferate",
     "as": "int",
-    "context": "- Adding the 32 toxic cards to the 33 proliferate cards and calling the total a single mechanic. A card can be both, so the addition double-counts."
+    "context": "- Adding the 32 toxic cards to the 33 proliferate cards and calling the total a single mechanic."
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
     "as": "int",
-    "context": "- Treating Rebellion Rising's 5 removal cards as the sheet's removal. The booster has 35."
+    "context": "- Treating Rebellion Rising's 5 removal cards as the sheet's removal."
   },
   {
     "text": "35",
     "path": "sets.one.removal",
     "as": "int",
-    "context": "- Treating Rebellion Rising's 5 removal cards as the sheet's removal. The booster has 35."
+    "context": "The booster has 35."
   },
   {
     "text": "$75.53",
@@ -597,23 +669,23 @@
     "text": "40",
     "path": "sets.one.color.colorless",
     "as": "int",
-    "context": "Yes. Colorless is 40. White is 39. The field is colors on the booster printing this census kept. A card that produces white mana and has no color is colorless."
+    "context": "Colorless is 40."
   },
   {
     "text": "39",
     "path": "sets.one.color.white",
     "as": "int",
-    "context": "Yes. Colorless is 40. White is 39. The field is colors on the booster printing this census kept. A card that produces white mana and has no color is colorless."
+    "context": "White is 39."
   },
   {
     "text": "261",
     "path": "sets.one.cards",
     "as": "int",
-    "context": "None of the 261 booster cards used a special layout in this bulk. The mechanics are keywords on ordinary cards."
+    "context": "None of the 261 booster cards used a special layout in this bulk."
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
     "as": "int",
     "context": "### Where is the 5 removal measured?"
   },
@@ -621,42 +693,48 @@
     "text": "35",
     "path": "sets.one.removal",
     "as": "int",
-    "context": "On Rebellion Rising's mainboard, with the precon removal rule, in the census built from MTGJSON and the Scryfall oracle bulk of 2026-11-01. The sheet's 35 removal cards are a different pile. They are draft cards, not the precon."
+    "context": "The sheet's 35 removal cards are a different pile."
   },
   {
     "text": "261",
     "path": "sets.one.cards",
     "as": "int",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set."
   },
   {
     "text": "one",
     "path": "sets.one.per_oracle",
     "as": "words",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "The census keeps one row per oracle id."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "5 basics were counted and excluded."
+  },
+  {
+    "text": "5",
+    "path": "sets.one.outside_booster",
+    "as": "int",
+    "context": "Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count."
   },
   {
     "text": "26",
     "path": "sets.one.color.multicolor",
     "as": "int",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "Multicolor is 26 and colorless is 40."
   },
   {
     "text": "40",
     "path": "sets.one.color.colorless",
     "as": "int",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "Multicolor is 26 and colorless is 40."
   },
   {
     "text": "39",
-    "path": "sets.one.color.white",
+    "path": "sets.one.color_each_mono",
     "as": "int",
-    "context": "The 261 rows are the Scryfall default-cards bulk of 2026-11-01, English paper, booster flag set. The census keeps one row per oracle id. 5 basics were counted and excluded. Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count. MTGJSON is the Rebellion Rising list. Keyword ties break by name. A model did not decide that toxic and proliferate were close. Multicolor is 26 and colorless is 40. Each mono color column on the sheet is 39. The [method page](/method) states the removal rule, including why blink is out."
+    "context": "Each mono color column on the sheet is 39."
   }
 ]

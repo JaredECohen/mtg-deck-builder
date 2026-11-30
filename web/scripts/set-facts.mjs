@@ -343,6 +343,31 @@ export function analyzeSet(set, rulesNames = null) {
     .filter(([name, count]) => (rulesNames ? keepSetKeyword(name, count, rulesNames) : !BOGUS_KEYWORDS.has(name)))
     .map(([name, count]) => ({ name, count }))
     .sort((left, right) => right.count - left.count || left.name.localeCompare(right.name));
+  // Named counts. Claim paths use the keyword string, never the row index.
+  const keywordCounts = Object.fromEntries(keywordRows.map((row) => [row.name, row.count]));
+
+  const layoutBuckets = {};
+  for (const card of census) {
+    const layout = card.layout;
+    if (!layout) continue;
+    for (const keyword of card.keywords || []) {
+      if (EVERGREEN.has(keyword)) continue;
+      const bucket = layoutBuckets[layout] ?? (layoutBuckets[layout] = {});
+      bucket[keyword] = (bucket[keyword] || 0) + 1;
+    }
+  }
+  const layoutKeyword = {};
+  for (const layout of Object.keys(layoutBuckets).sort()) {
+    const ordered = {};
+    for (const name of Object.keys(layoutBuckets[layout]).sort()) {
+      if (!Object.prototype.hasOwnProperty.call(keywordCounts, name)) continue;
+      ordered[name] = layoutBuckets[layout][name];
+    }
+    if (Object.keys(ordered).length) layoutKeyword[layout] = ordered;
+  }
+
+  const mono = ["white", "blue", "black", "red", "green"].map((name) => color[name]);
+  const eachMono = mono.every((count) => count === mono[0]) ? mono[0] : null;
 
   const curveCards = Object.values(curve).reduce((sum, count) => sum + count, 0);
   const colorSum = Object.values(color).reduce((sum, count) => sum + count, 0);
@@ -355,6 +380,8 @@ export function analyzeSet(set, rulesNames = null) {
     outside_booster: outside,
     rarity,
     color,
+    // Present only when every mono color has the same count. "Each color is N" binds here.
+    ...(eachMono == null ? {} : { color_each_mono: eachMono }),
     color_sum: colorSum,
     curve,
     curve_cards: curveCards,
@@ -372,6 +399,8 @@ export function analyzeSet(set, rulesNames = null) {
     modal_both_land: modalBothLand,
     modal_uncommon_spells: modalUncommonSpells,
     keywords: keywordRows,
+    keyword_counts: keywordCounts,
+    layout_keyword: layoutKeyword,
     common_spells: spellCommons.length,
   };
 }

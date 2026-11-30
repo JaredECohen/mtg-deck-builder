@@ -3,85 +3,91 @@
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
+    "context": "The booster census, the cards that can appear in a booster, is 361."
+  },
+  {
+    "text": "361",
+    "path": "sets.clb.cards",
+    "as": "int",
+    "context": "Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special."
   },
   {
     "text": "285",
     "path": "sets.clb.outside_booster",
     "as": "int",
-    "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
+    "context": "Another 285 English paper cards in that set code never appear in a booster."
   },
   {
     "text": "0",
-    "path": "sets.clb.modal_uncommon_spells",
+    "path": "sets.clb.basics",
     "as": "int",
-    "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
+    "context": "Basics are absent from the booster pile: that count is 0."
   },
   {
     "text": "141",
     "path": "sets.clb.rarity.common",
     "as": "int",
-    "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
+    "context": "Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special."
   },
   {
     "text": "120",
     "path": "sets.clb.rarity.uncommon",
     "as": "int",
-    "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
+    "context": "Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special."
   },
   {
     "text": "77",
     "path": "sets.clb.rarity.rare",
     "as": "int",
-    "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
+    "context": "Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special."
   },
   {
     "text": "22",
     "path": "sets.clb.rarity.mythic",
     "as": "int",
-    "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
+    "context": "Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special."
   },
   {
     "text": "1",
-    "path": "sets.clb.per_oracle",
+    "path": "sets.clb.rarity.special",
     "as": "int",
-    "context": "In Magic: The Gathering, Battle for Baldur's Gate keeps draftable cards and extra paper cards under the same set code. The booster census, the cards that can appear in a booster, is 361. Another 285 English paper cards in that set code never appear in a booster. Basics are absent from the booster pile: that count is 0. Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special. The special slot is its own rarity. It is not a mythic."
+    "context": "Rarity on the 361 is 141 commons, 120 uncommons, 77 rares, 22 mythics, and 1 special."
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
-    "context": "Choose a background is on 28 cards. Treasure is on 27. Goad is on 13. Adventures, as a layout, are on 25 cards. The ordinary layout is still 336. Lightning Bolt is a common removal spell here. The Commander decks in this set code are Mind Flayarrrs, Draconic Dissent, Exit from Exile, and Party Time. This page opens Mind Flayarrrs, commanded by Captain N'ghathrod, blue and black, released 2022-06-10. The mill plan is in the [mill guide](/blog/mill-deck-guide). The Scryfall sum here is $155.32. The precon table is at [commander precon stats](/commander-precons/stats)."
+    "context": "Choose a background is on 28 cards."
   },
   {
     "text": "27",
-    "path": "sets.clb.keywords.1.count",
+    "path": "sets.clb.keyword_counts.Treasure",
     "as": "int",
-    "context": "Choose a background is on 28 cards. Treasure is on 27. Goad is on 13. Adventures, as a layout, are on 25 cards. The ordinary layout is still 336. Lightning Bolt is a common removal spell here. The Commander decks in this set code are Mind Flayarrrs, Draconic Dissent, Exit from Exile, and Party Time. This page opens Mind Flayarrrs, commanded by Captain N'ghathrod, blue and black, released 2022-06-10. The mill plan is in the [mill guide](/blog/mill-deck-guide). The Scryfall sum here is $155.32. The precon table is at [commander precon stats](/commander-precons/stats)."
+    "context": "Treasure is on 27."
   },
   {
     "text": "13",
-    "path": "sets.clb.keywords.2.count",
+    "path": "sets.clb.keyword_counts.Goad",
     "as": "int",
-    "context": "Choose a background is on 28 cards. Treasure is on 27. Goad is on 13. Adventures, as a layout, are on 25 cards. The ordinary layout is still 336. Lightning Bolt is a common removal spell here. The Commander decks in this set code are Mind Flayarrrs, Draconic Dissent, Exit from Exile, and Party Time. This page opens Mind Flayarrrs, commanded by Captain N'ghathrod, blue and black, released 2022-06-10. The mill plan is in the [mill guide](/blog/mill-deck-guide). The Scryfall sum here is $155.32. The precon table is at [commander precon stats](/commander-precons/stats)."
+    "context": "Goad is on 13."
   },
   {
     "text": "25",
     "path": "sets.clb.layouts.adventure",
     "as": "int",
-    "context": "Choose a background is on 28 cards. Treasure is on 27. Goad is on 13. Adventures, as a layout, are on 25 cards. The ordinary layout is still 336. Lightning Bolt is a common removal spell here. The Commander decks in this set code are Mind Flayarrrs, Draconic Dissent, Exit from Exile, and Party Time. This page opens Mind Flayarrrs, commanded by Captain N'ghathrod, blue and black, released 2022-06-10. The mill plan is in the [mill guide](/blog/mill-deck-guide). The Scryfall sum here is $155.32. The precon table is at [commander precon stats](/commander-precons/stats)."
+    "context": "Adventures, as a layout, are on 25 cards."
   },
   {
     "text": "336",
     "path": "sets.clb.layouts.normal",
     "as": "int",
-    "context": "Choose a background is on 28 cards. Treasure is on 27. Goad is on 13. Adventures, as a layout, are on 25 cards. The ordinary layout is still 336. Lightning Bolt is a common removal spell here. The Commander decks in this set code are Mind Flayarrrs, Draconic Dissent, Exit from Exile, and Party Time. This page opens Mind Flayarrrs, commanded by Captain N'ghathrod, blue and black, released 2022-06-10. The mill plan is in the [mill guide](/blog/mill-deck-guide). The Scryfall sum here is $155.32. The precon table is at [commander precon stats](/commander-precons/stats)."
+    "context": "The ordinary layout is still 336."
   },
   {
     "text": "$155.32",
     "path": "decks.mtgjson-MindFlayarrrs_CLB.price_usd",
     "as": "usd",
-    "context": "Choose a background is on 28 cards. Treasure is on 27. Goad is on 13. Adventures, as a layout, are on 25 cards. The ordinary layout is still 336. Lightning Bolt is a common removal spell here. The Commander decks in this set code are Mind Flayarrrs, Draconic Dissent, Exit from Exile, and Party Time. This page opens Mind Flayarrrs, commanded by Captain N'ghathrod, blue and black, released 2022-06-10. The mill plan is in the [mill guide](/blog/mill-deck-guide). The Scryfall sum here is $155.32. The precon table is at [commander precon stats](/commander-precons/stats)."
+    "context": "The Scryfall sum here is $155.32."
   },
   {
     "text": "141",
@@ -117,49 +123,49 @@
     "text": "141",
     "path": "sets.clb.rarity.common",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361."
   },
   {
     "text": "120",
     "path": "sets.clb.rarity.uncommon",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361."
   },
   {
     "text": "77",
     "path": "sets.clb.rarity.rare",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361."
   },
   {
     "text": "22",
     "path": "sets.clb.rarity.mythic",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361."
   },
   {
     "text": "1",
-    "path": "sets.clb.per_oracle",
+    "path": "sets.clb.rarity.special",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361."
   },
   {
     "text": "2",
     "path": "sets.clb.curve_labels.2",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares."
   },
   {
     "text": "285",
     "path": "sets.clb.outside_booster",
     "as": "int",
-    "context": "141 plus 120 plus 77 plus 22 plus 1 is 361. Wilson, Refined Grizzly is an uncommon with choose-a-background at mana value 2, so the background keyword is not locked to rares. The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack. Counting them into a limited curve would invent a pack that was not sold."
+    "context": "The 285 cards outside boosters are the reprints and extras that live in the set code without being in a draft pack."
   },
   {
     "text": "1",
@@ -249,319 +255,373 @@
     "text": "251",
     "path": "sets.clb.curve_cards",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The common and uncommon spells, lands excluded, are 251."
   },
   {
     "text": "3",
     "path": "sets.clb.curve_labels.3",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The peak is mana value 3, at 82, not mana value 2."
   },
   {
     "text": "82",
     "path": "sets.clb.curve.3",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The peak is mana value 3, at 82, not mana value 2."
   },
   {
     "text": "2",
     "path": "sets.clb.curve_labels.2",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The peak is mana value 3, at 82, not mana value 2."
   },
   {
     "text": "7",
     "path": "sets.clb.curve_labels.7",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The 7 column still has 11 spells."
   },
   {
     "text": "11",
     "path": "sets.clb.curve.7",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "The 7 column still has 11 spells."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder."
   },
   {
     "text": "28",
     "path": "sets.clb.removal",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder."
   },
   {
     "text": "12",
     "path": "sets.clb.removal_commons",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder."
   },
   {
     "text": "46",
     "path": "sets.clb.fixing",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "Fixing is 46 cards, 15 of them lands."
   },
   {
     "text": "15",
     "path": "sets.clb.fixing_lands",
     "as": "int",
-    "context": "The common and uncommon spells, lands excluded, are 251. The peak is mana value 3, at 82, not mana value 2. The 7 column still has 11 spells. Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder. Fixing is 46 cards, 15 of them lands. That fixing total is the largest in this batch of sheets."
+    "context": "Fixing is 46 cards, 15 of them lands."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
   },
   {
     "text": "52",
     "path": "sets.clb.color.white",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
   },
   {
     "text": "53",
     "path": "sets.clb.color.red",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
   },
   {
     "text": "33",
     "path": "sets.clb.color.multicolor",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
+  },
+  {
+    "text": "33",
+    "path": "sets.clb.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 33, smaller than any mono color."
+  },
+  {
+    "text": "33",
+    "path": "sets.clb.color.multicolor",
+    "as": "int",
+    "context": "The multicolor column is 33."
   },
   {
     "text": "66",
     "path": "sets.clb.color.colorless",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66. Colorless is the biggest bucket. Multicolor is 33, smaller than any mono color. A background can add a color in play. The card itself is multicolor only when its colors array has more than a single entry. The multicolor column is 33. The background keyword is on 28."
+    "context": "The background keyword is on 28."
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
+    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out."
   },
   {
     "text": "27",
-    "path": "sets.clb.keywords.1.count",
+    "path": "sets.clb.keyword_counts.Treasure",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
+    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out."
   },
   {
     "text": "13",
-    "path": "sets.clb.keywords.2.count",
+    "path": "sets.clb.keyword_counts.Goad",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
+    "context": "Goad is on 13 cards."
   },
   {
     "text": "9",
-    "path": "sets.clb.keywords.3.count",
+    "path": "sets.clb.keyword_counts.Myriad",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
+    "context": "Myriad is on 9."
   },
   {
     "text": "25",
     "path": "sets.clb.layouts.adventure",
     "as": "int",
-    "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
+    "context": "The 25 adventures are a layout count."
   },
   {
     "text": "0",
-    "path": "sets.clb.modal_both_land",
+    "path": "sets.clb.basics",
     "as": "int",
-    "context": "Booster basics are 0. This draft list does not add a basic-land cycle on the side."
+    "context": "Booster basics are 0."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-MindFlayarrrs_CLB.land_count",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw)."
   },
   {
     "text": "9",
-    "path": "sets.clb.keywords.3.count",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.ramp_count",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.ramp_count",
+    "as": "int",
+    "context": "Ramp at 9 is next to the median of 10."
   },
   {
     "text": "6",
-    "path": "sets.clb.curve_labels.6",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.draw_count",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.draw_count",
+    "as": "int",
+    "context": "Draw at 6 is under the median of 10."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.removal_count",
+    "as": "int",
+    "context": "Removal at 6 is under the median of 7."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Draw at 6 is under the median of 10."
   },
   {
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
+    "context": "Ramp at 9 is next to the median of 10."
   },
   {
     "text": "7",
-    "path": "sets.clb.curve_labels.7",
+    "path": "summary.removal.median",
     "as": "int",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
+    "context": "Removal at 6 is under the median of 7."
   },
   {
     "text": "$155.32",
     "path": "decks.mtgjson-MindFlayarrrs_CLB.price_usd",
     "as": "usd",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal. Lands match the precon median of 38 from the [precon census](/blog/precon-lands-ramp-draw). Draw at 6 is under the median of 10. Removal at 6 is under the median of 7. Ramp at 9 is next to the median of 10. The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk. The deck block is the MTGJSON price. This page quotes the Scryfall sum."
+    "context": "The $155.32 figure is the Scryfall nonfoil sum, and every card was priced on the 2026-11-01 bulk."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "Captain N'ghathrod's list is not the 361-card draft sheet with a commander sleeve. The 6 draw count is the precon rule on that mainboard. The draft sheet's 12 common removal spells, Lightning Bolt included, are not the precon's 6 removal spells."
+    "context": "Captain N'ghathrod's list is not the 361-card draft sheet with a commander sleeve."
   },
   {
     "text": "6",
-    "path": "sets.clb.curve_labels.6",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.draw_count",
     "as": "int",
-    "context": "Captain N'ghathrod's list is not the 361-card draft sheet with a commander sleeve. The 6 draw count is the precon rule on that mainboard. The draft sheet's 12 common removal spells, Lightning Bolt included, are not the precon's 6 removal spells."
+    "context": "The 6 draw count is the precon rule on that mainboard."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.removal_count",
+    "as": "int",
+    "context": "The draft sheet's 12 common removal spells, Lightning Bolt included, are not the precon's 6 removal spells."
   },
   {
     "text": "12",
     "path": "sets.clb.removal_commons",
     "as": "int",
-    "context": "Captain N'ghathrod's list is not the 361-card draft sheet with a commander sleeve. The 6 draw count is the precon rule on that mainboard. The draft sheet's 12 common removal spells, Lightning Bolt included, are not the precon's 6 removal spells."
+    "context": "The draft sheet's 12 common removal spells, Lightning Bolt included, are not the precon's 6 removal spells."
   },
   {
     "text": "82",
     "path": "sets.clb.curve.3",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "This draft sheet peaks at 82 spells of mana value 3."
   },
   {
     "text": "3",
     "path": "sets.clb.curve_labels.3",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "This draft sheet peaks at 82 spells of mana value 3."
   },
   {
     "text": "1",
-    "path": "sets.clb.per_oracle",
+    "path": "sets.clb.curve_labels.1",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "Mana value 1 has 15 spells, a short column next to that peak."
   },
   {
     "text": "15",
     "path": "sets.clb.curve.1",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "Mana value 1 has 15 spells, a short column next to that peak."
   },
   {
     "text": "33",
     "path": "sets.clb.color.multicolor",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28."
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28."
   },
   {
     "text": "285",
     "path": "sets.clb.outside_booster",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "The 285 cards outside boosters are not in the 361 and not in a draft pack."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "The 285 cards outside boosters are not in the 361 and not in a draft pack."
   },
   {
     "text": "6",
-    "path": "sets.clb.curve_labels.6",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.draw_count",
     "as": "int",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "Mind Flayarrrs draws with 6 and sums to $155.32."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-MindFlayarrrs_CLB.removal_count",
+    "as": "int",
+    "context": "Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
   },
   {
     "text": "$155.32",
     "path": "decks.mtgjson-MindFlayarrrs_CLB.price_usd",
     "as": "usd",
-    "context": "This draft sheet peaks at 82 spells of mana value 3. Mana value 1 has 15 spells, a short column next to that peak. A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28. The 285 cards outside boosters are not in the 361 and not in a draft pack. Mind Flayarrrs draws with 6 and sums to $155.32. Lightning Bolt at common on the draft sheet is not among the precon's 6 removal spells."
+    "context": "Mind Flayarrrs draws with 6 and sums to $155.32."
   },
   {
     "text": "285",
     "path": "sets.clb.outside_booster",
     "as": "int",
-    "context": "- Adding the 285 non-booster cards to the 361 and calling the sum the draft format. Packs were the 361."
+    "context": "- Adding the 285 non-booster cards to the 361 and calling the sum the draft format."
   },
   {
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "- Adding the 285 non-booster cards to the 361 and calling the sum the draft format. Packs were the 361."
+    "context": "- Adding the 285 non-booster cards to the 361 and calling the sum the draft format."
+  },
+  {
+    "text": "361",
+    "path": "sets.clb.cards",
+    "as": "int",
+    "context": "Packs were the 361."
   },
   {
     "text": "13",
-    "path": "sets.clb.keywords.2.count",
+    "path": "sets.clb.keyword_counts.Goad",
     "as": "int",
-    "context": "- Calling the set the goad set. The goad keyword total is 13. Backgrounds are on 28. Treasure is on 27."
+    "context": "The goad keyword total is 13."
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
-    "context": "- Calling the set the goad set. The goad keyword total is 13. Backgrounds are on 28. Treasure is on 27."
-  },
-  {
-    "text": "27",
-    "path": "sets.clb.keywords.1.count",
-    "as": "int",
-    "context": "- Calling the set the goad set. The goad keyword total is 13. Backgrounds are on 28. Treasure is on 27."
+    "context": "Backgrounds are on 28."
   },
   {
     "text": "22",
     "path": "sets.clb.rarity.mythic",
     "as": "int",
-    "context": "- Treating the special-rarity card as a mythic. The mythic count is 22. The special count is 1."
+    "context": "The mythic count is 22."
   },
   {
     "text": "1",
-    "path": "sets.clb.per_oracle",
+    "path": "sets.clb.rarity.special",
     "as": "int",
-    "context": "- Treating the special-rarity card as a mythic. The mythic count is 22. The special count is 1."
+    "context": "The special count is 1."
   },
   {
     "text": "$155.32",
     "path": "decks.mtgjson-MindFlayarrrs_CLB.price_usd",
     "as": "usd",
-    "context": "- Using the deck block's MTGJSON price as $155.32. This page's dollar figure is the Scryfall sum."
+    "context": "- Using the deck block's MTGJSON price as $155.32."
   },
   {
     "text": "12",
     "path": "sets.clb.removal_commons",
     "as": "int",
-    "context": "Because a booster printing of Lightning Bolt in this set is common, and the removal rule matches damage to a creature or any target. The 12 common removal names include it. Murder is in that list too."
+    "context": "The 12 common removal names include it."
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
-    "context": "Only if the card's colors array has more than a single entry. The background keyword is on 28 cards. The multicolor bucket is 33. Those totals are allowed to differ, and they do."
+    "context": "The background keyword is on 28 cards."
   },
   {
     "text": "33",
     "path": "sets.clb.color.multicolor",
     "as": "int",
-    "context": "Only if the card's colors array has more than a single entry. The background keyword is on 28 cards. The multicolor bucket is 33. Those totals are allowed to differ, and they do."
+    "context": "The multicolor bucket is 33."
   },
   {
     "text": "$155.32",
@@ -573,17 +633,17 @@
     "text": "361",
     "path": "sets.clb.cards",
     "as": "int",
-    "context": "Scryfall default-cards, bulk 2026-11-01. A row joins the 361 when an English paper printing has booster set and is not a promo, token, or gold-bordered oversized card. The 285 are the other paper oracle cards in the set code. MTGJSON supplied Mind Flayarrrs. Removal follows the precon census, so a blink effect is excluded and Lightning Bolt is included. No model chose the keyword order. The [method page](/method) has the rest of the rule."
+    "context": "A row joins the 361 when an English paper printing has booster set and is not a promo, token, or gold-bordered oversized card."
   },
   {
     "text": "285",
     "path": "sets.clb.outside_booster",
     "as": "int",
-    "context": "Scryfall default-cards, bulk 2026-11-01. A row joins the 361 when an English paper printing has booster set and is not a promo, token, or gold-bordered oversized card. The 285 are the other paper oracle cards in the set code. MTGJSON supplied Mind Flayarrrs. Removal follows the precon census, so a blink effect is excluded and Lightning Bolt is included. No model chose the keyword order. The [method page](/method) has the rest of the rule."
+    "context": "The 285 are the other paper oracle cards in the set code."
   },
   {
     "text": "one",
-    "path": "sets.clb.per_oracle",
+    "path": "sets.clb.layout_keyword.adventure.Treasure",
     "as": "words",
     "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
   }
