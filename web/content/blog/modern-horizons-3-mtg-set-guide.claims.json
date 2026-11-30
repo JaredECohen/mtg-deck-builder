@@ -195,7 +195,7 @@
     "text": "16",
     "path": "sets.mh3.keyword_counts.Cycling",
     "as": "int",
-    "context": "cycling is on 16 cards"
+    "context": "cycling is the biggest row, on 16 cards"
   },
   {
     "text": "10",
@@ -213,19 +213,19 @@
     "text": "7",
     "path": "sets.mh3.keyword_counts.Landfall",
     "as": "int",
-    "context": "landfall, an ability word rather than a keyword, is on 7 cards"
+    "context": "Landfall, an ability word rather than a keyword, is on 7 cards"
   },
   {
     "text": "6",
     "path": "sets.mh3.keyword_counts.Kicker",
     "as": "int",
-    "context": "Kicker is on 6 cards"
+    "context": "kicker is on 6 cards"
   },
   {
     "text": "4",
     "path": "sets.mh3.keyword_counts.Living weapon",
     "as": "int",
-    "context": "living weapon is on 4 cards"
+    "context": "Living weapon is on 4 cards"
   },
   {
     "text": "3",
