@@ -171,7 +171,7 @@
     "text": "16",
     "path": "sets.fin.keyword_counts.Job select",
     "as": "int",
-    "context": "Job select is the biggest keyword on the English booster sheet, on 16 cards."
+    "context": "Leaving out evergreen keywords such as flying, job select is the biggest keyword on the English booster sheet, on 16 cards."
   },
   {
     "text": "14",
@@ -189,7 +189,7 @@
     "text": "10",
     "path": "sets.fin.keyword_counts.Landfall",
     "as": "int",
-    "context": "Landfall is on 10 cards."
+    "context": "Landfall, an ability word rather than a keyword, is on 10 cards."
   },
   {
     "text": "10",
@@ -219,25 +219,19 @@
     "text": "5",
     "path": "sets.fin.keyword_counts.Landcycling",
     "as": "int",
-    "context": "Landcycling is on 5 cards."
-  },
-  {
-    "text": "5",
-    "path": "sets.fin.keyword_counts.Typecycling",
-    "as": "int",
-    "context": "Typecycling is on 5 cards."
+    "context": "They are the same cards: landcycling and typecycling are each on 5 cards, and Scryfall also tags each of them with cycling, so they already sit inside the cycling row."
   },
   {
     "text": "37",
     "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.land_count",
     "as": "int",
-    "context": "Revival Trance's land count is 37, a hair under the median land count of 38, so the manabase is slightly light rather than the thing the deck is missing."
+    "context": "Revival Trance's land count is 37, a hair under the median land count of 38, so the mana base is slightly light, but lands are not what the deck is missing."
   },
   {
     "text": "38",
     "path": "summary.lands.median",
     "as": "int",
-    "context": "Revival Trance's land count is 37, a hair under the median land count of 38, so the manabase is slightly light rather than the thing the deck is missing."
+    "context": "Revival Trance's land count is 37, a hair under the median land count of 38, so the mana base is slightly light, but lands are not what the deck is missing."
   },
   {
     "text": "15",
@@ -334,12 +328,6 @@
     "path": "summary.commander_precons",
     "as": "int",
     "context": "Revival Trance's 14 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
-  },
-  {
-    "text": "16",
-    "path": "sets.fin.keyword_counts.Job select",
-    "as": "int",
-    "context": "Job select's 16 is a booster keyword, not a count of cards in the precon."
   },
   {
     "text": "16",

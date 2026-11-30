@@ -153,7 +153,7 @@
     "text": "26",
     "path": "sets.dft.keyword_counts.Exhaust",
     "as": "int",
-    "context": "Exhaust is on 26 cards, and each exhaust ability can be activated only once, so it is a spend, not a crew cost."
+    "context": "Exhaust is on 26 cards, and each exhaust ability can be activated only once, unlike crew, which you can pay again every turn."
   },
   {
     "text": "13",
@@ -189,7 +189,7 @@
     "text": "38",
     "path": "decks.mtgjson-LivingEnergy_DRC.land_count",
     "as": "int",
-    "context": "Living Energy's land count is 38, the same as the median, so the mana base is typical rather than greedy or flooded."
+    "context": "Living Energy's land count is 38, the same as the median, so the mana base is typical."
   },
   {
     "text": "14",

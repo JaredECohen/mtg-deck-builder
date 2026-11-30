@@ -105,7 +105,7 @@
     "text": "10",
     "path": "sets.ltr.layouts.saga",
     "as": "int",
-    "context": "Sagas are a layout, on 10 cards, the only other frame, so the set is mostly a normal spell next to a chapter card."
+    "context": "Sagas are a layout, on 10 cards, and they are the only other frame."
   },
   {
     "text": "178",
@@ -159,25 +159,13 @@
     "text": "11",
     "path": "sets.ltr.keyword_counts.Treasure",
     "as": "int",
-    "context": "Treasure, the tag for Treasure tokens, is on 11 cards, and it is a third token tag rather than a second amass."
-  },
-  {
-    "text": "5",
-    "path": "sets.ltr.keyword_counts.Cycling",
-    "as": "int",
-    "context": "Cycling is on 5 cards."
+    "context": "Treasure, the tag for Treasure tokens, is on 11 cards."
   },
   {
     "text": "5",
     "path": "sets.ltr.keyword_counts.Landcycling",
     "as": "int",
-    "context": "Landcycling is on 5 cards."
-  },
-  {
-    "text": "5",
-    "path": "sets.ltr.keyword_counts.Typecycling",
-    "as": "int",
-    "context": "Typecycling is on 5 cards."
+    "context": "Cycling, landcycling, and typecycling are each on 5 cards, and they are the same cards: each has a landcycling cost, which Scryfall also tags as typecycling and cycling."
   },
   {
     "text": "38",
@@ -219,7 +207,13 @@
     "text": "17",
     "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
     "as": "int",
-    "context": "The 17 draw cards are not that median."
+    "context": "Elven Council's 17 draw cards are the outlier."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "Those cards are the published list, scored with the same draw rule as all 174 unique precon lists in the census."
   },
   {
     "text": "14",
@@ -274,18 +268,6 @@
     "path": "decks.mtgjson-RidersOfRohan_LTC.price_usd",
     "as": "usd",
     "context": "Riders of Rohan's price is $63.03."
-  },
-  {
-    "text": "17",
-    "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
-    "as": "int",
-    "context": "The 17 is the snapshot, scored with the same draw rule as all 174 unique precon lists in the census."
-  },
-  {
-    "text": "174",
-    "path": "summary.commander_precons",
-    "as": "int",
-    "context": "The 17 is the snapshot, scored with the same draw rule as all 174 unique precon lists in the census."
   },
   {
     "text": "24",

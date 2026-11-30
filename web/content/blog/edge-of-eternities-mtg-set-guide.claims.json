@@ -279,7 +279,7 @@
     "text": "12",
     "path": "sets.eoe.keyword_counts.Landfall",
     "as": "int",
-    "context": "Landfall is on 12 cards."
+    "context": "Landfall, an ability word like void, is on 12 cards."
   },
   {
     "text": "9",
@@ -303,7 +303,7 @@
     "text": "32",
     "path": "sets.eoe.keyword_counts.Warp",
     "as": "int",
-    "context": "Warp, on 32 cards, is the cast-from-hand cost that exiles the spell so you can cast it later from exile."
+    "context": "Warp, on 32 cards, is the cast-from-hand cost whose permanent is exiled at the next end step so you can cast it again later from exile."
   },
   {
     "text": "27",

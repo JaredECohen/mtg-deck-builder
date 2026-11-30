@@ -15,7 +15,7 @@
     "text": "27",
     "path": "sets.mh3.keyword_counts.Devoid",
     "as": "int",
-    "context": "Devoid is the largest keyword, on 27 cards, and it is a color-stripping line on some of those cards, not a synonym for the colorless column."
+    "context": "Leaving out evergreen keywords such as flying, devoid is the largest keyword, on 27 cards."
   },
   {
     "text": "5",
@@ -120,6 +120,12 @@
     "context": "Colorless, at 86, is the bulk of the sheet."
   },
   {
+    "text": "303",
+    "path": "sets.mh3.cards",
+    "as": "int",
+    "context": "The mono, multicolor, and colorless columns add up to the full 303, so each card sits in a single column."
+  },
+  {
     "text": "271",
     "path": "sets.mh3.layouts.normal",
     "as": "int",
@@ -129,7 +135,7 @@
     "text": "20",
     "path": "sets.mh3.layouts.modal_dfc",
     "as": "int",
-    "context": "20 of them are modal double-faced: you choose a face, and the card is still in that ordinary count until you notice the layout."
+    "context": "Modal double-faced cards are a separate layout, on 20 cards: you choose which face to play."
   },
   {
     "text": "5",
@@ -153,13 +159,13 @@
     "text": "2",
     "path": "sets.mh3.curve_labels.2",
     "as": "int",
-    "context": "Mana value 2 has 59 of those spells, a low curve for a set this full of old keywords."
+    "context": "Mana value 2 has 59 of those spells."
   },
   {
     "text": "59",
     "path": "sets.mh3.curve.2",
     "as": "int",
-    "context": "Mana value 2 has 59 of those spells, a low curve for a set this full of old keywords."
+    "context": "Mana value 2 has 59 of those spells."
   },
   {
     "text": "30",
@@ -177,13 +183,13 @@
     "text": "16",
     "path": "sets.mh3.fixing",
     "as": "int",
-    "context": "Fixing is 16 cards, and 0 of those are lands."
+    "context": "Fixing is 16 cards, and 0 of those are lands under the census rule, which counts lands that tap for more than one color."
   },
   {
     "text": "0",
     "path": "sets.mh3.fixing_lands",
     "as": "int",
-    "context": "Fixing is 16 cards, and 0 of those are lands."
+    "context": "Fixing is 16 cards, and 0 of those are lands under the census rule, which counts lands that tap for more than one color."
   },
   {
     "text": "16",
@@ -207,7 +213,7 @@
     "text": "7",
     "path": "sets.mh3.keyword_counts.Landfall",
     "as": "int",
-    "context": "Landfall is on 7 cards."
+    "context": "Landfall, an ability word rather than a keyword, is on 7 cards."
   },
   {
     "text": "6",
