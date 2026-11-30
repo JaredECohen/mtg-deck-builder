@@ -2,8 +2,13 @@
 // Cards are the pinned English paper rows in src/data/set-cards.json, cut from
 // the Scryfall default-cards bulk named in that file. One row per oracle id.
 // Removal matches the precon census (reminder text ignored, blink excluded).
-// Fixing is mana of two or more colors, two basic land types, or "any color".
-// No model is called.
+// Fixing is mana of two or more colors, two basic land types, "any color",
+// or a land that sacrifices itself to search for a land of more than one
+// color. That last clause is a fetch land (Evolving Wilds, Fabled Passage,
+// Polluted Delta) or a Landscape: any basic, any land, or two or more named
+// basic types. A search limited to one basic type, including two basics that
+// must share a land type, is not fixing. Basic landcycling is reminder text
+// and is not fixing. No model is called.
 //
 // Regenerate, from web/, after downloading that bulk:
 //   node scripts/set-facts.mjs --extract /path/to/default-cards-YYYYMMDDHHMMSS.jsonl.gz
@@ -177,14 +182,46 @@ function oracleOf(card) {
   return [card.oracle_text, ...(card.face_text || [])].filter(Boolean).join("\n");
 }
 
-/** A card that can make two or more colors, or any color. Basics are not fixing. */
+const SACRIFICE_THIS_LAND = /\bsacrifice (?:this land|it)\b/i;
+
+/**
+ * The player's own library search can find more than one color of land.
+ * One named basic type, or basics that must share a land type, cannot.
+ * "Search their library" is an opponent and is not this function's input.
+ */
+function flexibleLandSearch(sentence) {
+  const match = sentence.match(/search your library for\b([^.]*)/i);
+  if (!match) return false;
+  const clause = match[1];
+  if (/\bshare a land type\b|\bof the same (?:basic )?land type\b/i.test(clause)) return false;
+  const types = new Set((clause.match(/\b(?:Plains|Island|Swamp|Mountain|Forest)\b/gi) || []).map((type) => type.toLowerCase()));
+  if (types.size >= 2) return true;
+  if (types.size === 1) return false;
+  return /\b(?:basic )?land cards?\b/i.test(clause);
+}
+
+/**
+ * A fetch land or Landscape: the land sacrifices, and the controller searches
+ * for a land that can be more than one color. The sacrifice and the search
+ * may sit in different sentences of the same ability (New Capenna hideouts,
+ * Demolition Field). Reminder text is already stripped, so basic landcycling's
+ * parenthetical search does not count.
+ */
+function isFetchFix(card, text) {
+  if (!isLand(card.type_line)) return false;
+  if (!SACRIFICE_THIS_LAND.test(text)) return false;
+  return sentences(text).some(flexibleLandSearch);
+}
+
+/** Mana of two or more colors, or a fetch/Landscape that finds such a land. Basics are not fixing. */
 export function isFixing(card) {
   if (card.basic || BASIC_NAMES.has(card.name)) return false;
-  const text = oracleOf(card);
+  const text = stripReminder(oracleOf(card));
   const colors = new Set(producedColors(card));
   if (colors.size >= 2) return true;
   if (basicTypeCount(card.type_line) >= 2) return true;
-  return ANY_COLOR.test(stripReminder(text));
+  if (ANY_COLOR.test(text)) return true;
+  return isFetchFix(card, text);
 }
 
 function collectorNumber(value) {

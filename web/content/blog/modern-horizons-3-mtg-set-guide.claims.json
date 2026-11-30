@@ -180,58 +180,58 @@
     "context": "Removal is 30 cards, and 8 of those are commons."
   },
   {
-    "text": "16",
+    "text": "32",
     "path": "sets.mh3.fixing",
     "as": "int",
-    "context": "Fixing is 16 cards, and 0 of those are lands under the census rule, which counts lands that tap for more than one color."
+    "context": "Fixing is 32 cards, and 16 of those are lands."
   },
   {
-    "text": "0",
+    "text": "16",
     "path": "sets.mh3.fixing_lands",
     "as": "int",
-    "context": "Fixing is 16 cards, and 0 of those are lands under the census rule, which counts lands that tap for more than one color."
+    "context": "Fixing is 32 cards, and 16 of those are lands."
   },
   {
     "text": "16",
     "path": "sets.mh3.keyword_counts.Cycling",
     "as": "int",
-    "context": "Cycling is on 16 cards."
+    "context": "cycling is the biggest row, on 16 cards"
   },
   {
     "text": "10",
     "path": "sets.mh3.keyword_counts.Adapt",
     "as": "int",
-    "context": "Adapt is on 10 cards."
+    "context": "Adapt is on 10 cards"
   },
   {
     "text": "8",
     "path": "sets.mh3.keyword_counts.Bestow",
     "as": "int",
-    "context": "Bestow is on 8 cards."
+    "context": "bestow is on 8 cards"
   },
   {
     "text": "7",
     "path": "sets.mh3.keyword_counts.Landfall",
     "as": "int",
-    "context": "Landfall, an ability word rather than a keyword, is on 7 cards."
+    "context": "Landfall, an ability word rather than a keyword, is on 7 cards"
   },
   {
     "text": "6",
     "path": "sets.mh3.keyword_counts.Kicker",
     "as": "int",
-    "context": "Kicker is on 6 cards."
+    "context": "kicker is on 6 cards"
   },
   {
     "text": "4",
     "path": "sets.mh3.keyword_counts.Living weapon",
     "as": "int",
-    "context": "Living weapon is on 4 cards."
+    "context": "Living weapon is on 4 cards"
   },
   {
     "text": "3",
     "path": "sets.mh3.keyword_counts.Annihilator",
     "as": "int",
-    "context": "Annihilator is on 3 cards."
+    "context": "annihilator is on 3 cards"
   },
   {
     "text": "86",

@@ -17,6 +17,12 @@ test("set facts recompute from the pinned Scryfall rows", () => {
   assert.deepEqual(facts.sets, stored.sets);
 });
 
+function pinned(set, name) {
+  const row = cards.sets[set].cards.find((card) => card.name === name);
+  assert.ok(row, `${set} ${name}`);
+  return row;
+}
+
 test("removal ignores blink, and fixing needs two colors or any color", () => {
   assert.equal(isRemoval("Instant", "Destroy target creature."), true);
   assert.equal(isRemoval("Instant", "Exile target creature you control, then return it to the battlefield."), false);
@@ -38,6 +44,54 @@ test("removal ignores blink, and fixing needs two colors or any color", () => {
   );
 });
 
+test("fetch lands and Landscapes count as fixing; one-type searches and basic landcycling do not", () => {
+  // Positive: sacrifice this land, search for any basic, any land, or two or more named basics.
+  // Oracle text is the pinned Scryfall row, not a hand list of names.
+  assert.equal(isFixing(pinned("woe", "Evolving Wilds")), true);
+  assert.equal(isFixing(pinned("blb", "Fabled Passage")), true);
+  assert.equal(isFixing(pinned("mh3", "Polluted Delta")), true);
+  assert.equal(isFixing(pinned("mh3", "Flooded Strand")), true);
+  assert.equal(isFixing(pinned("mh3", "Bountiful Landscape")), true);
+  assert.equal(isFixing(pinned("mh3", "Urza's Cave")), true);
+  assert.equal(isFixing(pinned("snc", "Brokers Hideout")), true);
+  assert.equal(isFixing(pinned("cmm", "Krosan Verge")), true);
+  assert.equal(isFixing(pinned("clb", "Blighted Woodland")), true);
+  assert.equal(isFixing(pinned("fdn", "Demolition Field")), true);
+  const panorama = JSON.parse(fs.readFileSync(path.join(root, "src/data/example-card-oracle.json"), "utf8")).cards["Naya Panorama"];
+  assert.equal(
+    isFixing({
+      name: "Naya Panorama",
+      basic: false,
+      type_line: panorama.type_line,
+      produced_mana: ["C"],
+      oracle_text: panorama.oracle_text,
+    }),
+    true,
+  );
+
+  // Basic landcycling's search lives in reminder text, which this census ignores.
+  // Ash Barrens is a land; Topiary Panther is not. Neither sacrifices to find a land.
+  assert.equal(isFixing(pinned("clb", "Ash Barrens")), false);
+  assert.equal(isFixing(pinned("mkm", "Topiary Panther")), false);
+  // Myriad Landscape sacrifices, but the basics must share one land type, so it does not fix a second color.
+  assert.equal(isFixing(pinned("clb", "Myriad Landscape")), false);
+  // A search that names one basic type is not fixing. No pinned booster land prints that line.
+  assert.equal(
+    isFixing({
+      name: "One-type fetch",
+      basic: false,
+      type_line: "Land",
+      produced_mana: ["C"],
+      oracle_text: "{T}, Sacrifice this land: Search your library for a basic Mountain card, put it onto the battlefield tapped, then shuffle.",
+    }),
+    false,
+  );
+  // A Gate search is one subtype, and this land does not sacrifice.
+  assert.equal(isFixing(pinned("fdn", "Maze's End")), false);
+  // Sacrificing to find an Aura or Equipment is not a land fetch.
+  assert.equal(isFixing(pinned("khm", "Axgard Armory")), false);
+});
+
 test("each set's booster census stays pinned", () => {
   const facts = analyzeSets(cards).sets;
   const woe = facts.woe;
@@ -48,7 +102,7 @@ test("each set's booster census stays pinned", () => {
   assert.equal(woe.layouts.adventure, 50);
   assert.equal(woe.removal, 31);
   assert.equal(woe.removal_commons, 12);
-  assert.equal(woe.fixing_lands, 7);
+  assert.equal(woe.fixing_lands, 8);
   assert.equal(woe.curve["2"], 52);
   assert.ok(woe.removal_common_names.includes("Torch the Tower"));
 
@@ -100,7 +154,7 @@ test("each set's booster census stays pinned", () => {
   assert.equal(afr.keyword_counts.Treasure, 21);
   assert.equal(afr.color_each_mono, 43);
   assert.equal(afr.layouts.class, 12);
-  assert.equal(afr.fixing_lands, 1);
+  assert.equal(afr.fixing_lands, 2);
   assert.equal(afr.removal_commons, 15);
 
   const clb = facts.clb;
@@ -111,7 +165,7 @@ test("each set's booster census stays pinned", () => {
   assert.equal(clb.keywords.find((row) => row.name === "Choose a background").count, 28);
   assert.equal(clb.keyword_counts["Choose a background"], 28);
   assert.equal(clb.layout_keyword.adventure.Treasure, 1);
-  assert.equal(clb.fixing, 46);
+  assert.equal(clb.fixing, 47);
   assert.ok(clb.removal_common_names.includes("Lightning Bolt"));
 
   const stx = facts.stx;

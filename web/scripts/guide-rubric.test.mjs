@@ -468,11 +468,27 @@ test("a +1/+1 counter is not a census literal", () => {
   assert.equal(found.counts.includes("1"), false);
 });
 
-test("rules phrases one color and two rows are not census literals, and a bare one still is", () => {
+test("more than one color is not a census literal, and one color is", () => {
   assert.equal(extractLiterals("The rule counts lands that tap for more than one color.").counts.includes("one"), false);
-  assert.equal(extractLiterals("The two rows never count the same card.").counts.includes("two"), false);
+  assert.equal(extractLiterals("This card is one color.").counts.includes("one"), true);
+  assert.equal(extractLiterals("The two rows never count the same card.").counts.includes("two"), true);
   assert.equal(extractLiterals("Draw one card.").counts.includes("one"), true);
   assert.equal(extractLiterals("Play two spells.").counts.includes("two"), true);
+  const facts = { sets: { x: { cards: 9 } } };
+  const checked = claimProblems({
+    file: "color.mdx",
+    body: "Nine cards are here. This card is one color.",
+    claims: [{ text: "nine", path: "sets.x.cards", as: "words", context: "Nine cards are here." }],
+    facts,
+  });
+  assert.ok(checked.some((line) => line.includes("one is in the prose and not in the claims")));
+  const ignored = claimProblems({
+    file: "color.mdx",
+    body: "Nine cards are here. Lands that tap for more than one color are fixing.",
+    claims: [{ text: "nine", path: "sets.x.cards", as: "words", context: "Nine cards are here." }],
+    facts,
+  });
+  assert.equal(ignored.some((line) => /\bone\b/.test(line)), false);
 });
 
 test("a Comprehensive Rules number after rule is not a census literal, and a bare one still is", () => {

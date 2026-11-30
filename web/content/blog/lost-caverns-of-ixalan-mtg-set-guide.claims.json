@@ -312,10 +312,10 @@
     "context": "Removal on the whole sheet is 26 cards, and 10 of those are commons."
   },
   {
-    "text": "10",
+    "text": "11",
     "path": "sets.lci.fixing_lands",
     "as": "int",
-    "context": "Fixing is 24 cards, and 10 of those are lands."
+    "context": "Fixing is 25 cards, and 11 of those are lands."
   },
   {
     "text": "1",
@@ -324,10 +324,10 @@
     "context": "Miner's Guidewing is a common explore card at mana value 1."
   },
   {
-    "text": "24",
+    "text": "25",
     "path": "sets.lci.fixing",
     "as": "int",
-    "context": "Fixing is 24 cards, and 10 of those are lands."
+    "context": "Fixing is 25 cards, and 11 of those are lands."
   },
   {
     "text": "25",
@@ -600,10 +600,10 @@
     "context": "Treasure is on 15 cards."
   },
   {
-    "text": "24",
+    "text": "25",
     "path": "sets.lci.fixing",
     "as": "int",
-    "context": "The fixing total is 24, with 10 lands in it."
+    "context": "The fixing total is 25, with 11 lands in it."
   },
   {
     "text": "24",
@@ -612,10 +612,10 @@
     "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
-    "text": "10",
+    "text": "11",
     "path": "sets.lci.fixing_lands",
     "as": "int",
-    "context": "The fixing total is 24, with 10 lands in it."
+    "context": "The fixing total is 25, with 11 lands in it."
   },
   {
     "text": "189",

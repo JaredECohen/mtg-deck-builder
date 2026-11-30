@@ -312,16 +312,16 @@
     "context": "Whisper of the Dross is a common that both removes and proliferates, at mana value 1."
   },
   {
-    "text": "15",
+    "text": "16",
     "path": "sets.one.fixing",
     "as": "int",
-    "context": "Fixing is 15 cards, 8 of them lands."
+    "context": "Fixing is 16 cards, 9 of them lands."
   },
   {
-    "text": "8",
+    "text": "9",
     "path": "sets.one.fixing_lands",
     "as": "int",
-    "context": "Fixing is 15 cards, 8 of them lands."
+    "context": "Fixing is 16 cards, 9 of them lands."
   },
   {
     "text": "33",
@@ -516,16 +516,16 @@
     "context": "The precon is a 38-land token list at $75.53."
   },
   {
-    "text": "15",
+    "text": "16",
     "path": "sets.one.fixing",
     "as": "int",
-    "context": "Fixing on the booster sheet is 15 cards, and 8 of them are lands."
+    "context": "Fixing on the booster sheet is 16 cards, and 9 of them are lands."
   },
   {
-    "text": "8",
+    "text": "9",
     "path": "sets.one.fixing_lands",
     "as": "int",
-    "context": "Fixing on the booster sheet is 15 cards, and 8 of them are lands."
+    "context": "Fixing on the booster sheet is 16 cards, and 9 of them are lands."
   },
   {
     "text": "12",

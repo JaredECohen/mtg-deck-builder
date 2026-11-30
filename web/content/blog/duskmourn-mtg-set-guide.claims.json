@@ -168,16 +168,16 @@
     "context": "Removal on the whole sheet is 30 cards, and 11 of those are commons."
   },
   {
-    "text": "22",
+    "text": "23",
     "path": "sets.dsk.fixing",
     "as": "int",
-    "context": "Fixing is 22 cards, 16 of them lands."
+    "context": "Fixing is 23 cards, 17 of them lands."
   },
   {
-    "text": "16",
+    "text": "17",
     "path": "sets.dsk.fixing_lands",
     "as": "int",
-    "context": "Fixing is 22 cards, 16 of them lands."
+    "context": "Fixing is 23 cards, 17 of them lands."
   },
   {
     "text": "5",
