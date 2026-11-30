@@ -387,97 +387,91 @@
     "text": "39",
     "path": "sets.one.color.white",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "50",
     "path": "sets.one.curve.2",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "2",
     "path": "sets.one.curve.7",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "42",
     "path": "sets.one.curve.3",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "3",
     "path": "sets.one.curve_labels.3",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
-  },
-  {
-    "text": "three",
-    "path": "sets.one.curve_labels.3",
-    "as": "words",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "32",
     "path": "sets.one.keywords.1.count",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "33",
     "path": "sets.one.keywords.0.count",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "17",
     "path": "sets.one.keywords.2.count",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "5",
     "path": "sets.one.basics",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "35",
     "path": "sets.one.removal",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-RebellionRising_ONC.land_count",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "$75.53",
     "path": "decks.mtgjson-RebellionRising_ONC.price_usd",
     "as": "usd",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "15",
     "path": "sets.one.fixing",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "8",
     "path": "sets.one.fixing_lands",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "12",
     "path": "sets.one.removal_commons",
     "as": "int",
-    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it checks whether an opponent has three or more poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
+    "context": "Every mono color is 39. The curve has 50 spells at mana value 2 and 42 at mana value 3. Toxic is on 32 cards and proliferate is on 33. Corrupted, on 17 cards, is the smaller payoff: it turns on only after an opponent already has several poison counters. Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards. The precon is a 38-land token list at $75.53. Fixing on the booster sheet is 15 cards, and 8 of them are lands. The sheet has 12 common removal spells. Rebellion Rising's removal stays at 5. Corrupting Influence is a separate deck, in black, green, and white, and this page does not open that list."
   },
   {
     "text": "175",
