@@ -412,11 +412,5 @@
     "path": "sets.otj.cards",
     "as": "int",
     "context": "Basics are counted and then kept out of the 271."
-  },
-  {
-    "text": "one",
-    "path": "sets.otj.curve_labels.1",
-    "as": "words",
-    "context": "Spree's reminder says you choose one or more modes and pay each chosen mode's additional cost."
   }
 ]

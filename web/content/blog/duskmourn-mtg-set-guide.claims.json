@@ -394,29 +394,5 @@
     "path": "sets.dsk.cards",
     "as": "int",
     "context": "Basics are counted and then kept out of the 271."
-  },
-  {
-    "text": "two",
-    "path": "sets.dsk.curve_labels.2",
-    "as": "words",
-    "context": "A manifest-dread card's reminder text tells you to look at the top two cards of your library, put one onto the battlefield face down as a 2/2 creature, and put the other into your graveyard."
-  },
-  {
-    "text": "one",
-    "path": "sets.dsk.curve_labels.1",
-    "as": "words",
-    "context": "A manifest-dread card's reminder text tells you to look at the top two cards of your library, put one onto the battlefield face down as a 2/2 creature, and put the other into your graveyard."
-  },
-  {
-    "text": "2",
-    "path": "sets.dsk.curve_labels.2",
-    "as": "int",
-    "context": "A manifest-dread card's reminder text tells you to look at the top two cards of your library, put one onto the battlefield face down as a 2/2 creature, and put the other into your graveyard."
-  },
-  {
-    "text": "four",
-    "path": "sets.dsk.curve_labels.4",
-    "as": "words",
-    "context": "It checks for four or more card types among cards in your graveyard."
   }
 ]

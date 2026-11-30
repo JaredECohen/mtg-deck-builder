@@ -394,11 +394,5 @@
     "path": "sets.blb.cards",
     "as": "int",
     "context": "Basics are counted and then kept out of the 261."
-  },
-  {
-    "text": "one",
-    "path": "sets.blb.curve_labels.1",
-    "as": "words",
-    "context": "A Food is one kind of gift."
   }
 ]
