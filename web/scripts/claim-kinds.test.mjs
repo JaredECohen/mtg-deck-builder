@@ -190,9 +190,13 @@ const readablePatterns = [
   ["modal double-faced", "36 of them are modal double-faced.", "36", "sets.znr.layouts.modal_dfc", "sets.znr.modal_both_land"],
   ["top mana-value bucket", "Izzet Phoenix has 23 draw cards, mostly cantrips, and it still has 4 cards in the top mana-value bucket.", "4", "decks.mtgjson-IzzetPhoenix_Q08.mana_curve.7.card_count", "decks.mtgjson-IzzetPhoenix_Q08.draw_count"],
   ["median of N", "Draw, at 9, is the column that does not match the median of 10.", "10", "summary.draw.median", "summary.ramp.median"],
-  ["The median is N", "The median is 7.", "7", "summary.removal.median", "summary.lands.min"],
+  ["The median is N", "Calling Reign of Dragons a typical removal precon. The median is 7.", "7", "summary.removal.median", "summary.lands.min"],
   ["the draw count is N", "The draw count is 4, all Light Up the Stage, and ramp is 0.", "4", "decks.mtgjson-MonoRedBurn_Q06.draw_count", "decks.mtgjson-MonoRedBurn_Q06.ramp_count"],
   ["draw count of N", "The draw count of 1 is that list, counted once.", "1", "summary.draw.lowest.0.value", "summary.draw.median"],
+  ["companions", "- Treating the 10 companions as the format.", "10", "sets.iko.keyword_counts.Companion", "sets.iko.keyword_counts.Cycling"],
+  ["cases", "- Counting the 12 cases as if they were the investigate count.", "12", "sets.mkm.layouts.case", "sets.mkm.layouts.adventure"],
+  ["non-booster", "- Adding the 285 non-booster cards to the 361 and calling the sum the draft format.", "285", "sets.clb.outside_booster", "sets.clb.cards"],
+  ["the sheet is N cards", "The sheet is 275 cards.", "275", "sets.stx.cards", "sets.stx.curve_cards"],
 ];
 
 test("a nearby count word names the fact, and the wrong fact fails", () => {
@@ -211,6 +215,37 @@ test("a nearby count word names the fact, and the wrong fact fails", () => {
       facts: publishedFacts,
     });
     assert.ok(wrongProblems.length > 0, `${name} should reject ${wrongPath}`);
+  }
+});
+
+const roundFourMisses = [
+  ["duskmourn-mtg-set-guide.mdx", "The count is 16, against a median of 10.", "10", "summary.draw.median"],
+  ["duskmourn-mtg-set-guide.mdx", "That is the next pile under Jump Scare!, still above the median of 10.", "10", "summary.draw.median"],
+  ["pioneer-challenger-decks.mdx", "Spirits draws 4 and removes 0.", "4", "decks.mtgjson-DimirControl_Q08.draw_count"],
+  ["pioneer-challenger-decks.mdx", "Spirits draws 4 and removes 0.", "4", "decks.mtgjson-MonoRedBurn_Q06.draw_count"],
+  ["pioneer-challenger-decks.mdx", "Spirits draws 4 and removes 0.", "0", "decks.mtgjson-LotusFieldCombo_Q06.removal_count"],
+  ["pioneer-challenger-decks.mdx", "Spirits draws 4 and removes 0.", "0", "decks.mtgjson-OrzhovAuras_Q06.removal_count"],
+  ["pioneer-challenger-decks.mdx", "Lotus Field still removes 0 permanents, and Dimir removes 12.", "0", "decks.mtgjson-AzoriusSpirits_Q06.removal_count"],
+  ["pioneer-challenger-decks.mdx", "Lotus Field still removes 0 permanents, and Dimir removes 12.", "0", "decks.mtgjson-OrzhovAuras_Q06.removal_count"],
+  ["precon-lands-ramp-draw.mdx", "Removal, under a definition that counts damage to any target and a spell that gives a creature -N/-N, and that does not count blink, has a median of 7.", "7", "decks.mtgjson-BlastFromThePast_WHO.removal_count"],
+  ["precon-lands-ramp-draw.mdx", "Removal, under a definition that counts damage to any target and a spell that gives a creature -N/-N, and that does not count blink, has a median of 7.", "7", "decks.mtgjson-GraveDanger_SCD.removal_count"],
+  ["precon-lands-ramp-draw.mdx", "- Reading the removal median of 7 as a stack of unconditional exile spells.", "7", "decks.mtgjson-BlastFromThePast_WHO.removal_count"],
+  ["precon-lands-ramp-draw.mdx", "- Reading the removal median of 7 as a stack of unconditional exile spells.", "7", "decks.mtgjson-GraveDanger_SCD.removal_count"],
+  ["outlaws-of-thunder-junction-mtg-set-guide.mdx", "The median land count is 38, and this list plays 37.", "37", "summary.lands.p25"],
+  ["tarkir-dragonstorm-mtg-set-guide.mdx", "The median land count is 38, and this list plays 37, close to the middle while the draw column is not.", "37", "summary.lands.p25"],
+];
+
+test("the fourteen round-four same-value misses fail", () => {
+  assert.equal(roundFourMisses.length, 14);
+  for (const [file, context, text, wrongPath] of roundFourMisses) {
+    const body = blogBody(file);
+    const problems = nounKindProblems({
+      file,
+      body,
+      claims: [{ text, path: wrongPath, as: "int", context }],
+      facts: publishedFacts,
+    });
+    assert.ok(problems.length > 0, `${context} should reject ${wrongPath}`);
   }
 });
 

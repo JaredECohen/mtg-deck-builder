@@ -75,12 +75,6 @@
     "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
     "text": "285",
     "path": "sets.clb.outside_booster",
-    "context": "- Adding the 285 non-booster cards to the 361 and calling the sum the draft format."
-  },
-  {
-    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
-    "text": "285",
-    "path": "sets.clb.outside_booster",
     "context": "The 285 are the other paper oracle cards in the set code."
   },
   {
@@ -241,12 +235,6 @@
   },
   {
     "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
-    "text": "10",
-    "path": "sets.iko.keyword_counts.Companion",
-    "context": "- Treating the 10 companions as the format."
-  },
-  {
-    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
     "text": "46",
     "path": "sets.iko.keyword_counts.Cycling",
     "context": "Rarity is not broken out for that 46."
@@ -334,12 +322,6 @@
     "text": "23",
     "path": "sets.mkm.curve.5",
     "context": "Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "12",
-    "path": "sets.mkm.layouts.case",
-    "context": "- Counting the 12 cases as if they were the investigate count."
   },
   {
     "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
@@ -610,12 +592,6 @@
     "text": "275",
     "path": "sets.stx.cards",
     "context": "The mystical archive was a different set code and is not inside this 275."
-  },
-  {
-    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
-    "text": "275",
-    "path": "sets.stx.cards",
-    "context": "The sheet is 275 cards."
   },
   {
     "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",

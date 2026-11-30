@@ -91,20 +91,6 @@
     "context": "Black and green are tied at 42, the largest mono colors."
   },
   {
-    "file": "duskmourn-mtg-set-guide.mdx",
-    "text": "10",
-    "from": "summary.ramp.median",
-    "to": "summary.draw.median",
-    "context": "That is the next pile under Jump Scare!, still above the median of 10."
-  },
-  {
-    "file": "duskmourn-mtg-set-guide.mdx",
-    "text": "10",
-    "from": "summary.ramp.median",
-    "to": "summary.draw.median",
-    "context": "The count is 16, against a median of 10."
-  },
-  {
     "file": "foundations-mtg-set-guide.mdx",
     "text": "6",
     "from": "sets.fdn.keyword_counts.Flashback",
