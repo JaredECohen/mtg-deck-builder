@@ -1,0 +1,434 @@
+[
+  {
+    "text": "16",
+    "path": "sets.fin.keyword_counts.Job select",
+    "as": "int",
+    "context": "Job select is the biggest keyword on the English booster sheet, on 16 cards."
+  },
+  {
+    "text": "14",
+    "path": "sets.fin.keyword_counts.Flashback",
+    "as": "int",
+    "context": "Flashback follows at 14 cards."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.ramp_count",
+    "as": "int",
+    "context": "Revival Trance is the deck on this page because its ramp count is 14, and the other lists in the product sit lower."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10."
+  },
+  {
+    "text": "90",
+    "path": "sets.fin.rarity.common",
+    "as": "int",
+    "context": "Commons are 90."
+  },
+  {
+    "text": "110",
+    "path": "sets.fin.rarity.uncommon",
+    "as": "int",
+    "context": "Uncommons are 110."
+  },
+  {
+    "text": "74",
+    "path": "sets.fin.rarity.rare",
+    "as": "int",
+    "context": "Rares are 74."
+  },
+  {
+    "text": "20",
+    "path": "sets.fin.rarity.mythic",
+    "as": "int",
+    "context": "Mythics are 20."
+  },
+  {
+    "text": "294",
+    "path": "sets.fin.cards",
+    "as": "int",
+    "context": "That rarity split, with alternate arts collapsed, is the 294-card booster total."
+  },
+  {
+    "text": "6",
+    "path": "sets.fin.basics",
+    "as": "int",
+    "context": "6 basics stay outside the 294."
+  },
+  {
+    "text": "294",
+    "path": "sets.fin.cards",
+    "as": "int",
+    "context": "6 basics stay outside the 294."
+  },
+  {
+    "text": "12",
+    "path": "sets.fin.outside_booster",
+    "as": "int",
+    "context": "Another 12 English paper cards in the set code never received a booster printing."
+  },
+  {
+    "text": "43",
+    "path": "sets.fin.color.white",
+    "as": "int",
+    "context": "White is 43."
+  },
+  {
+    "text": "42",
+    "path": "sets.fin.color.black",
+    "as": "int",
+    "context": "Black is 42, with red level with black."
+  },
+  {
+    "text": "41",
+    "path": "sets.fin.color.blue",
+    "as": "int",
+    "context": "Blue is 41, with green level with blue."
+  },
+  {
+    "text": "41",
+    "path": "sets.fin.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 41."
+  },
+  {
+    "text": "44",
+    "path": "sets.fin.color.colorless",
+    "as": "int",
+    "context": "Colorless is 44, a step past white."
+  },
+  {
+    "text": "244",
+    "path": "sets.fin.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is 244 cards."
+  },
+  {
+    "text": "27",
+    "path": "sets.fin.layouts.transform",
+    "as": "int",
+    "context": "The transform layout is 27 cards."
+  },
+  {
+    "text": "15",
+    "path": "sets.fin.layouts.saga",
+    "as": "int",
+    "context": "Sagas are a layout, on 15 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.fin.layouts.adventure",
+    "as": "int",
+    "context": "Adventures are a layout, on 5 cards."
+  },
+  {
+    "text": "185",
+    "path": "sets.fin.curve_cards",
+    "as": "int",
+    "context": "Nonland spells at common and uncommon reach 185."
+  },
+  {
+    "text": "2",
+    "path": "sets.fin.curve_labels.2",
+    "as": "int",
+    "context": "Mana value 2 has 52 of those spells."
+  },
+  {
+    "text": "52",
+    "path": "sets.fin.curve.2",
+    "as": "int",
+    "context": "Mana value 2 has 52 of those spells."
+  },
+  {
+    "text": "28",
+    "path": "sets.fin.removal",
+    "as": "int",
+    "context": "Removal is 28 cards, and 12 of those are commons."
+  },
+  {
+    "text": "12",
+    "path": "sets.fin.removal_commons",
+    "as": "int",
+    "context": "Removal is 28 cards, and 12 of those are commons."
+  },
+  {
+    "text": "22",
+    "path": "sets.fin.fixing",
+    "as": "int",
+    "context": "Fixing is 22 cards, 14 of them lands."
+  },
+  {
+    "text": "14",
+    "path": "sets.fin.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 22 cards, 14 of them lands."
+  },
+  {
+    "text": "90",
+    "path": "sets.fin.rarity.common",
+    "as": "int",
+    "context": "| Common | 90 |"
+  },
+  {
+    "text": "110",
+    "path": "sets.fin.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 110 |"
+  },
+  {
+    "text": "74",
+    "path": "sets.fin.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 74 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.fin.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "14",
+    "path": "sets.fin.keyword_counts.Flashback",
+    "as": "int",
+    "context": "Flashback is on 14 cards."
+  },
+  {
+    "text": "11",
+    "path": "sets.fin.keyword_counts.Surveil",
+    "as": "int",
+    "context": "Surveil is on 11 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.fin.keyword_counts.Landfall",
+    "as": "int",
+    "context": "Landfall is on 10 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.fin.keyword_counts.Treasure",
+    "as": "int",
+    "context": "Treasure, which Scryfall tags on cards that make a Treasure token, is on 10 cards."
+  },
+  {
+    "text": "8",
+    "path": "sets.fin.keyword_counts.Crew",
+    "as": "int",
+    "context": "Crew is on 8 cards."
+  },
+  {
+    "text": "8",
+    "path": "sets.fin.keyword_counts.Cycling",
+    "as": "int",
+    "context": "Cycling is on 8 cards."
+  },
+  {
+    "text": "6",
+    "path": "sets.fin.keyword_counts.Tiered",
+    "as": "int",
+    "context": "Tiered is on 6 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.fin.keyword_counts.Landcycling",
+    "as": "int",
+    "context": "Landcycling is on 5 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.fin.keyword_counts.Typecycling",
+    "as": "int",
+    "context": "Typecycling is on 5 cards."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.land_count",
+    "as": "int",
+    "context": "Revival Trance's land count is 37."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.draw_count",
+    "as": "int",
+    "context": "Its draw count is 15."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.removal_count",
+    "as": "int",
+    "context": "Its removal count is 8."
+  },
+  {
+    "text": "$42.90",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.price_usd",
+    "as": "usd",
+    "context": "Revival Trance's price is $42.90, and every name in the list has a price."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "The median land count is 38, so 37 lands is a hair under the middle."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.land_count",
+    "as": "int",
+    "context": "The median land count is 38, so 37 lands is a hair under the middle."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.draw_count",
+    "as": "int",
+    "context": "Draw, at 15, is over a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Draw, at 15, is over a median of 10."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.removal_count",
+    "as": "int",
+    "context": "Removal, at 8, is over a median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Removal, at 8, is over a median removal count of 7."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-CounterBlitzFinalFantasyX_FIC.ramp_count",
+    "as": "int",
+    "context": "Counter Blitz has 10 ramp cards and 8 draw cards."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-CounterBlitzFinalFantasyX_FIC.draw_count",
+    "as": "int",
+    "context": "Counter Blitz has 10 ramp cards and 8 draw cards."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-LimitBreakFinalFantasyVii_FIC.ramp_count",
+    "as": "int",
+    "context": "Limit Break has 9 ramp cards."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-LimitBreakFinalFantasyVii_FIC.draw_count",
+    "as": "int",
+    "context": "It also has 9 draw cards."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-ScionsSpellcraftFinalFantasyXiv_FIC.ramp_count",
+    "as": "int",
+    "context": "Scions & Spellcraft has 10 ramp cards and 15 draw cards, matching Revival Trance on draw and missing it on ramp."
+  },
+  {
+    "text": "15",
+    "path": "decks.mtgjson-ScionsSpellcraftFinalFantasyXiv_FIC.draw_count",
+    "as": "int",
+    "context": "Scions & Spellcraft has 10 ramp cards and 15 draw cards, matching Revival Trance on draw and missing it on ramp."
+  },
+  {
+    "text": "$56.09",
+    "path": "decks.mtgjson-ScionsSpellcraftFinalFantasyXiv_FIC.price_usd",
+    "as": "usd",
+    "context": "The price on Scions & Spellcraft is $56.09."
+  },
+  {
+    "text": "$56.86",
+    "path": "decks.mtgjson-CounterBlitzFinalFantasyX_FIC.price_usd",
+    "as": "usd",
+    "context": "Counter Blitz's price is $56.86."
+  },
+  {
+    "text": "$56.07",
+    "path": "decks.mtgjson-LimitBreakFinalFantasyVii_FIC.price_usd",
+    "as": "usd",
+    "context": "Limit Break's price is $56.07."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.ramp_count",
+    "as": "int",
+    "context": "The 14 is the snapshot, scored with the same ramp rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 14 is the snapshot, scored with the same ramp rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "16",
+    "path": "sets.fin.keyword_counts.Job select",
+    "as": "int",
+    "context": "Job select's 16 is a booster keyword, not a count of cards in the precon."
+  },
+  {
+    "text": "16",
+    "path": "sets.fin.keyword_counts.Job select",
+    "as": "int",
+    "context": "Job select is on 16 cards, and the reminder makes a Hero token, then attaches the Equipment."
+  },
+  {
+    "text": "294",
+    "path": "sets.fin.cards",
+    "as": "int",
+    "context": "- Treating the booster total of 294 as every printing."
+  },
+  {
+    "text": "12",
+    "path": "sets.fin.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 12."
+  },
+  {
+    "text": "6",
+    "path": "sets.fin.basics",
+    "as": "int",
+    "context": "Basics are a further 6, kept out of the 294."
+  },
+  {
+    "text": "294",
+    "path": "sets.fin.cards",
+    "as": "int",
+    "context": "Basics are a further 6, kept out of the 294."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10, and this list is not on it."
+  },
+  {
+    "text": "294",
+    "path": "sets.fin.cards",
+    "as": "int",
+    "context": "The 294 are English paper cards that have a booster printing, reduced to a single row per oracle id."
+  },
+  {
+    "text": "$42.90",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.price_usd",
+    "as": "usd",
+    "context": "Ramp, draw, removal, and the $42.90 price were computed from the Scryfall oracle bulk of 2026-11-01."
+  },
+  {
+    "text": "294",
+    "path": "sets.fin.cards",
+    "as": "int",
+    "context": "A card joins the 294 when its English paper printing is a booster card and not a promo, token, art card, oversized card, or gold border."
+  }
+]
