@@ -337,18 +337,6 @@
   },
   {
     "text": "10",
-    "path": "sets.blb.layouts.class",
-    "as": "int",
-    "context": "The class layout is 10 cards."
-  },
-  {
-    "text": "9",
-    "path": "sets.blb.keywords.4.count",
-    "as": "int",
-    "context": "Valiant, on 9 cards, is the ability word."
-  },
-  {
-    "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
     "context": "The median is 10."

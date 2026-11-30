@@ -408,12 +408,6 @@
     "context": "### Does the 271 include a basic land?"
   },
   {
-    "text": "0",
-    "path": "sets.tdm.basics",
-    "as": "int",
-    "context": "Basics in the booster pile are 0."
-  },
-  {
     "text": "271",
     "path": "sets.tdm.cards",
     "as": "int",
