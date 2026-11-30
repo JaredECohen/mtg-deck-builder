@@ -25,13 +25,12 @@ const COLORS: Record<string, string[]> = {
 };
 
 const OPENED_CODES = [
-  "iko", "znr", "cmr", "khm", "stx", "afr", "mid", "vow", "neo", "snc", "clb", "dmu", "bro", "one", "mom",
-  "ltr", "cmm", "woe", "lci", "mkm", "otj", "mh3", "blb", "dsk", "dft", "tdm", "fin", "eoe", "ecl", "fdn",
+  "iko", "znr", "stx", "afr", "clb", "one", "woe", "lci", "mkm", "otj", "blb", "dsk", "tdm", "fdn",
 ];
 
 test("the sets hub table matches the pinned census and each precon's colors", () => {
   const rows = setGuideRows();
-  assert.equal(rows.length, 30);
+  assert.equal(rows.length, 14);
   assert.deepEqual(rows.map((row) => row.code), OPENED_CODES);
   const woe = rows.find((row) => row.code === "woe");
   assert.equal(woe?.cards, 261);
@@ -51,8 +50,8 @@ test("the sets hub table matches the pinned census and each precon's colors", ()
   const fdn = rows.find((row) => row.code === "fdn");
   assert.equal(fdn?.cards, 271);
   assert.equal(fdn?.precons[0]?.name, "Reign of Dragons");
-  assert.equal(indexableStaticPaths().filter((path) => path.endsWith("-mtg-set-guide")).length, 30);
-  assert.equal(indexableStaticPaths().length, 56);
+  assert.equal(indexableStaticPaths().filter((path) => path.endsWith("-mtg-set-guide")).length, 14);
+  assert.equal(indexableStaticPaths().length, 40);
   for (const row of rows) {
     assert.ok(row.cards > 0);
     assert.equal(row.common + row.uncommon > 0, true);

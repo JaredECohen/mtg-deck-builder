@@ -4,7 +4,7 @@ import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { analyzeSet, analyzeSets, isFixing, isRemoval, printingColorIdentity, printingColors, sourceFromBulkPath } from "./set-facts.mjs";
+import { analyzeSet, analyzeSets, isFixing, isRemoval, keepSetKeyword, printingColorIdentity, printingColors, rulesKeywordNames, sourceFromBulkPath } from "./set-facts.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cards = JSON.parse(fs.readFileSync(path.join(root, "src/data/set-cards.json"), "utf8"));
@@ -192,6 +192,23 @@ test("a double-faced spell counts as its front-face color", () => {
   const stored = cards.sets.znr.cards.find((row) => row.name === "Agadeem's Awakening // Agadeem, the Undercrypt");
   assert.ok(stored, "pinned census includes Agadeem's Awakening");
   assert.deepEqual(printingColors(stored), ["B"]);
+});
+
+test("flavor words and the bogus Double keyword stay out of the census", () => {
+  const rules = rulesKeywordNames(fs.readFileSync(path.join(root, "content/rules/MagicCompRules-20261106.txt"), "utf8"));
+  assert.equal(keepSetKeyword("Double", 7, rules), false);
+  assert.equal(keepSetKeyword("Blizzaga", 1, rules), false);
+  assert.equal(keepSetKeyword("GOOOOAAAALLL!", 1, rules), false);
+  assert.equal(keepSetKeyword("Manifest dread", 25, rules), true);
+  assert.equal(keepSetKeyword("Plot", 37, rules), true);
+  const facts = analyzeSets(cards).sets;
+  for (const set of Object.values(facts)) {
+    assert.equal(set.keywords.some((row) => row.name === "Double"), false, set.code);
+  }
+  const fin = facts.fin.keywords.map((row) => row.name);
+  assert.equal(fin.includes("Blizzaga"), false);
+  assert.equal(fin.includes("GOOOOAAAALLL!"), false);
+  assert.equal(fin.includes("Job select"), true);
 });
 
 test("a bulk filename supplies the source URL and the timestamp", () => {

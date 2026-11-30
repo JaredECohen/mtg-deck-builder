@@ -3,1782 +3,408 @@
     "text": "261",
     "path": "sets.blb.cards",
     "as": "int",
-    "context": "BLB cards equals 261."
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "81",
+    "path": "sets.blb.rarity.common",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "100",
+    "path": "sets.blb.rarity.uncommon",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "60",
+    "path": "sets.blb.rarity.rare",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "20",
+    "path": "sets.blb.rarity.mythic",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "5",
+    "path": "sets.blb.basics",
+    "as": "int",
+    "context": "5 basics are not in that 261."
   },
   {
     "text": "261",
     "path": "sets.blb.cards",
     "as": "int",
-    "context": "BLB records cards at 261."
+    "context": "5 basics are not in that 261."
+  },
+  {
+    "text": "13",
+    "path": "sets.blb.outside_booster",
+    "as": "int",
+    "context": "Another 13 English paper cards in the set code never received a booster printing."
+  },
+  {
+    "text": "22",
+    "path": "sets.blb.keywords.0.count",
+    "as": "int",
+    "context": "Gift, an optional extra as you cast a spell, is on 22 cards."
+  },
+  {
+    "text": "17",
+    "path": "sets.blb.keywords.1.count",
+    "as": "int",
+    "context": "Offspring is on 17."
+  },
+  {
+    "text": "81",
+    "path": "sets.blb.rarity.common",
+    "as": "int",
+    "context": "| Common | 81 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.blb.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.blb.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.blb.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "41",
+    "path": "sets.blb.color.green",
+    "as": "int",
+    "context": "Green and red and blue are the large mono colors, each at 41, with white and black at 40."
+  },
+  {
+    "text": "40",
+    "path": "sets.blb.color.white",
+    "as": "int",
+    "context": "Green and red and blue are the large mono colors, each at 41, with white and black at 40."
+  },
+  {
+    "text": "39",
+    "path": "sets.blb.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 39, close to those mono columns."
+  },
+  {
+    "text": "19",
+    "path": "sets.blb.color.colorless",
+    "as": "int",
+    "context": "Colorless is 19, the small pile."
+  },
+  {
+    "text": "7",
+    "path": "sets.blb.keywords.5.count",
+    "as": "int",
+    "context": "Forage is smaller, on 7 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.blb.keywords.3.count",
+    "as": "int",
+    "context": "Food, the keyword for cards that make a Food token, is on 10 cards."
+  },
+  {
+    "text": "9",
+    "path": "sets.blb.keywords.4.count",
+    "as": "int",
+    "context": "Valiant is an ability word, on 9 cards."
+  },
+  {
+    "text": "7",
+    "path": "sets.blb.keywords.6.count",
+    "as": "int",
+    "context": "Threshold is on 7 cards, another ability word, and it is not valiant."
+  },
+  {
+    "text": "11",
+    "path": "sets.blb.keywords.2.count",
+    "as": "int",
+    "context": "Surveil is on 11 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.blb.layouts.class",
+    "as": "int",
+    "context": "The class layout is on 10 cards."
+  },
+  {
+    "text": "251",
+    "path": "sets.blb.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is still 251 of the 261."
   },
   {
     "text": "261",
     "path": "sets.blb.cards",
     "as": "int",
-    "context": "BLB cards figure is 261."
-  },
-  {
-    "text": "81",
-    "path": "sets.blb.rarity.common",
-    "as": "int",
-    "context": "BLB common equals 81."
-  },
-  {
-    "text": "81",
-    "path": "sets.blb.rarity.common",
-    "as": "int",
-    "context": "BLB records common at 81."
-  },
-  {
-    "text": "81",
-    "path": "sets.blb.rarity.common",
-    "as": "int",
-    "context": "BLB common figure is 81."
-  },
-  {
-    "text": "100",
-    "path": "sets.blb.rarity.uncommon",
-    "as": "int",
-    "context": "BLB uncommon equals 100."
-  },
-  {
-    "text": "100",
-    "path": "sets.blb.rarity.uncommon",
-    "as": "int",
-    "context": "BLB records uncommon at 100."
-  },
-  {
-    "text": "100",
-    "path": "sets.blb.rarity.uncommon",
-    "as": "int",
-    "context": "BLB uncommon figure is 100."
-  },
-  {
-    "text": "60",
-    "path": "sets.blb.rarity.rare",
-    "as": "int",
-    "context": "BLB rare equals 60."
-  },
-  {
-    "text": "60",
-    "path": "sets.blb.rarity.rare",
-    "as": "int",
-    "context": "BLB records rare at 60."
-  },
-  {
-    "text": "60",
-    "path": "sets.blb.rarity.rare",
-    "as": "int",
-    "context": "BLB rare figure is 60."
-  },
-  {
-    "text": "20",
-    "path": "sets.blb.rarity.mythic",
-    "as": "int",
-    "context": "BLB mythic equals 20."
-  },
-  {
-    "text": "20",
-    "path": "sets.blb.rarity.mythic",
-    "as": "int",
-    "context": "BLB records mythic at 20."
-  },
-  {
-    "text": "20",
-    "path": "sets.blb.rarity.mythic",
-    "as": "int",
-    "context": "BLB mythic figure is 20."
-  },
-  {
-    "text": "5",
-    "path": "sets.blb.basics",
-    "as": "int",
-    "context": "BLB basics equals 5."
-  },
-  {
-    "text": "5",
-    "path": "sets.blb.basics",
-    "as": "int",
-    "context": "BLB records basics at 5."
-  },
-  {
-    "text": "5",
-    "path": "sets.blb.basics",
-    "as": "int",
-    "context": "BLB basics figure is 5."
-  },
-  {
-    "text": "13",
-    "path": "sets.blb.outside_booster",
-    "as": "int",
-    "context": "BLB outside equals 13."
-  },
-  {
-    "text": "13",
-    "path": "sets.blb.outside_booster",
-    "as": "int",
-    "context": "BLB records outside at 13."
-  },
-  {
-    "text": "13",
-    "path": "sets.blb.outside_booster",
-    "as": "int",
-    "context": "BLB outside figure is 13."
-  },
-  {
-    "text": "25",
-    "path": "sets.blb.removal",
-    "as": "int",
-    "context": "BLB removal equals 25."
-  },
-  {
-    "text": "25",
-    "path": "sets.blb.removal",
-    "as": "int",
-    "context": "BLB records removal at 25."
-  },
-  {
-    "text": "25",
-    "path": "sets.blb.removal",
-    "as": "int",
-    "context": "BLB removal figure is 25."
-  },
-  {
-    "text": "9",
-    "path": "sets.blb.removal_commons",
-    "as": "int",
-    "context": "BLB commonremoval equals 9."
-  },
-  {
-    "text": "9",
-    "path": "sets.blb.removal_commons",
-    "as": "int",
-    "context": "BLB records commonremoval at 9."
-  },
-  {
-    "text": "9",
-    "path": "sets.blb.removal_commons",
-    "as": "int",
-    "context": "BLB commonremoval figure is 9."
-  },
-  {
-    "text": "15",
-    "path": "sets.blb.fixing",
-    "as": "int",
-    "context": "BLB fixing equals 15."
-  },
-  {
-    "text": "15",
-    "path": "sets.blb.fixing",
-    "as": "int",
-    "context": "BLB records fixing at 15."
-  },
-  {
-    "text": "15",
-    "path": "sets.blb.fixing",
-    "as": "int",
-    "context": "BLB fixing figure is 15."
-  },
-  {
-    "text": "3",
-    "path": "sets.blb.fixing_lands",
-    "as": "int",
-    "context": "BLB fixlands equals 3."
-  },
-  {
-    "text": "3",
-    "path": "sets.blb.fixing_lands",
-    "as": "int",
-    "context": "BLB records fixlands at 3."
-  },
-  {
-    "text": "3",
-    "path": "sets.blb.fixing_lands",
-    "as": "int",
-    "context": "BLB fixlands figure is 3."
-  },
-  {
-    "text": "12",
-    "path": "sets.blb.fixing_spells",
-    "as": "int",
-    "context": "BLB fixspells equals 12."
-  },
-  {
-    "text": "12",
-    "path": "sets.blb.fixing_spells",
-    "as": "int",
-    "context": "BLB records fixspells at 12."
-  },
-  {
-    "text": "12",
-    "path": "sets.blb.fixing_spells",
-    "as": "int",
-    "context": "BLB fixspells figure is 12."
+    "context": "The ordinary layout is still 251 of the 261."
   },
   {
     "text": "174",
     "path": "sets.blb.curve_cards",
     "as": "int",
-    "context": "BLB curvecards equals 174."
-  },
-  {
-    "text": "174",
-    "path": "sets.blb.curve_cards",
-    "as": "int",
-    "context": "BLB records curvecards at 174."
-  },
-  {
-    "text": "174",
-    "path": "sets.blb.curve_cards",
-    "as": "int",
-    "context": "BLB curvecards figure is 174."
-  },
-  {
-    "text": "79",
-    "path": "sets.blb.common_spells",
-    "as": "int",
-    "context": "BLB spellcommons equals 79."
-  },
-  {
-    "text": "79",
-    "path": "sets.blb.common_spells",
-    "as": "int",
-    "context": "BLB records spellcommons at 79."
-  },
-  {
-    "text": "79",
-    "path": "sets.blb.common_spells",
-    "as": "int",
-    "context": "BLB spellcommons figure is 79."
-  },
-  {
-    "text": "261",
-    "path": "sets.blb.color_sum",
-    "as": "int",
-    "context": "BLB colorsum equals 261."
-  },
-  {
-    "text": "261",
-    "path": "sets.blb.color_sum",
-    "as": "int",
-    "context": "BLB records colorsum at 261."
-  },
-  {
-    "text": "261",
-    "path": "sets.blb.color_sum",
-    "as": "int",
-    "context": "BLB colorsum figure is 261."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.per_oracle",
-    "as": "int",
-    "context": "BLB peroracle equals 1."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.per_oracle",
-    "as": "int",
-    "context": "BLB records peroracle at 1."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.per_oracle",
-    "as": "int",
-    "context": "BLB peroracle figure is 1."
-  },
-  {
-    "text": "40",
-    "path": "sets.blb.color.white",
-    "as": "int",
-    "context": "BLB white equals 40."
-  },
-  {
-    "text": "40",
-    "path": "sets.blb.color.white",
-    "as": "int",
-    "context": "BLB records white at 40."
-  },
-  {
-    "text": "40",
-    "path": "sets.blb.color.white",
-    "as": "int",
-    "context": "BLB white figure is 40."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.blue",
-    "as": "int",
-    "context": "BLB blue equals 41."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.blue",
-    "as": "int",
-    "context": "BLB records blue at 41."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.blue",
-    "as": "int",
-    "context": "BLB blue figure is 41."
-  },
-  {
-    "text": "40",
-    "path": "sets.blb.color.black",
-    "as": "int",
-    "context": "BLB black equals 40."
-  },
-  {
-    "text": "40",
-    "path": "sets.blb.color.black",
-    "as": "int",
-    "context": "BLB records black at 40."
-  },
-  {
-    "text": "40",
-    "path": "sets.blb.color.black",
-    "as": "int",
-    "context": "BLB black figure is 40."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.red",
-    "as": "int",
-    "context": "BLB red equals 41."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.red",
-    "as": "int",
-    "context": "BLB records red at 41."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.red",
-    "as": "int",
-    "context": "BLB red figure is 41."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.green",
-    "as": "int",
-    "context": "BLB green equals 41."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.green",
-    "as": "int",
-    "context": "BLB records green at 41."
-  },
-  {
-    "text": "41",
-    "path": "sets.blb.color.green",
-    "as": "int",
-    "context": "BLB green figure is 41."
-  },
-  {
-    "text": "39",
-    "path": "sets.blb.color.multicolor",
-    "as": "int",
-    "context": "BLB multicolor equals 39."
-  },
-  {
-    "text": "39",
-    "path": "sets.blb.color.multicolor",
-    "as": "int",
-    "context": "BLB records multicolor at 39."
-  },
-  {
-    "text": "39",
-    "path": "sets.blb.color.multicolor",
-    "as": "int",
-    "context": "BLB multicolor figure is 39."
-  },
-  {
-    "text": "19",
-    "path": "sets.blb.color.colorless",
-    "as": "int",
-    "context": "BLB colorless equals 19."
-  },
-  {
-    "text": "19",
-    "path": "sets.blb.color.colorless",
-    "as": "int",
-    "context": "BLB records colorless at 19."
-  },
-  {
-    "text": "19",
-    "path": "sets.blb.color.colorless",
-    "as": "int",
-    "context": "BLB colorless figure is 19."
-  },
-  {
-    "text": "20",
-    "path": "sets.blb.curve.1",
-    "as": "int",
-    "context": "BLB curve1 equals 20."
-  },
-  {
-    "text": "20",
-    "path": "sets.blb.curve.1",
-    "as": "int",
-    "context": "BLB records curve1 at 20."
-  },
-  {
-    "text": "20",
-    "path": "sets.blb.curve.1",
-    "as": "int",
-    "context": "BLB curve1 figure is 20."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.curve_labels.1",
-    "as": "int",
-    "context": "BLB curvelabel1 equals 1."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.curve_labels.1",
-    "as": "int",
-    "context": "BLB records curvelabel1 at 1."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.curve_labels.1",
-    "as": "int",
-    "context": "BLB curvelabel1 figure is 1."
-  },
-  {
-    "text": "62",
-    "path": "sets.blb.curve.2",
-    "as": "int",
-    "context": "BLB curve2 equals 62."
-  },
-  {
-    "text": "62",
-    "path": "sets.blb.curve.2",
-    "as": "int",
-    "context": "BLB records curve2 at 62."
-  },
-  {
-    "text": "62",
-    "path": "sets.blb.curve.2",
-    "as": "int",
-    "context": "BLB curve2 figure is 62."
+    "context": "Common and uncommon spells that are not lands: 174."
   },
   {
     "text": "2",
     "path": "sets.blb.curve_labels.2",
     "as": "int",
-    "context": "BLB curvelabel2 equals 2."
+    "context": "Mana value 2 holds 62 of them, the thick part of the curve."
   },
   {
-    "text": "2",
-    "path": "sets.blb.curve_labels.2",
+    "text": "62",
+    "path": "sets.blb.curve.2",
     "as": "int",
-    "context": "BLB records curvelabel2 at 2."
+    "context": "Mana value 2 holds 62 of them, the thick part of the curve."
   },
   {
-    "text": "2",
-    "path": "sets.blb.curve_labels.2",
+    "text": "25",
+    "path": "sets.blb.removal",
     "as": "int",
-    "context": "BLB curvelabel2 figure is 2."
+    "context": "Removal on the sheet is 25 cards, 9 of them commons."
   },
   {
-    "text": "48",
-    "path": "sets.blb.curve.3",
+    "text": "9",
+    "path": "sets.blb.removal_commons",
     "as": "int",
-    "context": "BLB curve3 equals 48."
+    "context": "Removal on the sheet is 25 cards, 9 of them commons."
   },
   {
-    "text": "48",
-    "path": "sets.blb.curve.3",
+    "text": "15",
+    "path": "sets.blb.fixing",
     "as": "int",
-    "context": "BLB records curve3 at 48."
-  },
-  {
-    "text": "48",
-    "path": "sets.blb.curve.3",
-    "as": "int",
-    "context": "BLB curve3 figure is 48."
+    "context": "Fixing is 15 cards, and only 3 of those are lands."
   },
   {
     "text": "3",
-    "path": "sets.blb.curve_labels.3",
+    "path": "sets.blb.fixing_lands",
     "as": "int",
-    "context": "BLB curvelabel3 equals 3."
-  },
-  {
-    "text": "3",
-    "path": "sets.blb.curve_labels.3",
-    "as": "int",
-    "context": "BLB records curvelabel3 at 3."
-  },
-  {
-    "text": "3",
-    "path": "sets.blb.curve_labels.3",
-    "as": "int",
-    "context": "BLB curvelabel3 figure is 3."
-  },
-  {
-    "text": "24",
-    "path": "sets.blb.curve.4",
-    "as": "int",
-    "context": "BLB curve4 equals 24."
-  },
-  {
-    "text": "24",
-    "path": "sets.blb.curve.4",
-    "as": "int",
-    "context": "BLB records curve4 at 24."
-  },
-  {
-    "text": "24",
-    "path": "sets.blb.curve.4",
-    "as": "int",
-    "context": "BLB curve4 figure is 24."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.curve_labels.4",
-    "as": "int",
-    "context": "BLB curvelabel4 equals 4."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.curve_labels.4",
-    "as": "int",
-    "context": "BLB records curvelabel4 at 4."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.curve_labels.4",
-    "as": "int",
-    "context": "BLB curvelabel4 figure is 4."
-  },
-  {
-    "text": "14",
-    "path": "sets.blb.curve.5",
-    "as": "int",
-    "context": "BLB curve5 equals 14."
-  },
-  {
-    "text": "14",
-    "path": "sets.blb.curve.5",
-    "as": "int",
-    "context": "BLB records curve5 at 14."
-  },
-  {
-    "text": "14",
-    "path": "sets.blb.curve.5",
-    "as": "int",
-    "context": "BLB curve5 figure is 14."
-  },
-  {
-    "text": "5",
-    "path": "sets.blb.curve_labels.5",
-    "as": "int",
-    "context": "BLB curvelabel5 equals 5."
-  },
-  {
-    "text": "5",
-    "path": "sets.blb.curve_labels.5",
-    "as": "int",
-    "context": "BLB records curvelabel5 at 5."
-  },
-  {
-    "text": "5",
-    "path": "sets.blb.curve_labels.5",
-    "as": "int",
-    "context": "BLB curvelabel5 figure is 5."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.curve.6",
-    "as": "int",
-    "context": "BLB curve6 equals 4."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.curve.6",
-    "as": "int",
-    "context": "BLB records curve6 at 4."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.curve.6",
-    "as": "int",
-    "context": "BLB curve6 figure is 4."
-  },
-  {
-    "text": "6",
-    "path": "sets.blb.curve_labels.6",
-    "as": "int",
-    "context": "BLB curvelabel6 equals 6."
-  },
-  {
-    "text": "6",
-    "path": "sets.blb.curve_labels.6",
-    "as": "int",
-    "context": "BLB records curvelabel6 at 6."
-  },
-  {
-    "text": "6",
-    "path": "sets.blb.curve_labels.6",
-    "as": "int",
-    "context": "BLB curvelabel6 figure is 6."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.curve.7",
-    "as": "int",
-    "context": "BLB curve7 equals 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.curve.7",
-    "as": "int",
-    "context": "BLB records curve7 at 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.curve.7",
-    "as": "int",
-    "context": "BLB curve7 figure is 2."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.curve_labels.7",
-    "as": "int",
-    "context": "BLB curvelabel7 equals 7."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.curve_labels.7",
-    "as": "int",
-    "context": "BLB records curvelabel7 at 7."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.curve_labels.7",
-    "as": "int",
-    "context": "BLB curvelabel7 figure is 7."
-  },
-  {
-    "text": "251",
-    "path": "sets.blb.layouts.normal",
-    "as": "int",
-    "context": "BLB layoutnormal equals 251."
-  },
-  {
-    "text": "251",
-    "path": "sets.blb.layouts.normal",
-    "as": "int",
-    "context": "BLB records layoutnormal at 251."
-  },
-  {
-    "text": "251",
-    "path": "sets.blb.layouts.normal",
-    "as": "int",
-    "context": "BLB layoutnormal figure is 251."
-  },
-  {
-    "text": "10",
-    "path": "sets.blb.layouts.class",
-    "as": "int",
-    "context": "BLB layoutclass equals 10."
-  },
-  {
-    "text": "10",
-    "path": "sets.blb.layouts.class",
-    "as": "int",
-    "context": "BLB records layoutclass at 10."
-  },
-  {
-    "text": "10",
-    "path": "sets.blb.layouts.class",
-    "as": "int",
-    "context": "BLB layoutclass figure is 10."
-  },
-  {
-    "text": "22",
-    "path": "sets.blb.keywords.0.count",
-    "as": "int",
-    "context": "BLB keywordGift equals 22."
-  },
-  {
-    "text": "22",
-    "path": "sets.blb.keywords.0.count",
-    "as": "int",
-    "context": "BLB records keywordGift at 22."
-  },
-  {
-    "text": "22",
-    "path": "sets.blb.keywords.0.count",
-    "as": "int",
-    "context": "BLB keywordGift figure is 22."
-  },
-  {
-    "text": "17",
-    "path": "sets.blb.keywords.1.count",
-    "as": "int",
-    "context": "BLB keywordOffspring equals 17."
-  },
-  {
-    "text": "17",
-    "path": "sets.blb.keywords.1.count",
-    "as": "int",
-    "context": "BLB records keywordOffspring at 17."
-  },
-  {
-    "text": "17",
-    "path": "sets.blb.keywords.1.count",
-    "as": "int",
-    "context": "BLB keywordOffspring figure is 17."
-  },
-  {
-    "text": "11",
-    "path": "sets.blb.keywords.2.count",
-    "as": "int",
-    "context": "BLB keywordSurveil equals 11."
-  },
-  {
-    "text": "11",
-    "path": "sets.blb.keywords.2.count",
-    "as": "int",
-    "context": "BLB records keywordSurveil at 11."
-  },
-  {
-    "text": "11",
-    "path": "sets.blb.keywords.2.count",
-    "as": "int",
-    "context": "BLB keywordSurveil figure is 11."
-  },
-  {
-    "text": "10",
-    "path": "sets.blb.keywords.3.count",
-    "as": "int",
-    "context": "BLB keywordFood equals 10."
-  },
-  {
-    "text": "10",
-    "path": "sets.blb.keywords.3.count",
-    "as": "int",
-    "context": "BLB records keywordFood at 10."
-  },
-  {
-    "text": "10",
-    "path": "sets.blb.keywords.3.count",
-    "as": "int",
-    "context": "BLB keywordFood figure is 10."
-  },
-  {
-    "text": "9",
-    "path": "sets.blb.keywords.4.count",
-    "as": "int",
-    "context": "BLB keywordValiant equals 9."
-  },
-  {
-    "text": "9",
-    "path": "sets.blb.keywords.4.count",
-    "as": "int",
-    "context": "BLB records keywordValiant at 9."
-  },
-  {
-    "text": "9",
-    "path": "sets.blb.keywords.4.count",
-    "as": "int",
-    "context": "BLB keywordValiant figure is 9."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.keywords.5.count",
-    "as": "int",
-    "context": "BLB keywordForage equals 7."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.keywords.5.count",
-    "as": "int",
-    "context": "BLB records keywordForage at 7."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.keywords.5.count",
-    "as": "int",
-    "context": "BLB keywordForage figure is 7."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.keywords.6.count",
-    "as": "int",
-    "context": "BLB keywordThreshold equals 7."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.keywords.6.count",
-    "as": "int",
-    "context": "BLB records keywordThreshold at 7."
-  },
-  {
-    "text": "7",
-    "path": "sets.blb.keywords.6.count",
-    "as": "int",
-    "context": "BLB keywordThreshold figure is 7."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.keywords.7.count",
-    "as": "int",
-    "context": "BLB keywordTreasure equals 4."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.keywords.7.count",
-    "as": "int",
-    "context": "BLB records keywordTreasure at 4."
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.keywords.7.count",
-    "as": "int",
-    "context": "BLB keywordTreasure figure is 4."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.8.count",
-    "as": "int",
-    "context": "BLB keywordAffinity equals 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.8.count",
-    "as": "int",
-    "context": "BLB records keywordAffinity at 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.8.count",
-    "as": "int",
-    "context": "BLB keywordAffinity figure is 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.9.count",
-    "as": "int",
-    "context": "BLB keywordChangeling equals 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.9.count",
-    "as": "int",
-    "context": "BLB records keywordChangeling at 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.9.count",
-    "as": "int",
-    "context": "BLB keywordChangeling figure is 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.10.count",
-    "as": "int",
-    "context": "BLB keywordFight equals 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.10.count",
-    "as": "int",
-    "context": "BLB records keywordFight at 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.10.count",
-    "as": "int",
-    "context": "BLB keywordFight figure is 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.11.count",
-    "as": "int",
-    "context": "BLB keywordFlashback equals 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.11.count",
-    "as": "int",
-    "context": "BLB records keywordFlashback at 2."
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.keywords.11.count",
-    "as": "int",
-    "context": "BLB keywordFlashback figure is 2."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.keywords.12.count",
-    "as": "int",
-    "context": "BLB keywordLandfall equals 1."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.keywords.12.count",
-    "as": "int",
-    "context": "BLB records keywordLandfall at 1."
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.keywords.12.count",
-    "as": "int",
-    "context": "BLB keywordLandfall figure is 1."
-  },
-  {
-    "text": "27",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB animatedarmyramp equals 27."
-  },
-  {
-    "text": "27",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB records animatedarmyramp at 27."
-  },
-  {
-    "text": "27",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB animatedarmyramp figure is 27."
-  },
-  {
-    "text": "9",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.draw_count",
-    "as": "int",
-    "context": "BLB animatedarmydraw equals 9."
-  },
-  {
-    "text": "9",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.draw_count",
-    "as": "int",
-    "context": "BLB records animatedarmydraw at 9."
-  },
-  {
-    "text": "9",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.draw_count",
-    "as": "int",
-    "context": "BLB animatedarmydraw figure is 9."
-  },
-  {
-    "text": "8",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.removal_count",
-    "as": "int",
-    "context": "BLB animatedarmyremoval equals 8."
-  },
-  {
-    "text": "8",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.removal_count",
-    "as": "int",
-    "context": "BLB records animatedarmyremoval at 8."
-  },
-  {
-    "text": "8",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.removal_count",
-    "as": "int",
-    "context": "BLB animatedarmyremoval figure is 8."
+    "context": "Fixing is 15 cards, and only 3 of those are lands."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-AnimatedArmy_BLC.land_count",
     "as": "int",
-    "context": "BLB animatedarmylands equals 38."
+    "context": "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal."
   },
   {
-    "text": "38",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.land_count",
+    "text": "27",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
     "as": "int",
-    "context": "BLB records animatedarmylands at 38."
+    "context": "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal."
   },
   {
-    "text": "38",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.land_count",
+    "text": "9",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.draw_count",
     "as": "int",
-    "context": "BLB animatedarmylands figure is 38."
+    "context": "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal."
   },
   {
-    "text": "61",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.nonland_count",
+    "text": "8",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.removal_count",
     "as": "int",
-    "context": "BLB animatedarmynonlands equals 61."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB records animatedarmynonlands at 61."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB animatedarmynonlands figure is 61."
-  },
-  {
-    "text": "84",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB animatedarmypriced equals 84."
-  },
-  {
-    "text": "84",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB records animatedarmypriced at 84."
-  },
-  {
-    "text": "84",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB animatedarmypriced figure is 84."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB animatedarmymainboard equals 99."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB records animatedarmymainboard at 99."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB animatedarmymainboard figure is 99."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB animatedarmychangers equals 0."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB records animatedarmychangers at 0."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB animatedarmychangers figure is 0."
+    "context": "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal."
   },
   {
     "text": "$78.45",
     "path": "decks.mtgjson-AnimatedArmy_BLC.price_usd",
     "as": "usd",
-    "context": "BLB animatedarmyprice equals $78.45."
-  },
-  {
-    "text": "$78.45",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB records animatedarmyprice at $78.45."
-  },
-  {
-    "text": "$78.45",
-    "path": "decks.mtgjson-AnimatedArmy_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB animatedarmyprice figure is $78.45."
-  },
-  {
-    "text": "10",
-    "path": "decks.mtgjson-FamilyMatters_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB familymattersramp equals 10."
-  },
-  {
-    "text": "10",
-    "path": "decks.mtgjson-FamilyMatters_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB records familymattersramp at 10."
-  },
-  {
-    "text": "10",
-    "path": "decks.mtgjson-FamilyMatters_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB familymattersramp figure is 10."
-  },
-  {
-    "text": "13",
-    "path": "decks.mtgjson-FamilyMatters_BLC.draw_count",
-    "as": "int",
-    "context": "BLB familymattersdraw equals 13."
-  },
-  {
-    "text": "13",
-    "path": "decks.mtgjson-FamilyMatters_BLC.draw_count",
-    "as": "int",
-    "context": "BLB records familymattersdraw at 13."
-  },
-  {
-    "text": "13",
-    "path": "decks.mtgjson-FamilyMatters_BLC.draw_count",
-    "as": "int",
-    "context": "BLB familymattersdraw figure is 13."
-  },
-  {
-    "text": "8",
-    "path": "decks.mtgjson-FamilyMatters_BLC.removal_count",
-    "as": "int",
-    "context": "BLB familymattersremoval equals 8."
-  },
-  {
-    "text": "8",
-    "path": "decks.mtgjson-FamilyMatters_BLC.removal_count",
-    "as": "int",
-    "context": "BLB records familymattersremoval at 8."
-  },
-  {
-    "text": "8",
-    "path": "decks.mtgjson-FamilyMatters_BLC.removal_count",
-    "as": "int",
-    "context": "BLB familymattersremoval figure is 8."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-FamilyMatters_BLC.land_count",
-    "as": "int",
-    "context": "BLB familymatterslands equals 38."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-FamilyMatters_BLC.land_count",
-    "as": "int",
-    "context": "BLB records familymatterslands at 38."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-FamilyMatters_BLC.land_count",
-    "as": "int",
-    "context": "BLB familymatterslands figure is 38."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-FamilyMatters_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB familymattersnonlands equals 61."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-FamilyMatters_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB records familymattersnonlands at 61."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-FamilyMatters_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB familymattersnonlands figure is 61."
-  },
-  {
-    "text": "90",
-    "path": "decks.mtgjson-FamilyMatters_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB familymatterspriced equals 90."
-  },
-  {
-    "text": "90",
-    "path": "decks.mtgjson-FamilyMatters_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB records familymatterspriced at 90."
-  },
-  {
-    "text": "90",
-    "path": "decks.mtgjson-FamilyMatters_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB familymatterspriced figure is 90."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-FamilyMatters_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB familymattersmainboard equals 99."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-FamilyMatters_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB records familymattersmainboard at 99."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-FamilyMatters_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB familymattersmainboard figure is 99."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-FamilyMatters_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB familymatterschangers equals 0."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-FamilyMatters_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB records familymatterschangers at 0."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-FamilyMatters_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB familymatterschangers figure is 0."
-  },
-  {
-    "text": "$52.50",
-    "path": "decks.mtgjson-FamilyMatters_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB familymattersprice equals $52.50."
-  },
-  {
-    "text": "$52.50",
-    "path": "decks.mtgjson-FamilyMatters_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB records familymattersprice at $52.50."
-  },
-  {
-    "text": "$52.50",
-    "path": "decks.mtgjson-FamilyMatters_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB familymattersprice figure is $52.50."
-  },
-  {
-    "text": "14",
-    "path": "decks.mtgjson-PeaceOffering_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB peaceofferingramp equals 14."
-  },
-  {
-    "text": "14",
-    "path": "decks.mtgjson-PeaceOffering_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB records peaceofferingramp at 14."
-  },
-  {
-    "text": "14",
-    "path": "decks.mtgjson-PeaceOffering_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB peaceofferingramp figure is 14."
-  },
-  {
-    "text": "19",
-    "path": "decks.mtgjson-PeaceOffering_BLC.draw_count",
-    "as": "int",
-    "context": "BLB peaceofferingdraw equals 19."
-  },
-  {
-    "text": "19",
-    "path": "decks.mtgjson-PeaceOffering_BLC.draw_count",
-    "as": "int",
-    "context": "BLB records peaceofferingdraw at 19."
-  },
-  {
-    "text": "19",
-    "path": "decks.mtgjson-PeaceOffering_BLC.draw_count",
-    "as": "int",
-    "context": "BLB peaceofferingdraw figure is 19."
-  },
-  {
-    "text": "4",
-    "path": "decks.mtgjson-PeaceOffering_BLC.removal_count",
-    "as": "int",
-    "context": "BLB peaceofferingremoval equals 4."
-  },
-  {
-    "text": "4",
-    "path": "decks.mtgjson-PeaceOffering_BLC.removal_count",
-    "as": "int",
-    "context": "BLB records peaceofferingremoval at 4."
-  },
-  {
-    "text": "4",
-    "path": "decks.mtgjson-PeaceOffering_BLC.removal_count",
-    "as": "int",
-    "context": "BLB peaceofferingremoval figure is 4."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-PeaceOffering_BLC.land_count",
-    "as": "int",
-    "context": "BLB peaceofferinglands equals 38."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-PeaceOffering_BLC.land_count",
-    "as": "int",
-    "context": "BLB records peaceofferinglands at 38."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-PeaceOffering_BLC.land_count",
-    "as": "int",
-    "context": "BLB peaceofferinglands figure is 38."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-PeaceOffering_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB peaceofferingnonlands equals 61."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-PeaceOffering_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB records peaceofferingnonlands at 61."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-PeaceOffering_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB peaceofferingnonlands figure is 61."
-  },
-  {
-    "text": "91",
-    "path": "decks.mtgjson-PeaceOffering_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB peaceofferingpriced equals 91."
-  },
-  {
-    "text": "91",
-    "path": "decks.mtgjson-PeaceOffering_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB records peaceofferingpriced at 91."
-  },
-  {
-    "text": "91",
-    "path": "decks.mtgjson-PeaceOffering_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB peaceofferingpriced figure is 91."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-PeaceOffering_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB peaceofferingmainboard equals 99."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-PeaceOffering_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB records peaceofferingmainboard at 99."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-PeaceOffering_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB peaceofferingmainboard figure is 99."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-PeaceOffering_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB peaceofferingchangers equals 0."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-PeaceOffering_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB records peaceofferingchangers at 0."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-PeaceOffering_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB peaceofferingchangers figure is 0."
-  },
-  {
-    "text": "$82.60",
-    "path": "decks.mtgjson-PeaceOffering_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB peaceofferingprice equals $82.60."
-  },
-  {
-    "text": "$82.60",
-    "path": "decks.mtgjson-PeaceOffering_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB records peaceofferingprice at $82.60."
-  },
-  {
-    "text": "$82.60",
-    "path": "decks.mtgjson-PeaceOffering_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB peaceofferingprice figure is $82.60."
-  },
-  {
-    "text": "10",
-    "path": "decks.mtgjson-SquirreledAway_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB squirreledawayramp equals 10."
-  },
-  {
-    "text": "10",
-    "path": "decks.mtgjson-SquirreledAway_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB records squirreledawayramp at 10."
-  },
-  {
-    "text": "10",
-    "path": "decks.mtgjson-SquirreledAway_BLC.ramp_count",
-    "as": "int",
-    "context": "BLB squirreledawayramp figure is 10."
-  },
-  {
-    "text": "12",
-    "path": "decks.mtgjson-SquirreledAway_BLC.draw_count",
-    "as": "int",
-    "context": "BLB squirreledawaydraw equals 12."
-  },
-  {
-    "text": "12",
-    "path": "decks.mtgjson-SquirreledAway_BLC.draw_count",
-    "as": "int",
-    "context": "BLB records squirreledawaydraw at 12."
-  },
-  {
-    "text": "12",
-    "path": "decks.mtgjson-SquirreledAway_BLC.draw_count",
-    "as": "int",
-    "context": "BLB squirreledawaydraw figure is 12."
-  },
-  {
-    "text": "12",
-    "path": "decks.mtgjson-SquirreledAway_BLC.removal_count",
-    "as": "int",
-    "context": "BLB squirreledawayremoval equals 12."
-  },
-  {
-    "text": "12",
-    "path": "decks.mtgjson-SquirreledAway_BLC.removal_count",
-    "as": "int",
-    "context": "BLB records squirreledawayremoval at 12."
-  },
-  {
-    "text": "12",
-    "path": "decks.mtgjson-SquirreledAway_BLC.removal_count",
-    "as": "int",
-    "context": "BLB squirreledawayremoval figure is 12."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-SquirreledAway_BLC.land_count",
-    "as": "int",
-    "context": "BLB squirreledawaylands equals 38."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-SquirreledAway_BLC.land_count",
-    "as": "int",
-    "context": "BLB records squirreledawaylands at 38."
-  },
-  {
-    "text": "38",
-    "path": "decks.mtgjson-SquirreledAway_BLC.land_count",
-    "as": "int",
-    "context": "BLB squirreledawaylands figure is 38."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-SquirreledAway_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB squirreledawaynonlands equals 61."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-SquirreledAway_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB records squirreledawaynonlands at 61."
-  },
-  {
-    "text": "61",
-    "path": "decks.mtgjson-SquirreledAway_BLC.nonland_count",
-    "as": "int",
-    "context": "BLB squirreledawaynonlands figure is 61."
-  },
-  {
-    "text": "85",
-    "path": "decks.mtgjson-SquirreledAway_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB squirreledawaypriced equals 85."
-  },
-  {
-    "text": "85",
-    "path": "decks.mtgjson-SquirreledAway_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB records squirreledawaypriced at 85."
-  },
-  {
-    "text": "85",
-    "path": "decks.mtgjson-SquirreledAway_BLC.priced_cards",
-    "as": "int",
-    "context": "BLB squirreledawaypriced figure is 85."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-SquirreledAway_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB squirreledawaymainboard equals 99."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-SquirreledAway_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB records squirreledawaymainboard at 99."
-  },
-  {
-    "text": "99",
-    "path": "decks.mtgjson-SquirreledAway_BLC.mainboard_cards",
-    "as": "int",
-    "context": "BLB squirreledawaymainboard figure is 99."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-SquirreledAway_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB squirreledawaychangers equals 0."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-SquirreledAway_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB records squirreledawaychangers at 0."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-SquirreledAway_BLC.game_changer_copies",
-    "as": "int",
-    "context": "BLB squirreledawaychangers figure is 0."
-  },
-  {
-    "text": "$99.94",
-    "path": "decks.mtgjson-SquirreledAway_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB squirreledawayprice equals $99.94."
-  },
-  {
-    "text": "$99.94",
-    "path": "decks.mtgjson-SquirreledAway_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB records squirreledawayprice at $99.94."
-  },
-  {
-    "text": "$99.94",
-    "path": "decks.mtgjson-SquirreledAway_BLC.price_usd",
-    "as": "usd",
-    "context": "BLB squirreledawayprice figure is $99.94."
+    "context": "The Scryfall sum is $78.45."
   },
   {
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "BLB medianramp equals 10."
+    "context": "The median ramp count is 10."
+  },
+  {
+    "text": "27",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
+    "as": "int",
+    "context": "A list with 27 ramp cards is not sitting on that median."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "The median land count is 38, and this box matches it."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.draw_count",
+    "as": "int",
+    "context": "Draw, at 9, is the column that does not match the median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Draw, at 9, is the column that does not match the median of 10."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-PeaceOffering_BLC.ramp_count",
+    "as": "int",
+    "context": "Peace Offering has 14 ramp cards and 19 draw cards, the most draw of these Bloomburrow Commander decks."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-PeaceOffering_BLC.draw_count",
+    "as": "int",
+    "context": "Peace Offering has 14 ramp cards and 19 draw cards, the most draw of these Bloomburrow Commander decks."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-FamilyMatters_BLC.ramp_count",
+    "as": "int",
+    "context": "Family Matters has 10 ramp cards, the median, and 13 draw cards."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-FamilyMatters_BLC.draw_count",
+    "as": "int",
+    "context": "Family Matters has 10 ramp cards, the median, and 13 draw cards."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-SquirreledAway_BLC.ramp_count",
+    "as": "int",
+    "context": "Squirreled Away has 10 ramp cards and 12 removal cards, the most removal of the group."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-SquirreledAway_BLC.removal_count",
+    "as": "int",
+    "context": "Squirreled Away has 10 ramp cards and 12 removal cards, the most removal of the group."
+  },
+  {
+    "text": "$99.94",
+    "path": "decks.mtgjson-SquirreledAway_BLC.price_usd",
+    "as": "usd",
+    "context": "Squirreled Away's Scryfall sum is $99.94."
+  },
+  {
+    "text": "27",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
+    "as": "int",
+    "context": "The 27 is the snapshot, scored with the same rule as the other 174 unique precons."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 27 is the snapshot, scored with the same rule as the other 174 unique precons."
+  },
+  {
+    "text": "22",
+    "path": "sets.blb.keywords.0.count",
+    "as": "int",
+    "context": "Gift is on 22 cards."
+  },
+  {
+    "text": "17",
+    "path": "sets.blb.keywords.1.count",
+    "as": "int",
+    "context": "Offspring is on 17."
+  },
+  {
+    "text": "7",
+    "path": "sets.blb.keywords.5.count",
+    "as": "int",
+    "context": "Forage is on 7 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.blb.keywords.3.count",
+    "as": "int",
+    "context": "Food is on 10."
+  },
+  {
+    "text": "10",
+    "path": "sets.blb.layouts.class",
+    "as": "int",
+    "context": "The class layout is 10 cards."
+  },
+  {
+    "text": "9",
+    "path": "sets.blb.keywords.4.count",
+    "as": "int",
+    "context": "Valiant, on 9 cards, is the ability word."
   },
   {
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "BLB records medianramp at 10."
+    "context": "The median is 10."
   },
   {
-    "text": "10",
-    "path": "summary.ramp.median",
+    "text": "27",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
     "as": "int",
-    "context": "BLB medianramp figure is 10."
+    "context": "This list has 27."
   },
   {
-    "text": "38",
-    "path": "summary.lands.median",
+    "text": "261",
+    "path": "sets.blb.cards",
     "as": "int",
-    "context": "BLB medianlands equals 38."
+    "context": "### Are the 261 cards every Bloomburrow printing?"
   },
   {
-    "text": "38",
-    "path": "summary.lands.median",
+    "text": "261",
+    "path": "sets.blb.cards",
     "as": "int",
-    "context": "BLB records medianlands at 38."
-  },
-  {
-    "text": "38",
-    "path": "summary.lands.median",
-    "as": "int",
-    "context": "BLB medianlands figure is 38."
-  },
-  {
-    "text": "10",
-    "path": "summary.draw.median",
-    "as": "int",
-    "context": "BLB mediandraw equals 10."
-  },
-  {
-    "text": "10",
-    "path": "summary.draw.median",
-    "as": "int",
-    "context": "BLB records mediandraw at 10."
-  },
-  {
-    "text": "10",
-    "path": "summary.draw.median",
-    "as": "int",
-    "context": "BLB mediandraw figure is 10."
-  },
-  {
-    "text": "7",
-    "path": "summary.removal.median",
-    "as": "int",
-    "context": "BLB medianremoval equals 7."
-  },
-  {
-    "text": "7",
-    "path": "summary.removal.median",
-    "as": "int",
-    "context": "BLB records medianremoval at 7."
-  },
-  {
-    "text": "7",
-    "path": "summary.removal.median",
-    "as": "int",
-    "context": "BLB medianremoval figure is 7."
-  },
-  {
-    "text": "174",
-    "path": "summary.commander_precons",
-    "as": "int",
-    "context": "BLB preconcount equals 174."
-  },
-  {
-    "text": "174",
-    "path": "summary.commander_precons",
-    "as": "int",
-    "context": "BLB records preconcount at 174."
-  },
-  {
-    "text": "174",
-    "path": "summary.commander_precons",
-    "as": "int",
-    "context": "BLB preconcount figure is 174."
-  },
-  {
-    "text": "81",
-    "path": "sets.blb.rarity.common",
-    "as": "int",
-    "context": "| common | 81 |"
-  },
-  {
-    "text": "100",
-    "path": "sets.blb.rarity.uncommon",
-    "as": "int",
-    "context": "| uncommon | 100 |"
-  },
-  {
-    "text": "60",
-    "path": "sets.blb.rarity.rare",
-    "as": "int",
-    "context": "| rare | 60 |"
-  },
-  {
-    "text": "20",
-    "path": "sets.blb.rarity.mythic",
-    "as": "int",
-    "context": "| mythic | 20 |"
-  },
-  {
-    "text": "1",
-    "path": "sets.blb.curve_labels.1",
-    "as": "int",
-    "context": "| 1 | 20 |"
-  },
-  {
-    "text": "20",
-    "path": "sets.blb.curve.1",
-    "as": "int",
-    "context": "| 1 | 20 |"
-  },
-  {
-    "text": "2",
-    "path": "sets.blb.curve_labels.2",
-    "as": "int",
-    "context": "| 2 | 62 |"
-  },
-  {
-    "text": "62",
-    "path": "sets.blb.curve.2",
-    "as": "int",
-    "context": "| 2 | 62 |"
-  },
-  {
-    "text": "3",
-    "path": "sets.blb.curve_labels.3",
-    "as": "int",
-    "context": "| 3 | 48 |"
-  },
-  {
-    "text": "48",
-    "path": "sets.blb.curve.3",
-    "as": "int",
-    "context": "| 3 | 48 |"
-  },
-  {
-    "text": "4",
-    "path": "sets.blb.curve_labels.4",
-    "as": "int",
-    "context": "| 4 | 24 |"
-  },
-  {
-    "text": "24",
-    "path": "sets.blb.curve.4",
-    "as": "int",
-    "context": "| 4 | 24 |"
+    "context": "The 261 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
   },
   {
     "text": "5",
-    "path": "sets.blb.curve_labels.5",
+    "path": "sets.blb.basics",
     "as": "int",
-    "context": "| 5 | 14 |"
+    "context": "The 261 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
   },
   {
-    "text": "14",
-    "path": "sets.blb.curve.5",
+    "text": "13",
+    "path": "sets.blb.outside_booster",
     "as": "int",
-    "context": "| 5 | 14 |"
+    "context": "Another 13 paper cards in the set code are not booster printings."
   },
   {
-    "text": "6",
-    "path": "sets.blb.curve_labels.6",
+    "text": "22",
+    "path": "sets.blb.keywords.0.count",
     "as": "int",
-    "context": "| 6 | 4 |"
+    "context": "The 22 is the keyword, not a Food tally."
   },
   {
-    "text": "4",
-    "path": "sets.blb.curve.6",
+    "text": "10",
+    "path": "sets.blb.keywords.3.count",
     "as": "int",
-    "context": "| 6 | 4 |"
+    "context": "Food itself is a separate keyword on 10 cards."
   },
   {
-    "text": "7",
-    "path": "sets.blb.curve_labels.7",
-    "as": "int",
-    "context": "| 7 | 2 |"
+    "text": "$78.45",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.price_usd",
+    "as": "usd",
+    "context": "Ramp, draw, removal, and the $78.45 sum were already computed in the precon census from the Scryfall oracle bulk of 2026-11-01."
   },
   {
-    "text": "2",
-    "path": "sets.blb.curve.7",
+    "text": "261",
+    "path": "sets.blb.cards",
     "as": "int",
-    "context": "| 7 | 2 |"
+    "context": "Basics are counted and then kept out of the 261."
   }
 ]

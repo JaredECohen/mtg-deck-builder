@@ -50,6 +50,40 @@ export const BASIC_NAMES = new Set([
 ]);
 
 /** Keywords that are not a set's own mechanic. Equip and Enchant are just the type. */
+/** Scryfall tags the English word "double" as a keyword. It is not a rules keyword. */
+export const BOGUS_KEYWORDS = new Set(["Double"]);
+
+/**
+ * Keyword abilities (701 and 702) and ability words (207.2c).
+ * A Scryfall keyword printed on one card and absent from this list is a flavor word
+ * (CR 207.2d), not a mechanic the census should rank.
+ */
+export function rulesKeywordNames(text) {
+  const names = new Set();
+  for (const raw of String(text).split("\n")) {
+    const line = raw.trim();
+    const head = line.match(/^70[12]\.\d+[a-z]?\.\s+(.+)$/);
+    if (!head) continue;
+    const name = head[1].trim();
+    if (!name || /^(most abilities|if an effect|an effect|example:)/i.test(name)) continue;
+    names.add(name.toLowerCase());
+  }
+  const ability = String(text).match(/The ability words are ([^.]+)\./);
+  if (ability) {
+    for (const word of ability[1].split(",")) {
+      const name = word.trim().toLowerCase();
+      if (name) names.add(name);
+    }
+  }
+  return names;
+}
+
+export function keepSetKeyword(name, count, rulesNames) {
+  if (BOGUS_KEYWORDS.has(name)) return false;
+  if (count > 1) return true;
+  return rulesNames.has(String(name).toLowerCase());
+}
+
 export const EVERGREEN = new Set([
   "Flying",
   "Trample",
@@ -252,7 +286,7 @@ function colorBucket(colors) {
  * Census is booster printings that are not basic lands.
  * Basics and non-booster rows stay on the set so the counts can be recomputed.
  */
-export function analyzeSet(set) {
+export function analyzeSet(set, rulesNames = null) {
   const cards = set.cards || [];
   const census = cards.filter((card) => card.booster && !card.basic);
   const basics = cards.filter((card) => card.booster && card.basic).length;
@@ -306,6 +340,7 @@ export function analyzeSet(set) {
   }
 
   const keywordRows = [...keywords.entries()]
+    .filter(([name, count]) => (rulesNames ? keepSetKeyword(name, count, rulesNames) : !BOGUS_KEYWORDS.has(name)))
     .map(([name, count]) => ({ name, count }))
     .sort((left, right) => right.count - left.count || left.name.localeCompare(right.name));
 
@@ -341,12 +376,13 @@ export function analyzeSet(set) {
   };
 }
 
-export function analyzeSets(doc) {
+export function analyzeSets(doc, rulesNames = null) {
+  const names = rulesNames || loadDefaultRulesNames();
   const sets = {};
   for (const code of SETS) {
     const set = doc.sets[code];
     if (!set) throw new Error(`set-cards.json has no ${code}`);
-    sets[code] = analyzeSet({ ...set, code });
+    sets[code] = analyzeSet({ ...set, code }, names);
   }
   return {
     source: doc.source,
@@ -394,6 +430,11 @@ export async function extractSets(bulkPath) {
     ...sourceFromBulkPath(bulkPath),
     sets,
   };
+}
+
+function loadDefaultRulesNames() {
+  const rulesPath = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "content", "rules", "MagicCompRules-20261106.txt");
+  return rulesKeywordNames(fs.readFileSync(rulesPath, "utf8"));
 }
 
 function writeFacts(doc, dest) {
