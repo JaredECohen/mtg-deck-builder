@@ -11,7 +11,7 @@ import { wordCount } from "./guide-rubric.mjs";
 
 export const MIN_REVIEWED_WORDS = 1000;
 
-const STOP = new Set(["of", "the", "and", "a", "an", "to", "in", "into", "for", "from", "with", "on", "at", "or", "vs", "versus"]);
+const STOP = new Set(["of", "the", "and", "a", "an", "to", "in", "into", "for", "from", "with", "on", "at", "or", "vs", "versus", "its"]);
 const LEAD = new Set(["cast", "casting", "play", "playing", "paying", "calling", "treating", "buying", "open", "opening", "if", "using", "add", "adding", "running", "copy", "copying", "registering", "cut"]);
 // Ordinary words that show up capitalized. A one-word token is a card reference only when it is not one of these.
 const COMMON_WORD = new Set([
@@ -59,6 +59,11 @@ export function loadOracle(file) {
     sets.add(key);
     const withoutThe = key.replace(/^the /, "");
     if (withoutThe !== key) sets.add(withoutThe);
+    const parts = key.split(" ");
+    for (let start = 1; start < parts.length; start += 1) {
+      if (parts.length - start < 2 || STOP.has(parts[start])) continue;
+      sets.add(parts.slice(start).join(" "));
+    }
   }
   const preferred = new Map();
   const legalityScore = (packed) => [...packed].filter((code) => code === "L" || code === "R" || code === "B").length;

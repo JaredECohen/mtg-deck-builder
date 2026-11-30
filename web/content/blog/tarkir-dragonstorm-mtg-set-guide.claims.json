@@ -39,7 +39,7 @@
     "text": "1",
     "path": "sets.tdm.outside_booster",
     "as": "int",
-    "context": "Another 1 paper card in the set code is outside boosters."
+    "context": "The set code has 1 paper card outside boosters."
   },
   {
     "text": "34",
@@ -171,7 +171,7 @@
     "text": "13",
     "path": "sets.tdm.layouts.adventure",
     "as": "int",
-    "context": "Adventures are a layout, on 13 cards."
+    "context": "Omens are 13 cards."
   },
   {
     "text": "5",
@@ -357,13 +357,13 @@
     "text": "19",
     "path": "decks.mtgjson-JeskaiStriker_TDC.draw_count",
     "as": "int",
-    "context": "The 19 is the snapshot, scored with the same draw rule as the other 174 unique precons."
+    "context": "The 19 is the snapshot, scored with the same draw rule as all 174."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 19 is the snapshot, scored with the same draw rule as the other 174 unique precons."
+    "context": "The 19 is the snapshot, scored with the same draw rule as all 174."
   },
   {
     "text": "12",
@@ -411,13 +411,13 @@
     "text": "271",
     "path": "sets.tdm.cards",
     "as": "int",
-    "context": "The 271 are the other English paper booster cards, collapsed to a single oracle id."
+    "context": "The booster census found no basics to exclude, so all 271 are nonbasic English paper booster cards, collapsed to a single oracle id."
   },
   {
     "text": "1",
     "path": "sets.tdm.outside_booster",
     "as": "int",
-    "context": "Another 1 paper card in the set code is outside boosters."
+    "context": "The set code has 1 paper card outside boosters."
   },
   {
     "text": "10",

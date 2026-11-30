@@ -87,13 +87,13 @@
     "text": "41",
     "path": "sets.blb.color.green",
     "as": "int",
-    "context": "Green and red and blue are the large mono colors, each at 41, with white and black at 40."
+    "context": "Green, red, and blue are the largest mono colors, each at 41."
   },
   {
     "text": "40",
     "path": "sets.blb.color.white",
     "as": "int",
-    "context": "Green and red and blue are the large mono colors, each at 41, with white and black at 40."
+    "context": "White and black are 40."
   },
   {
     "text": "39",
@@ -303,13 +303,13 @@
     "text": "27",
     "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
     "as": "int",
-    "context": "The 27 is the snapshot, scored with the same rule as the other 174 unique precons."
+    "context": "The 27 is the snapshot, scored with the same rule as all 174."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 27 is the snapshot, scored with the same rule as the other 174 unique precons."
+    "context": "The 27 is the snapshot, scored with the same rule as all 174."
   },
   {
     "text": "22",
@@ -394,5 +394,11 @@
     "path": "sets.blb.cards",
     "as": "int",
     "context": "Basics are counted and then kept out of the 261."
+  },
+  {
+    "text": "one",
+    "path": "sets.blb.curve_labels.1",
+    "as": "words",
+    "context": "A Food is one kind of gift."
   }
 ]

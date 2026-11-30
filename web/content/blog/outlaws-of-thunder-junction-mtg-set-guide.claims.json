@@ -297,13 +297,13 @@
     "text": "19",
     "path": "decks.mtgjson-MostWanted_OTC.ramp_count",
     "as": "int",
-    "context": "The 19 is the snapshot, scored with the same ramp rule as the other 174 unique precons."
+    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 19 is the snapshot, scored with the same ramp rule as the other 174 unique precons."
+    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174."
   },
   {
     "text": "37",
@@ -412,5 +412,11 @@
     "path": "sets.otj.cards",
     "as": "int",
     "context": "Basics are counted and then kept out of the 271."
+  },
+  {
+    "text": "one",
+    "path": "sets.otj.curve_labels.1",
+    "as": "words",
+    "context": "Spree's reminder says you choose one or more modes and pay each chosen mode's additional cost."
   }
 ]

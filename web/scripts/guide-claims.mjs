@@ -122,7 +122,8 @@ export function extractLiterals(body, names = []) {
   const stripped = text
     .replace(/\$\d+(?:\.\d+)?/g, " ")
     .replace(/\d+(?:\.\d+)?%/g, " ")
-    .replace(/\b\d{4}-\d{2}-\d{2}\b/g, " ");
+    .replace(/\b\d{4}-\d{2}-\d{2}\b/g, " ")
+    .replace(/\brules?\s+\d{3}(?:\.\d+)?[a-z]?\b/gi, " ");
   const counts = [...stripped.matchAll(/\b\d+(?:\.\d+)?\b/g)].map((match) => match[0]);
   for (const match of stripped.matchAll(/\b(\d+)(?:st|nd|rd|th)\b/gi)) counts.push(match[1]);
   for (const match of stripped.matchAll(/\b(\d+)x\b/gi)) counts.push(match[1]);
@@ -530,6 +531,12 @@ function literalOccurrences(body, names) {
   const skip = [];
   for (const match of text.matchAll(/\$\d+(?:\.\d+)?|\d+(?:\.\d+)?%|\b\d{4}-\d{2}-\d{2}\b/g)) {
     skip.push([match.index, match.index + match[0].length]);
+  }
+  for (const match of text.matchAll(/\brules?\s+(\d{3}(?:\.\d+)?[a-z]?)\b/gi)) {
+    const number = match[1].match(/^\d{3}(?:\.\d+)?/)?.[0];
+    if (!number) continue;
+    const start = match.index + match[0].indexOf(number);
+    skip.push([start, start + number.length]);
   }
   const skipped = (index) => skip.some(([start, end]) => index >= start && index < end);
   for (const match of text.matchAll(/\$(\d+(?:\.\d+)?)/g)) push(match.index, `$${match[1]}`);
