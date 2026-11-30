@@ -357,13 +357,13 @@
     "text": "19",
     "path": "decks.mtgjson-JeskaiStriker_TDC.draw_count",
     "as": "int",
-    "context": "The 19 is the snapshot, scored with the same draw rule as all 174."
+    "context": "The 19 is the snapshot, scored with the same draw rule as all 174 unique precons in the census."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 19 is the snapshot, scored with the same draw rule as all 174."
+    "context": "The 19 is the snapshot, scored with the same draw rule as all 174 unique precons in the census."
   },
   {
     "text": "12",
@@ -375,7 +375,7 @@
     "text": "0",
     "path": "sets.tdm.basics",
     "as": "int",
-    "context": "- Treating the 0 basics as a missing file."
+    "context": "- Treating the 0 basics as missing data."
   },
   {
     "text": "16",

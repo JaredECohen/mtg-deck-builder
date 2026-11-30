@@ -447,3 +447,10 @@ test("an unsourced legacy price fails against the example catalog", () => {
   assert.ok(problems.some((line) => line.includes("$999.99")));
   assert.ok(!problems.some((line) => line.includes("100.0%")));
 });
+
+test("a Comprehensive Rules number after rule is not a census literal, and a bare one still is", () => {
+  assert.equal(extractLiterals("Double, a keyword action (rule 701.10), is left out.").counts.includes("701.10"), false);
+  assert.equal(extractLiterals("See rules 702.11 for the keyword.").counts.includes("702.11"), false);
+  assert.equal(extractLiterals("The sheet lists 701.10 as a count.").counts.includes("701.10"), true);
+  assert.equal(extractLiterals("Double (rule 701.10) is on 7 cards.").counts.includes("7"), true);
+});

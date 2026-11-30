@@ -2,9 +2,10 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
+import os from "node:os";
 import { fileURLToPath } from "node:url";
 
-import { dataTableProblems, internalTokenProblems, legalityProblems, loadCardFacts, MAX_SET_CODE_SUBJECTS, manaValueTableProblems, proseGateProblems, repeatedNumberProblems, RESTATEMENT_JACCARD, RESTATEMENT_MIN_SHARED_TOKENS, reviewGateProblems, rulesProblems, setCodeSubjectProblems, sourcedClaimProblems, unresolvedCardNames } from "./review-gates.mjs";
+import { dataTableProblems, loadOracle, internalTokenProblems, legalityProblems, loadCardFacts, MAX_SET_CODE_SUBJECTS, manaValueTableProblems, proseGateProblems, repeatedNumberProblems, RESTATEMENT_JACCARD, RESTATEMENT_MIN_SHARED_TOKENS, reviewGateProblems, rulesProblems, setCodeSubjectProblems, sourcedClaimProblems, unresolvedCardNames } from "./review-gates.mjs";
 
 const fixtureDir = path.join(path.dirname(fileURLToPath(import.meta.url)), "fixtures", "guide-rubric");
 
@@ -279,4 +280,26 @@ test("a fixture page that opens more than three sentences on a set code fails", 
   assert.deepEqual(setCodeSubjectProblems({ file: "three.mdx", body: three }), []);
   const gated = proseGateProblems({ file: "set-code-subject.mdx", body, oracle });
   assert.ok(gated.some((line) => line.includes("set code DFT")));
+});
+
+test("a set subtitle after a colon resolves to the set, and other set-name tails do not", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "oracle-"));
+  const file = path.join(dir, "oracle.json");
+  fs.writeFileSync(file, JSON.stringify({
+    sets: ["Duskmourn: House of Horror", "Duskmourn: House of Horror Commander", "Murders at Karlov Manor", "Archenemy: Nicol Bolas Schemes"],
+    cards: { "Lightning Bolt": "LL" },
+  }));
+  const loaded = loadOracle(file);
+  assert.equal(loaded.sets.has("house of horror"), true);
+  assert.equal(loaded.sets.has("house of horror commander"), true);
+  assert.equal(loaded.sets.has("nicol bolas schemes"), true);
+  assert.equal(loaded.sets.has("bolas schemes"), false);
+  assert.equal(loaded.sets.has("karlov manor"), false);
+  assert.deepEqual(unresolvedCardNames("Duskmourn: House of Horror (DSK) is a set. Its Commander decks are Duskmourn: House of Horror Commander (DSC).", loaded), []);
+  assert.deepEqual(unresolvedCardNames("The list plays Bolas Schemes and Karlov Manor.", loaded), ["Bolas Schemes", "Karlov Manor"]);
+});
+
+test("a leading Its is not a card name, and the name after it is still checked", () => {
+  assert.deepEqual(unresolvedCardNames("Its Commander decks are separate.", oracle), []);
+  assert.deepEqual(unresolvedCardNames("Its Fake Dragon leads the list.", oracle), ["Fake Dragon"]);
 });

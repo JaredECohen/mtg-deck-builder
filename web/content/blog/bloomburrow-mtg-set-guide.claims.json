@@ -117,7 +117,7 @@
     "text": "10",
     "path": "sets.blb.keywords.3.count",
     "as": "int",
-    "context": "Food, the keyword for cards that make a Food token, is on 10 cards."
+    "context": "Food, which Scryfall tags on cards that make a Food token, is on 10 cards."
   },
   {
     "text": "9",
@@ -129,7 +129,7 @@
     "text": "7",
     "path": "sets.blb.keywords.6.count",
     "as": "int",
-    "context": "Threshold is on 7 cards, another ability word, and it is not valiant."
+    "context": "Threshold, another ability word, is on 7 cards."
   },
   {
     "text": "11",
@@ -303,13 +303,13 @@
     "text": "27",
     "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
     "as": "int",
-    "context": "The 27 is the snapshot, scored with the same rule as all 174."
+    "context": "The 27 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 27 is the snapshot, scored with the same rule as all 174."
+    "context": "The 27 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
     "text": "22",
@@ -381,7 +381,7 @@
     "text": "10",
     "path": "sets.blb.keywords.3.count",
     "as": "int",
-    "context": "Food itself is a separate keyword on 10 cards."
+    "context": "Food itself is a separate Scryfall tag, on 10 cards."
   },
   {
     "text": "$78.45",

@@ -261,13 +261,13 @@
     "text": "13",
     "path": "decks.mtgjson-GrandLarceny_OTC.ramp_count",
     "as": "int",
-    "context": "Grand Larceny has 13 ramp cards and 5 draw cards, the low draw total of the group."
+    "context": "Grand Larceny has 13 ramp cards and 5 draw cards, the lowest draw total of the group."
   },
   {
     "text": "5",
     "path": "decks.mtgjson-GrandLarceny_OTC.draw_count",
     "as": "int",
-    "context": "Grand Larceny has 13 ramp cards and 5 draw cards, the low draw total of the group."
+    "context": "Grand Larceny has 13 ramp cards and 5 draw cards, the lowest draw total of the group."
   },
   {
     "text": "9",
@@ -297,13 +297,13 @@
     "text": "19",
     "path": "decks.mtgjson-MostWanted_OTC.ramp_count",
     "as": "int",
-    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174."
+    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174."
+    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
     "text": "37",

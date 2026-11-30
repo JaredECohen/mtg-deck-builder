@@ -297,19 +297,19 @@
     "text": "$142.67",
     "path": "decks.mtgjson-EndlessPunishment_DSC.price_usd",
     "as": "usd",
-    "context": "Endless Punishment's Scryfall sum is $142.67, the expensive list of the group."
+    "context": "Endless Punishment's Scryfall sum is $142.67, the most expensive list of the group."
   },
   {
     "text": "16",
     "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
     "as": "int",
-    "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174."
+    "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174."
+    "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
     "text": "23",
@@ -375,7 +375,7 @@
     "text": "15",
     "path": "sets.dsk.keywords.3.count",
     "as": "int",
-    "context": "Eerie is on 15 cards, and the reminder text triggers when an enchantment you control enters and when you fully unlock a Room."
+    "context": "Eerie is on 15 cards, and the eerie ability triggers when an enchantment you control enters and when you fully unlock a Room."
   },
   {
     "text": "23",

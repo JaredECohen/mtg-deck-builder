@@ -59,10 +59,11 @@ export function loadOracle(file) {
     sets.add(key);
     const withoutThe = key.replace(/^the /, "");
     if (withoutThe !== key) sets.add(withoutThe);
-    const parts = key.split(" ");
-    for (let start = 1; start < parts.length; start += 1) {
-      if (parts.length - start < 2 || STOP.has(parts[start])) continue;
-      sets.add(parts.slice(start).join(" "));
+    // "Duskmourn: House of Horror" splits at the colon, so the subtitle resolves to the set too.
+    const colon = String(name).indexOf(":");
+    if (colon > 0) {
+      const subtitle = normalizeName(String(name).slice(colon + 1)).replace(/^the /, "");
+      if (subtitle.split(" ").length >= 2) sets.add(subtitle);
     }
   }
   const preferred = new Map();
