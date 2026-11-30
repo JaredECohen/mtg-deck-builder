@@ -457,7 +457,7 @@ function structuralNoun(text, index, sentence, hints) {
   if (/^\s+cases\b/i.test(after)) return { kind: "layout", name: "case", phrase: "cases" };
   if (/^\s+non-booster\b/i.test(after)) return { kind: "outside", phrase: "non-booster" };
   if (/mono colors sit (?:from|between)\s+$/i.test(before) || (/mono colors/.test(norm(sentence)) && (/from\s+\d+\s+to\s+$/i.test(before) || /between\s+\d+\s+and\s+$/i.test(before)))) {
-    return { kind: "color", phrase: "mono color range" };
+    return { kind: "color", phrase: "mono color range", monoRange: true };
   }
   if (/The sheet is\s+$/i.test(before) && !/on the sheet is\s+$/i.test(before) && /^\s+cards\b/i.test(after)) {
     return { kind: "cards", phrase: "sheet" };
@@ -1020,7 +1020,7 @@ function summaryDescriptor(rest, facts) {
     if (stat === "in_middle_half_pct") return { kind: "middle_pct", metric: key };
     if ((stat === "lowest" || stat === "highest") && leaf === "value") {
       const row = facts?.summary?.[metric]?.[stat]?.[Number(index)];
-      return { kind: "extreme", metric: key, which: stat === "lowest" ? "min" : "max", deck: row?.name || "" };
+      return { kind: "extreme", metric: key, which: stat === "lowest" ? "min" : "max", rank: Number(index), deck: row?.name || "" };
     }
   }
   if (metric === "color_identity" && stat != null && (index === "decks" || rest[2] === "decks" || rest[2] === "pct")) {
@@ -1082,10 +1082,17 @@ export function descriptorsMatch(fact, noun) {
   }
   if (fact.kind !== noun.kind) {
     if (fact.kind === "deck_curve" && noun.kind === "curve" && sameName(fact.mv, noun.mv)) return deckListed(fact.deck, noun.decks);
-    if (fact.kind === "extreme" && noun.kind === "stat" && fact.metric === noun.metric && (!noun.stat || fact.which === noun.stat)) return deckListed(fact.deck, noun.decks);
+    if (fact.kind === "extreme" && noun.kind === "stat" && fact.metric === noun.metric && (!noun.stat || fact.which === noun.stat)) {
+      if (fact.rank != null && fact.rank !== 0) return false;
+      return deckListed(fact.deck, noun.decks);
+    }
     if (fact.kind === "deck_lands" && noun.kind === "extreme" && noun.metric === "lands") return deckListed(fact.deck, noun.decks);
-    if (fact.kind === "stat" && noun.kind === "extreme" && fact.metric === noun.metric && fact.stat === noun.which) return true;
+    if (fact.kind === "stat" && noun.kind === "extreme" && fact.metric === noun.metric && fact.stat === noun.which) {
+      if (noun.rank != null && noun.rank !== 0) return false;
+      return true;
+    }
     if (noun.kind === "lands" && ["deck_lands", "median", "stat", "extreme"].includes(fact.kind) && (!fact.metric || fact.metric === "lands")) {
+      if (fact.kind === "extreme" && fact.rank != null && fact.rank !== 0) return false;
       return deckListed(fact.deck, noun.decks);
     }
     if ((fact.kind === "median" || fact.kind === "stat" || fact.kind === "extreme") && fact.metric === "lands" && noun.kind === "stat" && noun.metric === "lands" && !noun.stat) return true;
@@ -1094,6 +1101,9 @@ export function descriptorsMatch(fact, noun) {
     if ((fact.kind === "median" || fact.kind === "stat") && fact.metric === "price" && noun.kind === "price") return true;
     if (fact.kind === "mainboard_99" && noun.kind === "mainboard_99") return deckListed(fact.deck, noun.decks);
     return false;
+  }
+  if (noun.monoRange && fact.kind === "color") {
+    return ["white", "blue", "black", "red", "green", "each_mono"].includes(fact.name);
   }
   if (fact.name && noun.name && !sameName(fact.name, noun.name)) return false;
   if (fact.layout && noun.layout && fact.layout !== noun.layout) return false;
@@ -1171,6 +1181,10 @@ function sameMetric(fact, noun) {
 
 function sameMeasure(fact, noun, context) {
   const text = context.toLowerCase();
+  if (fact.kind === "extreme" && fact.rank != null && fact.rank !== 0 && fact.deck && text.includes(fact.deck.toLowerCase())) {
+    const nounMetric = noun.metric || { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal", lands: "lands" }[noun.kind];
+    if (nounMetric === fact.metric && (!noun.stat || noun.stat === fact.which)) return true;
+  }
   if (fact.deck && text.includes(fact.deck.toLowerCase()) && (fact.kind === noun.kind || (fact.kind === "price" && noun.kind === "price"))) return true;
   if (fact.kind === "price" && noun.kind === "price" && (text.includes("sum") || text.includes("price") || text.includes("$"))) return true;
   const deckNoun = { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal" }[noun.kind];

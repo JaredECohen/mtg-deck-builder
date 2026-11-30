@@ -235,6 +235,31 @@ const roundFourMisses = [
   ["tarkir-dragonstorm-mtg-set-guide.mdx", "The median land count is 38, and this list plays 37, close to the middle while the draw column is not.", "37", "summary.lands.p25"],
 ];
 
+test("a mono-color range does not accept colorless or multicolor", () => {
+  const cases = [
+    ["tarkir-dragonstorm-mtg-set-guide.mdx", "The mono colors sit from 34 to 35.", "35", "sets.tdm.color.colorless", "sets.tdm.color.white"],
+    ["tarkir-dragonstorm-mtg-set-guide.mdx", "The mono colors sit from 34 to 35.", "34", "sets.tdm.color.multicolor", "sets.tdm.color_each_mono"],
+    ["strixhaven-school-of-mages-mtg-set-guide.mdx", "Mono colors sit between 30 and 32.", "32", "sets.stx.color.colorless", "sets.stx.color.white"],
+    ["strixhaven-school-of-mages-mtg-set-guide.mdx", "Mono colors sit between 30 and 32.", "30", "sets.stx.color.multicolor", "sets.stx.color.blue"],
+  ];
+  for (const [file, context, text, wrongPath, rightPath] of cases) {
+    const wrong = nounKindProblems({
+      file,
+      body: context,
+      claims: [{ text, path: wrongPath, as: "int", context }],
+      facts: publishedFacts,
+    });
+    assert.ok(wrong.length > 0, `${context} should reject ${wrongPath}`);
+    const right = nounKindProblems({
+      file,
+      body: context,
+      claims: [{ text, path: rightPath, as: "int", context }],
+      facts: publishedFacts,
+    });
+    assert.deepEqual(right, [], `${context} should accept ${rightPath}: ${right.join("; ")}`);
+  }
+});
+
 test("the fourteen round-four same-value misses fail", () => {
   assert.equal(roundFourMisses.length, 14);
   for (const [file, context, text, wrongPath] of roundFourMisses) {
@@ -338,7 +363,7 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     const referenced = [...new Set(claims.map((claim) => claim.path.match(/^decks\.([^.]+)\./)?.[1]).filter(Boolean))];
     const referencedCounts = referenced.flatMap((id) => deckCounts[id] || []);
     for (const claim of claims) {
-      if (claim.as !== "int") continue;
+      if (formatFact(factAt(publishedFacts, claim.path), "int") !== claim.text) continue;
       const pool = new Map(scopeOf(claim.path));
       if (claim.path.startsWith("summary.")) {
         for (const row of referencedCounts) pool.set(row[0], row[1]);
