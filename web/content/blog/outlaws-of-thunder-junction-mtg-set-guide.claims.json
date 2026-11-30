@@ -1,0 +1,416 @@
+[
+  {
+    "text": "271",
+    "path": "sets.otj.cards",
+    "as": "int",
+    "context": "Counted booster cards: 271, made up of 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "91",
+    "path": "sets.otj.rarity.common",
+    "as": "int",
+    "context": "Counted booster cards: 271, made up of 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "100",
+    "path": "sets.otj.rarity.uncommon",
+    "as": "int",
+    "context": "Counted booster cards: 271, made up of 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "60",
+    "path": "sets.otj.rarity.rare",
+    "as": "int",
+    "context": "Counted booster cards: 271, made up of 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "20",
+    "path": "sets.otj.rarity.mythic",
+    "as": "int",
+    "context": "Counted booster cards: 271, made up of 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "5",
+    "path": "sets.otj.basics",
+    "as": "int",
+    "context": "5 basics are not in that 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.otj.cards",
+    "as": "int",
+    "context": "5 basics are not in that 271."
+  },
+  {
+    "text": "0",
+    "path": "sets.otj.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 0."
+  },
+  {
+    "text": "37",
+    "path": "sets.otj.keywords.0.count",
+    "as": "int",
+    "context": "Plot is the large keyword, on 37 cards."
+  },
+  {
+    "text": "21",
+    "path": "sets.otj.keywords.1.count",
+    "as": "int",
+    "context": "Spree is on 21."
+  },
+  {
+    "text": "17",
+    "path": "sets.otj.keywords.2.count",
+    "as": "int",
+    "context": "Saddle is on 17."
+  },
+  {
+    "text": "91",
+    "path": "sets.otj.rarity.common",
+    "as": "int",
+    "context": "| Common | 91 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.otj.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.otj.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.otj.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "51",
+    "path": "sets.otj.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 51, the largest color bucket."
+  },
+  {
+    "text": "39",
+    "path": "sets.otj.color.blue",
+    "as": "int",
+    "context": "Blue is 39."
+  },
+  {
+    "text": "38",
+    "path": "sets.otj.color.white",
+    "as": "int",
+    "context": "White and black are 38."
+  },
+  {
+    "text": "37",
+    "path": "sets.otj.color.red",
+    "as": "int",
+    "context": "Red and green are 37."
+  },
+  {
+    "text": "31",
+    "path": "sets.otj.color.colorless",
+    "as": "int",
+    "context": "Colorless is 31."
+  },
+  {
+    "text": "33",
+    "path": "sets.otj.fixing",
+    "as": "int",
+    "context": "Fixing is 33 cards, and 18 of those are lands."
+  },
+  {
+    "text": "18",
+    "path": "sets.otj.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 33 cards, and 18 of those are lands."
+  },
+  {
+    "text": "176",
+    "path": "sets.otj.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells that are not lands: 176."
+  },
+  {
+    "text": "2",
+    "path": "sets.otj.curve_labels.2",
+    "as": "int",
+    "context": "Mana value 2 holds 60 of them."
+  },
+  {
+    "text": "60",
+    "path": "sets.otj.curve.2",
+    "as": "int",
+    "context": "Mana value 2 holds 60 of them."
+  },
+  {
+    "text": "23",
+    "path": "sets.otj.removal",
+    "as": "int",
+    "context": "Removal is 23 cards, 8 of them commons."
+  },
+  {
+    "text": "8",
+    "path": "sets.otj.removal_commons",
+    "as": "int",
+    "context": "Removal is 23 cards, 8 of them commons."
+  },
+  {
+    "text": "15",
+    "path": "sets.otj.keywords.3.count",
+    "as": "int",
+    "context": "Treasure, under the headline keywords, is on 15 cards."
+  },
+  {
+    "text": "9",
+    "path": "sets.otj.keywords.4.count",
+    "as": "int",
+    "context": "Surveil is on 9."
+  },
+  {
+    "text": "271",
+    "path": "sets.otj.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout count is 271, the same number as the census, because no other layout appears."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MostWanted_OTC.land_count",
+    "as": "int",
+    "context": "The list plays 37 lands, 19 ramp, 12 draw, and 4 removal."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-MostWanted_OTC.ramp_count",
+    "as": "int",
+    "context": "The list plays 37 lands, 19 ramp, 12 draw, and 4 removal."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-MostWanted_OTC.draw_count",
+    "as": "int",
+    "context": "The list plays 37 lands, 19 ramp, 12 draw, and 4 removal."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-MostWanted_OTC.removal_count",
+    "as": "int",
+    "context": "The list plays 37 lands, 19 ramp, 12 draw, and 4 removal."
+  },
+  {
+    "text": "$100.56",
+    "path": "decks.mtgjson-MostWanted_OTC.price_usd",
+    "as": "usd",
+    "context": "The Scryfall sum is $100.56."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-MostWanted_OTC.ramp_count",
+    "as": "int",
+    "context": "The 19 ramp cards clear it."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "The median land count is 38, and this list plays 37."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-MostWanted_OTC.land_count",
+    "as": "int",
+    "context": "The median land count is 38, and this list plays 37."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-MostWanted_OTC.removal_count",
+    "as": "int",
+    "context": "Removal, at 4, is under the median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Removal, at 4, is under the median removal count of 7."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-DesertBloom_OTC.ramp_count",
+    "as": "int",
+    "context": "Desert Bloom has 13 ramp cards and 40 lands, over the median land count."
+  },
+  {
+    "text": "40",
+    "path": "decks.mtgjson-DesertBloom_OTC.land_count",
+    "as": "int",
+    "context": "Desert Bloom has 13 ramp cards and 40 lands, over the median land count."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-GrandLarceny_OTC.ramp_count",
+    "as": "int",
+    "context": "Grand Larceny has 13 ramp cards and 5 draw cards, the lowest draw total of the group."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-GrandLarceny_OTC.draw_count",
+    "as": "int",
+    "context": "Grand Larceny has 13 ramp cards and 5 draw cards, the lowest draw total of the group."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-QuickDraw_OTC.ramp_count",
+    "as": "int",
+    "context": "Quick Draw has 9 ramp cards and 19 draw cards, the most draw of these commander decks, and its Scryfall sum is $68.99."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-QuickDraw_OTC.draw_count",
+    "as": "int",
+    "context": "Quick Draw has 9 ramp cards and 19 draw cards, the most draw of these commander decks, and its Scryfall sum is $68.99."
+  },
+  {
+    "text": "$68.99",
+    "path": "decks.mtgjson-QuickDraw_OTC.price_usd",
+    "as": "usd",
+    "context": "Quick Draw has 9 ramp cards and 19 draw cards, the most draw of these commander decks, and its Scryfall sum is $68.99."
+  },
+  {
+    "text": "2",
+    "path": "sets.otj.keywords.5.count",
+    "as": "int",
+    "context": "Crew, a different keyword from saddle, is on 2 cards."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-MostWanted_OTC.ramp_count",
+    "as": "int",
+    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
+  },
+  {
+    "text": "37",
+    "path": "sets.otj.keywords.0.count",
+    "as": "int",
+    "context": "It is not a count of plot cards, and plot's 37 is a booster keyword, not a count of cards in the precon."
+  },
+  {
+    "text": "37",
+    "path": "sets.otj.keywords.0.count",
+    "as": "int",
+    "context": "The counts are 37, 21, and 17."
+  },
+  {
+    "text": "21",
+    "path": "sets.otj.keywords.1.count",
+    "as": "int",
+    "context": "The counts are 37, 21, and 17."
+  },
+  {
+    "text": "17",
+    "path": "sets.otj.keywords.2.count",
+    "as": "int",
+    "context": "The counts are 37, 21, and 17."
+  },
+  {
+    "text": "271",
+    "path": "sets.otj.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is 271 cards."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-MostWanted_OTC.removal_count",
+    "as": "int",
+    "context": "Removal on that list is 4."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "The median is 7."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-MostWanted_OTC.ramp_count",
+    "as": "int",
+    "context": "Ramp is the column that stands out, at 19."
+  },
+  {
+    "text": "$68.99",
+    "path": "decks.mtgjson-QuickDraw_OTC.price_usd",
+    "as": "usd",
+    "context": "- Using Quick Draw's $68.99 as the Most Wanted price."
+  },
+  {
+    "text": "$100.56",
+    "path": "decks.mtgjson-MostWanted_OTC.price_usd",
+    "as": "usd",
+    "context": "Most Wanted is $100.56."
+  },
+  {
+    "text": "271",
+    "path": "sets.otj.cards",
+    "as": "int",
+    "context": "### Are the 271 cards the whole set code?"
+  },
+  {
+    "text": "271",
+    "path": "sets.otj.cards",
+    "as": "int",
+    "context": "The 271 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
+  },
+  {
+    "text": "5",
+    "path": "sets.otj.basics",
+    "as": "int",
+    "context": "The 271 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
+  },
+  {
+    "text": "0",
+    "path": "sets.otj.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 0."
+  },
+  {
+    "text": "17",
+    "path": "sets.otj.keywords.2.count",
+    "as": "int",
+    "context": "Saddle is on 17 cards."
+  },
+  {
+    "text": "37",
+    "path": "sets.otj.keywords.0.count",
+    "as": "int",
+    "context": "Plot, on 37, exiles a card from your hand instead."
+  },
+  {
+    "text": "$100.56",
+    "path": "decks.mtgjson-MostWanted_OTC.price_usd",
+    "as": "usd",
+    "context": "Ramp, draw, removal, and the $100.56 sum were already computed in the precon census from the Scryfall oracle bulk of 2026-11-01."
+  },
+  {
+    "text": "271",
+    "path": "sets.otj.cards",
+    "as": "int",
+    "context": "Basics are counted and then kept out of the 271."
+  }
+]

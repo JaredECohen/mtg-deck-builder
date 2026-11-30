@@ -1,0 +1,398 @@
+[
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "Booster cards, with alternate arts of the same card collapsed, total 271: 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "91",
+    "path": "sets.dsk.rarity.common",
+    "as": "int",
+    "context": "Booster cards, with alternate arts of the same card collapsed, total 271: 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "100",
+    "path": "sets.dsk.rarity.uncommon",
+    "as": "int",
+    "context": "Booster cards, with alternate arts of the same card collapsed, total 271: 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "60",
+    "path": "sets.dsk.rarity.rare",
+    "as": "int",
+    "context": "Booster cards, with alternate arts of the same card collapsed, total 271: 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.rarity.mythic",
+    "as": "int",
+    "context": "Booster cards, with alternate arts of the same card collapsed, total 271: 91 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.basics",
+    "as": "int",
+    "context": "5 basics are not in that 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "5 basics are not in that 271."
+  },
+  {
+    "text": "25",
+    "path": "sets.dsk.keywords.1.count",
+    "as": "int",
+    "context": "Manifest dread is on 25 cards."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.layouts.split",
+    "as": "int",
+    "context": "They are the split layout, on 23 cards."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
+    "as": "int",
+    "context": "The count is 16, against a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The count is 16, against a median of 10."
+  },
+  {
+    "text": "91",
+    "path": "sets.dsk.rarity.common",
+    "as": "int",
+    "context": "| Common | 91 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.dsk.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.dsk.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "42",
+    "path": "sets.dsk.color.black",
+    "as": "int",
+    "context": "Black and green are tied at 42, the largest mono colors."
+  },
+  {
+    "text": "34",
+    "path": "sets.dsk.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 34."
+  },
+  {
+    "text": "30",
+    "path": "sets.dsk.color.colorless",
+    "as": "int",
+    "context": "Colorless is 30."
+  },
+  {
+    "text": "247",
+    "path": "sets.dsk.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is 247 cards."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.layouts.split",
+    "as": "int",
+    "context": "The split layout is the room package, 23 cards, and it is not interchangeable with eerie or survival."
+  },
+  {
+    "text": "15",
+    "path": "sets.dsk.keywords.3.count",
+    "as": "int",
+    "context": "Eerie is on 15 cards."
+  },
+  {
+    "text": "13",
+    "path": "sets.dsk.keywords.4.count",
+    "as": "int",
+    "context": "Survival is an ability word, on 13 cards."
+  },
+  {
+    "text": "20",
+    "path": "sets.dsk.keywords.2.count",
+    "as": "int",
+    "context": "Delirium is on 20 cards."
+  },
+  {
+    "text": "180",
+    "path": "sets.dsk.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells that are not lands: 180."
+  },
+  {
+    "text": "2",
+    "path": "sets.dsk.curve_labels.2",
+    "as": "int",
+    "context": "The thick part of that curve is mana value 2, with 56 spells."
+  },
+  {
+    "text": "56",
+    "path": "sets.dsk.curve.2",
+    "as": "int",
+    "context": "The thick part of that curve is mana value 2, with 56 spells."
+  },
+  {
+    "text": "30",
+    "path": "sets.dsk.removal",
+    "as": "int",
+    "context": "Removal on the whole sheet is 30 cards, and 11 of those are commons."
+  },
+  {
+    "text": "11",
+    "path": "sets.dsk.removal_commons",
+    "as": "int",
+    "context": "Removal on the whole sheet is 30 cards, and 11 of those are commons."
+  },
+  {
+    "text": "22",
+    "path": "sets.dsk.fixing",
+    "as": "int",
+    "context": "Fixing is 22 cards, 16 of them lands."
+  },
+  {
+    "text": "16",
+    "path": "sets.dsk.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 22 cards, 16 of them lands."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.keywords.7.count",
+    "as": "int",
+    "context": "Impending is a smaller keyword, on 5 cards."
+  },
+  {
+    "text": "25",
+    "path": "sets.dsk.keywords.1.count",
+    "as": "int",
+    "context": "Manifest dread is on 25 cards."
+  },
+  {
+    "text": "12",
+    "path": "sets.dsk.keywords.5.count",
+    "as": "int",
+    "context": "Surveil, further down the keyword list, is on 12 cards."
+  },
+  {
+    "text": "0",
+    "path": "sets.dsk.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count for this set code is 0."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.basics",
+    "as": "int",
+    "context": "Paper cards in English that survived the promo and token filter have a booster printing, aside from the 5 basics kept out of the 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "Paper cards in English that survived the promo and token filter have a booster printing, aside from the 5 basics kept out of the 271."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-JumpScare_DSC.land_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 16 ramp, 8 draw, and 6 removal."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 16 ramp, 8 draw, and 6 removal."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-JumpScare_DSC.draw_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 16 ramp, 8 draw, and 6 removal."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-JumpScare_DSC.removal_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 16 ramp, 8 draw, and 6 removal."
+  },
+  {
+    "text": "$82.62",
+    "path": "decks.mtgjson-JumpScare_DSC.price_usd",
+    "as": "usd",
+    "context": "The Scryfall sum is $82.62."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "The median land count is 38."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "That removal total sits under the median removal count of 7."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-DeathToll_DSC.ramp_count",
+    "as": "int",
+    "context": "Death Toll, the Golgari list, has 14 ramp cards."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "That is the next pile under Jump Scare!, still above the median of 10."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.ramp_count",
+    "as": "int",
+    "context": "Endless Punishment has 9 ramp cards and 12 draw cards."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.draw_count",
+    "as": "int",
+    "context": "Endless Punishment has 9 ramp cards and 12 draw cards."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-MiracleWorker_DSC.ramp_count",
+    "as": "int",
+    "context": "Miracle Worker has 10 ramp cards, the median, and 13 draw cards, the most draw of these commander decks."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-MiracleWorker_DSC.draw_count",
+    "as": "int",
+    "context": "Miracle Worker has 10 ramp cards, the median, and 13 draw cards, the most draw of these commander decks."
+  },
+  {
+    "text": "$142.67",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.price_usd",
+    "as": "usd",
+    "context": "Endless Punishment's Scryfall sum is $142.67, the most expensive list of the group."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
+    "as": "int",
+    "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174 unique precons in the census."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174 unique precons in the census."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.layouts.split",
+    "as": "int",
+    "context": "The 23 rooms are a split layout."
+  },
+  {
+    "text": "15",
+    "path": "sets.dsk.keywords.3.count",
+    "as": "int",
+    "context": "Eerie, on 15 cards, is the ability that looks for a full unlock."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median is 10."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
+    "as": "int",
+    "context": "This list has 16."
+  },
+  {
+    "text": "$142.67",
+    "path": "decks.mtgjson-EndlessPunishment_DSC.price_usd",
+    "as": "usd",
+    "context": "- Reading Endless Punishment's $142.67 sum as the price of Jump Scare!."
+  },
+  {
+    "text": "$82.62",
+    "path": "decks.mtgjson-JumpScare_DSC.price_usd",
+    "as": "usd",
+    "context": "Jump Scare! is $82.62."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "### Are the 271 cards the whole Duskmourn set code?"
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "The 271 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
+  },
+  {
+    "text": "5",
+    "path": "sets.dsk.basics",
+    "as": "int",
+    "context": "The 271 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
+  },
+  {
+    "text": "0",
+    "path": "sets.dsk.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 0."
+  },
+  {
+    "text": "15",
+    "path": "sets.dsk.keywords.3.count",
+    "as": "int",
+    "context": "Eerie is on 15 cards, and the eerie ability triggers when an enchantment you control enters and when you fully unlock a Room."
+  },
+  {
+    "text": "23",
+    "path": "sets.dsk.layouts.split",
+    "as": "int",
+    "context": "The room count is the split layout, 23 cards."
+  },
+  {
+    "text": "$82.62",
+    "path": "decks.mtgjson-JumpScare_DSC.price_usd",
+    "as": "usd",
+    "context": "Ramp, draw, removal, and the $82.62 sum were already computed in the precon census from the Scryfall oracle bulk of 2026-11-01."
+  },
+  {
+    "text": "271",
+    "path": "sets.dsk.cards",
+    "as": "int",
+    "context": "Basics are counted and then kept out of the 271."
+  }
+]

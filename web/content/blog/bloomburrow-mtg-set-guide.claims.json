@@ -1,0 +1,398 @@
+[
+  {
+    "text": "261",
+    "path": "sets.blb.cards",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "81",
+    "path": "sets.blb.rarity.common",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "100",
+    "path": "sets.blb.rarity.uncommon",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "60",
+    "path": "sets.blb.rarity.rare",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "20",
+    "path": "sets.blb.rarity.mythic",
+    "as": "int",
+    "context": "The booster census is 261 cards: 81 commons, 100 uncommons, 60 rares, and 20 mythics."
+  },
+  {
+    "text": "5",
+    "path": "sets.blb.basics",
+    "as": "int",
+    "context": "5 basics are not in that 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.blb.cards",
+    "as": "int",
+    "context": "5 basics are not in that 261."
+  },
+  {
+    "text": "13",
+    "path": "sets.blb.outside_booster",
+    "as": "int",
+    "context": "Another 13 English paper cards in the set code never received a booster printing."
+  },
+  {
+    "text": "22",
+    "path": "sets.blb.keywords.0.count",
+    "as": "int",
+    "context": "Gift, an optional extra as you cast a spell, is on 22 cards."
+  },
+  {
+    "text": "17",
+    "path": "sets.blb.keywords.1.count",
+    "as": "int",
+    "context": "Offspring is on 17."
+  },
+  {
+    "text": "81",
+    "path": "sets.blb.rarity.common",
+    "as": "int",
+    "context": "| Common | 81 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.blb.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.blb.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.blb.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "41",
+    "path": "sets.blb.color.green",
+    "as": "int",
+    "context": "Green, red, and blue are the largest mono colors, each at 41."
+  },
+  {
+    "text": "40",
+    "path": "sets.blb.color.white",
+    "as": "int",
+    "context": "White and black are 40."
+  },
+  {
+    "text": "39",
+    "path": "sets.blb.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 39, close to those mono columns."
+  },
+  {
+    "text": "19",
+    "path": "sets.blb.color.colorless",
+    "as": "int",
+    "context": "Colorless is 19, the small pile."
+  },
+  {
+    "text": "7",
+    "path": "sets.blb.keywords.5.count",
+    "as": "int",
+    "context": "Forage is smaller, on 7 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.blb.keywords.3.count",
+    "as": "int",
+    "context": "Food, which Scryfall tags on cards that make a Food token, is on 10 cards."
+  },
+  {
+    "text": "9",
+    "path": "sets.blb.keywords.4.count",
+    "as": "int",
+    "context": "Valiant is an ability word, on 9 cards."
+  },
+  {
+    "text": "7",
+    "path": "sets.blb.keywords.6.count",
+    "as": "int",
+    "context": "Threshold, another ability word, is on 7 cards."
+  },
+  {
+    "text": "11",
+    "path": "sets.blb.keywords.2.count",
+    "as": "int",
+    "context": "Surveil is on 11 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.blb.layouts.class",
+    "as": "int",
+    "context": "The class layout is on 10 cards."
+  },
+  {
+    "text": "251",
+    "path": "sets.blb.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is still 251 of the 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.blb.cards",
+    "as": "int",
+    "context": "The ordinary layout is still 251 of the 261."
+  },
+  {
+    "text": "174",
+    "path": "sets.blb.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells that are not lands: 174."
+  },
+  {
+    "text": "2",
+    "path": "sets.blb.curve_labels.2",
+    "as": "int",
+    "context": "Mana value 2 holds 62 of them, the thick part of the curve."
+  },
+  {
+    "text": "62",
+    "path": "sets.blb.curve.2",
+    "as": "int",
+    "context": "Mana value 2 holds 62 of them, the thick part of the curve."
+  },
+  {
+    "text": "25",
+    "path": "sets.blb.removal",
+    "as": "int",
+    "context": "Removal on the sheet is 25 cards, 9 of them commons."
+  },
+  {
+    "text": "9",
+    "path": "sets.blb.removal_commons",
+    "as": "int",
+    "context": "Removal on the sheet is 25 cards, 9 of them commons."
+  },
+  {
+    "text": "15",
+    "path": "sets.blb.fixing",
+    "as": "int",
+    "context": "Fixing is 15 cards, and only 3 of those are lands."
+  },
+  {
+    "text": "3",
+    "path": "sets.blb.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 15 cards, and only 3 of those are lands."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.land_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal."
+  },
+  {
+    "text": "27",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.draw_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.removal_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 27 ramp, 9 draw, and 8 removal."
+  },
+  {
+    "text": "$78.45",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.price_usd",
+    "as": "usd",
+    "context": "The Scryfall sum is $78.45."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10."
+  },
+  {
+    "text": "27",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
+    "as": "int",
+    "context": "A list with 27 ramp cards is not sitting on that median."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "The median land count is 38, and this box matches it."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.draw_count",
+    "as": "int",
+    "context": "Draw, at 9, is the column that does not match the median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Draw, at 9, is the column that does not match the median of 10."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-PeaceOffering_BLC.ramp_count",
+    "as": "int",
+    "context": "Peace Offering has 14 ramp cards and 19 draw cards, the most draw of these Bloomburrow Commander decks."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-PeaceOffering_BLC.draw_count",
+    "as": "int",
+    "context": "Peace Offering has 14 ramp cards and 19 draw cards, the most draw of these Bloomburrow Commander decks."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-FamilyMatters_BLC.ramp_count",
+    "as": "int",
+    "context": "Family Matters has 10 ramp cards, the median, and 13 draw cards."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-FamilyMatters_BLC.draw_count",
+    "as": "int",
+    "context": "Family Matters has 10 ramp cards, the median, and 13 draw cards."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-SquirreledAway_BLC.ramp_count",
+    "as": "int",
+    "context": "Squirreled Away has 10 ramp cards and 12 removal cards, the most removal of the group."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-SquirreledAway_BLC.removal_count",
+    "as": "int",
+    "context": "Squirreled Away has 10 ramp cards and 12 removal cards, the most removal of the group."
+  },
+  {
+    "text": "$99.94",
+    "path": "decks.mtgjson-SquirreledAway_BLC.price_usd",
+    "as": "usd",
+    "context": "Squirreled Away's Scryfall sum is $99.94."
+  },
+  {
+    "text": "27",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
+    "as": "int",
+    "context": "The 27 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 27 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
+  },
+  {
+    "text": "22",
+    "path": "sets.blb.keywords.0.count",
+    "as": "int",
+    "context": "Gift is on 22 cards."
+  },
+  {
+    "text": "17",
+    "path": "sets.blb.keywords.1.count",
+    "as": "int",
+    "context": "Offspring is on 17."
+  },
+  {
+    "text": "7",
+    "path": "sets.blb.keywords.5.count",
+    "as": "int",
+    "context": "Forage is on 7 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.blb.keywords.3.count",
+    "as": "int",
+    "context": "Food is on 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median is 10."
+  },
+  {
+    "text": "27",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
+    "as": "int",
+    "context": "This list has 27."
+  },
+  {
+    "text": "261",
+    "path": "sets.blb.cards",
+    "as": "int",
+    "context": "### Are the 261 cards every Bloomburrow printing?"
+  },
+  {
+    "text": "261",
+    "path": "sets.blb.cards",
+    "as": "int",
+    "context": "The 261 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
+  },
+  {
+    "text": "5",
+    "path": "sets.blb.basics",
+    "as": "int",
+    "context": "The 261 are English paper cards with a booster printing, collapsed to a single oracle id, with the 5 basics kept out."
+  },
+  {
+    "text": "13",
+    "path": "sets.blb.outside_booster",
+    "as": "int",
+    "context": "Another 13 paper cards in the set code are not booster printings."
+  },
+  {
+    "text": "22",
+    "path": "sets.blb.keywords.0.count",
+    "as": "int",
+    "context": "The 22 is the keyword, not a Food tally."
+  },
+  {
+    "text": "10",
+    "path": "sets.blb.keywords.3.count",
+    "as": "int",
+    "context": "Food itself is a separate Scryfall tag, on 10 cards."
+  },
+  {
+    "text": "$78.45",
+    "path": "decks.mtgjson-AnimatedArmy_BLC.price_usd",
+    "as": "usd",
+    "context": "Ramp, draw, removal, and the $78.45 sum were already computed in the precon census from the Scryfall oracle bulk of 2026-11-01."
+  },
+  {
+    "text": "261",
+    "path": "sets.blb.cards",
+    "as": "int",
+    "context": "Basics are counted and then kept out of the 261."
+  }
+]

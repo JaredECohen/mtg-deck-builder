@@ -1,0 +1,482 @@
+[
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "The booster census is 271 cards: 90 commons, 101 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "90",
+    "path": "sets.fdn.rarity.common",
+    "as": "int",
+    "context": "The booster census is 271 cards: 90 commons, 101 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "101",
+    "path": "sets.fdn.rarity.uncommon",
+    "as": "int",
+    "context": "The booster census is 271 cards: 90 commons, 101 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "60",
+    "path": "sets.fdn.rarity.rare",
+    "as": "int",
+    "context": "The booster census is 271 cards: 90 commons, 101 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "20",
+    "path": "sets.fdn.rarity.mythic",
+    "as": "int",
+    "context": "The booster census is 271 cards: 90 commons, 101 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.basics",
+    "as": "int",
+    "context": "5 basics are not in that 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "5 basics are not in that 271."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "Another 241 English paper cards in the set code never received a booster printing."
+  },
+  {
+    "text": "9",
+    "path": "sets.fdn.keywords.0.count",
+    "as": "int",
+    "context": "The biggest non-evergreen keyword on the booster sheet is raid, on 9 cards."
+  },
+  {
+    "text": "90",
+    "path": "sets.fdn.rarity.common",
+    "as": "int",
+    "context": "| Common | 90 |"
+  },
+  {
+    "text": "101",
+    "path": "sets.fdn.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 101 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.fdn.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.fdn.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "44",
+    "path": "sets.fdn.color.blue",
+    "as": "int",
+    "context": "Blue is 44, the largest color."
+  },
+  {
+    "text": "43",
+    "path": "sets.fdn.color.white",
+    "as": "int",
+    "context": "White, black, red, and green are each 43."
+  },
+  {
+    "text": "24",
+    "path": "sets.fdn.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 24."
+  },
+  {
+    "text": "31",
+    "path": "sets.fdn.color.colorless",
+    "as": "int",
+    "context": "Colorless is 31."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.layouts.normal",
+    "as": "int",
+    "context": "The layout column is simple: 271 ordinary cards, and no split, adventure, or class layout in the booster census."
+  },
+  {
+    "text": "178",
+    "path": "sets.fdn.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells that are not lands: 178."
+  },
+  {
+    "text": "3",
+    "path": "sets.fdn.curve_labels.3",
+    "as": "int",
+    "context": "Mana value 3 holds 49 of them, a hair above mana value 2 at 47."
+  },
+  {
+    "text": "49",
+    "path": "sets.fdn.curve.3",
+    "as": "int",
+    "context": "Mana value 3 holds 49 of them, a hair above mana value 2 at 47."
+  },
+  {
+    "text": "2",
+    "path": "sets.fdn.curve_labels.2",
+    "as": "int",
+    "context": "Mana value 3 holds 49 of them, a hair above mana value 2 at 47."
+  },
+  {
+    "text": "47",
+    "path": "sets.fdn.curve.2",
+    "as": "int",
+    "context": "Mana value 3 holds 49 of them, a hair above mana value 2 at 47."
+  },
+  {
+    "text": "27",
+    "path": "sets.fdn.removal",
+    "as": "int",
+    "context": "Removal on the sheet is 27 cards, and 14 of those are commons, a wide common removal slot."
+  },
+  {
+    "text": "14",
+    "path": "sets.fdn.removal_commons",
+    "as": "int",
+    "context": "Removal on the sheet is 27 cards, and 14 of those are commons, a wide common removal slot."
+  },
+  {
+    "text": "19",
+    "path": "sets.fdn.fixing",
+    "as": "int",
+    "context": "Fixing is 19 cards, 11 of them lands."
+  },
+  {
+    "text": "11",
+    "path": "sets.fdn.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 19 cards, 11 of them lands."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "A reader who quotes 271 as the whole Foundations set code has skipped the 241."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "A reader who quotes 271 as the whole Foundations set code has skipped the 241."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "Those 241 are still English paper cards under the same set code."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.basics",
+    "as": "int",
+    "context": "The 5 basics are a third bucket, counted and then kept out of the 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "The 5 basics are a third bucket, counted and then kept out of the 271."
+  },
+  {
+    "text": "9",
+    "path": "sets.fdn.keywords.0.count",
+    "as": "int",
+    "context": "Raid is an ability word on 9 cards."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.1.count",
+    "as": "int",
+    "context": "Flashback is on 6 cards."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.2.count",
+    "as": "int",
+    "context": "Landfall is on 6 cards."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.3.count",
+    "as": "int",
+    "context": "Surveil is on 6 cards."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.4.count",
+    "as": "int",
+    "context": "Treasure is on 6 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.5.count",
+    "as": "int",
+    "context": "Kicker is on 5 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keywords.6.count",
+    "as": "int",
+    "context": "Morbid and threshold are smaller ability words, each on 5 cards."
+  },
+  {
+    "text": "4",
+    "path": "sets.fdn.keywords.8.count",
+    "as": "int",
+    "context": "Food is on 4 cards."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "A card that exists only in the 241 is not inside the raid count of 9."
+  },
+  {
+    "text": "9",
+    "path": "sets.fdn.keywords.0.count",
+    "as": "int",
+    "context": "A card that exists only in the 241 is not inside the raid count of 9."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.land_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 16 ramp, 8 draw, and 12 removal."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.ramp_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 16 ramp, 8 draw, and 12 removal."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.draw_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 16 ramp, 8 draw, and 12 removal."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
+    "as": "int",
+    "context": "The list plays 38 lands, 16 ramp, 8 draw, and 12 removal."
+  },
+  {
+    "text": "$50.39",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.price_usd",
+    "as": "usd",
+    "context": "The Scryfall sum is $50.39."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "The median removal count is 7."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
+    "as": "int",
+    "context": "The 12 removal cards are the high end of these Foundations Commander decks."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.ramp_count",
+    "as": "int",
+    "context": "Ramp, at 16, is also above the median ramp count of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Ramp, at 16, is also above the median ramp count of 10."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "The median land count is 38, and this box matches it."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.ramp_count",
+    "as": "int",
+    "context": "Tramplesaurus Rex has 13 ramp cards and 14 draw cards, with 5 removal cards."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.draw_count",
+    "as": "int",
+    "context": "Tramplesaurus Rex has 13 ramp cards and 14 draw cards, with 5 removal cards."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-TramplesaurusRex_FDC.removal_count",
+    "as": "int",
+    "context": "Tramplesaurus Rex has 13 ramp cards and 14 draw cards, with 5 removal cards."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-KeenEngineering_FDC.ramp_count",
+    "as": "int",
+    "context": "Keen Engineering has 10 ramp cards, 18 draw cards, the most draw of the group, and 4 removal cards."
+  },
+  {
+    "text": "18",
+    "path": "decks.mtgjson-KeenEngineering_FDC.draw_count",
+    "as": "int",
+    "context": "Keen Engineering has 10 ramp cards, 18 draw cards, the most draw of the group, and 4 removal cards."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-KeenEngineering_FDC.removal_count",
+    "as": "int",
+    "context": "Keen Engineering has 10 ramp cards, 18 draw cards, the most draw of the group, and 4 removal cards."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.ramp_count",
+    "as": "int",
+    "context": "Calling All Angels has 7 ramp cards and 9 removal cards."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.removal_count",
+    "as": "int",
+    "context": "Calling All Angels has 7 ramp cards and 9 removal cards."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-WretchedRanks_FDC.ramp_count",
+    "as": "int",
+    "context": "Wretched Ranks has 7 ramp cards and 3 removal cards."
+  },
+  {
+    "text": "3",
+    "path": "decks.mtgjson-WretchedRanks_FDC.removal_count",
+    "as": "int",
+    "context": "Wretched Ranks has 7 ramp cards and 3 removal cards."
+  },
+  {
+    "text": "$49.30",
+    "path": "decks.mtgjson-WretchedRanks_FDC.price_usd",
+    "as": "usd",
+    "context": "The Wretched Ranks sum is $49.30, close to Reign of Dragons and not the same list."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
+    "as": "int",
+    "context": "The 12 removal cards are what the Commander product recorded."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "- Quoting 271 as every Foundations card."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 241."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.basics",
+    "as": "int",
+    "context": "Basics are a further 5, kept out of the 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "Basics are a further 5, kept out of the 271."
+  },
+  {
+    "text": "9",
+    "path": "sets.fdn.keywords.0.count",
+    "as": "int",
+    "context": "The counts are 9, 6, and 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.1.count",
+    "as": "int",
+    "context": "The counts are 9, 6, and 6."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.2.count",
+    "as": "int",
+    "context": "The counts are 9, 6, and 6."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "The median is 7."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
+    "as": "int",
+    "context": "This list has 12."
+  },
+  {
+    "text": "9",
+    "path": "sets.fdn.keywords.0.count",
+    "as": "int",
+    "context": "### Do the 9 raid cards include the 241 outside boosters?"
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "### Do the 9 raid cards include the 241 outside boosters?"
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keywords.1.count",
+    "as": "int",
+    "context": "Flashback's 6 is the same kind of count."
+  },
+  {
+    "text": "$50.39",
+    "path": "decks.mtgjson-ReignOfDragons_FDC.price_usd",
+    "as": "usd",
+    "context": "Ramp, draw, removal, and the $50.39 sum were already computed in the precon census from the Scryfall oracle bulk of 2026-11-01."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "A card stays in the 271 when it has an English paper booster printing that is not a promo, a token, an art card, an oversized card, or a gold border."
+  },
+  {
+    "text": "241",
+    "path": "sets.fdn.outside_booster",
+    "as": "int",
+    "context": "The 241 are the other English paper cards in the set code."
+  },
+  {
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "as": "int",
+    "context": "Basics are counted and then kept out of the 271."
+  }
+]

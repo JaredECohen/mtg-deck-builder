@@ -1,0 +1,446 @@
+[
+  {
+    "text": "271",
+    "path": "sets.tdm.cards",
+    "as": "int",
+    "context": "The booster census is 271 cards: 91 commons, 100 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "91",
+    "path": "sets.tdm.rarity.common",
+    "as": "int",
+    "context": "The booster census is 271 cards: 91 commons, 100 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "100",
+    "path": "sets.tdm.rarity.uncommon",
+    "as": "int",
+    "context": "The booster census is 271 cards: 91 commons, 100 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "60",
+    "path": "sets.tdm.rarity.rare",
+    "as": "int",
+    "context": "The booster census is 271 cards: 91 commons, 100 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.rarity.mythic",
+    "as": "int",
+    "context": "The booster census is 271 cards: 91 commons, 100 uncommons, 60 rares, and 20 mythics, after alternate arts of the same card collapse."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.basics",
+    "as": "int",
+    "context": "Basics in that booster pile: 0."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.outside_booster",
+    "as": "int",
+    "context": "The set code has 1 paper card outside boosters."
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.white",
+    "as": "int",
+    "context": "Each mono color is 34."
+  },
+  {
+    "text": "66",
+    "path": "sets.tdm.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 66, larger than any mono column and larger than colorless at 35."
+  },
+  {
+    "text": "35",
+    "path": "sets.tdm.color.colorless",
+    "as": "int",
+    "context": "Multicolor is 66, larger than any mono column and larger than colorless at 35."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.0.count",
+    "as": "int",
+    "context": "Mobilize and renew lead the keywords, each on 12 cards."
+  },
+  {
+    "text": "91",
+    "path": "sets.tdm.rarity.common",
+    "as": "int",
+    "context": "| Common | 91 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.tdm.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.tdm.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.tdm.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "34",
+    "path": "sets.tdm.color.white",
+    "as": "int",
+    "context": "The mono columns sit at 34."
+  },
+  {
+    "text": "66",
+    "path": "sets.tdm.color.multicolor",
+    "as": "int",
+    "context": "Multicolor, at 66, is the actual bulk of the colors."
+  },
+  {
+    "text": "35",
+    "path": "sets.tdm.color.colorless",
+    "as": "int",
+    "context": "Colorless at 35 is about the size of a mono column, not a second multicolor pile."
+  },
+  {
+    "text": "29",
+    "path": "sets.tdm.fixing",
+    "as": "int",
+    "context": "Fixing is 29 cards, 16 of them lands."
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 29 cards, 16 of them lands."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.basics",
+    "as": "int",
+    "context": "That land-fixing pile matters on a sheet whose basics count is 0: the booster census is not handing you a basic to smooth the wedges."
+  },
+  {
+    "text": "175",
+    "path": "sets.tdm.curve_cards",
+    "as": "int",
+    "context": "Common and uncommon spells that are not lands: 175."
+  },
+  {
+    "text": "2",
+    "path": "sets.tdm.curve_labels.2",
+    "as": "int",
+    "context": "Mana value 2 holds 54 of them."
+  },
+  {
+    "text": "54",
+    "path": "sets.tdm.curve.2",
+    "as": "int",
+    "context": "Mana value 2 holds 54 of them."
+  },
+  {
+    "text": "7",
+    "path": "sets.tdm.curve_labels.7",
+    "as": "int",
+    "context": "Mana value 7 holds 0."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.curve.7",
+    "as": "int",
+    "context": "Mana value 7 holds 0."
+  },
+  {
+    "text": "32",
+    "path": "sets.tdm.removal",
+    "as": "int",
+    "context": "Removal is 32 cards, 10 of them commons."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.removal_commons",
+    "as": "int",
+    "context": "Removal is 32 cards, 10 of them commons."
+  },
+  {
+    "text": "13",
+    "path": "sets.tdm.layouts.adventure",
+    "as": "int",
+    "context": "Omens are 13 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.tdm.layouts.saga",
+    "as": "int",
+    "context": "Sagas are a layout, on 5 cards."
+  },
+  {
+    "text": "253",
+    "path": "sets.tdm.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.tdm.cards",
+    "as": "int",
+    "context": "The ordinary layout is 253 of the 271."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.1.count",
+    "as": "int",
+    "context": "Renew is also on 12 cards, and it is not mobilize."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.2.count",
+    "as": "int",
+    "context": "Endure is on 10 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.3.count",
+    "as": "int",
+    "context": "Harmonize is on 10 cards."
+  },
+  {
+    "text": "9",
+    "path": "sets.tdm.keywords.4.count",
+    "as": "int",
+    "context": "Flurry is an ability word, on 9 cards."
+  },
+  {
+    "text": "6",
+    "path": "sets.tdm.keywords.6.count",
+    "as": "int",
+    "context": "Behold is further down, on 6 cards."
+  },
+  {
+    "text": "8",
+    "path": "sets.tdm.keywords.5.count",
+    "as": "int",
+    "context": "Surveil is on 8 cards."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.land_count",
+    "as": "int",
+    "context": "The list plays 37 lands, 14 ramp, 19 draw, and 10 removal."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.ramp_count",
+    "as": "int",
+    "context": "The list plays 37 lands, 14 ramp, 19 draw, and 10 removal."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.draw_count",
+    "as": "int",
+    "context": "The list plays 37 lands, 14 ramp, 19 draw, and 10 removal."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.removal_count",
+    "as": "int",
+    "context": "The list plays 37 lands, 14 ramp, 19 draw, and 10 removal."
+  },
+  {
+    "text": "$53.62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.price_usd",
+    "as": "usd",
+    "context": "The Scryfall sum is $53.62."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "The median draw count is 10."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.draw_count",
+    "as": "int",
+    "context": "The 19 draw cards are not that median."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "The median land count is 38, and this list plays 37, close to the middle while the draw column is not."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.land_count",
+    "as": "int",
+    "context": "The median land count is 38, and this list plays 37, close to the middle while the draw column is not."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.ramp_count",
+    "as": "int",
+    "context": "Ramp, at 14, is above the median ramp count of 10, but ramp is not why this page opens the deck."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Ramp, at 14, is above the median ramp count of 10, but ramp is not why this page opens the deck."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TemurRoar_TDC.ramp_count",
+    "as": "int",
+    "context": "Temur Roar also has 14 ramp cards."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-TemurRoar_TDC.draw_count",
+    "as": "int",
+    "context": "Draw is the column that separates Jeskai Striker: Temur Roar has 8 draw cards."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-SultaiArisen_TDC.draw_count",
+    "as": "int",
+    "context": "Sultai Arisen has 6 draw cards and 12 ramp cards."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-SultaiArisen_TDC.ramp_count",
+    "as": "int",
+    "context": "Sultai Arisen has 6 draw cards and 12 ramp cards."
+  },
+  {
+    "text": "6",
+    "path": "decks.mtgjson-AbzanArmor_TDC.draw_count",
+    "as": "int",
+    "context": "Abzan Armor has 6 draw cards and 13 ramp cards."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-AbzanArmor_TDC.ramp_count",
+    "as": "int",
+    "context": "Abzan Armor has 6 draw cards and 13 ramp cards."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MarduSurge_TDC.draw_count",
+    "as": "int",
+    "context": "Mardu Surge has 9 draw cards and 9 ramp cards."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-MarduSurge_TDC.ramp_count",
+    "as": "int",
+    "context": "Mardu Surge has 9 draw cards and 9 ramp cards."
+  },
+  {
+    "text": "$77.84",
+    "path": "decks.mtgjson-AbzanArmor_TDC.price_usd",
+    "as": "usd",
+    "context": "Abzan Armor's Scryfall sum is $77.84, higher than Jeskai Striker."
+  },
+  {
+    "text": "37",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.land_count",
+    "as": "int",
+    "context": "A player who wants the draw count and also wants more lands than 37 is changing the list."
+  },
+  {
+    "text": "19",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.draw_count",
+    "as": "int",
+    "context": "The 19 is the snapshot, scored with the same draw rule as all 174 unique precons in the census."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 19 is the snapshot, scored with the same draw rule as all 174 unique precons in the census."
+  },
+  {
+    "text": "12",
+    "path": "sets.tdm.keywords.0.count",
+    "as": "int",
+    "context": "- Adding mobilize and renew because both sit at 12."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.basics",
+    "as": "int",
+    "context": "- Treating the 0 basics as missing data."
+  },
+  {
+    "text": "16",
+    "path": "sets.tdm.fixing_lands",
+    "as": "int",
+    "context": "Fixing lands are a different number, 16."
+  },
+  {
+    "text": "9",
+    "path": "sets.tdm.keywords.4.count",
+    "as": "int",
+    "context": "It is an ability word on 9 cards."
+  },
+  {
+    "text": "$53.62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.price_usd",
+    "as": "usd",
+    "context": "That sum is $53.62."
+  },
+  {
+    "text": "$77.84",
+    "path": "decks.mtgjson-AbzanArmor_TDC.price_usd",
+    "as": "usd",
+    "context": "Abzan Armor is $77.84."
+  },
+  {
+    "text": "271",
+    "path": "sets.tdm.cards",
+    "as": "int",
+    "context": "### Does the 271 include a basic land?"
+  },
+  {
+    "text": "271",
+    "path": "sets.tdm.cards",
+    "as": "int",
+    "context": "The booster census found no basics to exclude, so all 271 are nonbasic English paper booster cards, collapsed to a single oracle id."
+  },
+  {
+    "text": "1",
+    "path": "sets.tdm.outside_booster",
+    "as": "int",
+    "context": "The set code has 1 paper card outside boosters."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.3.count",
+    "as": "int",
+    "context": "Harmonize is on 10 cards, and the reminder lets you tap a creature to reduce the graveyard cost by that creature's power, then exiles the spell."
+  },
+  {
+    "text": "10",
+    "path": "sets.tdm.keywords.2.count",
+    "as": "int",
+    "context": "Endure, also on 10 cards, does not cast anything from the graveyard."
+  },
+  {
+    "text": "$53.62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.price_usd",
+    "as": "usd",
+    "context": "Draw, ramp, removal, and the $53.62 sum were already computed in the precon census from the Scryfall oracle bulk of 2026-11-01."
+  },
+  {
+    "text": "0",
+    "path": "sets.tdm.basics",
+    "as": "int",
+    "context": "The basics count is reported even when it is 0."
+  }
+]

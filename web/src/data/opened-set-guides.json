@@ -1,0 +1,98 @@
+{
+  "source": "https://data.scryfall.io/default-cards/default-cards-20261101220628.jsonl.gz",
+  "companion_names": {
+    "BLC": "Bloomburrow Commander",
+    "BRC": "The Brothers' War Commander",
+    "CMM": "Commander Masters",
+    "CMR": "Commander Legends",
+    "DMC": "Dominaria United Commander",
+    "DRC": "Aetherdrift Commander",
+    "DSC": "Duskmourn: House of Horror Commander",
+    "ECC": "Lorwyn Eclipsed Commander",
+    "EOC": "Edge of Eternities Commander",
+    "FDC": "Foundations Commander",
+    "FIC": "Final Fantasy Commander",
+    "KHC": "Kaldheim Commander",
+    "LTC": "Tales of Middle-earth Commander",
+    "M3C": "Modern Horizons 3 Commander",
+    "MIC": "Midnight Hunt Commander",
+    "MOC": "March of the Machine Commander",
+    "NCC": "New Capenna Commander",
+    "NEC": "Neon Dynasty Commander",
+    "OTC": "Outlaws of Thunder Junction Commander",
+    "TDC": "Tarkir: Dragonstorm Commander",
+    "VOC": "Crimson Vow Commander"
+  },
+  "featured": [
+    {
+      "code": "iko",
+      "slug": "ikoria-lair-of-behemoths-mtg-set-guide",
+      "preconIds": ["mtgjson-ArcaneMaelstrom_C20"]
+    },
+    {
+      "code": "znr",
+      "slug": "zendikar-rising-mtg-set-guide",
+      "preconIds": ["mtgjson-LandSWrath_ZNC", "mtgjson-SneakAttack_ZNC"]
+    },
+    {
+      "code": "stx",
+      "slug": "strixhaven-school-of-mages-mtg-set-guide",
+      "preconIds": ["mtgjson-PrismariPerformance_C21"]
+    },
+    {
+      "code": "afr",
+      "slug": "adventures-in-the-forgotten-realms-mtg-set-guide",
+      "preconIds": ["mtgjson-AuraOfCourage_AFC"]
+    },
+    {
+      "code": "clb",
+      "slug": "commander-legends-battle-for-baldurs-gate-mtg-set-guide",
+      "preconIds": ["mtgjson-MindFlayarrrs_CLB"]
+    },
+    {
+      "code": "one",
+      "slug": "phyrexia-all-will-be-one-mtg-set-guide",
+      "preconIds": ["mtgjson-RebellionRising_ONC"]
+    },
+    {
+      "code": "woe",
+      "slug": "wilds-of-eldraine-mtg-set-guide",
+      "preconIds": ["mtgjson-VirtueAndValor_WOC"]
+    },
+    {
+      "code": "lci",
+      "slug": "lost-caverns-of-ixalan-mtg-set-guide",
+      "preconIds": ["mtgjson-VelociRampTor_LCC", "mtgjson-BloodRites_LCC"]
+    },
+    {
+      "code": "mkm",
+      "slug": "murders-at-karlov-manor-mtg-set-guide",
+      "preconIds": ["mtgjson-RevenantRecon_MKC"]
+    },
+    {
+      "code": "otj",
+      "slug": "outlaws-of-thunder-junction-mtg-set-guide",
+      "preconIds": ["mtgjson-MostWanted_OTC"]
+    },
+    {
+      "code": "blb",
+      "slug": "bloomburrow-mtg-set-guide",
+      "preconIds": ["mtgjson-AnimatedArmy_BLC"]
+    },
+    {
+      "code": "dsk",
+      "slug": "duskmourn-mtg-set-guide",
+      "preconIds": ["mtgjson-JumpScare_DSC"]
+    },
+    {
+      "code": "tdm",
+      "slug": "tarkir-dragonstorm-mtg-set-guide",
+      "preconIds": ["mtgjson-JeskaiStriker_TDC"]
+    },
+    {
+      "code": "fdn",
+      "slug": "foundations-mtg-set-guide",
+      "preconIds": ["mtgjson-ReignOfDragons_FDC"]
+    }
+  ]
+}

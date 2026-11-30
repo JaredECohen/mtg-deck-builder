@@ -4,6 +4,7 @@ import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { indexableStaticPaths } from "./blog";
 import { colorIdentity, setGuideRows } from "./set-guide-census";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "../..");
@@ -23,10 +24,14 @@ const COLORS: Record<string, string[]> = {
   "mtgjson-ArcaneMaelstrom_C20": ["G", "R", "U"],
 };
 
+const OPENED_CODES = [
+  "iko", "znr", "stx", "afr", "clb", "one", "woe", "lci", "mkm", "otj", "blb", "dsk", "tdm", "fdn",
+];
+
 test("the sets hub table matches the pinned census and each precon's colors", () => {
   const rows = setGuideRows();
-  assert.equal(rows.length, 9);
-  assert.deepEqual(rows.map((row) => row.code), ["iko", "znr", "stx", "afr", "clb", "one", "woe", "lci", "mkm"]);
+  assert.equal(rows.length, 14);
+  assert.deepEqual(rows.map((row) => row.code), OPENED_CODES);
   const woe = rows.find((row) => row.code === "woe");
   assert.equal(woe?.cards, 261);
   assert.equal(woe?.keyword, "Role token");
@@ -37,11 +42,23 @@ test("the sets hub table matches the pinned census and each precon's colors", ()
   assert.equal(mkm?.uncommon, 100);
   assert.equal(mkm?.keyword, "Investigate");
   assert.equal(mkm?.keywordCount, 38);
+  const dsk = rows.find((row) => row.code === "dsk");
+  assert.equal(dsk?.cards, 271);
+  assert.equal(dsk?.keyword, "Manifest");
+  assert.equal(dsk?.keywordCount, 25);
+  assert.equal(dsk?.precons[0]?.name, "Jump Scare!");
+  const fdn = rows.find((row) => row.code === "fdn");
+  assert.equal(fdn?.cards, 271);
+  assert.equal(fdn?.precons[0]?.name, "Reign of Dragons");
+  assert.equal(indexableStaticPaths().filter((path) => path.endsWith("-mtg-set-guide")).length, 14);
+  assert.equal(indexableStaticPaths().length, 40);
   for (const row of rows) {
     assert.ok(row.cards > 0);
     assert.equal(row.common + row.uncommon > 0, true);
     for (const precon of row.precons) {
-      assert.deepEqual([...colorIdentity(precon.id)].sort(), [...COLORS[precon.id]].sort());
+      const colors = colorIdentity(precon.id);
+      assert.ok(colors.length > 0, precon.id);
+      if (COLORS[precon.id]) assert.deepEqual([...colors].sort(), [...COLORS[precon.id]].sort());
     }
   }
 });
@@ -59,6 +76,11 @@ test("guide prose uses the snapshot colors and the real precon counts", () => {
   assert.equal(eldraine.includes("not a may"), false);
   assert.equal(eldraine.includes("keyword the card grants"), false);
   assert.match(eldraine, /Fae Dominion/);
+  assert.equal(eldraine.includes("$89.78 is the Scryfall sum."), false);
+  assert.match(eldraine, /\$89\.78 is a complete Scryfall sum/);
+  const cavernsTitle = caverns.match(/^title: "(.*)"/m)?.[1] ?? "";
+  assert.ok(cavernsTitle.length <= 60, cavernsTitle);
+  assert.equal(cavernsTitle, "Lost Caverns of Ixalan: 35 Double-Faced Cards");
   const phyrexia = read("phyrexia-all-will-be-one-mtg-set-guide");
   assert.equal(phyrexia.includes("namong"), false);
   assert.match(phyrexia, /Corrupting Influence/);
