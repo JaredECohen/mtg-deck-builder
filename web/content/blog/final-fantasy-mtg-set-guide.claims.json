@@ -1,57 +1,21 @@
 [
   {
-    "text": "16",
-    "path": "sets.fin.keyword_counts.Job select",
+    "text": "294",
+    "path": "sets.fin.cards",
     "as": "int",
-    "context": "Job select is the biggest keyword on the English booster sheet, on 16 cards."
-  },
-  {
-    "text": "14",
-    "path": "sets.fin.keyword_counts.Flashback",
-    "as": "int",
-    "context": "Flashback follows at 14 cards."
-  },
-  {
-    "text": "14",
-    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.ramp_count",
-    "as": "int",
-    "context": "Revival Trance is the deck on this page because its ramp count is 14, and the other lists in the product sit lower."
-  },
-  {
-    "text": "10",
-    "path": "summary.ramp.median",
-    "as": "int",
-    "context": "The median ramp count is 10."
-  },
-  {
-    "text": "90",
-    "path": "sets.fin.rarity.common",
-    "as": "int",
-    "context": "Commons are 90."
+    "context": "The booster sheet is 294 cards."
   },
   {
     "text": "110",
     "path": "sets.fin.rarity.uncommon",
     "as": "int",
-    "context": "Uncommons are 110."
+    "context": "Uncommons are 110, and rares are 74, so the middle of the sheet is deeper than a normal premier set."
   },
   {
     "text": "74",
     "path": "sets.fin.rarity.rare",
     "as": "int",
-    "context": "Rares are 74."
-  },
-  {
-    "text": "20",
-    "path": "sets.fin.rarity.mythic",
-    "as": "int",
-    "context": "Mythics are 20."
-  },
-  {
-    "text": "294",
-    "path": "sets.fin.cards",
-    "as": "int",
-    "context": "That rarity split, with alternate arts collapsed, is the 294-card booster total."
+    "context": "Uncommons are 110, and rares are 74, so the middle of the sheet is deeper than a normal premier set."
   },
   {
     "text": "6",
@@ -72,10 +36,46 @@
     "context": "Another 12 English paper cards in the set code never received a booster printing."
   },
   {
+    "text": "14",
+    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.ramp_count",
+    "as": "int",
+    "context": "Revival Trance is the deck on this page because its ramp count is 14, and the other lists in the product sit lower."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10."
+  },
+  {
+    "text": "90",
+    "path": "sets.fin.rarity.common",
+    "as": "int",
+    "context": "| Common | 90 |"
+  },
+  {
+    "text": "110",
+    "path": "sets.fin.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 110 |"
+  },
+  {
+    "text": "74",
+    "path": "sets.fin.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 74 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.fin.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
     "text": "43",
     "path": "sets.fin.color.white",
     "as": "int",
-    "context": "White is 43."
+    "context": "White is 43, the largest mono color."
   },
   {
     "text": "42",
@@ -168,28 +168,10 @@
     "context": "Fixing is 22 cards, 14 of them lands."
   },
   {
-    "text": "90",
-    "path": "sets.fin.rarity.common",
+    "text": "16",
+    "path": "sets.fin.keyword_counts.Job select",
     "as": "int",
-    "context": "| Common | 90 |"
-  },
-  {
-    "text": "110",
-    "path": "sets.fin.rarity.uncommon",
-    "as": "int",
-    "context": "| Uncommon | 110 |"
-  },
-  {
-    "text": "74",
-    "path": "sets.fin.rarity.rare",
-    "as": "int",
-    "context": "| Rare | 74 |"
-  },
-  {
-    "text": "20",
-    "path": "sets.fin.rarity.mythic",
-    "as": "int",
-    "context": "| Mythic | 20 |"
+    "context": "Job select is the biggest keyword on the English booster sheet, on 16 cards."
   },
   {
     "text": "14",
@@ -249,61 +231,43 @@
     "text": "37",
     "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.land_count",
     "as": "int",
-    "context": "Revival Trance's land count is 37."
+    "context": "Revival Trance's land count is 37, a hair under the median land count of 38, so the manabase is slightly light rather than the thing the deck is missing."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "Revival Trance's land count is 37, a hair under the median land count of 38, so the manabase is slightly light rather than the thing the deck is missing."
   },
   {
     "text": "15",
     "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.draw_count",
     "as": "int",
-    "context": "Its draw count is 15."
+    "context": "Its draw count is 15, over a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Its draw count is 15, over a median of 10."
   },
   {
     "text": "8",
     "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.removal_count",
     "as": "int",
-    "context": "Its removal count is 8."
+    "context": "Its removal count is 8, over a median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 8, over a median removal count of 7."
   },
   {
     "text": "$42.90",
     "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.price_usd",
     "as": "usd",
     "context": "Revival Trance's price is $42.90, and every name in the list has a price."
-  },
-  {
-    "text": "38",
-    "path": "summary.lands.median",
-    "as": "int",
-    "context": "The median land count is 38, so 37 lands is a hair under the middle."
-  },
-  {
-    "text": "37",
-    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.land_count",
-    "as": "int",
-    "context": "The median land count is 38, so 37 lands is a hair under the middle."
-  },
-  {
-    "text": "15",
-    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.draw_count",
-    "as": "int",
-    "context": "Draw, at 15, is over a median of 10."
-  },
-  {
-    "text": "10",
-    "path": "summary.draw.median",
-    "as": "int",
-    "context": "Draw, at 15, is over a median of 10."
-  },
-  {
-    "text": "8",
-    "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.removal_count",
-    "as": "int",
-    "context": "Removal, at 8, is over a median removal count of 7."
-  },
-  {
-    "text": "7",
-    "path": "summary.removal.median",
-    "as": "int",
-    "context": "Removal, at 8, is over a median removal count of 7."
   },
   {
     "text": "10",
@@ -363,13 +327,13 @@
     "text": "14",
     "path": "decks.mtgjson-RevivalTranceFinalFantasyVi_FIC.ramp_count",
     "as": "int",
-    "context": "The 14 is the snapshot, scored with the same ramp rule as all 174 unique precon lists in the census."
+    "context": "Revival Trance's 14 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 14 is the snapshot, scored with the same ramp rule as all 174 unique precon lists in the census."
+    "context": "Revival Trance's 14 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
   },
   {
     "text": "16",

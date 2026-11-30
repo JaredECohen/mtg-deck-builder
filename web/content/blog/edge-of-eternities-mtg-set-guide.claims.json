@@ -21,19 +21,37 @@
     "text": "42",
     "path": "decks.mtgjson-WorldShaper_EOC.land_count",
     "as": "int",
-    "context": "World Shaper's land count is 42."
+    "context": "World Shaper's land count is 42, past the median land count of 38, so the deck is already a lands deck before you change a card."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "World Shaper's land count is 42, past the median land count of 38, so the deck is already a lands deck before you change a card."
   },
   {
     "text": "8",
     "path": "decks.mtgjson-WorldShaper_EOC.draw_count",
     "as": "int",
-    "context": "Its draw count is 8."
+    "context": "Its draw count is 8, under a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Its draw count is 8, under a median of 10."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-WorldShaper_EOC.removal_count",
     "as": "int",
-    "context": "Its removal count is 14."
+    "context": "Its removal count is 14, a long way over a median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 14, a long way over a median removal count of 7."
   },
   {
     "text": "$44.98",
@@ -42,40 +60,10 @@
     "context": "World Shaper's price is $44.98, with no unpriced names left over."
   },
   {
-    "text": "38",
-    "path": "summary.lands.median",
-    "as": "int",
-    "context": "The median land count is 38, and 42 lands is past that middle."
-  },
-  {
-    "text": "42",
-    "path": "decks.mtgjson-WorldShaper_EOC.land_count",
-    "as": "int",
-    "context": "The median land count is 38, and 42 lands is past that middle."
-  },
-  {
     "text": "8",
     "path": "decks.mtgjson-WorldShaper_EOC.draw_count",
     "as": "int",
-    "context": "Draw, at 8, is under a median of 10."
-  },
-  {
-    "text": "10",
-    "path": "summary.draw.median",
-    "as": "int",
-    "context": "Draw, at 8, is under a median of 10."
-  },
-  {
-    "text": "14",
-    "path": "decks.mtgjson-WorldShaper_EOC.removal_count",
-    "as": "int",
-    "context": "Removal, at 14, is a long way over a median removal count of 7."
-  },
-  {
-    "text": "7",
-    "path": "summary.removal.median",
-    "as": "int",
-    "context": "Removal, at 14, is a long way over a median removal count of 7."
+    "context": "If the deck feels stuck, the light column is draw, at 8."
   },
   {
     "text": "11",
@@ -105,13 +93,13 @@
     "text": "16",
     "path": "decks.mtgjson-WorldShaper_EOC.ramp_count",
     "as": "int",
-    "context": "The 16 is the snapshot, scored with the same ramp rule as all 174 unique precon lists in the census."
+    "context": "The 16 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The 16 is the snapshot, scored with the same ramp rule as all 174 unique precon lists in the census."
+    "context": "The 16 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
   },
   {
     "text": "81",
@@ -123,7 +111,7 @@
     "text": "100",
     "path": "sets.eoe.rarity.uncommon",
     "as": "int",
-    "context": "Uncommons are 100."
+    "context": "Uncommons are 100, the deepest rarity."
   },
   {
     "text": "60",
@@ -147,13 +135,13 @@
     "text": "5",
     "path": "sets.eoe.basics",
     "as": "int",
-    "context": "5 basics are not in that 261."
+    "context": "5 basics were left outside the 261-card booster sheet."
   },
   {
     "text": "261",
     "path": "sets.eoe.cards",
     "as": "int",
-    "context": "5 basics are not in that 261."
+    "context": "5 basics were left outside the 261-card booster sheet."
   },
   {
     "text": "0",
@@ -165,7 +153,7 @@
     "text": "43",
     "path": "sets.eoe.color.white",
     "as": "int",
-    "context": "White is 43."
+    "context": "White is 43, the largest mono color."
   },
   {
     "text": "42",
@@ -183,7 +171,7 @@
     "text": "22",
     "path": "sets.eoe.color.multicolor",
     "as": "int",
-    "context": "Multicolor is 22, smaller than any mono column."
+    "context": "Multicolor is 22, smaller than any mono column, so this sheet is less gold than the Commander decks suggest."
   },
   {
     "text": "30",
@@ -249,13 +237,13 @@
     "text": "34",
     "path": "sets.eoe.removal",
     "as": "int",
-    "context": "Removal is 34 cards, 12 of them commons, a wide common removal slot for a premier set."
+    "context": "Removal is 34 cards, 12 of them commons, a wide common removal slot."
   },
   {
     "text": "12",
     "path": "sets.eoe.removal_commons",
     "as": "int",
-    "context": "Removal is 34 cards, 12 of them commons, a wide common removal slot for a premier set."
+    "context": "Removal is 34 cards, 12 of them commons, a wide common removal slot."
   },
   {
     "text": "9",
@@ -306,22 +294,10 @@
     "context": "The median ramp count is 10, and this list is not sitting on it."
   },
   {
-    "text": "5",
-    "path": "sets.eoe.basics",
-    "as": "int",
-    "context": "5 basics are not in that 261, and the 261 are English paper cards that received a booster printing, a single row per oracle id."
-  },
-  {
     "text": "261",
     "path": "sets.eoe.cards",
     "as": "int",
-    "context": "5 basics are not in that 261, and the 261 are English paper cards that received a booster printing, a single row per oracle id."
-  },
-  {
-    "text": "261",
-    "path": "sets.eoe.cards",
-    "as": "int",
-    "context": "5 basics are not in that 261, and the 261 are English paper cards that received a booster printing, a single row per oracle id."
+    "context": "The 261 are English paper cards that received a booster printing, a single row per oracle id."
   },
   {
     "text": "32",

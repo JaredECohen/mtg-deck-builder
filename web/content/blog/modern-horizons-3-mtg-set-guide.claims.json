@@ -1,15 +1,39 @@
 [
   {
+    "text": "303",
+    "path": "sets.mh3.cards",
+    "as": "int",
+    "context": "The booster sheet is 303 cards."
+  },
+  {
     "text": "86",
     "path": "sets.mh3.color.colorless",
     "as": "int",
-    "context": "Colorless is the story of the booster sheet: colorless is 86, larger than any colored column."
+    "context": "Colorless is 86, larger than any colored column, which is the fact that should frame the whole set."
   },
   {
     "text": "27",
     "path": "sets.mh3.keyword_counts.Devoid",
     "as": "int",
-    "context": "Devoid is the largest keyword, on 27 cards, and it is not the same thing as that colorless column."
+    "context": "Devoid is the largest keyword, on 27 cards, and it is a color-stripping line on some of those cards, not a synonym for the colorless column."
+  },
+  {
+    "text": "5",
+    "path": "sets.mh3.basics",
+    "as": "int",
+    "context": "5 basics were set aside from the 303-card booster total."
+  },
+  {
+    "text": "303",
+    "path": "sets.mh3.cards",
+    "as": "int",
+    "context": "5 basics were set aside from the 303-card booster total."
+  },
+  {
+    "text": "0",
+    "path": "sets.mh3.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 0."
   },
   {
     "text": "21",
@@ -27,49 +51,31 @@
     "text": "80",
     "path": "sets.mh3.rarity.common",
     "as": "int",
-    "context": "Commons are 80."
+    "context": "| Common | 80 |"
   },
   {
     "text": "121",
     "path": "sets.mh3.rarity.uncommon",
     "as": "int",
-    "context": "Uncommons are 121."
+    "context": "| Uncommon | 121 |"
   },
   {
     "text": "78",
     "path": "sets.mh3.rarity.rare",
     "as": "int",
-    "context": "Rares are 78."
+    "context": "| Rare | 78 |"
   },
   {
     "text": "24",
     "path": "sets.mh3.rarity.mythic",
     "as": "int",
-    "context": "Mythics are 24."
+    "context": "| Mythic | 24 |"
   },
   {
-    "text": "303",
-    "path": "sets.mh3.cards",
+    "text": "121",
+    "path": "sets.mh3.rarity.uncommon",
     "as": "int",
-    "context": "Alternate arts collapse into a 303-card booster total."
-  },
-  {
-    "text": "5",
-    "path": "sets.mh3.basics",
-    "as": "int",
-    "context": "5 basics were set aside from that booster total of 303."
-  },
-  {
-    "text": "303",
-    "path": "sets.mh3.cards",
-    "as": "int",
-    "context": "5 basics were set aside from that booster total of 303."
-  },
-  {
-    "text": "0",
-    "path": "sets.mh3.outside_booster",
-    "as": "int",
-    "context": "The outside-booster count is 0."
+    "context": "Uncommons are 121, well ahead of the commons, which is the odd rarity shape."
   },
   {
     "text": "42",
@@ -123,7 +129,7 @@
     "text": "20",
     "path": "sets.mh3.layouts.modal_dfc",
     "as": "int",
-    "context": "20 of them are modal double-faced."
+    "context": "20 of them are modal double-faced: you choose a face, and the card is still in that ordinary count until you notice the layout."
   },
   {
     "text": "5",
@@ -147,13 +153,13 @@
     "text": "2",
     "path": "sets.mh3.curve_labels.2",
     "as": "int",
-    "context": "Mana value 2 has 59 of those spells."
+    "context": "Mana value 2 has 59 of those spells, a low curve for a set this full of old keywords."
   },
   {
     "text": "59",
     "path": "sets.mh3.curve.2",
     "as": "int",
-    "context": "Mana value 2 has 59 of those spells."
+    "context": "Mana value 2 has 59 of those spells, a low curve for a set this full of old keywords."
   },
   {
     "text": "30",
@@ -178,30 +184,6 @@
     "path": "sets.mh3.fixing_lands",
     "as": "int",
     "context": "Fixing is 16 cards, and 0 of those are lands."
-  },
-  {
-    "text": "80",
-    "path": "sets.mh3.rarity.common",
-    "as": "int",
-    "context": "| Common | 80 |"
-  },
-  {
-    "text": "121",
-    "path": "sets.mh3.rarity.uncommon",
-    "as": "int",
-    "context": "| Uncommon | 121 |"
-  },
-  {
-    "text": "78",
-    "path": "sets.mh3.rarity.rare",
-    "as": "int",
-    "context": "| Rare | 78 |"
-  },
-  {
-    "text": "24",
-    "path": "sets.mh3.rarity.mythic",
-    "as": "int",
-    "context": "| Mythic | 24 |"
   },
   {
     "text": "16",
@@ -246,58 +228,46 @@
     "context": "Annihilator is on 3 cards."
   },
   {
+    "text": "86",
+    "path": "sets.mh3.color.colorless",
+    "as": "int",
+    "context": "Most of the 86 colorless cards have no devoid line at all."
+  },
+  {
     "text": "38",
     "path": "decks.mtgjson-EldraziIncursion_M3C.land_count",
     "as": "int",
-    "context": "Eldrazi Incursion's land count is 38."
+    "context": "Eldrazi Incursion's land count is 38, the same as the median."
   },
   {
     "text": "11",
     "path": "decks.mtgjson-EldraziIncursion_M3C.draw_count",
     "as": "int",
-    "context": "Its draw count is 11."
+    "context": "Its draw count is 11, just over a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Its draw count is 11, just over a median of 10."
   },
   {
     "text": "9",
     "path": "decks.mtgjson-EldraziIncursion_M3C.removal_count",
     "as": "int",
-    "context": "Its removal count is 9."
+    "context": "Its removal count is 9, over a median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 9, over a median removal count of 7."
   },
   {
     "text": "$120.75",
     "path": "decks.mtgjson-EldraziIncursion_M3C.price_usd",
     "as": "usd",
     "context": "Eldrazi Incursion's price is $120.75, with the unpriced list empty."
-  },
-  {
-    "text": "38",
-    "path": "summary.lands.median",
-    "as": "int",
-    "context": "The median land count is 38, so the mana base matches the middle."
-  },
-  {
-    "text": "11",
-    "path": "decks.mtgjson-EldraziIncursion_M3C.draw_count",
-    "as": "int",
-    "context": "Draw, at 11, is just over a median of 10."
-  },
-  {
-    "text": "10",
-    "path": "summary.draw.median",
-    "as": "int",
-    "context": "Draw, at 11, is just over a median of 10."
-  },
-  {
-    "text": "9",
-    "path": "decks.mtgjson-EldraziIncursion_M3C.removal_count",
-    "as": "int",
-    "context": "Removal, at 9, is over a median removal count of 7."
-  },
-  {
-    "text": "7",
-    "path": "summary.removal.median",
-    "as": "int",
-    "context": "Removal, at 9, is over a median removal count of 7."
   },
   {
     "text": "21",

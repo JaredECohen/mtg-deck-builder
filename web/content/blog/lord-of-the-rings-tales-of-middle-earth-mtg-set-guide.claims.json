@@ -1,57 +1,15 @@
 [
   {
-    "text": "24",
-    "path": "sets.ltr.keyword_counts.Amass",
+    "text": "261",
+    "path": "sets.ltr.cards",
     "as": "int",
-    "context": "Amass is the keyword that leads the booster sheet, on 24 cards."
-  },
-  {
-    "text": "20",
-    "path": "sets.ltr.keyword_counts.Food",
-    "as": "int",
-    "context": "Food, which Scryfall tags on cards that make a Food token, is on 20 cards."
-  },
-  {
-    "text": "17",
-    "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
-    "as": "int",
-    "context": "Elven Council's draw count is 17, against a median of 10, which is more draw than the other Tales of Middle-earth Commander decks in the snapshot."
-  },
-  {
-    "text": "10",
-    "path": "summary.draw.median",
-    "as": "int",
-    "context": "Elven Council's draw count is 17, against a median of 10, which is more draw than the other Tales of Middle-earth Commander decks in the snapshot."
+    "context": "The booster sheet is 261 cards, and commons are 101, outnumbering the uncommons."
   },
   {
     "text": "101",
     "path": "sets.ltr.rarity.common",
     "as": "int",
-    "context": "Commons are 101."
-  },
-  {
-    "text": "80",
-    "path": "sets.ltr.rarity.uncommon",
-    "as": "int",
-    "context": "Uncommons are 80."
-  },
-  {
-    "text": "60",
-    "path": "sets.ltr.rarity.rare",
-    "as": "int",
-    "context": "Rares are 60."
-  },
-  {
-    "text": "20",
-    "path": "sets.ltr.rarity.mythic",
-    "as": "int",
-    "context": "Mythics are 20."
-  },
-  {
-    "text": "261",
-    "path": "sets.ltr.cards",
-    "as": "int",
-    "context": "Alternate arts collapse to a booster total of 261 cards."
+    "context": "The booster sheet is 261 cards, and commons are 101, outnumbering the uncommons."
   },
   {
     "text": "5",
@@ -72,76 +30,28 @@
     "context": "Another 22 English paper cards in the set code never received a booster printing."
   },
   {
-    "text": "38",
-    "path": "sets.ltr.color.white",
+    "text": "24",
+    "path": "sets.ltr.keyword_counts.Amass",
     "as": "int",
-    "context": "White is 38."
+    "context": "Amass is the keyword that leads the sheet, on 24 cards."
   },
   {
-    "text": "45",
-    "path": "sets.ltr.color.multicolor",
+    "text": "20",
+    "path": "sets.ltr.keyword_counts.Food",
     "as": "int",
-    "context": "Multicolor is 45, larger than a mono column."
+    "context": "Food, which Scryfall tags on cards that make a Food token, is on 20 cards."
   },
   {
-    "text": "26",
-    "path": "sets.ltr.color.colorless",
+    "text": "17",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
     "as": "int",
-    "context": "Colorless is 26."
-  },
-  {
-    "text": "251",
-    "path": "sets.ltr.layouts.normal",
-    "as": "int",
-    "context": "The ordinary layout is 251 cards."
+    "context": "Elven Council's draw count is 17, against a median of 10, which is more draw than the other Tales of Middle-earth Commander decks in the snapshot."
   },
   {
     "text": "10",
-    "path": "sets.ltr.layouts.saga",
+    "path": "summary.draw.median",
     "as": "int",
-    "context": "Sagas are a layout, on 10 cards."
-  },
-  {
-    "text": "178",
-    "path": "sets.ltr.curve_cards",
-    "as": "int",
-    "context": "Nonland common and uncommon spells total 178."
-  },
-  {
-    "text": "2",
-    "path": "sets.ltr.curve_labels.2",
-    "as": "int",
-    "context": "Mana value 2 has 54 of those spells."
-  },
-  {
-    "text": "54",
-    "path": "sets.ltr.curve.2",
-    "as": "int",
-    "context": "Mana value 2 has 54 of those spells."
-  },
-  {
-    "text": "29",
-    "path": "sets.ltr.removal",
-    "as": "int",
-    "context": "Removal is 29 cards, and 14 of those are commons."
-  },
-  {
-    "text": "14",
-    "path": "sets.ltr.removal_commons",
-    "as": "int",
-    "context": "Removal is 29 cards, and 14 of those are commons."
-  },
-  {
-    "text": "15",
-    "path": "sets.ltr.fixing",
-    "as": "int",
-    "context": "Fixing is 15 cards, and only 3 of those are lands, so most of the fixing is spells."
-  },
-  {
-    "text": "3",
-    "path": "sets.ltr.fixing_lands",
-    "as": "int",
-    "context": "Fixing is 15 cards, and only 3 of those are lands, so most of the fixing is spells."
+    "context": "Elven Council's draw count is 17, against a median of 10, which is more draw than the other Tales of Middle-earth Commander decks in the snapshot."
   },
   {
     "text": "101",
@@ -168,6 +78,78 @@
     "context": "| Mythic | 20 |"
   },
   {
+    "text": "38",
+    "path": "sets.ltr.color.white",
+    "as": "int",
+    "context": "White is 38, and blue, black, red, and green match that white column."
+  },
+  {
+    "text": "45",
+    "path": "sets.ltr.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 45, larger than a mono column."
+  },
+  {
+    "text": "26",
+    "path": "sets.ltr.color.colorless",
+    "as": "int",
+    "context": "Colorless is 26."
+  },
+  {
+    "text": "251",
+    "path": "sets.ltr.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is 251 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.ltr.layouts.saga",
+    "as": "int",
+    "context": "Sagas are a layout, on 10 cards, the only other frame, so the set is mostly a normal spell next to a chapter card."
+  },
+  {
+    "text": "178",
+    "path": "sets.ltr.curve_cards",
+    "as": "int",
+    "context": "Nonland common and uncommon spells total 178."
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.curve_labels.2",
+    "as": "int",
+    "context": "Mana value 2 has 54 of those spells."
+  },
+  {
+    "text": "54",
+    "path": "sets.ltr.curve.2",
+    "as": "int",
+    "context": "Mana value 2 has 54 of those spells."
+  },
+  {
+    "text": "29",
+    "path": "sets.ltr.removal",
+    "as": "int",
+    "context": "Removal is 29 cards, and 14 of those are commons, a wide common removal slot."
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.removal_commons",
+    "as": "int",
+    "context": "Removal is 29 cards, and 14 of those are commons, a wide common removal slot."
+  },
+  {
+    "text": "15",
+    "path": "sets.ltr.fixing",
+    "as": "int",
+    "context": "Fixing is 15 cards, and only 3 of those are lands, so most of the fixing is spells rather than duals."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 15 cards, and only 3 of those are lands, so most of the fixing is spells rather than duals."
+  },
+  {
     "text": "20",
     "path": "sets.ltr.keyword_counts.Food",
     "as": "int",
@@ -177,7 +159,7 @@
     "text": "11",
     "path": "sets.ltr.keyword_counts.Treasure",
     "as": "int",
-    "context": "Treasure, the tag for Treasure tokens, is on 11 cards."
+    "context": "Treasure, the tag for Treasure tokens, is on 11 cards, and it is a third token tag rather than a second amass."
   },
   {
     "text": "5",
@@ -201,55 +183,37 @@
     "text": "38",
     "path": "decks.mtgjson-ElvenCouncil_LTC.land_count",
     "as": "int",
-    "context": "Elven Council's land count is 38."
+    "context": "Elven Council's land count is 38, the same as the median, so the mana base is ordinary."
   },
   {
     "text": "16",
     "path": "decks.mtgjson-ElvenCouncil_LTC.ramp_count",
     "as": "int",
-    "context": "Its ramp count is 16."
+    "context": "Its ramp count is 16, above the median ramp count of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Its ramp count is 16, above the median ramp count of 10."
   },
   {
     "text": "4",
     "path": "decks.mtgjson-ElvenCouncil_LTC.removal_count",
     "as": "int",
-    "context": "Its removal count is 4."
+    "context": "Its removal count is 4, under the median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 4, under the median removal count of 7."
   },
   {
     "text": "$82.40",
     "path": "decks.mtgjson-ElvenCouncil_LTC.price_usd",
     "as": "usd",
     "context": "Elven Council's price is $82.40, and the unpriced list is empty."
-  },
-  {
-    "text": "38",
-    "path": "summary.lands.median",
-    "as": "int",
-    "context": "The median land count is 38, so the mana base is the middle."
-  },
-  {
-    "text": "16",
-    "path": "decks.mtgjson-ElvenCouncil_LTC.ramp_count",
-    "as": "int",
-    "context": "Ramp, at 16, is also above the median ramp count of 10."
-  },
-  {
-    "text": "10",
-    "path": "summary.ramp.median",
-    "as": "int",
-    "context": "Ramp, at 16, is also above the median ramp count of 10."
-  },
-  {
-    "text": "4",
-    "path": "decks.mtgjson-ElvenCouncil_LTC.removal_count",
-    "as": "int",
-    "context": "Removal, at 4, sits under the median removal count of 7."
-  },
-  {
-    "text": "7",
-    "path": "summary.removal.median",
-    "as": "int",
-    "context": "Removal, at 4, sits under the median removal count of 7."
   },
   {
     "text": "17",
