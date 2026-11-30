@@ -147,31 +147,31 @@
     "text": "45",
     "path": "sets.lci.color.green",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout is 35 cards. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "41",
     "path": "sets.lci.color.colorless",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout is 35 cards. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "26",
     "path": "sets.lci.color.multicolor",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout is 35 cards. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout is 35 cards. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "1",
     "path": "sets.lci.per_oracle",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout is 35 cards. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "1",
@@ -525,115 +525,115 @@
     "text": "44",
     "path": "sets.lci.color.white",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "43",
     "path": "sets.lci.color.red",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "250",
     "path": "sets.lci.layouts.normal",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "15",
     "path": "sets.lci.keywords.4.count",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "24",
     "path": "sets.lci.fixing",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "10",
     "path": "sets.lci.fixing_lands",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "189",
     "path": "sets.lci.curve_cards",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "1",
     "path": "sets.lci.per_oracle",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "30",
     "path": "sets.lci.curve.1",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "2",
     "path": "sets.lci.curve_labels.2",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "63",
     "path": "sets.lci.curve.2",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "3",
     "path": "sets.lci.curve.7",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "42",
     "path": "sets.lci.curve.3",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "4",
     "path": "sets.lci.curve_labels.4",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "5",
     "path": "sets.lci.basics",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "16",
     "path": "sets.lci.curve.5",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "6",
     "path": "sets.lci.curve_labels.6",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "11",
     "path": "sets.lci.curve.6",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "7",
     "path": "sets.lci.curve_labels.7",
     "as": "int",
-    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. Fixing is 24 cards, and 10 of those are lands. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "context": "White is 44. Blue is 43. Black is 44. Red is 43. The ordinary layout is 250 cards. Treasure is on 15 cards. The fixing total is 24, with 10 lands in it. Common and uncommon spells total 189. Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "text": "41",

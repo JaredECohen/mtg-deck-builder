@@ -21,7 +21,12 @@ import { fileURLToPath } from "node:url";
 
 import matter from "gray-matter";
 
-const BLOG_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "content", "blog");
+import { loadOracle, proseGateProblems } from "./review-gates.mjs";
+
+const WEB_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const BLOG_DIR = path.join(WEB_DIR, "content", "blog");
+const oraclePath = path.join(WEB_DIR, "src", "data", "scryfall-oracle-index.json");
+const oracle = fs.existsSync(oraclePath) ? loadOracle(oraclePath) : { byLower: new Map() };
 const CATEGORIES = new Set(["learn-to-play", "formats", "deck-archetypes", "strategy", "sets"]);
 const FORMATS = new Set(["standard", "modern", "pioneer", "legacy", "commander"]);
 
@@ -108,6 +113,7 @@ for (const post of live) {
 
   const words = body.replace(/<[^>]+>|[#>*_`|-]/g, " ").split(/\s+/).filter(Boolean).length;
   if (words < 900 || words > 3500) fail(`${words} words (want 900-3,500)`);
+  if (data.reviewed === true) problems.push(...proseGateProblems({ file: post.file, body, oracle }));
 }
 
 const scheduled = live.filter((post) => post.date > new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date()));

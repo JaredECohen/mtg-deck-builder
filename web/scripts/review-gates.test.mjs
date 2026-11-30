@@ -1,8 +1,12 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import path from "node:path";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
 
-import { dataTableProblems, legalityProblems, loadCardFacts, manaValueTableProblems, reviewGateProblems, rulesProblems, sourcedClaimProblems, unresolvedCardNames } from "./review-gates.mjs";
+import { dataTableProblems, internalTokenProblems, legalityProblems, loadCardFacts, MAX_SET_CODE_SUBJECTS, manaValueTableProblems, proseGateProblems, repeatedNumberProblems, RESTATEMENT_JACCARD, RESTATEMENT_MIN_SHARED_TOKENS, reviewGateProblems, rulesProblems, setCodeSubjectProblems, sourcedClaimProblems, unresolvedCardNames } from "./review-gates.mjs";
+
+const fixtureDir = path.join(path.dirname(fileURLToPath(import.meta.url)), "fixtures", "guide-rubric");
 
 const oracle = {
   fetched_at: "2026-11-01",
@@ -215,4 +219,64 @@ test("a reviewed guide needs 1,000 words and the other gates", () => {
     claims: null,
   });
   assert.ok(short.some((line) => line.includes("words")));
+});
+
+test("restatement and set-code thresholds stay at the documented values", () => {
+  assert.equal(RESTATEMENT_JACCARD, 0.8);
+  assert.equal(RESTATEMENT_MIN_SHARED_TOKENS, 2);
+  assert.equal(MAX_SET_CODE_SUBJECTS, 3);
+});
+
+test("a fixture page that restates one number in near-identical sentences fails", () => {
+  const body = fs.readFileSync(path.join(fixtureDir, "restated-number.mdx"), "utf8");
+  const problems = repeatedNumberProblems({ file: "restated-number.mdx", body });
+  assert.ok(problems.some((line) => line.includes("number 271") && line.includes("0.800") === false && line.includes(">=")));
+  assert.ok(problems.some((line) => /Jaccard 1\.000 >= 0\.8/.test(line)));
+  const distinct = repeatedNumberProblems({
+    file: "distinct.mdx",
+    body: "The booster census is 271 cards after alternate arts collapse. A 271-card sheet is not the whole set code. DFT white equals 37. DFT blue equals 37.",
+  });
+  assert.deepEqual(distinct, []);
+  const woe = repeatedNumberProblems({
+    file: "woe.mdx",
+    body: "The Scryfall sum is $89.78 on the 2026-11-01 bulk. Every card in Virtue and Valor had a price, so $89.78 is a complete Scryfall sum for 2026-11-01. $89.78 is the Scryfall sum.",
+  });
+  assert.deepEqual(woe, []);
+  const swappedSlot = repeatedNumberProblems({
+    file: "slots.mdx",
+    body: "Draw is 7 and removal is 9. Draw is 9 and removal is 8.",
+  });
+  assert.deepEqual(swappedSlot, []);
+});
+
+test("a fixture page with internal tokens and file names fails, and card names do not", () => {
+  const body = fs.readFileSync(path.join(fixtureDir, "internal-tokens.mdx"), "utf8");
+  const problems = internalTokenProblems({ file: "internal-tokens.mdx", body, oracle });
+  for (const token of ["curvelabel1", "peroracle", "keywordGOOOOAAAALLL", "EternalMight_DRC", "counts.json"]) {
+    assert.ok(problems.some((line) => line.includes(token)), token);
+  }
+  const allowed = internalTokenProblems({
+    file: "names.mdx",
+    body: "Lightning Bolt is a card. TCGplayer and AllPricesToday are the price names. The word keywords is ordinary. The layout is normal. The curve is 2. ManaPool is a vendor.",
+    oracle,
+  });
+  assert.deepEqual(allowed, []);
+  const named = {
+    ...oracle,
+    byLower: new Map([...oracle.byLower, ["eternalmight_drc", { name: "EternalMight_DRC", packed: "LL" }]]),
+  };
+  assert.deepEqual(
+    internalTokenProblems({ file: "card.mdx", body: "EternalMight_DRC is the printed name.", oracle: named }),
+    [],
+  );
+});
+
+test("a fixture page that opens more than three sentences on a set code fails", () => {
+  const body = fs.readFileSync(path.join(fixtureDir, "set-code-subject.mdx"), "utf8");
+  const problems = setCodeSubjectProblems({ file: "set-code-subject.mdx", body });
+  assert.ok(problems.some((line) => line.includes("4 sentences begin with set code DFT")));
+  const three = "DFT cards are counted.\n\nDFT colors are listed.\n\nDFT removal is separate.\n\nThe fourth sentence does not open on the code.";
+  assert.deepEqual(setCodeSubjectProblems({ file: "three.mdx", body: three }), []);
+  const gated = proseGateProblems({ file: "set-code-subject.mdx", body, oracle });
+  assert.ok(gated.some((line) => line.includes("set code DFT")));
 });

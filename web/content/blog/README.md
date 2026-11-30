@@ -52,7 +52,10 @@ owning" are still folded to one heading, so inserting the set name does not
 dodge it. A guide can be `reviewed: true` only when `web/scripts/review-gates.mjs`
 also passes: Scryfall card names and legality, Comprehensive Rules citations,
 no unsourced ban, price, or best-deck claim, one table built from the data
-file, and at least 1,000 words.
+file, and at least 1,000 words. The same check rejects a number restated in
+near-identical sentences (content-token Jaccard at or above 0.8), camelCase,
+snake_case, glued field names, and file names in the prose, and more than 3
+sentences that open on the same set code.
 
 ## Body
 

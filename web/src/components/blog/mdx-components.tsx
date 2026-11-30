@@ -17,6 +17,22 @@ import type { FormatName } from "@/lib/types";
 
 const FORMATS: FormatName[] = ["standard", "modern", "pioneer", "legacy", "commander"];
 
+/** Pinned Scryfall default-cards bulk. Not the MTGJSON catalog fetch date. */
+export const SCRYFALL_BULK_DATE = "2026-11-01";
+export const SCRYFALL_PRICE_SOURCE = "scryfall-nonfoil";
+
+/** Scryfall-sum prices use SCRYFALL_BULK_DATE. AllPricesToday keeps the MTGJSON fetch date. */
+export function deckPriceCaption(
+  analysis: { total_cost_usd: number; price_source?: string },
+  mtgjsonFetchedAt: string,
+): string {
+  const total = analysis.total_cost_usd.toFixed(2);
+  if (analysis.price_source === SCRYFALL_PRICE_SOURCE) {
+    return `Scryfall nonfoil sum $${total} (pinned bulk ${SCRYFALL_BULK_DATE}).`;
+  }
+  return `Product-printing total $${total} (MTGJSON AllPricesToday, ${mtgjsonFetchedAt || "the catalog fetch"}).`;
+}
+
 function textOf(node: ReactNode): string {
   if (typeof node === "string" || typeof node === "number") return String(node);
   if (Array.isArray(node)) return node.map(textOf).join("");
@@ -83,6 +99,7 @@ export function DeckBlock({
     return <p>Example deck “{id}” is not in the priced catalog.</p>;
   }
   const fetchedAt = catalogFetchedAt();
+  const priceCaption = deckPriceCaption(deck.analysis, fetchedAt);
   const buyUrl = tcgplayerMassEntryUrl(
     [
       ...deck.mainboard,
@@ -97,8 +114,7 @@ export function DeckBlock({
     <section className="deck-block" aria-label={deck.name}>
       <h3 className="deck-block-title">{deck.name}</h3>
       <p className="deck-block-meta">
-        {deck.type}, released {deck.release_date}. Product-printing total ${deck.analysis.total_cost_usd.toFixed(2)}{" "}
-        (MTGJSON AllPricesToday, {fetchedAt || "the catalog fetch"}).
+        {deck.type}, released {deck.release_date}. {priceCaption}
         {deck.analysis.unpriced?.length
           ? ` Priced cards only, ${deck.analysis.unpriced.length} unpriced (${deck.analysis.unpriced.join(", ")}).`
           : ""}

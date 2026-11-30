@@ -435,235 +435,235 @@
     "text": "46",
     "path": "sets.iko.keywords.0.count",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "111",
     "path": "sets.iko.rarity.common",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "3",
     "path": "sets.iko.curve_labels.3",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "52",
     "path": "sets.iko.curve.3",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "30",
     "path": "sets.iko.layouts.mutate",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "10",
     "path": "sets.iko.fixing_spells",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "7",
     "path": "sets.iko.curve_labels.7",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "$132.04",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.price_usd",
     "as": "usd",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "15",
     "path": "sets.iko.fixing_lands",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "57",
     "path": "sets.iko.color.multicolor",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.land_count",
     "as": "int",
-    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. The Scryfall sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
+    "context": "Cycling is on 46 cards. The common count is 111. This page does not split that 46 by rarity. Common and uncommon spells at mana value 3: 52. Mutate is on 30 cards. Companions are on 10 cards. Arcane Maelstrom has 14 draw spells and 7 removal spells. Arcane Maelstrom's nonfoil sum is $132.04. Fixing lands are 15. Multicolor cards are 57. The precon plays 38 lands."
   },
   {
     "text": "180",
     "path": "sets.iko.curve_cards",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "1",
     "path": "sets.iko.per_oracle",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "23",
     "path": "sets.iko.curve.1",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "2",
     "path": "sets.iko.curve_labels.2",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "48",
     "path": "sets.iko.curve.2",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "3",
     "path": "sets.iko.curve_labels.3",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "52",
     "path": "sets.iko.curve.3",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "4",
     "path": "sets.iko.curve.7",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "29",
     "path": "sets.iko.color.colorless",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "5",
     "path": "sets.iko.basics",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "15",
     "path": "sets.iko.fixing_lands",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "6",
     "path": "sets.iko.curve_labels.6",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "9",
     "path": "sets.iko.curve.6",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "7",
     "path": "sets.iko.curve_labels.7",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "33",
     "path": "sets.iko.removal",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "12",
     "path": "sets.iko.removal_commons",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "229",
     "path": "sets.iko.layouts.normal",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "30",
     "path": "sets.iko.layouts.mutate",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "38",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.land_count",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "11",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.ramp_count",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "14",
     "path": "decks.mtgjson-ArcaneMaelstrom_C20.draw_count",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "35",
     "path": "sets.iko.color.red",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "34",
     "path": "sets.iko.color.blue",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "57",
     "path": "sets.iko.color.multicolor",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "0",
     "path": "sets.iko.modal_uncommon_spells",
     "as": "int",
-    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. Removal on the sheet is 33 cards, and 12 of those are commons. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
+    "context": "Common and uncommon spells total 180. Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4. The sheet's removal total is 33, including 12 commons among those cards. The ordinary layout is 229 cards. The mutate layout is 30. Arcane Maelstrom plays 38 lands, ramps with 11, draws with 14, and removes with 7. White is 35. Blue is 34. Black is 34. Red is 35. Green is 35. Multicolor is 57. Colorless is 29. Basics are 5. Outside-booster cards are 0. Fight is on 5 cards. Cycling is larger than mutate, and both counts come from the keyword list."
   },
   {
     "text": "46",
     "path": "sets.iko.keywords.0.count",
     "as": "int",
-    "context": "- Leading with mutate. Cycling is on 46 cards. Mutate is on 30."
+    "context": "- Leading with mutate. The cycling keyword total is 46. Mutate is on 30."
   },
   {
     "text": "30",
     "path": "sets.iko.layouts.mutate",
     "as": "int",
-    "context": "- Leading with mutate. Cycling is on 46 cards. Mutate is on 30."
+    "context": "- Leading with mutate. The cycling keyword total is 46. Mutate is on 30."
   },
   {
     "text": "10",
@@ -711,13 +711,13 @@
     "text": "111",
     "path": "sets.iko.rarity.common",
     "as": "int",
-    "context": "Alternate printings that share an oracle id are collapsed, and the remaining commons are 111. Cycling is a separate count, 46 cards across the whole census. This page does not split that 46 by rarity."
+    "context": "Alternate printings that share an oracle id are collapsed, and the remaining commons are 111. Cycling is a separate count, 46 cards across the whole census. Rarity is not broken out for that 46."
   },
   {
     "text": "46",
     "path": "sets.iko.keywords.0.count",
     "as": "int",
-    "context": "Alternate printings that share an oracle id are collapsed, and the remaining commons are 111. Cycling is a separate count, 46 cards across the whole census. This page does not split that 46 by rarity."
+    "context": "Alternate printings that share an oracle id are collapsed, and the remaining commons are 111. Cycling is a separate count, 46 cards across the whole census. Rarity is not broken out for that 46."
   },
   {
     "text": "$132.04",

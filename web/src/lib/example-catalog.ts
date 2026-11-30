@@ -21,6 +21,8 @@ export type CatalogDeck = {
     total_cost_usd: number;
     top3_share: number | null;
     unpriced: string[];
+    /** Set when the total is a Scryfall nonfoil sum, not AllPricesToday. */
+    price_source?: string;
     goldfish: Goldfish;
   };
 };

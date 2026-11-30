@@ -135,31 +135,31 @@
     "text": "8",
     "path": "sets.afr.keywords.2.count",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. The fixing-land column is 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "33",
     "path": "sets.afr.keywords.0.count",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. The fixing-land column is 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "21",
     "path": "sets.afr.fixing",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. The fixing-land column is 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "1",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. The fixing-land column is 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "20",
     "path": "sets.afr.rarity.mythic",
     "as": "int",
-    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. Fixing lands are 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
+    "context": "The class row is a layout, so it is not inside the venture keyword count. No class in this set ventures, so the rows do not overlap. Pack tactics at 8 is a small creature mechanic next to venture at 33. Treasure is on 21 cards. The fixing-land column is 1. A drafter who waits for a dual land is waiting on a column that barely exists. Fixing spells, 20 of them, are how this sheet makes extra colors when it does."
   },
   {
     "text": "261",
@@ -447,49 +447,49 @@
     "text": "43",
     "path": "sets.afr.color.red",
     "as": "int",
-    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. 249 is the ordinary-layout total, not the class row. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "24",
     "path": "sets.afr.removal",
     "as": "int",
-    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. 249 is the ordinary-layout total, not the class row. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "22",
     "path": "sets.afr.color.colorless",
     "as": "int",
-    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. 249 is the ordinary-layout total, not the class row. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "249",
     "path": "sets.afr.layouts.normal",
     "as": "int",
-    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. 249 is the ordinary-layout total, not the class row. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "15",
     "path": "sets.afr.removal_commons",
     "as": "int",
-    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. 249 is the ordinary-layout total, not the class row. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "8",
     "path": "sets.afr.keywords.2.count",
     "as": "int",
-    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. 249 is the ordinary-layout total, not the class row. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "9",
     "path": "sets.afr.curve.6",
     "as": "int",
-    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. 249 is the ordinary-layout total, not the class row. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "5",
     "path": "sets.afr.basics",
     "as": "int",
-    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. The ordinary layout is 249 cards. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
+    "context": "White, blue, black, red, and green are each 43. Multicolor is 24. Colorless is 22. 249 is the ordinary-layout total, not the class row. Removal on the sheet is 24 cards, and 15 of those are commons. Aura of Courage ramps with 8 and removes with 9. Basics are 5."
   },
   {
     "text": "12",

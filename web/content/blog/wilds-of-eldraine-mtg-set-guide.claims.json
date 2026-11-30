@@ -369,73 +369,73 @@
     "text": "2",
     "path": "sets.woe.curve_labels.2",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "52",
     "path": "sets.woe.curve.2",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "3",
     "path": "sets.woe.curve_labels.3",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "49",
     "path": "sets.woe.curve.3",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "7",
     "path": "sets.woe.fixing_lands",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "1",
     "path": "sets.woe.curve.7",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "34",
     "path": "sets.woe.keywords.0.count",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "31",
     "path": "sets.woe.removal",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "20",
     "path": "sets.woe.rarity.mythic",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "18",
     "path": "sets.woe.keywords.2.count",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "5",
     "path": "sets.woe.basics",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "39",
     "path": "decks.mtgjson-VirtueAndValor_WOC.land_count",
     "as": "int",
-    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food is on 18 cards. Virtue and Valor has 5 ramp cards and 39 lands."
+    "context": "Common and uncommon spells at mana value 2: 52. At mana value 3: 49. At mana value 7: 1. Role tokens are on 34 cards. Removal is on 31 cards. Bargain is on 20 cards. Paying it is a choice. If you pay, you sacrifice an artifact, enchantment, or token. If you do not pay, you still cast the spell. Food's keyword total is 18. Virtue and Valor has 5 ramp cards and 39 lands."
   },
   {
     "text": "50",
