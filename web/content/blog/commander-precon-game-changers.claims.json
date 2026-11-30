@@ -135,25 +135,25 @@
     "text": "53",
     "path": "summary.game_changer_list_size",
     "as": "int",
-    "context": "In Magic: The Gathering (MTG), a Game Changer is a legal Commander card that pushes a deck up a bracket when the table is using that vocabulary. The names on this page are not a remembered announcement. They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field. The file holds 53 names. 11 of them appear in the 174 unique precon lists. 18 of those lists include a flagged card. Anthology reprints are not counted as another copy of the same cards."
+    "context": "In Magic: The Gathering (MTG), a Game Changer is a legal Commander card that pushes a deck up a bracket when the table is using that vocabulary. The names on this page are not a remembered announcement. They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field. The list holds 53 names. 11 of them appear in the 174 unique precon lists. 18 of those lists include a flagged card. Anthology reprints are not counted as another copy of the same cards."
   },
   {
     "text": "11",
     "path": "summary.game_changers_found_in_precons",
     "as": "int",
-    "context": "In Magic: The Gathering (MTG), a Game Changer is a legal Commander card that pushes a deck up a bracket when the table is using that vocabulary. The names on this page are not a remembered announcement. They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field. The file holds 53 names. 11 of them appear in the 174 unique precon lists. 18 of those lists include a flagged card. Anthology reprints are not counted as another copy of the same cards."
+    "context": "In Magic: The Gathering (MTG), a Game Changer is a legal Commander card that pushes a deck up a bracket when the table is using that vocabulary. The names on this page are not a remembered announcement. They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field. The list holds 53 names. 11 of them appear in the 174 unique precon lists. 18 of those lists include a flagged card. Anthology reprints are not counted as another copy of the same cards."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "In Magic: The Gathering (MTG), a Game Changer is a legal Commander card that pushes a deck up a bracket when the table is using that vocabulary. The names on this page are not a remembered announcement. They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field. The file holds 53 names. 11 of them appear in the 174 unique precon lists. 18 of those lists include a flagged card. Anthology reprints are not counted as another copy of the same cards."
+    "context": "In Magic: The Gathering (MTG), a Game Changer is a legal Commander card that pushes a deck up a bracket when the table is using that vocabulary. The names on this page are not a remembered announcement. They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field. The list holds 53 names. 11 of them appear in the 174 unique precon lists. 18 of those lists include a flagged card. Anthology reprints are not counted as another copy of the same cards."
   },
   {
     "text": "18",
     "path": "summary.precons_with_a_game_changer",
     "as": "int",
-    "context": "In Magic: The Gathering (MTG), a Game Changer is a legal Commander card that pushes a deck up a bracket when the table is using that vocabulary. The names on this page are not a remembered announcement. They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field. The file holds 53 names. 11 of them appear in the 174 unique precon lists. 18 of those lists include a flagged card. Anthology reprints are not counted as another copy of the same cards."
+    "context": "In Magic: The Gathering (MTG), a Game Changer is a legal Commander card that pushes a deck up a bracket when the table is using that vocabulary. The names on this page are not a remembered announcement. They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field. The list holds 53 names. 11 of them appear in the 174 unique precon lists. 18 of those lists include a flagged card. Anthology reprints are not counted as another copy of the same cards."
   },
   {
     "text": "154",

@@ -147,31 +147,31 @@
     "text": "45",
     "path": "sets.lci.color.green",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. Double-faced cards account for that 35. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "41",
     "path": "sets.lci.color.colorless",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. Double-faced cards account for that 35. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "26",
     "path": "sets.lci.color.multicolor",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. Double-faced cards account for that 35. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "35",
     "path": "sets.lci.layouts.transform",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. Double-faced cards account for that 35. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "1",
     "path": "sets.lci.per_oracle",
     "as": "int",
-    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. Double-faced cards account for that 35. An adventure layout shows up on 1 card."
+    "context": "Green is 45, the largest color. Colorless is 41, smaller than each mono color. Multicolor is 26. The transform layout covers 35 cards. An adventure layout shows up on 1 card."
   },
   {
     "text": "1",

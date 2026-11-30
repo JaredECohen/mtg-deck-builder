@@ -402,6 +402,10 @@ export function claimProblems({ file, body, claims, facts }) {
     }
     texts.push(claim.text);
   }
+  // A paragraph can contain the digits of a claim inside a different number
+  // ("6" inside "265"). The claim's own number has to stand in one sentence
+  // of the context it binds to.
+  for (const problem of claimSentenceProblems(claims)) problems.push(`${file}: ${problem}`);
   const names = factNames(facts, null);
   for (const occurrence of literalOccurrences(body, names)) {
     const known = texts.includes(occurrence.text);
@@ -412,6 +416,26 @@ export function claimProblems({ file, body, claims, facts }) {
     if (!occurrenceBound(occurrence, claims, names)) {
       problems.push(`${file}: ${occurrence.text} is not bound to the claim for its subject and metric`);
     }
+  }
+  return problems;
+}
+
+function claimSentences(context) {
+  return String(context)
+    .split(/\n+|(?<=[.!?])\s+/)
+    .map((sentence) => sentence.replace(/\s+/g, " ").trim())
+    .filter(Boolean);
+}
+
+/** The claim's number has to occur in a sentence of its context, not only as digits inside a longer number. */
+export function claimSentenceProblems(claims) {
+  const problems = [];
+  for (const claim of claims ?? []) {
+    const text = claim?.text;
+    const context = claim?.context;
+    if (!text || !context) continue;
+    if (claimSentences(context).some((sentence) => claimAppears(sentence, text))) continue;
+    problems.push(`claim ${text} (${claim.path ?? "no path"}) is not in the sentence it binds to`);
   }
   return problems;
 }

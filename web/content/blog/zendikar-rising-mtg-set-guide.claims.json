@@ -273,31 +273,31 @@
     "text": "265",
     "path": "sets.znr.cards",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
   },
   {
     "text": "44",
     "path": "sets.znr.color.red",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
   },
   {
     "text": "43",
     "path": "sets.znr.color.green",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
   },
   {
     "text": "23",
     "path": "sets.znr.color.colorless",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
   },
   {
     "text": "6",
     "path": "sets.znr.modal_both_land",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
   },
   {
     "text": "38",
@@ -639,19 +639,19 @@
     "text": "23",
     "path": "sets.znr.color.colorless",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
   },
   {
     "text": "44",
     "path": "sets.znr.color.red",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
   },
   {
     "text": "43",
     "path": "sets.znr.color.green",
     "as": "int",
-    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. Those both-faced modal lands are colorless on this sheet."
+    "context": "Color on the 265 is white 44, blue 44, black 44, red 44, green 43, multicolor 23, and colorless 23. White, blue, black, and red are tied at 44. Green is 43. Colorless is 23, the same size as multicolor. The 6 modal cards that are lands on both faces are colorless."
   },
   {
     "text": "$30.35",

@@ -408,6 +408,36 @@ test("outline similarity keeps shared headings, so look-alike skeletons fail", (
   assert.ok(sameShape.some((line) => line.includes("outline")));
 });
 
+test("a claim number hidden inside a longer number is not in its sentence", () => {
+  const facts = { sets: { znr: { cards: 265, modal_both_land: 6 } } };
+  const body = "Color on the 265 is white. The 6 modal cards that are lands on both faces are colorless.";
+  const orphan = claimProblems({
+    file: "orphan.mdx",
+    body,
+    claims: [
+      { text: "265", path: "sets.znr.cards", as: "int", context: "Color on the 265 is white." },
+      { text: "6", path: "sets.znr.modal_both_land", as: "int", context: "Color on the 265 is white." },
+    ],
+    facts,
+  });
+  assert.ok(orphan.some((line) => line.includes("sets.znr.modal_both_land") && line.includes("sentence")));
+  const bound = claimProblems({
+    file: "bound.mdx",
+    body,
+    claims: [
+      { text: "265", path: "sets.znr.cards", as: "int", context: "Color on the 265 is white." },
+      {
+        text: "6",
+        path: "sets.znr.modal_both_land",
+        as: "int",
+        context: "The 6 modal cards that are lands on both faces are colorless.",
+      },
+    ],
+    facts,
+  });
+  assert.deepEqual(bound, []);
+});
+
 test("an unsourced legacy price fails against the example catalog", () => {
   const problems = legacyClaimProblems({
     file: "legacy.mdx",
