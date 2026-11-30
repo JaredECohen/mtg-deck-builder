@@ -231,7 +231,13 @@
     "text": "5",
     "path": "sets.fdn.keyword_counts.Morbid",
     "as": "int",
-    "context": "Morbid and threshold are smaller ability words, each on 5 cards."
+    "context": "Morbid is on 5 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.fdn.keyword_counts.Threshold",
+    "as": "int",
+    "context": "Threshold is on 5 cards."
   },
   {
     "text": "4",
@@ -411,19 +417,19 @@
     "text": "9",
     "path": "sets.fdn.keyword_counts.Raid",
     "as": "int",
-    "context": "The counts are 9, 6, and 6."
+    "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
   },
   {
     "text": "6",
     "path": "sets.fdn.keyword_counts.Flashback",
     "as": "int",
-    "context": "The counts are 9, 6, and 6."
+    "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
   },
   {
     "text": "6",
     "path": "sets.fdn.keyword_counts.Landfall",
     "as": "int",
-    "context": "The counts are 9, 6, and 6."
+    "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
   },
   {
     "text": "7",
@@ -478,5 +484,11 @@
     "path": "sets.fdn.cards",
     "as": "int",
     "context": "Basics are counted and then kept out of the 271."
+  },
+  {
+    "text": "6",
+    "path": "sets.fdn.keyword_counts.Landfall",
+    "as": "int",
+    "context": "Adding raid, flashback, and landfall into a shared mechanic. The counts are 9 raid, 6 flashback, and 6 landfall."
   }
 ]

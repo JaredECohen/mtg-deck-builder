@@ -67,15 +67,15 @@
   },
   {
     "text": "5",
-    "path": "sets.woe.basics",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.ramp_count",
     "as": "int",
-    "context": "The median ramp count is 10, and this list has 5."
+    "context": "The median ramp count is 10, and this list has 5 ramp cards."
   },
   {
     "text": "10",
-    "path": "decks.mtgjson-VirtueAndValor_WOC.draw_count",
+    "path": "summary.ramp.median",
     "as": "int",
-    "context": "The median ramp count is 10, and this list has 5."
+    "context": "The median ramp count is 10, and this list has 5 ramp cards."
   },
   {
     "text": "10",
@@ -283,7 +283,7 @@
   },
   {
     "text": "7",
-    "path": "sets.woe.fixing_lands",
+    "path": "sets.woe.curve_labels.7",
     "as": "int",
     "context": "A 7-drop shows up once in the common and uncommon spells."
   },
@@ -379,7 +379,7 @@
   },
   {
     "text": "10",
-    "path": "decks.mtgjson-VirtueAndValor_WOC.draw_count",
+    "path": "summary.ramp.median",
     "as": "int",
     "context": "The census median is 10 ramp and 38 lands."
   },
@@ -415,15 +415,15 @@
   },
   {
     "text": "5",
-    "path": "sets.woe.basics",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.ramp_count",
     "as": "int",
-    "context": "The published 5 is what Wizards put in the box, scored by the same ramp rule as all 174 unique precons."
+    "context": "The published 5 ramp cards are what Wizards put in the box, scored by the same ramp rule as all 174 unique precons."
   },
   {
     "text": "174",
     "path": "summary.commander_precons",
     "as": "int",
-    "context": "The published 5 is what Wizards put in the box, scored by the same ramp rule as all 174 unique precons."
+    "context": "The published 5 ramp cards are what Wizards put in the box, scored by the same ramp rule as all 174 unique precons."
   },
   {
     "text": "2",
@@ -519,13 +519,13 @@
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "The median is 10."
+    "context": "Its 5 ramp cards sit under the median ramp count of 10."
   },
   {
     "text": "5",
-    "path": "sets.woe.basics",
+    "path": "decks.mtgjson-VirtueAndValor_WOC.ramp_count",
     "as": "int",
-    "context": "This list has 5."
+    "context": "Its 5 ramp cards sit under the median ramp count of 10."
   },
   {
     "text": "$89.78",

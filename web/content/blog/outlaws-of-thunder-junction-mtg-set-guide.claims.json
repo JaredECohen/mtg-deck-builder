@@ -291,7 +291,7 @@
     "text": "2",
     "path": "sets.otj.keyword_counts.Crew",
     "as": "int",
-    "context": "Crew, a different keyword from saddle, is on 2 cards."
+    "context": "Crew is on 2 cards."
   },
   {
     "text": "19",
@@ -315,19 +315,19 @@
     "text": "37",
     "path": "sets.otj.keyword_counts.Plot",
     "as": "int",
-    "context": "The counts are 37, 21, and 17."
+    "context": "The counts are 37 plot, 21 spree, and 17 saddle."
   },
   {
     "text": "21",
     "path": "sets.otj.keyword_counts.Spree",
     "as": "int",
-    "context": "The counts are 37, 21, and 17."
+    "context": "The counts are 37 plot, 21 spree, and 17 saddle."
   },
   {
     "text": "17",
     "path": "sets.otj.keyword_counts.Saddle",
     "as": "int",
-    "context": "The counts are 37, 21, and 17."
+    "context": "The counts are 37 plot, 21 spree, and 17 saddle."
   },
   {
     "text": "271",

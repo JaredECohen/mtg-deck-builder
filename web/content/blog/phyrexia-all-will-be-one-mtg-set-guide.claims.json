@@ -84,12 +84,6 @@
     "context": "For Mirrodin! is on 10."
   },
   {
-    "text": "10",
-    "path": "sets.one.keyword_counts.For Mirrodin!",
-    "as": "int",
-    "context": "The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence."
-  },
-  {
     "text": "5",
     "path": "sets.one.keyword_counts.Compleated",
     "as": "int",
@@ -109,7 +103,7 @@
   },
   {
     "text": "39",
-    "path": "sets.one.color.red",
+    "path": "sets.one.color_each_mono",
     "as": "int",
     "context": "## Each mono color is 39"
   },
@@ -265,7 +259,7 @@
   },
   {
     "text": "2",
-    "path": "sets.one.curve.7",
+    "path": "sets.one.curve_labels.2",
     "as": "int",
     "context": "The curve peaks at 2, with 50 spells, then 42 at 3."
   },
@@ -295,7 +289,7 @@
   },
   {
     "text": "7",
-    "path": "sets.one.fixing_spells",
+    "path": "sets.one.curve_labels.7",
     "as": "int",
     "context": "The 7 column is 2 spells."
   },
@@ -421,7 +415,7 @@
   },
   {
     "text": "7",
-    "path": "sets.one.fixing_spells",
+    "path": "summary.removal.median",
     "as": "int",
     "context": "Removal at 5 is under the median of 7."
   },
@@ -493,7 +487,7 @@
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
     "as": "int",
     "context": "Rebellion Rising's 5 removal cards are not the sheet's 35 removal cards."
   },
@@ -637,7 +631,7 @@
   },
   {
     "text": "39",
-    "path": "sets.one.color.red",
+    "path": "sets.one.color_each_mono",
     "as": "int",
     "context": "Each mono color is 39."
   },
@@ -655,7 +649,7 @@
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
     "as": "int",
     "context": "- Treating Rebellion Rising's 5 removal cards as the sheet's removal."
   },
@@ -691,7 +685,7 @@
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "decks.mtgjson-RebellionRising_ONC.removal_count",
     "as": "int",
     "context": "### Where is the 5 removal measured?"
   },
@@ -721,7 +715,7 @@
   },
   {
     "text": "5",
-    "path": "sets.one.basics",
+    "path": "sets.one.outside_booster",
     "as": "int",
     "context": "Another 5 paper cards in the set code never received a booster printing and stay in the outside-booster count."
   },

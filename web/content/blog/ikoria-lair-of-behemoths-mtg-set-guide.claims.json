@@ -145,7 +145,7 @@
   },
   {
     "text": "10",
-    "path": "sets.iko.fixing_spells",
+    "path": "sets.iko.keyword_counts.Companion",
     "as": "int",
     "context": "Companions are a 10-card list, small enough to name as a cycle rather than as the format."
   },
@@ -529,7 +529,7 @@
   },
   {
     "text": "10",
-    "path": "sets.iko.fixing_spells",
+    "path": "sets.iko.keyword_counts.Companion",
     "as": "int",
     "context": "Companions are on 10 cards."
   },
@@ -619,7 +619,7 @@
   },
   {
     "text": "29",
-    "path": "sets.iko.color.colorless",
+    "path": "sets.iko.curve.4",
     "as": "int",
     "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
@@ -643,7 +643,7 @@
   },
   {
     "text": "15",
-    "path": "sets.iko.fixing_lands",
+    "path": "sets.iko.curve.5",
     "as": "int",
     "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
   },
@@ -715,7 +715,7 @@
   },
   {
     "text": "35",
-    "path": "sets.iko.color.red",
+    "path": "sets.iko.color.white",
     "as": "int",
     "context": "White is 35."
   },
@@ -727,7 +727,7 @@
   },
   {
     "text": "35",
-    "path": "sets.iko.color.red",
+    "path": "sets.iko.color.green",
     "as": "int",
     "context": "Green is 35."
   },
@@ -739,7 +739,7 @@
   },
   {
     "text": "34",
-    "path": "sets.iko.color.blue",
+    "path": "sets.iko.color.black",
     "as": "int",
     "context": "Black is 34."
   },
@@ -769,7 +769,7 @@
   },
   {
     "text": "10",
-    "path": "sets.iko.fixing_spells",
+    "path": "sets.iko.keyword_counts.Companion",
     "as": "int",
     "context": "- Treating the 10 companions as the format."
   },
@@ -787,9 +787,9 @@
   },
   {
     "text": "7",
-    "path": "sets.iko.curve_labels.7",
+    "path": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
     "as": "int",
-    "context": "It has 7, which is the median, not a sparse box."
+    "context": "It has 7 removal cards, which is the median, not a sparse box."
   },
   {
     "text": "30",
@@ -853,7 +853,7 @@
   },
   {
     "text": "0",
-    "path": "sets.iko.curve.0",
+    "path": "sets.iko.outside_booster",
     "as": "int",
     "context": "Outside-booster cards besides that are 0."
   }

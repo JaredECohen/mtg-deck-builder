@@ -97,7 +97,7 @@
   },
   {
     "text": "7",
-    "path": "sets.mkm.curve.7",
+    "path": "summary.removal.median",
     "as": "int",
     "context": "The precon median for draw is 10 and the median for removal is 7, from the [precon census](/blog/precon-lands-ramp-draw)."
   },
@@ -349,7 +349,7 @@
   },
   {
     "text": "29",
-    "path": "sets.mkm.removal",
+    "path": "sets.mkm.curve.3",
     "as": "int",
     "context": "Mana value 3 drops to 29, level with mana value 1."
   },
@@ -357,7 +357,7 @@
     "text": "29",
     "path": "sets.mkm.removal",
     "as": "int",
-    "context": "Removal on the full 271 is 29 cards."
+    "context": "Removal on the census of 271 is 29 cards."
   },
   {
     "text": "1",
@@ -379,7 +379,7 @@
   },
   {
     "text": "5",
-    "path": "sets.mkm.basics",
+    "path": "sets.mkm.curve_labels.5",
     "as": "int",
     "context": "Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells."
   },
@@ -405,7 +405,7 @@
     "text": "271",
     "path": "sets.mkm.cards",
     "as": "int",
-    "context": "Removal on the full 271 is 29 cards."
+    "context": "Removal on the census of 271 is 29 cards."
   },
   {
     "text": "11",
@@ -433,7 +433,7 @@
   },
   {
     "text": "20",
-    "path": "sets.mkm.rarity.mythic",
+    "path": "sets.mkm.keyword_counts.Collect evidence",
     "as": "int",
     "context": "The collect-evidence keyword total is 20."
   },
@@ -451,7 +451,7 @@
   },
   {
     "text": "5",
-    "path": "sets.mkm.basics",
+    "path": "sets.mkm.layouts.split",
     "as": "int",
     "context": "Split cards are 5."
   },
@@ -493,7 +493,7 @@
   },
   {
     "text": "37",
-    "path": "sets.mkm.color.red",
+    "path": "decks.mtgjson-RevenantRecon_MKC.land_count",
     "as": "int",
     "context": "Lands at 37 sit next to the land median of 38."
   },
@@ -553,19 +553,19 @@
   },
   {
     "text": "13",
-    "path": "sets.mkm.fixing_lands",
+    "path": "decks.mtgjson-RevenantRecon_MKC.draw_count",
     "as": "int",
     "context": "The 13 draw count is the mainboard under the census rule."
   },
   {
     "text": "13",
-    "path": "sets.mkm.fixing_lands",
+    "path": "decks.mtgjson-RevenantRecon_MKC.draw_count",
     "as": "int",
     "context": "A \"whenever you draw\" trigger is not inside that 13."
   },
   {
     "text": "13",
-    "path": "sets.mkm.fixing_lands",
+    "path": "decks.mtgjson-RevenantRecon_MKC.draw_count",
     "as": "int",
     "context": "If the box feels like it draws more than 13, some of that feeling is triggers the rule refuses to count."
   },
@@ -637,19 +637,19 @@
   },
   {
     "text": "36",
-    "path": "sets.mkm.color.white",
+    "path": "sets.mkm.color.black",
     "as": "int",
     "context": "Black is 36."
   },
   {
     "text": "36",
-    "path": "sets.mkm.color.white",
+    "path": "sets.mkm.color.green",
     "as": "int",
     "context": "Green is 36."
   },
   {
     "text": "37",
-    "path": "sets.mkm.color.red",
+    "path": "sets.mkm.color.blue",
     "as": "int",
     "context": "Blue is 37."
   },
@@ -703,15 +703,15 @@
   },
   {
     "text": "5",
-    "path": "sets.mkm.basics",
+    "path": "decks.mtgjson-RevenantRecon_MKC.removal_count",
     "as": "int",
     "context": "- Reading 5 removal on Revenant Recon as the sheet's removal."
   },
   {
     "text": "5",
-    "path": "sets.mkm.basics",
+    "path": "decks.mtgjson-RevenantRecon_MKC.removal_count",
     "as": "int",
-    "context": "The precon has 5."
+    "context": "The precon has 5 removal cards."
   },
   {
     "text": "29",

@@ -19,7 +19,7 @@
   },
   {
     "text": "0",
-    "path": "sets.clb.modal_uncommon_spells",
+    "path": "sets.clb.basics",
     "as": "int",
     "context": "Basics are absent from the booster pile: that count is 0."
   },
@@ -361,7 +361,7 @@
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
     "context": "The background keyword is on 28."
   },
@@ -397,7 +397,7 @@
   },
   {
     "text": "0",
-    "path": "sets.clb.modal_both_land",
+    "path": "sets.clb.basics",
     "as": "int",
     "context": "Booster basics are 0."
   },
@@ -523,7 +523,7 @@
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
     "context": "A background can add a color to a legend without putting that legend in the multicolor bucket, which is 33 cards, while the background keyword is on 28."
   },
@@ -583,7 +583,7 @@
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
     "context": "Backgrounds are on 28."
   },
@@ -613,7 +613,7 @@
   },
   {
     "text": "28",
-    "path": "sets.clb.removal",
+    "path": "sets.clb.keyword_counts.Choose a background",
     "as": "int",
     "context": "The background keyword is on 28 cards."
   },

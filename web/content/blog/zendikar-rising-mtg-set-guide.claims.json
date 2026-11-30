@@ -337,7 +337,7 @@
   },
   {
     "text": "0",
-    "path": "sets.znr.curve.0",
+    "path": "sets.znr.outside_booster",
     "as": "int",
     "context": "The outside-booster count for this set code is 0, so the 265 plus the 5 basics are the English paper cards once promos and tokens are gone."
   },
@@ -403,7 +403,7 @@
   },
   {
     "text": "7",
-    "path": "sets.znr.curve_labels.7",
+    "path": "decks.mtgjson-SneakAttack_ZNC.ramp_count",
     "as": "int",
     "context": "Ramp is half the land deck's 14, at 7."
   },
@@ -427,7 +427,7 @@
   },
   {
     "text": "5",
-    "path": "sets.znr.basics",
+    "path": "decks.mtgjson-SneakAttack_ZNC.removal_count",
     "as": "int",
     "context": "Removal is 5 against 8."
   },
@@ -457,13 +457,13 @@
   },
   {
     "text": "38",
-    "path": "sets.znr.keyword_counts.Kicker",
+    "path": "summary.lands.median",
     "as": "int",
     "context": "The land median across unique precons is 38, from the [precon census](/blog/precon-lands-ramp-draw)."
   },
   {
     "text": "38",
-    "path": "sets.znr.keyword_counts.Kicker",
+    "path": "decks.mtgjson-SneakAttack_ZNC.land_count",
     "as": "int",
     "context": "Sneak Attack is at 38."
   },
@@ -541,7 +541,7 @@
   },
   {
     "text": "27",
-    "path": "sets.znr.removal",
+    "path": "sets.znr.curve.1",
     "as": "int",
     "context": "Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1."
   },
@@ -583,7 +583,7 @@
   },
   {
     "text": "20",
-    "path": "sets.znr.modal_uncommon_spells",
+    "path": "sets.znr.curve.4",
     "as": "int",
     "context": "Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1."
   },
@@ -619,7 +619,7 @@
   },
   {
     "text": "8",
-    "path": "sets.znr.fixing_lands",
+    "path": "sets.znr.curve.6",
     "as": "int",
     "context": "Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1."
   },
@@ -717,13 +717,13 @@
     "text": "25",
     "path": "sets.znr.keyword_counts.Landfall",
     "as": "int",
-    "context": "The counts are 25 and 38."
+    "context": "The counts are 25 landfall and 38 kicker."
   },
   {
     "text": "38",
     "path": "sets.znr.keyword_counts.Kicker",
     "as": "int",
-    "context": "The counts are 25 and 38."
+    "context": "The counts are 25 landfall and 38 kicker."
   },
   {
     "text": "$30.35",

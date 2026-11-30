@@ -195,7 +195,7 @@
     "text": "15",
     "path": "sets.afr.removal_commons",
     "as": "int",
-    "context": "Dragon's Fire is among the 15."
+    "context": "Dragon's Fire is among the 15 common removal spells."
   },
   {
     "text": "1",
@@ -349,7 +349,7 @@
   },
   {
     "text": "43",
-    "path": "sets.afr.color.red",
+    "path": "sets.afr.color_each_mono",
     "as": "int",
     "context": "Each mono color is 43."
   },
@@ -451,7 +451,7 @@
   },
   {
     "text": "15",
-    "path": "sets.afr.removal_commons",
+    "path": "decks.mtgjson-AuraOfCourage_AFC.draw_count",
     "as": "int",
     "context": "The published draw count, 15, is what the census found on the mainboard."
   },
@@ -535,7 +535,7 @@
   },
   {
     "text": "24",
-    "path": "sets.afr.removal",
+    "path": "sets.afr.color.multicolor",
     "as": "int",
     "context": "Multicolor is 24."
   },
@@ -649,7 +649,7 @@
   },
   {
     "text": "0",
-    "path": "sets.afr.curve.0",
+    "path": "sets.afr.outside_booster",
     "as": "int",
     "context": "The outside-booster count for this set code is 0."
   },

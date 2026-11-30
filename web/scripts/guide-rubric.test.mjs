@@ -454,3 +454,15 @@ test("a Comprehensive Rules number after rule is not a census literal, and a bar
   assert.equal(extractLiterals("The sheet lists 701.10 as a count.").counts.includes("701.10"), true);
   assert.equal(extractLiterals("Double (rule 701.10) is on 7 cards.").counts.includes("7"), true);
 });
+
+test("an ISO date is not a census literal", () => {
+  const found = extractLiterals("The Commander decks from 2023-02-10 are Rebellion Rising and Corrupting Influence.");
+  assert.deepEqual(found.counts, []);
+  const problems = claimProblems({
+    file: "date.mdx",
+    body: "The census is 261 cards. The Commander decks from 2023-02-10 are Rebellion Rising.",
+    claims: [{ text: "261", path: "sets.one.cards", as: "int", context: "The census is 261 cards." }],
+    facts: { sets: { one: { cards: 261 } } },
+  });
+  assert.ok(!problems.some((line) => /\b(2023|02|10)\b/.test(line)));
+});

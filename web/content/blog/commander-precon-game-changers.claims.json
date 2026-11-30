@@ -141,12 +141,6 @@
     "text": "11",
     "path": "summary.game_changers_found_in_precons",
     "as": "int",
-    "context": "They are the cards Scryfall marks as Game Changers on the oracle bulk of 2026-11-01, and the build refuses to run if the committed Game Changer list disagrees with that field."
-  },
-  {
-    "text": "11",
-    "path": "summary.game_changers_found_in_precons",
-    "as": "int",
     "context": "11 of them appear in the 174 unique precon lists."
   },
   {

@@ -333,13 +333,13 @@
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "The median is 10."
+    "context": "The median ramp count is 10."
   },
   {
     "text": "27",
     "path": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
     "as": "int",
-    "context": "This list has 27."
+    "context": "Its 27 ramp cards are not the median ramp count of 10."
   },
   {
     "text": "261",

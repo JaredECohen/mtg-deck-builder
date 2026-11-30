@@ -321,13 +321,13 @@
     "text": "10",
     "path": "summary.ramp.median",
     "as": "int",
-    "context": "The median is 10."
+    "context": "Its 16 ramp cards sit above the median ramp count of 10."
   },
   {
     "text": "16",
     "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
     "as": "int",
-    "context": "This list has 16."
+    "context": "Its 16 ramp cards sit above the median ramp count of 10."
   },
   {
     "text": "$142.67",
