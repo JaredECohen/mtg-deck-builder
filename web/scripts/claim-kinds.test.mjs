@@ -178,6 +178,42 @@ test("the ten round-two probes fail on the wrong fact and pass on the right one"
   }
 });
 
+const readablePatterns = [
+  ["draws N", "Spirits draws 4 and removes 0.", "4", "decks.mtgjson-AzoriusSpirits_Q06.draw_count", "decks.mtgjson-AzoriusSpirits_Q06.removal_count"],
+  ["removes N", "Spirits draws 4 and removes 0.", "0", "decks.mtgjson-AzoriusSpirits_Q06.removal_count", "decks.mtgjson-AzoriusSpirits_Q06.draw_count"],
+  ["ramps N", "Lotus Field Combo ramps 4, draws 8, and removes 0.", "4", "decks.mtgjson-LotusFieldCombo_Q06.ramp_count", "decks.mtgjson-LotusFieldCombo_Q06.draw_count"],
+  ["plays N", "Gruul Stompy plays 25.", "25", "decks.mtgjson-GruulStompy_Q08.land_count", "decks.mtgjson-GruulStompy_Q08.ramp_count"],
+  ["Classes are N", "Classes are the other 12.", "12", "sets.afr.layouts.class", "sets.afr.cards"],
+  ["Omens are N", "Omens are 13 cards.", "13", "sets.tdm.layouts.adventure", "sets.tdm.cards"],
+  ["Commons account for N", "Commons account for 11 of them.", "11", "sets.mkm.removal_commons", "sets.mkm.rarity.common"],
+  ["N at mana value M", "The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4.", "57", "sets.znr.curve.2", "sets.znr.curve.3"],
+  ["modal double-faced", "36 of them are modal double-faced.", "36", "sets.znr.layouts.modal_dfc", "sets.znr.modal_both_land"],
+  ["top mana-value bucket", "Izzet Phoenix has 23 draw cards, mostly cantrips, and it still has 4 cards in the top mana-value bucket.", "4", "decks.mtgjson-IzzetPhoenix_Q08.mana_curve.7.card_count", "decks.mtgjson-IzzetPhoenix_Q08.draw_count"],
+  ["median of N", "Draw, at 9, is the column that does not match the median of 10.", "10", "summary.draw.median", "summary.ramp.median"],
+  ["The median is N", "The median is 7.", "7", "summary.removal.median", "summary.lands.min"],
+  ["the draw count is N", "The draw count is 4, all Light Up the Stage, and ramp is 0.", "4", "decks.mtgjson-MonoRedBurn_Q06.draw_count", "decks.mtgjson-MonoRedBurn_Q06.ramp_count"],
+  ["draw count of N", "The draw count of 1 is that list, counted once.", "1", "summary.draw.lowest.0.value", "summary.draw.median"],
+];
+
+test("a nearby count word names the fact, and the wrong fact fails", () => {
+  for (const [name, sentence, text, rightPath, wrongPath] of readablePatterns) {
+    const rightProblems = nounKindProblems({
+      file: "pattern.mdx",
+      body: sentence,
+      claims: [{ text, path: rightPath, as: "int", context: sentence }],
+      facts: publishedFacts,
+    });
+    assert.deepEqual(rightProblems, [], `${name} should accept ${rightPath}: ${rightProblems.join("; ")}`);
+    const wrongProblems = nounKindProblems({
+      file: "pattern.mdx",
+      body: sentence,
+      claims: [{ text, path: wrongPath, as: "int", context: sentence }],
+      facts: publishedFacts,
+    });
+    assert.ok(wrongProblems.length > 0, `${name} should reject ${wrongPath}`);
+  }
+});
+
 function blogBody(file) {
   const raw = fs.readFileSync(path.join(webRoot, "content/blog", file), "utf8");
   const parts = raw.split(/^---\s*$/m);

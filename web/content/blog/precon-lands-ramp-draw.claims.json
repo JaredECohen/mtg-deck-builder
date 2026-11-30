@@ -282,12 +282,6 @@
     "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
   },
   {
-    "text": "3",
-    "path": "summary.ramp.lowest.1.value",
-    "as": "num",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
     "text": "27",
     "path": "summary.ramp.highest.0.value",
     "as": "num",
@@ -324,12 +318,6 @@
     "context": "105 lists, 60.3%, fall between 8 and 13."
   },
   {
-    "text": "8",
-    "path": "summary.ramp.p25",
-    "as": "num",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
     "text": "13",
     "path": "summary.ramp.p75",
     "as": "num",
@@ -340,12 +328,6 @@
     "path": "summary.draw.lowest.0.value",
     "as": "num",
     "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "text": "3",
-    "path": "summary.draw.lowest.1.value",
-    "as": "num",
-    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
   },
   {
     "text": "3",
@@ -376,12 +358,6 @@
     "path": "summary.draw.in_middle_half_pct",
     "as": "pct",
     "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "text": "8",
-    "path": "summary.draw.p25",
-    "as": "num",
-    "context": "105 lists, 60.3%, fall between 8 and 13."
   },
   {
     "text": "8",

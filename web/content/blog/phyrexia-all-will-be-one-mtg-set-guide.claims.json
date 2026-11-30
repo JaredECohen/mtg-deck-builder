@@ -439,7 +439,7 @@
   },
   {
     "text": "39",
-    "path": "sets.one.color.white",
+    "path": "sets.one.color_each_mono",
     "as": "int",
     "context": "Every mono color is 39."
   },
@@ -733,7 +733,7 @@
   },
   {
     "text": "39",
-    "path": "sets.one.color.white",
+    "path": "sets.one.color_each_mono",
     "as": "int",
     "context": "Each mono color column on the sheet is 39."
   }

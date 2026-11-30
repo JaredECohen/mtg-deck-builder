@@ -367,18 +367,6 @@
   },
   {
     "text": "0",
-    "path": "decks.mtgjson-AzoriusSpirits_Q06.removal_count",
-    "as": "int",
-    "context": "Humans draws 0 and removes 6."
-  },
-  {
-    "text": "0",
-    "path": "decks.mtgjson-OrzhovHumans_Q08.draw_count",
-    "as": "int",
-    "context": "Spirits draws 4 and removes 0."
-  },
-  {
-    "text": "0",
     "path": "decks.mtgjson-OrzhovHumans_Q08.draw_count",
     "as": "int",
     "context": "Humans draws 0 and removes 6."
@@ -421,21 +409,9 @@
   },
   {
     "text": "4",
-    "path": "decks.mtgjson-IzzetPhoenix_Q08.mana_curve.7.card_count",
-    "as": "int",
-    "context": "Lotus Field Combo ramps 4, draws 8, and removes 0."
-  },
-  {
-    "text": "4",
     "path": "decks.mtgjson-DimirControl_Q08.draw_count",
     "as": "int",
     "context": "Dimir Control is the other end of the same format: 26 lands, 12 removal, 4 draw."
-  },
-  {
-    "text": "4",
-    "path": "decks.mtgjson-LotusFieldCombo_Q06.ramp_count",
-    "as": "int",
-    "context": "Izzet Phoenix has 23 draw cards, mostly cantrips, and it still has 4 cards in the top mana-value bucket."
   },
   {
     "text": "4",
@@ -466,18 +442,6 @@
     "path": "decks.mtgjson-DimirControl_Q08.removal_count",
     "as": "int",
     "context": "Dimir Control is the other end of the same format: 26 lands, 12 removal, 4 draw."
-  },
-  {
-    "text": "4",
-    "path": "decks.mtgjson-DimirControl_Q08.draw_count",
-    "as": "int",
-    "context": "Izzet Phoenix has 23 draw cards, mostly cantrips, and it still has 4 cards in the top mana-value bucket."
-  },
-  {
-    "text": "4",
-    "path": "decks.mtgjson-DimirControl_Q08.draw_count",
-    "as": "int",
-    "context": "Lotus Field Combo ramps 4, draws 8, and removes 0."
   },
   {
     "text": "20",

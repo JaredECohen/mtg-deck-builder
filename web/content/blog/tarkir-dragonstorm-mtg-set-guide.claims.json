@@ -91,7 +91,7 @@
   },
   {
     "text": "34",
-    "path": "sets.tdm.color.white",
+    "path": "sets.tdm.color_each_mono",
     "as": "int",
     "context": "The mono columns sit at 34."
   },

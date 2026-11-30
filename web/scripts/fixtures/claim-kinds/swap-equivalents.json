@@ -91,6 +91,20 @@
     "context": "Black and green are tied at 42, the largest mono colors."
   },
   {
+    "file": "duskmourn-mtg-set-guide.mdx",
+    "text": "10",
+    "from": "summary.ramp.median",
+    "to": "summary.draw.median",
+    "context": "That is the next pile under Jump Scare!, still above the median of 10."
+  },
+  {
+    "file": "duskmourn-mtg-set-guide.mdx",
+    "text": "10",
+    "from": "summary.ramp.median",
+    "to": "summary.draw.median",
+    "context": "The count is 16, against a median of 10."
+  },
+  {
     "file": "foundations-mtg-set-guide.mdx",
     "text": "6",
     "from": "sets.fdn.keyword_counts.Flashback",
@@ -208,13 +222,6 @@
     "from": "sets.one.color.red",
     "to": "sets.one.color.white",
     "context": "White, blue, black, red, and green each have 39."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "39",
-    "from": "sets.one.color.white",
-    "to": "sets.one.color_each_mono",
-    "context": "Each mono color column on the sheet is 39."
   },
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",

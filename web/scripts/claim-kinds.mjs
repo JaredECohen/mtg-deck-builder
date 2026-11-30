@@ -343,6 +343,29 @@ function structuralNoun(text, index, sentence, hints) {
   }
 
   if (/^-cards?\s+census\b/i.test(after)) return { kind: "cards", phrase: "cards" };
+  if (/\bclasses\s+are(?:\s+the\s+other)?\s+$/i.test(before)) return { kind: "layout", name: "class", phrase: "classes" };
+  if (/\bomens\s+are\s+$/i.test(before)) return { kind: "layout", name: "adventure", phrase: "omens" };
+  if (/\bcommons account for\s+$/i.test(before)) return { kind: "removal_commons", phrase: "commons" };
+  if (/\bdraw count of\s+$/i.test(before) && !/\bmedian draw count of\s+$/i.test(before)) {
+    return { kind: "extreme", metric: "draw", phrase: "draw count" };
+  }
+  if (/\bdraw count is\s+$/i.test(before) && !/\bmedian draw count is\s+$/i.test(before)) {
+    return { kind: "deck_draw", phrase: "draw count", decks: deckNames };
+  }
+  const atManaValue = after.match(/^\s+at mana value\s+(\d+)\b/i);
+  if (atManaValue) return { kind: "curve", mv: atManaValue[1], scope: "set", phrase: `at mana value ${atManaValue[1]}` };
+  if (/^\s+of them are modal double-faced\b/i.test(after)) return { kind: "layout", name: "modal_dfc", phrase: "modal double-faced" };
+  if (/^\s+cards in the top mana-value bucket\b/i.test(after)) {
+    return { kind: "deck_curve", phrase: "top mana-value bucket", decks: deckNames };
+  }
+  const counted = before.match(/\b(draws|removes|ramps|plays)\s+$/i);
+  if (counted) {
+    const word = counted[1].toLowerCase();
+    if (word === "draws") return { kind: "deck_draw", phrase: "draws", decks: deckNames };
+    if (word === "removes") return { kind: "deck_removal", phrase: "removes", decks: deckNames };
+    if (word === "ramps") return { kind: "deck_ramp", phrase: "ramps", decks: deckNames };
+    return { kind: "deck_lands", phrase: "plays", decks: deckNames };
+  }
   if (/^\s+commons and uncommons\b/i.test(after)) return { kind: "curve_cards", phrase: "commons and uncommons" };
   if (/^\s+uncommon modal\b/i.test(after)) return { kind: "modal_spells", phrase: "uncommon modal" };
   if (/^\s+of the\s+\d+\s+modal\b/i.test(after) || /^\s+(?:modal cards )?that are lands on both faces\b/i.test(after) || /^\s+of them are lands on both faces\b/i.test(after)) {
@@ -371,10 +394,14 @@ function structuralNoun(text, index, sentence, hints) {
 
   if (/median is\s+$/i.test(before) && /^\s+ramp\b/i.test(after)) return { kind: "median", metric: "ramp", phrase: "ramp median" };
   if (/median is\s+$/i.test(before) && /^\s+lands?\b/i.test(after)) return { kind: "median", metric: "lands", phrase: "land median" };
-  if (/median of\s+$/i.test(before) || /median(?: \w+){0,4} is\s+$/i.test(before)) {
+  if ((/median of\s+$/i.test(before) || /median(?: \w+){0,4} is\s+$/i.test(before)) && text[index] !== "$") {
     const at = sentence.toLowerCase().lastIndexOf(number);
-    const metric = medianMetric(sentence, at < 0 ? sentence.length : at);
-    if (metric) return { kind: "median", metric, phrase: "median" };
+    let metric = medianMetric(sentence, at < 0 ? sentence.length : at);
+    if (!metric) {
+      const prior = closestMetric(norm(sentence.slice(0, index)));
+      metric = prior === "land" ? "lands" : prior;
+    }
+    return metric ? { kind: "median", metric, phrase: "median" } : { kind: "median", phrase: "median" };
   }
 
   if (/outside[-\s]booster/i.test(sentence) && /(?:is|are)\s+$/i.test(before.slice(-20))) {

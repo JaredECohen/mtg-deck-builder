@@ -12,12 +12,6 @@
     "context": "It is on 8 cards."
   },
   {
-    "file": "adventures-in-the-forgotten-realms-mtg-set-guide.mdx",
-    "text": "12",
-    "path": "sets.afr.layouts.class",
-    "context": "Classes are the other 12."
-  },
-  {
     "file": "bloomburrow-mtg-set-guide.mdx",
     "text": "261",
     "path": "sets.blb.cards",
@@ -46,12 +40,6 @@
     "text": "174",
     "path": "summary.commander_precons",
     "context": "The 27 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
-  },
-  {
-    "file": "bloomburrow-mtg-set-guide.mdx",
-    "text": "10",
-    "path": "summary.draw.median",
-    "context": "Draw, at 9, is the column that does not match the median of 10."
   },
   {
     "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
@@ -186,18 +174,6 @@
     "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
-    "file": "duskmourn-mtg-set-guide.mdx",
-    "text": "10",
-    "path": "summary.ramp.median",
-    "context": "That is the next pile under Jump Scare!, still above the median of 10."
-  },
-  {
-    "file": "duskmourn-mtg-set-guide.mdx",
-    "text": "10",
-    "path": "summary.ramp.median",
-    "context": "The count is 16, against a median of 10."
-  },
-  {
     "file": "foundations-mtg-set-guide.mdx",
     "text": "12",
     "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
@@ -238,12 +214,6 @@
     "text": "241",
     "path": "sets.fdn.outside_booster",
     "context": "Those 241 are still English paper cards under the same set code."
-  },
-  {
-    "file": "foundations-mtg-set-guide.mdx",
-    "text": "7",
-    "path": "summary.removal.median",
-    "context": "The median is 7."
   },
   {
     "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
@@ -396,12 +366,6 @@
     "context": "81 plus 100 plus 70 plus 20 is the 271."
   },
   {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "11",
-    "path": "sets.mkm.removal_commons",
-    "context": "Commons account for 11 of them."
-  },
-  {
     "file": "outlaws-of-thunder-junction-mtg-set-guide.mdx",
     "text": "271",
     "path": "sets.otj.cards",
@@ -412,12 +376,6 @@
     "text": "174",
     "path": "summary.commander_precons",
     "context": "The 19 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
-  },
-  {
-    "file": "outlaws-of-thunder-junction-mtg-set-guide.mdx",
-    "text": "7",
-    "path": "summary.removal.median",
-    "context": "The median is 7."
   },
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
@@ -446,13 +404,7 @@
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
     "text": "39",
-    "path": "sets.one.color.white",
-    "context": "Each mono color column on the sheet is 39."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "39",
-    "path": "sets.one.color.white",
+    "path": "sets.one.color_each_mono",
     "context": "Every mono color is 39."
   },
   {
@@ -460,12 +412,6 @@
     "text": "2",
     "path": "sets.one.curve_labels.2",
     "context": "The curve peaks at 2, with 50 spells, then 42 at 3."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "42",
-    "path": "sets.one.curve.3",
-    "context": "The curve has 50 spells at mana value 2 and 42 at mana value 3."
   },
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
@@ -478,102 +424,6 @@
     "text": "35",
     "path": "sets.one.removal",
     "context": "The booster has 35."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "4",
-    "path": "decks.mtgjson-AzoriusSpirits_Q06.draw_count",
-    "context": "Spirits draws 4 and removes 0."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "0",
-    "path": "decks.mtgjson-AzoriusSpirits_Q06.removal_count",
-    "context": "Humans draws 0 and removes 6."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "0",
-    "path": "decks.mtgjson-AzoriusSpirits_Q06.removal_count",
-    "context": "Spirits draws 4 and removes 0."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "4",
-    "path": "decks.mtgjson-DimirControl_Q08.draw_count",
-    "context": "Lotus Field Combo ramps 4, draws 8, and removes 0."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "12",
-    "path": "decks.mtgjson-DimirControl_Q08.removal_count",
-    "context": "Lotus Field still removes 0 permanents, and Dimir removes 12."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "25",
-    "path": "decks.mtgjson-GruulStompy_Q08.land_count",
-    "context": "Gruul Stompy plays 25."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "4",
-    "path": "decks.mtgjson-IzzetPhoenix_Q08.mana_curve.7.card_count",
-    "context": "Izzet Phoenix has 23 draw cards, mostly cantrips, and it still has 4 cards in the top mana-value bucket."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "4",
-    "path": "decks.mtgjson-IzzetPhoenix_Q08.mana_curve.7.card_count",
-    "context": "Lotus Field Combo ramps 4, draws 8, and removes 0."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "8",
-    "path": "decks.mtgjson-LotusFieldCombo_Q06.draw_count",
-    "context": "Lotus Field Combo ramps 4, draws 8, and removes 0."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "4",
-    "path": "decks.mtgjson-LotusFieldCombo_Q06.ramp_count",
-    "context": "Izzet Phoenix has 23 draw cards, mostly cantrips, and it still has 4 cards in the top mana-value bucket."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "4",
-    "path": "decks.mtgjson-LotusFieldCombo_Q06.ramp_count",
-    "context": "Lotus Field Combo ramps 4, draws 8, and removes 0."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "0",
-    "path": "decks.mtgjson-LotusFieldCombo_Q06.removal_count",
-    "context": "Lotus Field Combo ramps 4, draws 8, and removes 0."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "0",
-    "path": "decks.mtgjson-LotusFieldCombo_Q06.removal_count",
-    "context": "Lotus Field still removes 0 permanents, and Dimir removes 12."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "0",
-    "path": "decks.mtgjson-OrzhovHumans_Q08.draw_count",
-    "context": "Humans draws 0 and removes 6."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "0",
-    "path": "decks.mtgjson-OrzhovHumans_Q08.draw_count",
-    "context": "Spirits draws 4 and removes 0."
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "6",
-    "path": "decks.mtgjson-OrzhovHumans_Q08.removal_count",
-    "context": "Humans draws 0 and removes 6."
   },
   {
     "file": "pioneer-challenger-decks.mdx",
@@ -595,18 +445,6 @@
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "1",
-    "path": "summary.draw.lowest.0.value",
-    "context": "The draw count of 1 is that list, counted once."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "3",
-    "path": "summary.draw.lowest.1.value",
-    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
     "text": "3",
     "path": "summary.draw.lowest.1.value",
     "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
@@ -616,12 +454,6 @@
     "text": "4",
     "path": "summary.draw.lowest.2.value",
     "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "8",
-    "path": "summary.draw.p25",
-    "context": "105 lists, 60.3%, fall between 8 and 13."
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
@@ -727,21 +559,9 @@
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "3",
-    "path": "summary.ramp.lowest.1.value",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
     "text": "8",
     "path": "summary.ramp.p25",
     "context": "105 lists, 60.3%, fall between 8 and 13."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "8",
-    "path": "summary.ramp.p25",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
@@ -772,12 +592,6 @@
     "text": "3",
     "path": "summary.removal.lowest.0.value",
     "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "7",
-    "path": "summary.removal.median",
-    "context": "Removal, under a definition that counts damage to any target and a spell that gives a creature -N/-N, and that does not count blink, has a median of 7."
   },
   {
     "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
@@ -816,12 +630,6 @@
     "context": "Mono colors sit between 30 and 32."
   },
   {
-    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
-    "text": "61",
-    "path": "sets.stx.curve.2",
-    "context": "The curve agrees with a spell deck: 18 spells at mana value 1 and 61 at mana value 2."
-  },
-  {
     "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
     "text": "271",
     "path": "sets.tdm.cards",
@@ -836,7 +644,7 @@
   {
     "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
     "text": "34",
-    "path": "sets.tdm.color.white",
+    "path": "sets.tdm.color_each_mono",
     "context": "The mono columns sit at 34."
   },
   {
@@ -844,12 +652,6 @@
     "text": "9",
     "path": "sets.tdm.keyword_counts.Flurry",
     "context": "It is an ability word on 9 cards."
-  },
-  {
-    "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
-    "text": "13",
-    "path": "sets.tdm.layouts.adventure",
-    "context": "Omens are 13 cards."
   },
   {
     "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
@@ -934,17 +736,5 @@
     "text": "180",
     "path": "sets.znr.curve_cards",
     "context": "The 180 figure leaves lands out."
-  },
-  {
-    "file": "zendikar-rising-mtg-set-guide.mdx",
-    "text": "57",
-    "path": "sets.znr.curve.2",
-    "context": "The curve is steep: 57 at mana value 2 and 50 at 3, then 20 at 4."
-  },
-  {
-    "file": "zendikar-rising-mtg-set-guide.mdx",
-    "text": "36",
-    "path": "sets.znr.layouts.modal_dfc",
-    "context": "In Magic: The Gathering, Zendikar Rising's booster census is 265 cards, and 36 of them are modal double-faced."
   }
 ]
