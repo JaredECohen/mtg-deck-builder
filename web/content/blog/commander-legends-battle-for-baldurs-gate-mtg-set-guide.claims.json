@@ -306,16 +306,16 @@
     "context": "Removal on the 361 is 28 cards, 12 of them commons, and Lightning Bolt is in the common list beside Murder."
   },
   {
-    "text": "46",
+    "text": "47",
     "path": "sets.clb.fixing",
     "as": "int",
-    "context": "Fixing is 46 cards, 15 of them lands."
+    "context": "Fixing is 47 cards, 16 of them lands."
   },
   {
-    "text": "15",
+    "text": "16",
     "path": "sets.clb.fixing_lands",
     "as": "int",
-    "context": "Fixing is 46 cards, 15 of them lands."
+    "context": "Fixing is 47 cards, 16 of them lands."
   },
   {
     "text": "361",

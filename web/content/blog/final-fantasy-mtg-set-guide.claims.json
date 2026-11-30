@@ -183,37 +183,37 @@
     "text": "11",
     "path": "sets.fin.keyword_counts.Surveil",
     "as": "int",
-    "context": "Surveil is on 11 cards."
+    "context": "surveil is on 11 cards"
   },
   {
     "text": "10",
     "path": "sets.fin.keyword_counts.Landfall",
     "as": "int",
-    "context": "Landfall, an ability word rather than a keyword, is on 10 cards."
+    "context": "landfall, an ability word rather than a keyword, is on 10 cards"
   },
   {
     "text": "10",
     "path": "sets.fin.keyword_counts.Treasure",
     "as": "int",
-    "context": "Treasure, which Scryfall tags on cards that make a Treasure token, is on 10 cards."
+    "context": "Treasure, which Scryfall tags on cards that make a Treasure token, is on 10 cards"
   },
   {
     "text": "8",
     "path": "sets.fin.keyword_counts.Crew",
     "as": "int",
-    "context": "Crew is on 8 cards."
+    "context": "crew is on 8 cards"
   },
   {
     "text": "8",
     "path": "sets.fin.keyword_counts.Cycling",
     "as": "int",
-    "context": "Cycling is on 8 cards."
+    "context": "cycling is on 8 cards"
   },
   {
     "text": "6",
     "path": "sets.fin.keyword_counts.Tiered",
     "as": "int",
-    "context": "Tiered is on 6 cards."
+    "context": "tiered is on 6 cards"
   },
   {
     "text": "5",

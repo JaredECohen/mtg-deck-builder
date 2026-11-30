@@ -576,15 +576,15 @@
     "context": "Basics are counted and then kept out of the 261."
   },
   {
-    "text": "19",
+    "text": "20",
     "path": "sets.woe.fixing",
     "as": "int",
-    "context": "Fixing on this sheet is 19 cards, 7 of them lands."
+    "context": "Fixing on this sheet is 20 cards, 8 of them lands."
   },
   {
-    "text": "7",
+    "text": "8",
     "path": "sets.woe.fixing_lands",
     "as": "int",
-    "context": "Fixing on this sheet is 19 cards, 7 of them lands."
+    "context": "Fixing on this sheet is 20 cards, 8 of them lands."
   }
 ]

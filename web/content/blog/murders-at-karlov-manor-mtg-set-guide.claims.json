@@ -474,16 +474,16 @@
     "context": "The ordinary layout is 253 of the 271."
   },
   {
-    "text": "19",
+    "text": "20",
     "path": "sets.mkm.fixing",
     "as": "int",
-    "context": "Fixing is 19 cards, and 13 of those are lands."
+    "context": "Fixing is 20 cards, and 14 of those are lands."
   },
   {
-    "text": "13",
+    "text": "14",
     "path": "sets.mkm.fixing_lands",
     "as": "int",
-    "context": "Fixing is 19 cards, and 13 of those are lands."
+    "context": "Fixing is 20 cards, and 14 of those are lands."
   },
   {
     "text": "37",
@@ -666,16 +666,16 @@
     "context": "The ordinary layout is 253 cards."
   },
   {
-    "text": "19",
+    "text": "20",
     "path": "sets.mkm.fixing",
     "as": "int",
-    "context": "The fixing total is 19, with 13 lands in it."
+    "context": "The fixing total is 20, with 14 lands in it."
   },
   {
-    "text": "13",
+    "text": "14",
     "path": "sets.mkm.fixing_lands",
     "as": "int",
-    "context": "The fixing total is 19, with 13 lands in it."
+    "context": "The fixing total is 20, with 14 lands in it."
   },
   {
     "text": "81",

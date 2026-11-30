@@ -74,12 +74,11 @@ export function factAt(root, path) {
   return current;
 }
 
-// "more than one color" and "the two rows" are rules prose, not census counts.
-// A bare "one" or "two" is still a literal.
-function censusNumberWord(word, after) {
+// "more than one color" is the fixing-rule phrase, not a census count.
+// A bare "one color" or "two rows" is a literal.
+function censusNumberWord(word, after, before = "") {
   const lower = String(word).toLowerCase();
-  if (lower === "one" && /^\s+color\b/i.test(after)) return false;
-  if (lower === "two" && /^\s+rows\b/i.test(after)) return false;
+  if (lower === "one" && /^\s+color\b/i.test(after) && /\bmore than\s+$/i.test(before)) return false;
   return true;
 }
 
@@ -145,7 +144,7 @@ export function extractLiterals(body, names = []) {
   if (dozens) counts.push(...dozens.map(() => "12"));
   const spelled = /\b(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:one|two|three|four|five|six|seven|eight|nine)\b|(?<!-)\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b(?!-)/gi;
   for (const match of stripped.matchAll(spelled)) {
-    if (censusNumberWord(match[0], stripped.slice(match.index + match[0].length))) counts.push(match[0].toLowerCase());
+    if (censusNumberWord(match[0], stripped.slice(match.index + match[0].length), stripped.slice(0, match.index))) counts.push(match[0].toLowerCase());
   }
   return { prices, percents, counts };
 }
@@ -566,7 +565,7 @@ function literalOccurrences(body, names) {
   }
   const spelled = /\b(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:one|two|three|four|five|six|seven|eight|nine)\b|(?<!-)\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b(?!-)/gi;
   for (const match of text.matchAll(spelled)) {
-    if (!censusNumberWord(match[0], text.slice(match.index + match[0].length))) continue;
+    if (!censusNumberWord(match[0], text.slice(match.index + match[0].length), text.slice(0, match.index))) continue;
     push(match.index, match[0].toLowerCase());
   }
   return occurrences;

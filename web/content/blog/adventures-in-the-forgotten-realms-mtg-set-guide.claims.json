@@ -66,10 +66,10 @@
     "context": "Pack tactics is on 8."
   },
   {
-    "text": "1",
+    "text": "2",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "Fixing lands are 1."
+    "context": "Fixing lands are 2."
   },
   {
     "text": "5",
@@ -132,10 +132,10 @@
     "context": "| Pack tactics | 8 |"
   },
   {
-    "text": "1",
+    "text": "2",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "| Fixing lands | 1 |"
+    "context": "| Fixing lands | 2 |"
   },
   {
     "text": "20",
@@ -162,10 +162,10 @@
     "context": "Treasure is on 21 cards."
   },
   {
-    "text": "1",
+    "text": "2",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "The fixing-land column is 1."
+    "context": "The fixing-land column is 2."
   },
   {
     "text": "20",
@@ -309,13 +309,13 @@
     "text": "179",
     "path": "sets.afr.curve_cards",
     "as": "int",
-    "context": "Lands are excluded, so the 1 fixing land is not in the 179."
+    "context": "Lands are excluded, so the 2 fixing lands are not in the 179."
   },
   {
-    "text": "1",
+    "text": "2",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "Lands are excluded, so the 1 fixing land is not in the 179."
+    "context": "Lands are excluded, so the 2 fixing lands are not in the 179."
   },
   {
     "text": "2",
@@ -486,34 +486,34 @@
     "context": "The 12 classes are enchantments you level up, a different mana use from the 56 spells at mana value 2."
   },
   {
-    "text": "1",
+    "text": "2",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards."
+    "context": "With 2 fixing lands, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards."
   },
   {
-    "text": "1",
+    "text": "2",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "The booster sheet has 1 fixing land and 20 fixing spells."
+    "context": "The booster sheet has 2 fixing lands and 20 fixing spells."
   },
   {
     "text": "20",
     "path": "sets.afr.fixing_spells",
     "as": "int",
-    "context": "With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards."
+    "context": "With 2 fixing lands, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards."
   },
   {
     "text": "20",
     "path": "sets.afr.fixing_spells",
     "as": "int",
-    "context": "The booster sheet has 1 fixing land and 20 fixing spells."
+    "context": "The booster sheet has 2 fixing lands and 20 fixing spells."
   },
   {
     "text": "21",
     "path": "sets.afr.keyword_counts.Treasure",
     "as": "int",
-    "context": "With 1 fixing land, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards."
+    "context": "With 2 fixing lands, a splash leans on the 20 fixing spells or on treasure, and treasure is on 21 cards."
   },
   {
     "text": "38",
@@ -594,10 +594,10 @@
     "context": "Venture is a keyword on 33."
   },
   {
-    "text": "1",
+    "text": "2",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "Fixing lands in this census: 1."
+    "context": "Fixing lands in this census: 2."
   },
   {
     "text": "8",
@@ -624,10 +624,10 @@
     "context": "Draw is 15, against a median of 10."
   },
   {
-    "text": "1",
+    "text": "2",
     "path": "sets.afr.fixing_lands",
     "as": "int",
-    "context": "Under that rule this sheet has 1 fixing land."
+    "context": "Under that rule this sheet has 2 fixing lands."
   },
   {
     "text": "15",

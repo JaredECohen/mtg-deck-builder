@@ -252,16 +252,16 @@
     "context": "Colorless is 29."
   },
   {
-    "text": "25",
+    "text": "26",
     "path": "sets.iko.fixing",
     "as": "int",
-    "context": "Fixing is 25 cards and 15 of them are lands."
+    "context": "Fixing is 26 cards and 16 of them are lands."
   },
   {
-    "text": "15",
+    "text": "16",
     "path": "sets.iko.fixing_lands",
     "as": "int",
-    "context": "Fixing is 25 cards and 15 of them are lands."
+    "context": "Fixing is 26 cards and 16 of them are lands."
   },
   {
     "text": "33",
@@ -552,10 +552,10 @@
     "context": "Arcane Maelstrom's nonfoil sum is $132.04."
   },
   {
-    "text": "15",
+    "text": "16",
     "path": "sets.iko.fixing_lands",
     "as": "int",
-    "context": "Fixing lands are 15."
+    "context": "Fixing lands are 16."
   },
   {
     "text": "57",

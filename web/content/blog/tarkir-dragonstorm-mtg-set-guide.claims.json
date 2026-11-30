@@ -108,16 +108,16 @@
     "context": "Colorless at 35 is about the size of a mono column, not a second multicolor pile."
   },
   {
-    "text": "29",
+    "text": "30",
     "path": "sets.tdm.fixing",
     "as": "int",
-    "context": "Fixing is 29 cards, 16 of them lands."
+    "context": "Fixing is 30 cards, 17 of them lands."
   },
   {
-    "text": "16",
+    "text": "17",
     "path": "sets.tdm.fixing_lands",
     "as": "int",
-    "context": "Fixing is 29 cards, 16 of them lands."
+    "context": "Fixing is 30 cards, 17 of them lands."
   },
   {
     "text": "0",
@@ -372,10 +372,10 @@
     "context": "- Treating the 0 basics as missing data."
   },
   {
-    "text": "16",
+    "text": "17",
     "path": "sets.tdm.fixing_lands",
     "as": "int",
-    "context": "Fixing lands are a different number, 16."
+    "context": "Fixing lands are a different number, 17."
   },
   {
     "text": "9",

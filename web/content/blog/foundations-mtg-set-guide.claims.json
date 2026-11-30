@@ -150,16 +150,16 @@
     "context": "Removal on the sheet is 27 cards, and 14 of those are commons, a wide common removal slot."
   },
   {
-    "text": "19",
+    "text": "20",
     "path": "sets.fdn.fixing",
     "as": "int",
-    "context": "Fixing is 19 cards, 11 of them lands."
+    "context": "Fixing is 20 cards, 12 of them lands."
   },
   {
-    "text": "11",
+    "text": "12",
     "path": "sets.fdn.fixing_lands",
     "as": "int",
-    "context": "Fixing is 19 cards, 11 of them lands."
+    "context": "Fixing is 20 cards, 12 of them lands."
   },
   {
     "text": "271",

@@ -186,16 +186,16 @@
     "context": "Removal on the sheet is 25 cards, 9 of them commons."
   },
   {
-    "text": "15",
+    "text": "16",
     "path": "sets.blb.fixing",
     "as": "int",
-    "context": "Fixing is 15 cards, and only 3 of those are lands."
+    "context": "Fixing is 16 cards, and only 4 of those are lands."
   },
   {
-    "text": "3",
+    "text": "4",
     "path": "sets.blb.fixing_lands",
     "as": "int",
-    "context": "Fixing is 15 cards, and only 3 of those are lands."
+    "context": "Fixing is 16 cards, and only 4 of those are lands."
   },
   {
     "text": "38",

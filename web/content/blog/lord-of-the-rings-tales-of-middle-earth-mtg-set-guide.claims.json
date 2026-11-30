@@ -138,16 +138,16 @@
     "context": "Removal is 29 cards, and 14 of those are commons, a wide common removal slot."
   },
   {
-    "text": "15",
+    "text": "16",
     "path": "sets.ltr.fixing",
     "as": "int",
-    "context": "Fixing is 15 cards, and only 3 of those are lands, so most of the fixing is spells rather than duals."
+    "context": "Fixing is 16 cards, and only 4 of those are lands, so most of the fixing is spells rather than duals."
   },
   {
-    "text": "3",
+    "text": "4",
     "path": "sets.ltr.fixing_lands",
     "as": "int",
-    "context": "Fixing is 15 cards, and only 3 of those are lands, so most of the fixing is spells rather than duals."
+    "context": "Fixing is 16 cards, and only 4 of those are lands, so most of the fixing is spells rather than duals."
   },
   {
     "text": "20",
