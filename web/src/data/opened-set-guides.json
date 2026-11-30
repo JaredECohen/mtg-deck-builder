@@ -55,6 +55,11 @@
       "preconIds": ["mtgjson-RebellionRising_ONC"]
     },
     {
+      "code": "ltr",
+      "slug": "lord-of-the-rings-tales-of-middle-earth-mtg-set-guide",
+      "preconIds": ["mtgjson-ElvenCouncil_LTC"]
+    },
+    {
       "code": "woe",
       "slug": "wilds-of-eldraine-mtg-set-guide",
       "preconIds": ["mtgjson-VirtueAndValor_WOC"]
@@ -75,6 +80,11 @@
       "preconIds": ["mtgjson-MostWanted_OTC"]
     },
     {
+      "code": "mh3",
+      "slug": "modern-horizons-3-mtg-set-guide",
+      "preconIds": ["mtgjson-EldraziIncursion_M3C"]
+    },
+    {
       "code": "blb",
       "slug": "bloomburrow-mtg-set-guide",
       "preconIds": ["mtgjson-AnimatedArmy_BLC"]
@@ -85,9 +95,24 @@
       "preconIds": ["mtgjson-JumpScare_DSC"]
     },
     {
+      "code": "dft",
+      "slug": "aetherdrift-mtg-set-guide",
+      "preconIds": ["mtgjson-LivingEnergy_DRC"]
+    },
+    {
       "code": "tdm",
       "slug": "tarkir-dragonstorm-mtg-set-guide",
       "preconIds": ["mtgjson-JeskaiStriker_TDC"]
+    },
+    {
+      "code": "fin",
+      "slug": "final-fantasy-mtg-set-guide",
+      "preconIds": ["mtgjson-RevivalTranceFinalFantasyVi_FIC"]
+    },
+    {
+      "code": "eoe",
+      "slug": "edge-of-eternities-mtg-set-guide",
+      "preconIds": ["mtgjson-WorldShaper_EOC"]
     },
     {
       "code": "fdn",

@@ -4,7 +4,7 @@ import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { cardDeckProblems, claimProblems, extractLiterals, formatFact, headlineLiteralProblems, legacyClaimProblems, legacyHeadlineProblems, similarityProblems } from "./guide-claims.mjs";
+import { cardDeckProblems, claimProblems, extractLiterals, factNames, formatFact, headlineLiteralProblems, legacyClaimProblems, legacyHeadlineProblems, similarityProblems } from "./guide-claims.mjs";
 import { reviewPost } from "./guide-rubric.mjs";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
@@ -446,6 +446,33 @@ test("an unsourced legacy price fails against the example catalog", () => {
   });
   assert.ok(problems.some((line) => line.includes("$999.99")));
   assert.ok(!problems.some((line) => line.includes("100.0%")));
+});
+
+test("a digit inside a set name is not a census literal, and a real count still is", () => {
+  const names = factNames({ sets: { mh3: { name: "Modern Horizons 3", cards: 303 } } }, null);
+  const found = extractLiterals("Modern Horizons 3 (MH3) is a set. The booster sheet is 303 cards.", names);
+  assert.equal(found.counts.includes("3"), false);
+  assert.equal(found.counts.includes("303"), true);
+  assert.equal(extractLiterals("Annihilator is on 3 cards.", names).counts.includes("3"), true);
+  const problems = claimProblems({
+    file: "mh3.mdx",
+    body: "Modern Horizons 3 (MH3) is a set. The booster sheet is 303 cards.",
+    claims: [{ text: "303", path: "sets.mh3.cards", as: "int", context: "The booster sheet is 303 cards." }],
+    facts: { sets: { mh3: { name: "Modern Horizons 3", cards: 303 } } },
+  });
+  assert.deepEqual(problems, []);
+});
+
+test("a +1/+1 counter is not a census literal", () => {
+  const found = extractLiterals("Amass puts +1/+1 counters on an Army you control.");
+  assert.equal(found.counts.includes("1"), false);
+});
+
+test("rules phrases one color and two rows are not census literals, and a bare one still is", () => {
+  assert.equal(extractLiterals("The rule counts lands that tap for more than one color.").counts.includes("one"), false);
+  assert.equal(extractLiterals("The two rows never count the same card.").counts.includes("two"), false);
+  assert.equal(extractLiterals("Draw one card.").counts.includes("one"), true);
+  assert.equal(extractLiterals("Play two spells.").counts.includes("two"), true);
 });
 
 test("a Comprehensive Rules number after rule is not a census literal, and a bare one still is", () => {

@@ -1,0 +1,320 @@
+[
+  {
+    "text": "16",
+    "path": "decks.mtgjson-WorldShaper_EOC.ramp_count",
+    "as": "int",
+    "context": "World Shaper's ramp count is 16."
+  },
+  {
+    "text": "7",
+    "path": "decks.mtgjson-CounterIntelligence_EOC.ramp_count",
+    "as": "int",
+    "context": "Counter Intelligence's ramp count is 7."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10, so the Jund box sits above the middle and the Jeskai box sits below it."
+  },
+  {
+    "text": "42",
+    "path": "decks.mtgjson-WorldShaper_EOC.land_count",
+    "as": "int",
+    "context": "World Shaper's land count is 42, past the median land count of 38, so the deck is already a lands deck before you change a card."
+  },
+  {
+    "text": "38",
+    "path": "summary.lands.median",
+    "as": "int",
+    "context": "World Shaper's land count is 42, past the median land count of 38, so the deck is already a lands deck before you change a card."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-WorldShaper_EOC.draw_count",
+    "as": "int",
+    "context": "Its draw count is 8, under a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Its draw count is 8, under a median of 10."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-WorldShaper_EOC.removal_count",
+    "as": "int",
+    "context": "Its removal count is 14, a long way over a median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 14, a long way over a median removal count of 7."
+  },
+  {
+    "text": "$44.98",
+    "path": "decks.mtgjson-WorldShaper_EOC.price_usd",
+    "as": "usd",
+    "context": "World Shaper's price is $44.98, with no unpriced names left over."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-WorldShaper_EOC.draw_count",
+    "as": "int",
+    "context": "If the deck feels stuck, the light column is draw, at 8."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-CounterIntelligence_EOC.draw_count",
+    "as": "int",
+    "context": "Counter Intelligence has 11 draw cards and 5 removal cards."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-CounterIntelligence_EOC.removal_count",
+    "as": "int",
+    "context": "Counter Intelligence has 11 draw cards and 5 removal cards."
+  },
+  {
+    "text": "40",
+    "path": "decks.mtgjson-CounterIntelligence_EOC.land_count",
+    "as": "int",
+    "context": "Counter Intelligence's land count is 40."
+  },
+  {
+    "text": "$67.61",
+    "path": "decks.mtgjson-CounterIntelligence_EOC.price_usd",
+    "as": "usd",
+    "context": "Counter Intelligence's price is $67.61."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-WorldShaper_EOC.ramp_count",
+    "as": "int",
+    "context": "The 16 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 16 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "81",
+    "path": "sets.eoe.rarity.common",
+    "as": "int",
+    "context": "Commons are 81."
+  },
+  {
+    "text": "100",
+    "path": "sets.eoe.rarity.uncommon",
+    "as": "int",
+    "context": "Uncommons are 100, the deepest rarity."
+  },
+  {
+    "text": "60",
+    "path": "sets.eoe.rarity.rare",
+    "as": "int",
+    "context": "Rares are 60."
+  },
+  {
+    "text": "20",
+    "path": "sets.eoe.rarity.mythic",
+    "as": "int",
+    "context": "Mythics are 20."
+  },
+  {
+    "text": "261",
+    "path": "sets.eoe.cards",
+    "as": "int",
+    "context": "After alternate-art copies collapse, the booster sheet is 261 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.eoe.basics",
+    "as": "int",
+    "context": "5 basics were left outside the 261-card booster sheet."
+  },
+  {
+    "text": "261",
+    "path": "sets.eoe.cards",
+    "as": "int",
+    "context": "5 basics were left outside the 261-card booster sheet."
+  },
+  {
+    "text": "0",
+    "path": "sets.eoe.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 0."
+  },
+  {
+    "text": "43",
+    "path": "sets.eoe.color.white",
+    "as": "int",
+    "context": "White is 43, the largest mono color."
+  },
+  {
+    "text": "42",
+    "path": "sets.eoe.color.black",
+    "as": "int",
+    "context": "Black is 42, and red matches black."
+  },
+  {
+    "text": "41",
+    "path": "sets.eoe.color.blue",
+    "as": "int",
+    "context": "Blue is 41, and green matches blue."
+  },
+  {
+    "text": "22",
+    "path": "sets.eoe.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 22, smaller than any mono column, so this sheet is less gold than the Commander decks suggest."
+  },
+  {
+    "text": "30",
+    "path": "sets.eoe.color.colorless",
+    "as": "int",
+    "context": "Colorless is 30."
+  },
+  {
+    "text": "81",
+    "path": "sets.eoe.rarity.common",
+    "as": "int",
+    "context": "| Common | 81 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.eoe.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.eoe.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.eoe.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "180",
+    "path": "sets.eoe.curve_cards",
+    "as": "int",
+    "context": "Nonland spells at common or uncommon come to 180."
+  },
+  {
+    "text": "3",
+    "path": "sets.eoe.curve_labels.3",
+    "as": "int",
+    "context": "The crowded slot is mana value 3, with 48 spells, and mana value 2 has 43 spells."
+  },
+  {
+    "text": "48",
+    "path": "sets.eoe.curve.3",
+    "as": "int",
+    "context": "The crowded slot is mana value 3, with 48 spells, and mana value 2 has 43 spells."
+  },
+  {
+    "text": "2",
+    "path": "sets.eoe.curve_labels.2",
+    "as": "int",
+    "context": "The crowded slot is mana value 3, with 48 spells, and mana value 2 has 43 spells."
+  },
+  {
+    "text": "43",
+    "path": "sets.eoe.curve.2",
+    "as": "int",
+    "context": "The crowded slot is mana value 3, with 48 spells, and mana value 2 has 43 spells."
+  },
+  {
+    "text": "34",
+    "path": "sets.eoe.removal",
+    "as": "int",
+    "context": "Removal is 34 cards, 12 of them commons, a wide common removal slot."
+  },
+  {
+    "text": "12",
+    "path": "sets.eoe.removal_commons",
+    "as": "int",
+    "context": "Removal is 34 cards, 12 of them commons, a wide common removal slot."
+  },
+  {
+    "text": "9",
+    "path": "sets.eoe.fixing",
+    "as": "int",
+    "context": "Fixing is 9 cards, 6 of them lands."
+  },
+  {
+    "text": "6",
+    "path": "sets.eoe.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 9 cards, 6 of them lands."
+  },
+  {
+    "text": "32",
+    "path": "sets.eoe.keyword_counts.Warp",
+    "as": "int",
+    "context": "Warp is on 32 cards."
+  },
+  {
+    "text": "27",
+    "path": "sets.eoe.keyword_counts.Station",
+    "as": "int",
+    "context": "Station is on 27 cards."
+  },
+  {
+    "text": "14",
+    "path": "sets.eoe.keyword_counts.Void",
+    "as": "int",
+    "context": "Void is on 14 cards."
+  },
+  {
+    "text": "12",
+    "path": "sets.eoe.keyword_counts.Landfall",
+    "as": "int",
+    "context": "Landfall, an ability word like void, is on 12 cards."
+  },
+  {
+    "text": "9",
+    "path": "sets.eoe.keyword_counts.Surveil",
+    "as": "int",
+    "context": "Surveil shows up on 9 cards."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10, and this list is not sitting on it."
+  },
+  {
+    "text": "261",
+    "path": "sets.eoe.cards",
+    "as": "int",
+    "context": "The 261 are English paper cards that received a booster printing, a single row per oracle id."
+  },
+  {
+    "text": "32",
+    "path": "sets.eoe.keyword_counts.Warp",
+    "as": "int",
+    "context": "Warp, on 32 cards, is the cast-from-hand cost whose permanent is exiled at the next end step so you can cast it again later from exile."
+  },
+  {
+    "text": "27",
+    "path": "sets.eoe.keyword_counts.Station",
+    "as": "int",
+    "context": "Station, the activated ability, is on 27 cards."
+  },
+  {
+    "text": "$44.98",
+    "path": "decks.mtgjson-WorldShaper_EOC.price_usd",
+    "as": "usd",
+    "context": "The ramp, draw, removal, and $44.98 price were computed in the precon census from the Scryfall oracle bulk of 2026-11-01."
+  }
+]

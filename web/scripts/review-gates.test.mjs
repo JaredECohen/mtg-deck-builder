@@ -295,8 +295,33 @@ test("a set subtitle after a colon resolves to the set, and other set-name tails
   assert.equal(loaded.sets.has("nicol bolas schemes"), true);
   assert.equal(loaded.sets.has("bolas schemes"), false);
   assert.equal(loaded.sets.has("karlov manor"), false);
+  assert.equal(loaded.sets.has("nicol bolas"), false);
   assert.deepEqual(unresolvedCardNames("Duskmourn: House of Horror (DSK) is a set. Its Commander decks are Duskmourn: House of Horror Commander (DSC).", loaded), []);
   assert.deepEqual(unresolvedCardNames("The list plays Bolas Schemes and Karlov Manor.", loaded), ["Bolas Schemes", "Karlov Manor"]);
+});
+
+test("the title before a colon in a set name resolves, and a loose tail still does not", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "oracle-"));
+  const file = path.join(dir, "oracle.json");
+  fs.writeFileSync(file, JSON.stringify({
+    sets: ["The Lord of the Rings: Tales of Middle-earth", "Archenemy: Nicol Bolas Schemes", "Murders at Karlov Manor"],
+    cards: { "Lightning Bolt": "LL" },
+  }));
+  const loaded = loadOracle(file);
+  assert.equal(loaded.sets.has("lord of the rings"), true);
+  assert.equal(loaded.sets.has("tales of middle-earth"), true);
+  assert.equal(loaded.sets.has("nicol bolas"), false);
+  assert.equal(loaded.sets.has("karlov manor"), false);
+  assert.deepEqual(
+    unresolvedCardNames("The Lord of the Rings: Tales of Middle-earth (LTR) is a Magic: The Gathering set.", loaded),
+    [],
+  );
+  assert.deepEqual(unresolvedCardNames("The list plays Nicol Bolas and Karlov Manor.", loaded), ["Nicol Bolas", "Karlov Manor"]);
+});
+
+test("a token type followed by the word token is not a card name", () => {
+  assert.deepEqual(unresolvedCardNames("Amass first creates an Orc Army token.", oracle), []);
+  assert.deepEqual(unresolvedCardNames("The list plays Orc Army.", oracle), ["Orc Army"]);
 });
 
 test("a leading Its is not a card name, and the name after it is still checked", () => {

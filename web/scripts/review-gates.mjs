@@ -65,6 +65,10 @@ export function loadOracle(file) {
     if (colon > 0) {
       const subtitle = normalizeName(String(name).slice(colon + 1)).replace(/^the /, "");
       if (subtitle.split(" ").length >= 2) sets.add(subtitle);
+      // "The Lord of the Rings: Tales of Middle-earth" also splits off the title before the colon.
+      const prefix = normalizeName(String(name).slice(0, colon));
+      const prefixBody = prefix.replace(/^the /, "");
+      if (prefixBody.split(" ").length >= 2) sets.add(prefixBody);
     }
   }
   const preferred = new Map();
@@ -188,7 +192,7 @@ function findKnown(phrase, oracle, decks) {
   return null;
 }
 
-function coverRun(words, oracle, decks) {
+function coverRun(words, oracle, decks, trailing = "") {
   const covered = new Array(words.length).fill(false);
   for (let size = words.length; size >= 1; size -= 1) {
     for (let start = 0; start + size <= words.length; start += 1) {
@@ -207,7 +211,7 @@ function coverRun(words, oracle, decks) {
   }
   const problems = [];
   let run = [];
-  const flush = () => {
+  const flush = (next = "") => {
     let trimmed = [...run];
     while (trimmed.length && STOP.has(trimmed[0].toLowerCase())) trimmed.shift();
     while (trimmed.length && STOP.has(trimmed[trimmed.length - 1].toLowerCase())) trimmed.pop();
@@ -221,20 +225,22 @@ function coverRun(words, oracle, decks) {
       if (word.toLowerCase() === "and" || word.toLowerCase() === "or") groups.push([]);
       else groups[groups.length - 1].push(word);
     }
-    for (const group of groups) {
+    groups.forEach((group, groupIndex) => {
       const words = [...group];
       while (words.length && STOP.has(words[0].toLowerCase())) words.shift();
       while (words.length && STOP.has(words[words.length - 1].toLowerCase())) words.pop();
       const left = contentWords(words);
-      if (left.length >= 2 && !productNickname(words.join(" "), decks)) problems.push(words.join(" "));
-    }
+      // "Orc Army token" names a token type, not a card in the Scryfall index.
+      const tokenTail = groupIndex === groups.length - 1 && String(next).toLowerCase() === "token";
+      if (left.length >= 2 && !tokenTail && !productNickname(words.join(" "), decks)) problems.push(words.join(" "));
+    });
     run = [];
   };
   for (let index = 0; index < words.length; index += 1) {
-    if (covered[index]) flush();
+    if (covered[index]) flush(words[index]);
     else run.push(words[index]);
   }
-  flush();
+  flush(trailing);
   return problems;
 }
 
@@ -250,7 +256,8 @@ export function unresolvedCardNames(body, oracle, deckNames = []) {
   };
   const prose = prepareProse(body);
   for (const match of prose.matchAll(SPAN)) {
-    for (const label of coverRun(tokensOf(match[1]), oracle, decks)) push(label);
+    const trailing = prose.slice(match.index + match[0].length).match(/^\s*([A-Za-z]+)/)?.[1] || "";
+    for (const label of coverRun(tokensOf(match[1]), oracle, decks, trailing)) push(label);
   }
   const single = /\b([A-Z][\p{L}'’]{4,})\b/gu;
   const nameWords = new Set();
@@ -724,7 +731,7 @@ function contentTokens(sentence, literal) {
 }
 
 function numericLiterals(sentence) {
-  const stripped = sentence.replace(/\b20\d{2}-\d{2}-\d{2}\b/g, " ");
+  const stripped = sentence.replace(/\b20\d{2}-\d{2}-\d{2}\b/g, " ").replace(/\+\d+\/\+\d+/g, " ");
   const found = new Set();
   const pattern = /\$(\d{1,3}(?:,\d{3})*(?:\.\d+)?)|(\d{1,3}(?:,\d{3})*(?:\.\d+)?)%|\b(\d{1,3}(?:,\d{3})*(?:\.\d+)?)\b/g;
   for (const match of stripped.matchAll(pattern)) {

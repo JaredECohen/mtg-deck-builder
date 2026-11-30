@@ -1,0 +1,404 @@
+[
+  {
+    "text": "303",
+    "path": "sets.mh3.cards",
+    "as": "int",
+    "context": "The booster sheet is 303 cards."
+  },
+  {
+    "text": "86",
+    "path": "sets.mh3.color.colorless",
+    "as": "int",
+    "context": "Colorless is 86, larger than any colored column, which is the fact that should frame the whole set."
+  },
+  {
+    "text": "27",
+    "path": "sets.mh3.keyword_counts.Devoid",
+    "as": "int",
+    "context": "Leaving out evergreen keywords such as flying, devoid is the largest keyword, on 27 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.mh3.basics",
+    "as": "int",
+    "context": "5 basics were set aside from the 303-card booster total."
+  },
+  {
+    "text": "303",
+    "path": "sets.mh3.cards",
+    "as": "int",
+    "context": "5 basics were set aside from the 303-card booster total."
+  },
+  {
+    "text": "0",
+    "path": "sets.mh3.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 0."
+  },
+  {
+    "text": "21",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.ramp_count",
+    "as": "int",
+    "context": "Its ramp count is 21, against a median of 10, and that is more ramp than the other M3C decks in the snapshot."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Its ramp count is 21, against a median of 10, and that is more ramp than the other M3C decks in the snapshot."
+  },
+  {
+    "text": "80",
+    "path": "sets.mh3.rarity.common",
+    "as": "int",
+    "context": "| Common | 80 |"
+  },
+  {
+    "text": "121",
+    "path": "sets.mh3.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 121 |"
+  },
+  {
+    "text": "78",
+    "path": "sets.mh3.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 78 |"
+  },
+  {
+    "text": "24",
+    "path": "sets.mh3.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 24 |"
+  },
+  {
+    "text": "121",
+    "path": "sets.mh3.rarity.uncommon",
+    "as": "int",
+    "context": "Uncommons are 121, well ahead of the commons, which is the odd rarity shape."
+  },
+  {
+    "text": "42",
+    "path": "sets.mh3.color.black",
+    "as": "int",
+    "context": "Black is 42."
+  },
+  {
+    "text": "41",
+    "path": "sets.mh3.color.white",
+    "as": "int",
+    "context": "White is 41."
+  },
+  {
+    "text": "33",
+    "path": "sets.mh3.color.red",
+    "as": "int",
+    "context": "Red is 33."
+  },
+  {
+    "text": "32",
+    "path": "sets.mh3.color.green",
+    "as": "int",
+    "context": "Green is 32."
+  },
+  {
+    "text": "30",
+    "path": "sets.mh3.color.blue",
+    "as": "int",
+    "context": "Blue is 30, the short mono column."
+  },
+  {
+    "text": "39",
+    "path": "sets.mh3.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 39."
+  },
+  {
+    "text": "86",
+    "path": "sets.mh3.color.colorless",
+    "as": "int",
+    "context": "Colorless, at 86, is the bulk of the sheet."
+  },
+  {
+    "text": "303",
+    "path": "sets.mh3.cards",
+    "as": "int",
+    "context": "The mono, multicolor, and colorless columns add up to the full 303, so each card sits in a single column."
+  },
+  {
+    "text": "271",
+    "path": "sets.mh3.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is 271 cards."
+  },
+  {
+    "text": "20",
+    "path": "sets.mh3.layouts.modal_dfc",
+    "as": "int",
+    "context": "Modal double-faced cards are a separate layout, on 20 cards: you choose which face to play."
+  },
+  {
+    "text": "5",
+    "path": "sets.mh3.layouts.saga",
+    "as": "int",
+    "context": "Sagas are a layout, on 5 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.mh3.layouts.transform",
+    "as": "int",
+    "context": "The transform layout is 5 cards."
+  },
+  {
+    "text": "186",
+    "path": "sets.mh3.curve_cards",
+    "as": "int",
+    "context": "Nonland common and uncommon spells come to 186."
+  },
+  {
+    "text": "2",
+    "path": "sets.mh3.curve_labels.2",
+    "as": "int",
+    "context": "Mana value 2 has 59 of those spells."
+  },
+  {
+    "text": "59",
+    "path": "sets.mh3.curve.2",
+    "as": "int",
+    "context": "Mana value 2 has 59 of those spells."
+  },
+  {
+    "text": "30",
+    "path": "sets.mh3.removal",
+    "as": "int",
+    "context": "Removal is 30 cards, and 8 of those are commons."
+  },
+  {
+    "text": "8",
+    "path": "sets.mh3.removal_commons",
+    "as": "int",
+    "context": "Removal is 30 cards, and 8 of those are commons."
+  },
+  {
+    "text": "16",
+    "path": "sets.mh3.fixing",
+    "as": "int",
+    "context": "Fixing is 16 cards, and 0 of those are lands under the census rule, which counts lands that tap for more than one color."
+  },
+  {
+    "text": "0",
+    "path": "sets.mh3.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 16 cards, and 0 of those are lands under the census rule, which counts lands that tap for more than one color."
+  },
+  {
+    "text": "16",
+    "path": "sets.mh3.keyword_counts.Cycling",
+    "as": "int",
+    "context": "Cycling is on 16 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.mh3.keyword_counts.Adapt",
+    "as": "int",
+    "context": "Adapt is on 10 cards."
+  },
+  {
+    "text": "8",
+    "path": "sets.mh3.keyword_counts.Bestow",
+    "as": "int",
+    "context": "Bestow is on 8 cards."
+  },
+  {
+    "text": "7",
+    "path": "sets.mh3.keyword_counts.Landfall",
+    "as": "int",
+    "context": "Landfall, an ability word rather than a keyword, is on 7 cards."
+  },
+  {
+    "text": "6",
+    "path": "sets.mh3.keyword_counts.Kicker",
+    "as": "int",
+    "context": "Kicker is on 6 cards."
+  },
+  {
+    "text": "4",
+    "path": "sets.mh3.keyword_counts.Living weapon",
+    "as": "int",
+    "context": "Living weapon is on 4 cards."
+  },
+  {
+    "text": "3",
+    "path": "sets.mh3.keyword_counts.Annihilator",
+    "as": "int",
+    "context": "Annihilator is on 3 cards."
+  },
+  {
+    "text": "86",
+    "path": "sets.mh3.color.colorless",
+    "as": "int",
+    "context": "Most of the 86 colorless cards have no devoid line at all."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.land_count",
+    "as": "int",
+    "context": "Eldrazi Incursion's land count is 38, the same as the median."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.draw_count",
+    "as": "int",
+    "context": "Its draw count is 11, just over a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Its draw count is 11, just over a median of 10."
+  },
+  {
+    "text": "9",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.removal_count",
+    "as": "int",
+    "context": "Its removal count is 9, over a median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 9, over a median removal count of 7."
+  },
+  {
+    "text": "$120.75",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.price_usd",
+    "as": "usd",
+    "context": "Eldrazi Incursion's price is $120.75, with the unpriced list empty."
+  },
+  {
+    "text": "21",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.ramp_count",
+    "as": "int",
+    "context": "The 21 ramp cards are the high end of this Commander product."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-CreativeEnergy_M3C.ramp_count",
+    "as": "int",
+    "context": "Creative Energy has 16 ramp cards and 12 draw cards, with 4 removal cards."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-CreativeEnergy_M3C.draw_count",
+    "as": "int",
+    "context": "Creative Energy has 16 ramp cards and 12 draw cards, with 4 removal cards."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-CreativeEnergy_M3C.removal_count",
+    "as": "int",
+    "context": "Creative Energy has 16 ramp cards and 12 draw cards, with 4 removal cards."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-GraveyardOverdrive_M3C.ramp_count",
+    "as": "int",
+    "context": "Graveyard Overdrive has 12 ramp cards and 11 removal cards, the most removal of the group."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-GraveyardOverdrive_M3C.removal_count",
+    "as": "int",
+    "context": "Graveyard Overdrive has 12 ramp cards and 11 removal cards, the most removal of the group."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-TrickyTerrain_M3C.ramp_count",
+    "as": "int",
+    "context": "Tricky Terrain has 12 ramp cards."
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-TrickyTerrain_M3C.draw_count",
+    "as": "int",
+    "context": "It also has 12 draw cards."
+  },
+  {
+    "text": "44",
+    "path": "decks.mtgjson-TrickyTerrain_M3C.land_count",
+    "as": "int",
+    "context": "Tricky Terrain's land count is 44, over the median land count."
+  },
+  {
+    "text": "$130.55",
+    "path": "decks.mtgjson-TrickyTerrain_M3C.price_usd",
+    "as": "usd",
+    "context": "Tricky Terrain's price is $130.55, higher than Eldrazi Incursion."
+  },
+  {
+    "text": "21",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.ramp_count",
+    "as": "int",
+    "context": "The 21 is the snapshot, scored with the same ramp rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 21 is the snapshot, scored with the same ramp rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "86",
+    "path": "sets.mh3.color.colorless",
+    "as": "int",
+    "context": "Colorless is 86."
+  },
+  {
+    "text": "27",
+    "path": "sets.mh3.keyword_counts.Devoid",
+    "as": "int",
+    "context": "Devoid is on 27 cards."
+  },
+  {
+    "text": "$120.75",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.price_usd",
+    "as": "usd",
+    "context": "Eldrazi Incursion's price is $120.75."
+  },
+  {
+    "text": "$130.55",
+    "path": "decks.mtgjson-TrickyTerrain_M3C.price_usd",
+    "as": "usd",
+    "context": "Tricky Terrain's price is $130.55."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10, and 21 ramp cards are not that middle."
+  },
+  {
+    "text": "21",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.ramp_count",
+    "as": "int",
+    "context": "The median ramp count is 10, and 21 ramp cards are not that middle."
+  },
+  {
+    "text": "303",
+    "path": "sets.mh3.cards",
+    "as": "int",
+    "context": "The 303 are English paper cards with a booster printing, a single oracle id each."
+  },
+  {
+    "text": "86",
+    "path": "sets.mh3.color.colorless",
+    "as": "int",
+    "context": "The colorless column is 86 cards."
+  },
+  {
+    "text": "$120.75",
+    "path": "decks.mtgjson-EldraziIncursion_M3C.price_usd",
+    "as": "usd",
+    "context": "Ramp, draw, removal, and the $120.75 price were already on the precon census from the Scryfall oracle bulk of 2026-11-01."
+  }
+]

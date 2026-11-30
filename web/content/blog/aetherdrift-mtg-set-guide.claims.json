@@ -1,0 +1,326 @@
+[
+  {
+    "text": "271",
+    "path": "sets.dft.cards",
+    "as": "int",
+    "context": "The booster sheet is 271 cards, and uncommons are 100, the deepest rarity."
+  },
+  {
+    "text": "100",
+    "path": "sets.dft.rarity.uncommon",
+    "as": "int",
+    "context": "The booster sheet is 271 cards, and uncommons are 100, the deepest rarity."
+  },
+  {
+    "text": "5",
+    "path": "sets.dft.basics",
+    "as": "int",
+    "context": "5 basics are excluded from the booster sheet of 271."
+  },
+  {
+    "text": "271",
+    "path": "sets.dft.cards",
+    "as": "int",
+    "context": "5 basics are excluded from the booster sheet of 271."
+  },
+  {
+    "text": "0",
+    "path": "sets.dft.outside_booster",
+    "as": "int",
+    "context": "The outside-booster count is 0."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-LivingEnergy_DRC.ramp_count",
+    "as": "int",
+    "context": "This guide opens Living Energy because that deck has the ramp: its ramp count is 14, above a median of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "This guide opens Living Energy because that deck has the ramp: its ramp count is 14, above a median of 10."
+  },
+  {
+    "text": "91",
+    "path": "sets.dft.rarity.common",
+    "as": "int",
+    "context": "| Common | 91 |"
+  },
+  {
+    "text": "100",
+    "path": "sets.dft.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 100 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.dft.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.dft.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "38",
+    "path": "sets.dft.color.red",
+    "as": "int",
+    "context": "Red is 38, ahead of the other mono colors, and white is 37, with blue, black, and green matching white."
+  },
+  {
+    "text": "37",
+    "path": "sets.dft.color.white",
+    "as": "int",
+    "context": "Red is 38, ahead of the other mono colors, and white is 37, with blue, black, and green matching white."
+  },
+  {
+    "text": "43",
+    "path": "sets.dft.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 43 and colorless is 42, so gold and colorless cards together outweigh any single color."
+  },
+  {
+    "text": "42",
+    "path": "sets.dft.color.colorless",
+    "as": "int",
+    "context": "Multicolor is 43 and colorless is 42, so gold and colorless cards together outweigh any single color."
+  },
+  {
+    "text": "173",
+    "path": "sets.dft.curve_cards",
+    "as": "int",
+    "context": "Nonland common and uncommon spells total 173, and mana value 2 has 49 of those spells."
+  },
+  {
+    "text": "2",
+    "path": "sets.dft.curve_labels.2",
+    "as": "int",
+    "context": "Nonland common and uncommon spells total 173, and mana value 2 has 49 of those spells."
+  },
+  {
+    "text": "49",
+    "path": "sets.dft.curve.2",
+    "as": "int",
+    "context": "Nonland common and uncommon spells total 173, and mana value 2 has 49 of those spells."
+  },
+  {
+    "text": "28",
+    "path": "sets.dft.removal",
+    "as": "int",
+    "context": "Removal is 28 cards, and 10 of those are commons."
+  },
+  {
+    "text": "10",
+    "path": "sets.dft.removal_commons",
+    "as": "int",
+    "context": "Removal is 28 cards, and 10 of those are commons."
+  },
+  {
+    "text": "27",
+    "path": "sets.dft.fixing",
+    "as": "int",
+    "context": "Fixing is 27 cards, 16 of them lands, so most of the color smoothing in the sheet is on the lands themselves."
+  },
+  {
+    "text": "16",
+    "path": "sets.dft.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 27 cards, 16 of them lands, so most of the color smoothing in the sheet is on the lands themselves."
+  },
+  {
+    "text": "41",
+    "path": "sets.dft.keyword_counts.Crew",
+    "as": "int",
+    "context": "Crew is on 41 cards."
+  },
+  {
+    "text": "40",
+    "path": "sets.dft.keyword_counts.Start your engines!",
+    "as": "int",
+    "context": "Start your engines! is on 40 cards, almost as common, and it is a different ability."
+  },
+  {
+    "text": "34",
+    "path": "sets.dft.keyword_counts.Max speed",
+    "as": "int",
+    "context": "Max speed is on 34 cards."
+  },
+  {
+    "text": "26",
+    "path": "sets.dft.keyword_counts.Exhaust",
+    "as": "int",
+    "context": "Exhaust is on 26 cards, and each exhaust ability can be activated only once, unlike crew, which you can pay again every turn."
+  },
+  {
+    "text": "13",
+    "path": "sets.dft.keyword_counts.Saddle",
+    "as": "int",
+    "context": "Saddle is on 13 cards."
+  },
+  {
+    "text": "28",
+    "path": "sets.dft.keyword_counts.Cycling",
+    "as": "int",
+    "context": "Cycling is on 28 cards, a discard-and-draw line that has nothing to do with the race."
+  },
+  {
+    "text": "6",
+    "path": "sets.dft.keyword_counts.Surveil",
+    "as": "int",
+    "context": "Surveil shows up on 6 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.dft.keyword_counts.Treasure",
+    "as": "int",
+    "context": "Treasure, which Scryfall tags on cards that make a Treasure token, is on 5 cards."
+  },
+  {
+    "text": "4",
+    "path": "sets.dft.keyword_counts.Affinity",
+    "as": "int",
+    "context": "Affinity is on 4 cards and reduces a cost for each artifact you control."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-LivingEnergy_DRC.land_count",
+    "as": "int",
+    "context": "Living Energy's land count is 38, the same as the median, so the mana base is typical."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-LivingEnergy_DRC.ramp_count",
+    "as": "int",
+    "context": "Its ramp count is 14, above a median of 10, and its draw count is 16."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Its ramp count is 14, above a median of 10, and its draw count is 16."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-LivingEnergy_DRC.draw_count",
+    "as": "int",
+    "context": "Its ramp count is 14, above a median of 10, and its draw count is 16."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-LivingEnergy_DRC.removal_count",
+    "as": "int",
+    "context": "Its removal count is 5, under a median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 5, under a median removal count of 7."
+  },
+  {
+    "text": "$43.92",
+    "path": "decks.mtgjson-LivingEnergy_DRC.price_usd",
+    "as": "usd",
+    "context": "Living Energy's price is $43.92, and every card in the list has a price."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-LivingEnergy_DRC.ramp_count",
+    "as": "int",
+    "context": "Adding more ramp on top of 14 ramp cards is the change that does the least."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-EternalMight_DRC.ramp_count",
+    "as": "int",
+    "context": "Eternal Might has 8 ramp cards, under the median, and 10 draw cards, sitting on the median for draw."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-EternalMight_DRC.draw_count",
+    "as": "int",
+    "context": "Eternal Might has 8 ramp cards, under the median, and 10 draw cards, sitting on the median for draw."
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-EternalMight_DRC.land_count",
+    "as": "int",
+    "context": "Eternal Might's land count is 39."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-EternalMight_DRC.removal_count",
+    "as": "int",
+    "context": "Its removal count is 8, above the median of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 8, above the median of 7."
+  },
+  {
+    "text": "$37.14",
+    "path": "decks.mtgjson-EternalMight_DRC.price_usd",
+    "as": "usd",
+    "context": "Eternal Might's price is $37.14."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-LivingEnergy_DRC.ramp_count",
+    "as": "int",
+    "context": "The 14 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "The 14 ramp cards are the published list, scored with the same ramp rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "41",
+    "path": "sets.dft.keyword_counts.Crew",
+    "as": "int",
+    "context": "Crew is on 41 cards and turns a Vehicle into a creature."
+  },
+  {
+    "text": "40",
+    "path": "sets.dft.keyword_counts.Start your engines!",
+    "as": "int",
+    "context": "Start your engines! is on 40 cards and starts a speed track."
+  },
+  {
+    "text": "34",
+    "path": "sets.dft.keyword_counts.Max speed",
+    "as": "int",
+    "context": "Max speed is on 34 cards, and it only checks the top of a track that something else started."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "The median ramp count is 10."
+  },
+  {
+    "text": "40",
+    "path": "sets.dft.keyword_counts.Start your engines!",
+    "as": "int",
+    "context": "Start your engines! is the ability on 40 cards whose reminder starts the track and raises it when an opponent loses life."
+  },
+  {
+    "text": "34",
+    "path": "sets.dft.keyword_counts.Max speed",
+    "as": "int",
+    "context": "Max speed, on 34 cards, is the payoff that cares about the top."
+  },
+  {
+    "text": "$43.92",
+    "path": "decks.mtgjson-LivingEnergy_DRC.price_usd",
+    "as": "usd",
+    "context": "Ramp, draw, removal, and the $43.92 price were already computed from the Scryfall oracle bulk of 2026-11-01."
+  }
+]

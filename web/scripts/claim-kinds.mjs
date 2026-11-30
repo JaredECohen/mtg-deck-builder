@@ -23,6 +23,7 @@ const LAYOUT_PHRASES = [
   ["mutate layout", "mutate"],
   ["mutates", "mutate"],
   ["modal dfc", "modal_dfc"],
+  ["modal double-faced", "modal_dfc"],
   ["case layout", "case"],
   ["split layout", "split"],
 ];
@@ -534,6 +535,7 @@ function structuralNoun(text, index, sentence, hints) {
     return { kind: "median", metric, phrase: "median", strict: true };
   }
 
+  if (/columns add up to the full\s+$/i.test(before)) return { kind: "cards", phrase: "columns" };
   if (/outside[-\s]booster/i.test(sentence) && /(?:is|are)\s+$/i.test(before.slice(-20))) {
     return { kind: "outside", phrase: "outside-booster" };
   }

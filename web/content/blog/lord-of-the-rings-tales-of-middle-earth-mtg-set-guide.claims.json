@@ -1,0 +1,350 @@
+[
+  {
+    "text": "261",
+    "path": "sets.ltr.cards",
+    "as": "int",
+    "context": "The booster sheet is 261 cards, and commons are 101, outnumbering the uncommons."
+  },
+  {
+    "text": "101",
+    "path": "sets.ltr.rarity.common",
+    "as": "int",
+    "context": "The booster sheet is 261 cards, and commons are 101, outnumbering the uncommons."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.basics",
+    "as": "int",
+    "context": "5 basics were kept off that booster total of 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.cards",
+    "as": "int",
+    "context": "5 basics were kept off that booster total of 261."
+  },
+  {
+    "text": "22",
+    "path": "sets.ltr.outside_booster",
+    "as": "int",
+    "context": "Another 22 English paper cards in the set code never received a booster printing."
+  },
+  {
+    "text": "24",
+    "path": "sets.ltr.keyword_counts.Amass",
+    "as": "int",
+    "context": "Amass is the keyword that leads the sheet, on 24 cards."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.keyword_counts.Food",
+    "as": "int",
+    "context": "Food, which Scryfall tags on cards that make a Food token, is on 20 cards."
+  },
+  {
+    "text": "17",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
+    "as": "int",
+    "context": "Elven Council's draw count is 17, against a median of 10, which is more draw than the other Tales of Middle-earth Commander decks in the snapshot."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "Elven Council's draw count is 17, against a median of 10, which is more draw than the other Tales of Middle-earth Commander decks in the snapshot."
+  },
+  {
+    "text": "101",
+    "path": "sets.ltr.rarity.common",
+    "as": "int",
+    "context": "| Common | 101 |"
+  },
+  {
+    "text": "80",
+    "path": "sets.ltr.rarity.uncommon",
+    "as": "int",
+    "context": "| Uncommon | 80 |"
+  },
+  {
+    "text": "60",
+    "path": "sets.ltr.rarity.rare",
+    "as": "int",
+    "context": "| Rare | 60 |"
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.rarity.mythic",
+    "as": "int",
+    "context": "| Mythic | 20 |"
+  },
+  {
+    "text": "38",
+    "path": "sets.ltr.color.white",
+    "as": "int",
+    "context": "White is 38, and blue, black, red, and green match that white column."
+  },
+  {
+    "text": "45",
+    "path": "sets.ltr.color.multicolor",
+    "as": "int",
+    "context": "Multicolor is 45, larger than a mono column."
+  },
+  {
+    "text": "26",
+    "path": "sets.ltr.color.colorless",
+    "as": "int",
+    "context": "Colorless is 26."
+  },
+  {
+    "text": "251",
+    "path": "sets.ltr.layouts.normal",
+    "as": "int",
+    "context": "The ordinary layout is 251 cards."
+  },
+  {
+    "text": "10",
+    "path": "sets.ltr.layouts.saga",
+    "as": "int",
+    "context": "Sagas are a layout, on 10 cards, and they are the only other frame."
+  },
+  {
+    "text": "178",
+    "path": "sets.ltr.curve_cards",
+    "as": "int",
+    "context": "Nonland common and uncommon spells total 178."
+  },
+  {
+    "text": "2",
+    "path": "sets.ltr.curve_labels.2",
+    "as": "int",
+    "context": "Mana value 2 has 54 of those spells."
+  },
+  {
+    "text": "54",
+    "path": "sets.ltr.curve.2",
+    "as": "int",
+    "context": "Mana value 2 has 54 of those spells."
+  },
+  {
+    "text": "29",
+    "path": "sets.ltr.removal",
+    "as": "int",
+    "context": "Removal is 29 cards, and 14 of those are commons, a wide common removal slot."
+  },
+  {
+    "text": "14",
+    "path": "sets.ltr.removal_commons",
+    "as": "int",
+    "context": "Removal is 29 cards, and 14 of those are commons, a wide common removal slot."
+  },
+  {
+    "text": "15",
+    "path": "sets.ltr.fixing",
+    "as": "int",
+    "context": "Fixing is 15 cards, and only 3 of those are lands, so most of the fixing is spells rather than duals."
+  },
+  {
+    "text": "3",
+    "path": "sets.ltr.fixing_lands",
+    "as": "int",
+    "context": "Fixing is 15 cards, and only 3 of those are lands, so most of the fixing is spells rather than duals."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.keyword_counts.Food",
+    "as": "int",
+    "context": "Food is the next tag, on 20 cards."
+  },
+  {
+    "text": "11",
+    "path": "sets.ltr.keyword_counts.Treasure",
+    "as": "int",
+    "context": "Treasure, the tag for Treasure tokens, is on 11 cards."
+  },
+  {
+    "text": "5",
+    "path": "sets.ltr.keyword_counts.Landcycling",
+    "as": "int",
+    "context": "Cycling, landcycling, and typecycling are each on 5 cards, and they are the same cards: each has a landcycling cost, which Scryfall also tags as typecycling and cycling."
+  },
+  {
+    "text": "38",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.land_count",
+    "as": "int",
+    "context": "Elven Council's land count is 38, the same as the median, so the mana base is ordinary."
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.ramp_count",
+    "as": "int",
+    "context": "Its ramp count is 16, above the median ramp count of 10."
+  },
+  {
+    "text": "10",
+    "path": "summary.ramp.median",
+    "as": "int",
+    "context": "Its ramp count is 16, above the median ramp count of 10."
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.removal_count",
+    "as": "int",
+    "context": "Its removal count is 4, under the median removal count of 7."
+  },
+  {
+    "text": "7",
+    "path": "summary.removal.median",
+    "as": "int",
+    "context": "Its removal count is 4, under the median removal count of 7."
+  },
+  {
+    "text": "$82.40",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.price_usd",
+    "as": "usd",
+    "context": "Elven Council's price is $82.40, and the unpriced list is empty."
+  },
+  {
+    "text": "17",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.draw_count",
+    "as": "int",
+    "context": "Elven Council's 17 draw cards are the outlier."
+  },
+  {
+    "text": "174",
+    "path": "summary.commander_precons",
+    "as": "int",
+    "context": "Those cards are the published list, scored with the same draw rule as all 174 unique precon lists in the census."
+  },
+  {
+    "text": "14",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.draw_count",
+    "as": "int",
+    "context": "The Hosts of Mordor has 14 draw cards and 11 ramp cards."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.ramp_count",
+    "as": "int",
+    "context": "The Hosts of Mordor has 14 draw cards and 11 ramp cards."
+  },
+  {
+    "text": "11",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.draw_count",
+    "as": "int",
+    "context": "Food and Fellowship has 11 draw cards and 13 ramp cards."
+  },
+  {
+    "text": "13",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.ramp_count",
+    "as": "int",
+    "context": "Food and Fellowship has 11 draw cards and 13 ramp cards."
+  },
+  {
+    "text": "5",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.draw_count",
+    "as": "int",
+    "context": "Riders of Rohan has 5 draw cards and 8 ramp cards, both under the median."
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.ramp_count",
+    "as": "int",
+    "context": "Riders of Rohan has 5 draw cards and 8 ramp cards, both under the median."
+  },
+  {
+    "text": "$94.69",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.price_usd",
+    "as": "usd",
+    "context": "The price on The Hosts of Mordor is $94.69, higher than Elven Council."
+  },
+  {
+    "text": "$73.46",
+    "path": "decks.mtgjson-FoodAndFellowship_LTC.price_usd",
+    "as": "usd",
+    "context": "Food and Fellowship's price is $73.46."
+  },
+  {
+    "text": "$63.03",
+    "path": "decks.mtgjson-RidersOfRohan_LTC.price_usd",
+    "as": "usd",
+    "context": "Riders of Rohan's price is $63.03."
+  },
+  {
+    "text": "24",
+    "path": "sets.ltr.keyword_counts.Amass",
+    "as": "int",
+    "context": "Amass is on 24 cards."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.keyword_counts.Food",
+    "as": "int",
+    "context": "Food is on 20 cards."
+  },
+  {
+    "text": "22",
+    "path": "sets.ltr.outside_booster",
+    "as": "int",
+    "context": "- Reading the 22 outside-booster cards as part of the 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.cards",
+    "as": "int",
+    "context": "- Reading the 22 outside-booster cards as part of the 261."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.cards",
+    "as": "int",
+    "context": "The 261 are booster printings."
+  },
+  {
+    "text": "22",
+    "path": "sets.ltr.outside_booster",
+    "as": "int",
+    "context": "Those 22 English paper cards never received a booster printing."
+  },
+  {
+    "text": "$82.40",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.price_usd",
+    "as": "usd",
+    "context": "Elven Council's price is $82.40."
+  },
+  {
+    "text": "$94.69",
+    "path": "decks.mtgjson-TheHostsOfMordor_LTC.price_usd",
+    "as": "usd",
+    "context": "The Hosts of Mordor's price is $94.69."
+  },
+  {
+    "text": "10",
+    "path": "summary.draw.median",
+    "as": "int",
+    "context": "The median draw count is 10, and this list is not on it."
+  },
+  {
+    "text": "261",
+    "path": "sets.ltr.cards",
+    "as": "int",
+    "context": "The 261 are English paper cards with a booster printing, collapsed so each oracle id counts once."
+  },
+  {
+    "text": "20",
+    "path": "sets.ltr.keyword_counts.Food",
+    "as": "int",
+    "context": "Food, on 20 cards, is the token tag."
+  },
+  {
+    "text": "11",
+    "path": "sets.ltr.keyword_counts.Treasure",
+    "as": "int",
+    "context": "Treasure, on 11 cards, is a different token tag."
+  },
+  {
+    "text": "$82.40",
+    "path": "decks.mtgjson-ElvenCouncil_LTC.price_usd",
+    "as": "usd",
+    "context": "Draw, ramp, removal, and the $82.40 price were computed in the precon census from the Scryfall oracle bulk of 2026-11-01."
+  }
+]

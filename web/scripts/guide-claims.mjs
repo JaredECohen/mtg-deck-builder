@@ -74,6 +74,15 @@ export function factAt(root, path) {
   return current;
 }
 
+// "more than one color" and "the two rows" are rules prose, not census counts.
+// A bare "one" or "two" is still a literal.
+function censusNumberWord(word, after) {
+  const lower = String(word).toLowerCase();
+  if (lower === "one" && /^\s+color\b/i.test(after)) return false;
+  if (lower === "two" && /^\s+rows\b/i.test(after)) return false;
+  return true;
+}
+
 function maskNames(text, names) {
   const ordered = [...names].filter((name) => typeof name === "string" && /\d/.test(name)).sort((a, b) => b.length - a.length);
   let masked = text;
@@ -96,6 +105,10 @@ export function factNames(facts, catalog) {
     for (const card of deck?.analysis?.top_cards ?? []) names.push(card?.name);
     for (const card of deck?.analysis?.unpriced ?? []) names.push(card);
     for (const card of deck?.analysis?.illegal_in_format ?? []) names.push(card);
+  }
+  // "Modern Horizons 3" is the set's name. The digit is not a census count.
+  for (const set of Object.values(facts?.sets ?? {})) {
+    if (set?.name && /\d/.test(set.name)) names.push(set.name);
   }
   return names.filter(Boolean);
 }
@@ -123,16 +136,17 @@ export function extractLiterals(body, names = []) {
     .replace(/\$\d+(?:\.\d+)?/g, " ")
     .replace(/\d+(?:\.\d+)?%/g, " ")
     .replace(/\b\d{4}-\d{2}-\d{2}\b/g, " ")
-    .replace(/\brules?\s+\d{3}(?:\.\d+)?[a-z]?\b/gi, " ");
+    .replace(/\brules?\s+\d{3}(?:\.\d+)?[a-z]?\b/gi, " ")
+    .replace(/\+\d+\/\+\d+/g, " ");
   const counts = [...stripped.matchAll(/\b\d+(?:\.\d+)?\b/g)].map((match) => match[0]);
   for (const match of stripped.matchAll(/\b(\d+)(?:st|nd|rd|th)\b/gi)) counts.push(match[1]);
   for (const match of stripped.matchAll(/\b(\d+)x\b/gi)) counts.push(match[1]);
   const dozens = stripped.match(/\ba dozen\b/gi);
   if (dozens) counts.push(...dozens.map(() => "12"));
-  const spelled = stripped.match(
-    /\b(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:one|two|three|four|five|six|seven|eight|nine)\b|(?<!-)\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b(?!-)/gi,
-  );
-  if (spelled) counts.push(...spelled.map((word) => word.toLowerCase()));
+  const spelled = /\b(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:one|two|three|four|five|six|seven|eight|nine)\b|(?<!-)\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b(?!-)/gi;
+  for (const match of stripped.matchAll(spelled)) {
+    if (censusNumberWord(match[0], stripped.slice(match.index + match[0].length))) counts.push(match[0].toLowerCase());
+  }
   return { prices, percents, counts };
 }
 
@@ -529,7 +543,7 @@ function literalOccurrences(body, names) {
     occurrences.push({ text: textValue, sentence: located.sentence, ...anchors });
   };
   const skip = [];
-  for (const match of text.matchAll(/\$\d+(?:\.\d+)?|\d+(?:\.\d+)?%|\b\d{4}-\d{2}-\d{2}\b/g)) {
+  for (const match of text.matchAll(/\$\d+(?:\.\d+)?|\d+(?:\.\d+)?%|\b\d{4}-\d{2}-\d{2}\b|\+\d+\/\+\d+/g)) {
     skip.push([match.index, match.index + match[0].length]);
   }
   for (const match of text.matchAll(/\brules?\s+(\d{3}(?:\.\d+)?[a-z]?)\b/gi)) {
@@ -551,7 +565,10 @@ function literalOccurrences(body, names) {
     push(match.index, match[0]);
   }
   const spelled = /\b(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:one|two|three|four|five|six|seven|eight|nine)\b|(?<!-)\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b(?!-)/gi;
-  for (const match of text.matchAll(spelled)) push(match.index, match[0].toLowerCase());
+  for (const match of text.matchAll(spelled)) {
+    if (!censusNumberWord(match[0], text.slice(match.index + match[0].length))) continue;
+    push(match.index, match[0].toLowerCase());
+  }
   return occurrences;
 }
 

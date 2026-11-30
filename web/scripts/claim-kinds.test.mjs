@@ -396,3 +396,45 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
   assert.deepEqual(stale, [], `reviewed swap entries the gate now catches: ${stale.length}`);
   assert.equal(misses.length, reviewed.length);
 });
+
+test("color columns that add up to the set size bind to the card count", () => {
+  const context = "The mono, multicolor, and colorless columns add up to the full 303, so each card sits in a single column.";
+  const facts = { sets: { mh3: { cards: 303, keyword_counts: {} } }, decks: {}, summary: {} };
+  const problems = nounKindProblems({
+    file: "mh3.mdx",
+    body: context,
+    claims: [{ text: "303", path: "sets.mh3.cards", as: "int", context }],
+    facts,
+  });
+  assert.deepEqual(problems, []);
+  const loose = nounKindProblems({
+    file: "mh3.mdx",
+    body: "The full 303 is written without saying which columns.",
+    claims: [{ text: "303", path: "sets.mh3.cards", as: "int", context: "The full 303 is written without saying which columns." }],
+    facts,
+  });
+  assert.ok(loose.length > 0);
+});
+
+test("a modal double-faced layout count is not the uncommon modal spell count", () => {
+  const context = "Modal double-faced cards are a separate layout, on 20 cards: you choose which face to play.";
+  const facts = {
+    sets: { mh3: { layouts: { modal_dfc: 20 }, modal_uncommon_spells: 20, keyword_counts: {} } },
+    decks: {},
+    summary: {},
+  };
+  const layout = nounKindProblems({
+    file: "mh3.mdx",
+    body: context,
+    claims: [{ text: "20", path: "sets.mh3.layouts.modal_dfc", as: "int", context }],
+    facts,
+  });
+  const spells = nounKindProblems({
+    file: "mh3.mdx",
+    body: context,
+    claims: [{ text: "20", path: "sets.mh3.modal_uncommon_spells", as: "int", context }],
+    facts,
+  });
+  assert.deepEqual(layout, []);
+  assert.ok(spells.length > 0);
+});
