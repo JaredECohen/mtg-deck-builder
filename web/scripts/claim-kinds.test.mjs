@@ -352,6 +352,18 @@ test("Peace Offering draw 19 and Prismari Performance removal 3 are tied census 
   assert.equal(publishedFacts.summary.removal.lowest[2].name, "Prismari Performance");
 });
 
+test("Name at N reads the names listed at the number, not a deck mentioned earlier", () => {
+  const sentence = "Sneak Attack draws. Quick Draw, Peace Offering, and Jeskai Striker at 19 are tied.";
+  const problems = (factPath) => nounKindProblems({
+    file: "probe.mdx",
+    body: sentence,
+    claims: [{ text: "19", path: factPath, as: "int", context: sentence }],
+    facts: publishedFacts,
+  });
+  assert.deepEqual(problems("summary.draw.highest.1.value"), []);
+  assert.ok(problems("decks.mtgjson-SneakAttack_ZNC.draw_count").length > 0);
+});
+
 test("same-value swaps miss nothing outside the reviewed equivalent readings", () => {
   const reviewed = JSON.parse(fs.readFileSync(path.join(fixtureDir, "swap-equivalents.json"), "utf8"));
   const sets = Object.fromEntries(Object.entries(publishedFacts.sets).map(([code, set]) => [code, factLeaves(set, `sets.${code}`)]));
@@ -369,6 +381,12 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
   );
   const summary = factLeaves(publishedFacts.summary, "summary");
   const changers = factLeaves(publishedFacts.game_changers, "game_changers");
+  const guideMath = factLeaves(publishedFacts.guide_math, "guide_math");
+  const evergreen = new Set([
+    "mana-curve-explained.mdx",
+    "mtg-mulligan-guide.mdx",
+    "how-to-build-your-first-commander-deck.mdx",
+  ]);
   const scopeOf = (factPath) => {
     const set = factPath.match(/^sets\.([^.]+)\./);
     if (set) return sets[set[1]] || [];
@@ -376,6 +394,7 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     if (deck) return decks[deck[1]] || [];
     if (factPath.startsWith("summary.")) return summary;
     if (factPath.startsWith("game_changers.")) return changers;
+    if (factPath.startsWith("guide_math.")) return guideMath;
     return [];
   };
   const misses = [];
@@ -386,8 +405,10 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     const body = blogBody(mdx);
     const referenced = [...new Set(claims.map((claim) => claim.path.match(/^decks\.([^.]+)\./)?.[1]).filter(Boolean))];
     const referencedCounts = referenced.flatMap((id) => deckCounts[id] || []);
+    const referencedLeaves = referenced.flatMap((id) => decks[id] || []);
     for (const claim of claims) {
-      if (formatFact(factAt(publishedFacts, claim.path), "int") !== claim.text) continue;
+      const kind = evergreen.has(mdx) ? claim.as : "int";
+      if (formatFact(factAt(publishedFacts, claim.path), kind) !== claim.text) continue;
       const pool = new Map(scopeOf(claim.path));
       if (claim.path.startsWith("summary.")) {
         for (const row of referencedCounts) pool.set(row[0], row[1]);
@@ -396,8 +417,13 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
         for (const row of referencedCounts) pool.set(row[0], row[1]);
         for (const row of summaryStats) pool.set(row[0], row[1]);
       }
+      if (evergreen.has(mdx)) {
+        for (const row of guideMath) pool.set(row[0], row[1]);
+        for (const row of summaryStats) pool.set(row[0], row[1]);
+        for (const row of referencedLeaves) pool.set(row[0], row[1]);
+      }
       for (const [other, value] of pool) {
-        if (other === claim.path || formatFact(value, "int") !== claim.text) continue;
+        if (other === claim.path || formatFact(value, kind) !== claim.text) continue;
         pairs += 1;
         const problems = nounKindProblems({
           file: mdx,

@@ -6,12 +6,6 @@
     "context": "These medians use 174 unique lists."
   },
   {
-    "text": "$75.41",
-    "path": "guide_math.price_median",
-    "as": "usd",
-    "context": "The median price is $75.41."
-  },
-  {
     "text": "3.61",
     "path": "guide_math.average_mana_value.median",
     "as": "dec2",
@@ -22,6 +16,18 @@
     "path": "guide_math.counts.lands.median",
     "as": "num",
     "context": "The median land count is 38."
+  },
+  {
+    "text": "38",
+    "path": "guide_math.counts.lands.median",
+    "as": "num",
+    "context": "because its land count is the median, 38,"
+  },
+  {
+    "text": "$43.39",
+    "path": "decks.mtgjson-CallingAllAngels_FDC.price_usd",
+    "as": "usd",
+    "context": "Calling All Angels is the list to open next to this table because its land count is the median, 38, not because it is a trophy, and its Scryfall sum is $43.39."
   },
   {
     "text": "34",
@@ -267,43 +273,43 @@
     "text": "4",
     "path": "guide_math.curve.4.mana_value",
     "as": "int",
-    "context": "| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |"
+    "context": "| 4 | 2 | 8.3 | 11 | 13 | 20 | 10.8 |"
   },
   {
     "text": "2",
     "path": "guide_math.curve.4.min",
     "as": "num",
-    "context": "| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |"
+    "context": "| 4 | 2 | 8.3 | 11 | 13 | 20 | 10.8 |"
   },
   {
-    "text": "8.2",
+    "text": "8.3",
     "path": "guide_math.curve.4.p25",
     "as": "num",
-    "context": "| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |"
+    "context": "| 4 | 2 | 8.3 | 11 | 13 | 20 | 10.8 |"
   },
   {
     "text": "11",
     "path": "guide_math.curve.4.median",
     "as": "num",
-    "context": "| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |"
+    "context": "| 4 | 2 | 8.3 | 11 | 13 | 20 | 10.8 |"
   },
   {
     "text": "13",
     "path": "guide_math.curve.4.p75",
     "as": "num",
-    "context": "| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |"
+    "context": "| 4 | 2 | 8.3 | 11 | 13 | 20 | 10.8 |"
   },
   {
     "text": "20",
     "path": "guide_math.curve.4.max",
     "as": "num",
-    "context": "| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |"
+    "context": "| 4 | 2 | 8.3 | 11 | 13 | 20 | 10.8 |"
   },
   {
     "text": "10.8",
     "path": "guide_math.curve.4.mean",
     "as": "num",
-    "context": "| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |"
+    "context": "| 4 | 2 | 8.3 | 11 | 13 | 20 | 10.8 |"
   },
   {
     "text": "5",
@@ -393,42 +399,72 @@
     "text": "7",
     "path": "guide_math.curve.7.mana_value",
     "as": "int",
-    "context": "| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |"
+    "context": "| 7 | 0 | 2.3 | 4 | 6 | 15 | 4.4 |"
   },
   {
     "text": "0",
     "path": "guide_math.curve.7.min",
     "as": "num",
-    "context": "| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |"
+    "context": "| 7 | 0 | 2.3 | 4 | 6 | 15 | 4.4 |"
   },
   {
-    "text": "2.2",
+    "text": "2.3",
     "path": "guide_math.curve.7.p25",
     "as": "num",
-    "context": "| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |"
+    "context": "| 7 | 0 | 2.3 | 4 | 6 | 15 | 4.4 |"
   },
   {
     "text": "4",
     "path": "guide_math.curve.7.median",
     "as": "num",
-    "context": "| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |"
+    "context": "| 7 | 0 | 2.3 | 4 | 6 | 15 | 4.4 |"
   },
   {
     "text": "6",
     "path": "guide_math.curve.7.p75",
     "as": "num",
-    "context": "| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |"
+    "context": "| 7 | 0 | 2.3 | 4 | 6 | 15 | 4.4 |"
   },
   {
     "text": "15",
     "path": "guide_math.curve.7.max",
     "as": "num",
-    "context": "| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |"
+    "context": "| 7 | 0 | 2.3 | 4 | 6 | 15 | 4.4 |"
   },
   {
     "text": "4.4",
     "path": "guide_math.curve.7.mean",
     "as": "num",
-    "context": "| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |"
+    "context": "| 7 | 0 | 2.3 | 4 | 6 | 15 | 4.4 |"
+  },
+  {
+    "text": "0",
+    "path": "guide_math.curve.0.mana_value",
+    "as": "int",
+    "context": "mana value 0"
+  },
+  {
+    "text": "0",
+    "path": "guide_math.curve.0.median",
+    "as": "num",
+    "context": "Its median of 0"
+  },
+  {
+    "text": "5",
+    "path": "guide_math.curve.0.max",
+    "as": "num",
+    "context": "up to 5"
+  },
+  {
+    "text": "two",
+    "path": "guide_math.average_example_lists",
+    "as": "words",
+    "context": "two lists can share an average while one has a smooth middle and the other has a hole in the middle and a crowd at the top."
+  },
+  {
+    "text": "one",
+    "path": "guide_math.average_example_smooth",
+    "as": "words",
+    "context": "two lists can share an average while one has a smooth middle and the other has a hole in the middle and a crowd at the top."
   }
 ]

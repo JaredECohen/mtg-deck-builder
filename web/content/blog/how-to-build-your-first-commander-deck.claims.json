@@ -9,7 +9,7 @@
     "text": "$75.41",
     "path": "guide_math.price_median",
     "as": "usd",
-    "context": "The median price is $75.41."
+    "context": "A precon is a legal, played-in product with these jobs already staffed, and the median fully priced unique precon costs $75.41."
   },
   {
     "text": "38",
@@ -178,5 +178,29 @@
     "path": "guide_math.counts.removal.mean",
     "as": "num",
     "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "text": "12",
+    "path": "guide_math.counts.draw.p75",
+    "as": "num",
+    "context": "If your first list \"has lots of draw,\" check it against the upper quartile of 12, not the 19 at the top."
+  },
+  {
+    "text": "19",
+    "path": "guide_math.counts.draw.max",
+    "as": "num",
+    "context": "If your first list \"has lots of draw,\" check it against the upper quartile of 12, not the 19 at the top."
+  },
+  {
+    "text": "100",
+    "path": "guide_math.commander_deck_size",
+    "as": "int",
+    "context": "No. The format's rules are the 100-card deck size, the singleton rule, the color identity, and the commander itself."
+  },
+  {
+    "text": "one",
+    "path": "guide_math.lands_wrath_lists",
+    "as": "words",
+    "context": "The [ramp guide](/blog/mtg-ramp-deck-guide) counts the lands and ramp in one landfall list, Land's Wrath."
   }
 ]

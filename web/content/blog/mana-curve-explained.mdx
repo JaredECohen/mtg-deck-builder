@@ -12,7 +12,7 @@ related: ["precon-lands-ramp-draw", "how-to-build-your-first-commander-deck", "m
 
 ## Short answer
 
-A Magic: The Gathering (MTG) mana curve is the count of nonland cards at each mana value. Lands are a separate count. The hump of that curve is the practical question: on the turns your lands would let you cast something, do you actually have something to cast? These medians use 174 unique lists. The median land count is 38. The median average mana value is 3.61. The median price is $75.41.
+A Magic: The Gathering (MTG) mana curve is the count of nonland cards at each mana value. Lands are a separate count. The hump of that curve is the practical question: on the turns your lands would let you cast something, do you actually have something to cast? These medians use 174 unique lists. The median land count is 38. The median average mana value is 3.61.
 
 The numbers below are not a taste judgment and they are not a stock list you must copy. They are the middle of the official Commander precon snapshot, anthology reprints counted once, with the same inclusive quartiles the precon census already publishes. If your pile sits inside the middle half of a row, you are in the band Wizards has actually shipped. If it sits on the low or high end of a row, you are at the edge of that band, which can be a real plan or a pile that will stall.
 
@@ -20,17 +20,17 @@ The numbers below are not a taste judgment and they are not a stock list you mus
 
 ## What the bars are counting
 
-Every nonland card has a mana value: the total mana in its cost, generic and colored symbols together. A cheap burn spell and a cheap creature can share a mana value and still do different jobs. The curve does not care about the job. It cares about when the card can be cast if the lands show up on schedule. Lands themselves are left out of the bars, because playing a land does not spend the mana the land just produced. A deck can look full of spells and still be unable to cast them if the land count is the thing that was cut.
+Every nonland card has a mana value: the total mana in its cost, generic and colored symbols together. A cheap burn spell and a cheap creature can share a mana value and still do different jobs. The curve does not care about the job. It cares about when the card can be cast if the lands show up on schedule. Lands are left out of the bars because you play a land rather than cast it, so it never competes with your spells for mana. A deck can look full of spells and still be unable to cast them if the land count is the thing that was cut.
 
 Curving out means spending the mana you have on an early turn instead of floating it unused. Unused mana on an early turn is gone. A later, larger spell can still be the right card, but it does not refund the turns you spent waiting. That is the trade the curve is balancing. Cheap cards come down while the game is still small. Expensive cards are often stronger and often do nothing until the lands catch up. The average mana value is a single summary of that balance: add up mana value times the number of nonland cards at that value, then divide by the number of nonland cards. It will not tell you whether the cheap end is a real spell or an empty bucket. The table will.
 
 Colored costs are the hidden half of the same picture. A spell with several symbols of a single color is harder to cast on time than a spell with the same mana value and only a single colored symbol. The bars in this guide do not measure that. They measure quantity of mana, not which colors the symbols ask for. After the bars look sane, count sources for each color you actually need on the early turns. A perfect hump still stumbles if the early spells all demand a color the lands are not producing.
 
-Read the bars from the cheap end toward the expensive end, not as a beauty contest. A deck that wants to act on the early turns needs cards in the cheap buckets. A deck that wants a large spell later needs those cards too, or it needs ramp that the land count is not pretending to be. Ramp is not a land. A ramp spell still has a mana value, and it still has to be cast. Cutting lands because a ramp spell "is basically a land" is how a curve that looked fine on paper misses its first land drop.
+Read the bars from the cheap end toward the expensive end, not as a beauty contest. A deck that wants to act on the early turns needs cards in the cheap buckets. A deck that wants a large spell later needs those cards too, or it needs ramp, and ramp does not replace lands. Ramp is not a land. A ramp spell still has a mana value, and it still has to be cast. Cutting lands because a ramp spell "is basically a land" is how a curve that looked fine on paper misses its first land drop.
 
 ## Quartiles at each mana value
 
-Each row is a single mana value. Low is the smallest count in the unique lists. Lower quartile and upper quartile are the inclusive quartiles. Median is the middle. High is the largest count. Mean is the ordinary average of the counts, which the very high lists can pull above the median. The last row is the top bucket: every nonland at that mana value or above it is filed there, and the average mana value treats the bucket as that threshold rather than as a higher number.
+Each row is a single mana value. Low is the smallest count in the unique lists. Lower quartile and upper quartile are the inclusive quartiles. Median is the middle. High is the largest count. Mean is the ordinary average of the counts, which a few very high or very low lists can pull away from the median. The last row is the top bucket: every nonland at that mana value or above it is filed there, and the average mana value treats the bucket as that threshold rather than as a higher number.
 
 | Mana value | Low | Lower quartile | Median | Upper quartile | High | Mean |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -38,14 +38,14 @@ Each row is a single mana value. Low is the smallest count in the unique lists. 
 | 1 | 1 | 3 | 4 | 5 | 15 | 4.3 |
 | 2 | 2 | 10 | 13 | 16 | 23 | 13.2 |
 | 3 | 6 | 13 | 16 | 17.8 | 24 | 15.3 |
-| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |
+| 4 | 2 | 8.3 | 11 | 13 | 20 | 10.8 |
 | 5 | 1 | 6 | 7.5 | 10 | 15 | 7.6 |
 | 6 | 0 | 3 | 5 | 6 | 14 | 5 |
-| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |
+| 7 | 0 | 2.3 | 4 | 6 | 15 | 4.4 |
 
 The cheap end is thin on purpose in this sample. The median list is not a pile of one-mana threats. The mass sits in the middle rows, then thins again as the mana value climbs. That is a Commander shape. Games are long, the library is large, and a precon is built to do something after the early turns, not to empty its hand before anyone else has a board. A constructed aggro deck will not look like this table, and it should not. This page is the precon snapshot. A sixty-card aggro curve is a different format with a different job.
 
-The bottom row is mostly empty. The median there means the typical list has no nonland cards filed at that mana value. A few lists do. Do not treat that median as a rule that zero-mana spells are illegal. Treat it as evidence that the products, as a group, are not built around them.
+The mana value 0 row is mostly empty. Its median of 0 means the typical list has no nonland cards at mana value 0. A few lists have some, up to 5. Do not treat that median as a rule that zero-mana spells are illegal. Treat it as evidence that the products, as a group, are not built around them.
 
 Lands and the average sit beside the bars, on the same quartile scale.
 
@@ -62,7 +62,7 @@ The land row is the tight row. Most of the sample lives between the lower quarti
 
 <DeckBlock id="calling-all-angels" />
 
-Calling All Angels is the list to open next to this table because its land count is the median land count, not because it is a trophy. Lay its nonland cards into the same buckets as the rows above and see which buckets match the median column and which buckets lean toward a quartile. The deck block is the product printing. It is there so you can count, not so you can treat the face cards as a shopping list.
+Calling All Angels is the list to open next to this table because its land count is the median, 38, not because it is a trophy, and its Scryfall sum is $43.39. Lay its nonland cards into the same buckets as the rows above and see which buckets match the median column and which buckets lean toward a quartile. The deck block is the product printing. It is there so you can count, not as a shopping list.
 
 If your own list matches Calling All Angels in the middle rows and then dumps a crowd of cards into the top bucket, you do not have "the same curve with a few finishers." You have a top-heavy list wearing a familiar land count. The lands will still show up. The spells in the top bucket will not, until the game has gone long enough for them. That can be the plan. It is not the median plan.
 
@@ -78,7 +78,7 @@ Mana sinks and cheap selection change how punishing a flood or a screw is. A spe
 
 Do this count before you add "just a couple more" expensive cards. Each of those cards is a slot that used to be in a cheaper row or in the land row. The median column is the picture of what happens when a whole product line makes that choice in public. Your list can disagree. It should disagree on purpose.
 
-Partial price lists are left out of the price median quoted above. A missing price is not a blank. The [method page](/method) records how a card gets a price and how a card gets into the ramp, draw, and removal counts. This page only needed the curve, the lands, and the average.
+The [method page](/method) records how a card gets a price and how a card gets into the ramp, draw, and removal counts. This page only needed the curve, the lands, and the average.
 
 More reviewed deck guides are listed with the [deck archetype guides](/blog/deck-archetypes).
 
@@ -86,7 +86,7 @@ More reviewed deck guides are listed with the [deck archetype guides](/blog/deck
 
 - Treating the median column as a law. It is the middle of a printed sample. A deliberate plan can sit at a quartile. A plan that has not been counted yet should not sit at the high end of the top bucket by accident.
 - Counting a land that draws or ramps as if it were also a spell in the curve. Lands stay in the land row. The bars are nonlands.
-- Reading the average mana value without the bars. A pair of lists can share an average while another is a smooth middle and the other is a hole in the middle with a crowd at the top.
+- Reading the average mana value without the bars: two lists can share an average while one has a smooth middle and the other has a hole in the middle and a crowd at the top.
 - Cutting lands to make room for a ramp spell, then discovering the ramp spell is stuck in hand with the expensive cards it was supposed to cast.
 - Comparing this table with a constructed aggro curve. Different library size, different game length, different job.
 
@@ -106,7 +106,7 @@ No. A reprint of an earlier list is the same cards in the same counts. These med
 
 ## How this was made
 
-Deck lists are the MTGJSON official snapshot. Mana values and card names are Scryfall. Fetched 2026-11-01. Quartiles are the inclusive quartiles used by the precon census, computed again from that snapshot for this page. The top bucket counts as its own threshold in the average. The median price is the median of fully priced unique lists; partial lists are excluded. No model wrote a figure. Regenerating the computation changes these numbers, so the diff has to be read before the page is treated as settled.
+Deck lists are the MTGJSON official snapshot. Mana values and card names are Scryfall. Fetched 2026-11-01. Quartiles are the inclusive quartiles used by the precon census, computed again from that snapshot for this page. The top bucket counts as its own threshold in the average. No model wrote a figure. Regenerating the computation changes these numbers, so the diff has to be read before the page is treated as settled.
 
 <FanContentNotice />
 

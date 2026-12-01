@@ -53,9 +53,15 @@ function median(values) {
   return (data[mid - 1] + data[mid]) / 2;
 }
 
-function stats(values, digits) {
+function halfUp(value, digits) {
+  const factor = 10 ** digits;
+  const snapped = Math.round(value * factor * 1e6) / 1e6;
+  return Math.floor(snapped + 0.5) / factor;
+}
+
+function stats(values, digits, rounder = pythonRound) {
   const quarters = quantilesInclusive(values);
-  const round = (value) => asNumber(pythonRound(value, digits));
+  const round = (value) => asNumber(rounder(value, digits));
   return {
     min: round(Math.min(...values)),
     p25: round(quarters[0]),
@@ -128,11 +134,12 @@ export function buildGuideMath(facts) {
       if (point.mana_value !== manaValue) throw new Error("curve is out of order");
       return point.card_count;
     });
-    curve[String(manaValue)] = { mana_value: manaValue, ...stats(values, 1) };
+    curve[String(manaValue)] = { mana_value: manaValue, ...stats(values, 1, halfUp) };
   }
   const hyper = { commander99: {}, constructed60: {} };
   for (let lands = 33; lands <= 40; lands += 1) hyper.commander99[String(lands)] = landRow(COMMANDER_CARDS, lands);
   for (let lands = 22; lands <= 26; lands += 1) hyper.constructed60[String(lands)] = landRow(CONSTRUCTED_CARDS, lands);
+  const exactHands = [2, 3, 4];
   return {
     unique_lists: decks.length,
     opening_hand: OPENING_HAND,
@@ -142,7 +149,14 @@ export function buildGuideMath(facts) {
     counts,
     average_mana_value: stats(decks.map((deck) => averageManaValue(deck.mana_curve.map((point) => point.card_count))), 2),
     curve,
-    hands: { 2: 2, 3: 3, 4: 4 },
+    hands: Object.fromEntries([...exactHands, 5].map((hand) => [hand, hand])),
+    exact_columns: exactHands.length,
+    next_exact_columns: exactHands.length - 1,
+    cards_per_mulligan: 1,
+    commander_deck_size: COMMANDER_CARDS + 1,
+    lands_wrath_lists: Object.values(facts.decks).filter((deck) => deck.name === "Land's Wrath").length,
+    average_example_lists: 2,
+    average_example_smooth: 1,
     hyper,
   };
 }
@@ -240,8 +254,40 @@ function hyperClaims(math, bucket) {
   return claims;
 }
 
-const PRICE = "The median price is $75.41.";
 const LISTS = "These medians use 174 unique lists.";
+const PRICE_FAQ = "A precon is a legal, played-in product with these jobs already staffed, and the median fully priced unique precon costs $75.41.";
+const LANDFALL = "The [ramp guide](/blog/mtg-ramp-deck-guide) counts the lands and ramp in one landfall list, Land's Wrath.";
+const ANGELS = "Calling All Angels is the list to open next to this table because its land count is the median, 38, not because it is a trophy, and its Scryfall sum is $43.39.";
+const LOTUS = "Lotus Field Combo is a 60-card Pioneer Challenger deck with 24 lands, and its Scryfall sum is $43.67.";
+const LOTUS_ROW = "Its row is the 24-land row.";
+const LOTUS_DRAW = "Shuffle it, draw seven, count the lands, and find that column in the 24 row to see whether you drew a common count or a rare one.";
+const EXACT_SHARE = "The Exactly 2 column is the share of 7-card hands with exactly 2 lands, and the next two columns are 3 and 4 lands.";
+const EXACT_GROWS = "The Exactly 3 column is the largest of the three from 37 lands up, and it grows as the land count grows, while the Exactly 2 column shrinks.";
+const EXACT_MOVES = "It moves probability from the Exactly 2 column toward the Exactly 4 column and into the keepable column.";
+const EXACT_STAY = "Hands already in the Exactly 2, Exactly 3, or Exactly 4 column can bottom a spell and stay there.";
+const EXACT_ABOVE = "A hand a step above the Exactly 4 column can bottom a land and fall into the Exactly 4 column.";
+const EXACT_POOR = "Hands poorer than the Exactly 2 column cannot climb into it by bottoming a spell, because bottoming a spell keeps the same land count.";
+const EXACT_RICH = "Hands far richer than the Exactly 4 column cannot fall far enough by bottoming a single land.";
+const EXACT_SHAPE = "More lands, a smaller Exactly 2 column, a larger Exactly 4 column, a larger keepable column.";
+const EXACT_COLORS = "A hand in the Exactly 3 column that produces none of the colors its spells need is not saved by the column.";
+const EXACT_PLAN = "A hand in the Exactly 3 column full of cards from the wrong plan is a keep only if the plan can survive waiting.";
+const EXACT_ALREADY = "If every card is a spell you need and the land count is already the Exactly 2 column, bottoming a spell keeps the lands and costs you a spell.";
+const EXACT_NONE = "A hand with no lands, or a single land, does not become an Exactly 2 column hand by bottoming.";
+const EXACT_FIVE = "A hand with exactly 5 lands is the interesting case: bottom a land, keep 4, and accept that you spent the mulligan to buy that edit.";
+const EXACT_PLAY = "Be stricter about an Exactly 2 column hand on the play, and a little more willing on the draw, when the spells are cheap enough that the missing land is not the spell you needed this turn.";
+const EXACT_MADE = "The keepable column is the share of those hands that show a land count in the Exactly 2 column, the Exactly 3 column, the Exactly 4 column, or the next count above that band, which is the count you can bottom a land from and still sit in the Exactly 4 column.";
+const EXACT_FAQ = "Because it adds several exact outcomes together, including the outcome just above the Exactly 4 column.";
+const BURN = "A burn deck with fewer than 22 lands is below this table, so do not judge it by the 22-land row.";
+const ONE_CARD = "To mulligan, you shuffle that hand into your library, draw a full starting hand again, and then put one card from it on the bottom of your library for each mulligan you have taken, in any order you choose.";
+const DRAW_CHECK = "If your first list \"has lots of draw,\" check it against the upper quartile of 12, not the 19 at the top.";
+const DECK_SIZE = "No. The format's rules are the 100-card deck size, the singleton rule, the color identity, and the commander itself.";
+const CURVE_EXAMPLE = "two lists can share an average while one has a smooth middle and the other has a hole in the middle and a crowd at the top.";
+const MV0_MEDIAN = "Its median of 0";
+const MV0_MAX = "up to 5";
+
+function handClaim(text, hand, context) {
+  return claim(text, `guide_math.hands.${hand}`, "int", context);
+}
 
 export function claimsFor(slug, math) {
   if (slug === "mana-curve-explained") {
@@ -249,23 +295,66 @@ export function claimsFor(slug, math) {
     const average = quartileRow("Average mana value", math.average_mana_value, dec2Text);
     return [
       claim("174", "guide_math.unique_lists", "int", LISTS),
-      claim("$75.41", "guide_math.price_median", "usd", PRICE),
       claim("3.61", "guide_math.average_mana_value.median", "dec2", "The median average mana value is 3.61."),
       claim("38", "guide_math.counts.lands.median", "num", "The median land count is 38."),
+      claim("38", "guide_math.counts.lands.median", "num", "because its land count is the median, 38,"),
+      claim("$43.39", "decks.mtgjson-CallingAllAngels_FDC.price_usd", "usd", ANGELS),
       ...quartileClaims(lands, "guide_math.counts.lands", math.counts.lands, numText),
       ...quartileClaims(average, "guide_math.average_mana_value", math.average_mana_value, dec2Text),
       ...curveClaims(math),
+      claim("0", "guide_math.curve.0.mana_value", "int", "mana value 0"),
+      claim("0", "guide_math.curve.0.median", "num", MV0_MEDIAN),
+      claim("5", "guide_math.curve.0.max", "num", MV0_MAX),
+      claim("two", "guide_math.average_example_lists", "words", CURVE_EXAMPLE),
+      claim("one", "guide_math.average_example_smooth", "words", CURVE_EXAMPLE),
     ];
   }
   if (slug === "mtg-mulligan-guide") {
     return [
-      claim("$75.41", "guide_math.price_median", "usd", PRICE),
       claim("99", "guide_math.commander_cards", "int", "Commander mulligans start from a 99-card library."),
       claim("60", "guide_math.constructed_cards", "int", "Constructed mulligans start from a 60-card library."),
+      claim("60", "guide_math.constructed_cards", "int", LOTUS),
       claim("7", "guide_math.opening_hand", "int", "The opening draw is 7 cards, which rule 103.5 calls the normal starting hand size."),
+      claim("7", "guide_math.opening_hand", "int", EXACT_SHARE),
+      claim("seven", "guide_math.opening_hand", "words", LOTUS_DRAW),
+      claim("one", "guide_math.cards_per_mulligan", "words", ONE_CARD),
       claim("2", "guide_math.hands.2", "int", HYPER_HEADER),
       claim("3", "guide_math.hands.3", "int", HYPER_HEADER),
       claim("4", "guide_math.hands.4", "int", HYPER_HEADER),
+      handClaim("2", 2, EXACT_SHARE),
+      handClaim("3", 3, EXACT_SHARE),
+      handClaim("4", 4, EXACT_SHARE),
+      claim("two", "guide_math.next_exact_columns", "words", EXACT_SHARE),
+      handClaim("3", 3, EXACT_GROWS),
+      claim("three", "guide_math.exact_columns", "words", EXACT_GROWS),
+      claim("37", "guide_math.hyper.commander99.37.lands", "int", EXACT_GROWS),
+      handClaim("2", 2, EXACT_GROWS),
+      handClaim("2", 2, EXACT_MOVES),
+      handClaim("4", 4, EXACT_MOVES),
+      handClaim("2", 2, EXACT_STAY),
+      handClaim("3", 3, EXACT_STAY),
+      handClaim("4", 4, EXACT_STAY),
+      handClaim("4", 4, EXACT_ABOVE),
+      handClaim("2", 2, EXACT_POOR),
+      handClaim("4", 4, EXACT_RICH),
+      handClaim("2", 2, EXACT_SHAPE),
+      handClaim("4", 4, EXACT_SHAPE),
+      handClaim("3", 3, EXACT_COLORS),
+      handClaim("3", 3, EXACT_PLAN),
+      handClaim("2", 2, EXACT_ALREADY),
+      handClaim("2", 2, EXACT_NONE),
+      claim("5", "guide_math.hands.5", "int", EXACT_FIVE),
+      handClaim("4", 4, EXACT_FIVE),
+      handClaim("2", 2, EXACT_PLAY),
+      handClaim("4", 4, EXACT_FAQ),
+      handClaim("2", 2, EXACT_MADE),
+      handClaim("3", 3, EXACT_MADE),
+      handClaim("4", 4, EXACT_MADE),
+      claim("22", "guide_math.hyper.constructed60.22.lands", "int", BURN),
+      claim("24", "decks.mtgjson-LotusFieldCombo_Q06.land_count", "int", LOTUS),
+      claim("$43.67", "decks.mtgjson-LotusFieldCombo_Q06.price_usd", "usd", LOTUS),
+      claim("24", "guide_math.hyper.constructed60.24.lands", "int", LOTUS_ROW),
+      claim("24", "guide_math.hyper.constructed60.24.lands", "int", LOTUS_DRAW),
       ...hyperClaims(math, "commander99"),
       ...hyperClaims(math, "constructed60"),
     ];
@@ -273,7 +362,7 @@ export function claimsFor(slug, math) {
   if (slug === "how-to-build-your-first-commander-deck") {
     const claims = [
       claim("174", "guide_math.unique_lists", "int", LISTS),
-      claim("$75.41", "guide_math.price_median", "usd", PRICE),
+      claim("$75.41", "guide_math.price_median", "usd", PRICE_FAQ),
       claim("38", "guide_math.counts.lands.median", "num", "The median land count is 38."),
       claim("10", "guide_math.counts.ramp.median", "num", "The median ramp count is 10."),
       claim("10", "guide_math.counts.draw.median", "num", "The median draw count is 10."),
@@ -283,6 +372,10 @@ export function claimsFor(slug, math) {
       const label = metric === "lands" ? "Lands" : metric[0].toUpperCase() + metric.slice(1);
       claims.push(...quartileClaims(countRow(label, math.counts[metric]), `guide_math.counts.${metric}`, math.counts[metric], numText));
     }
+    claims.push(claim("12", "guide_math.counts.draw.p75", "num", DRAW_CHECK));
+    claims.push(claim("19", "guide_math.counts.draw.max", "num", DRAW_CHECK));
+    claims.push(claim("100", "guide_math.commander_deck_size", "int", DECK_SIZE));
+    claims.push(claim("one", "guide_math.lands_wrath_lists", "words", LANDFALL));
     return claims;
   }
   throw new Error(`no claims for ${slug}`);

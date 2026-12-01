@@ -126,6 +126,188 @@
     "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
   },
   {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "1",
+    "from": "guide_math.counts.draw.min",
+    "to": "summary.draw.min",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.draw.median",
+    "to": "summary.draw.median",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.draw.median",
+    "to": "summary.draw.median",
+    "context": "The median draw count is 10."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.ramp.median",
+    "to": "summary.ramp.median",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.ramp.median",
+    "to": "summary.ramp.median",
+    "context": "The median ramp count is 10."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.removal.p75",
+    "to": "summary.removal.p75",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "12",
+    "from": "guide_math.counts.draw.p75",
+    "to": "summary.draw.p75",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "12",
+    "from": "guide_math.counts.draw.p75",
+    "to": "summary.draw.p75",
+    "context": "If your first list \"has lots of draw,\" check it against the upper quartile of 12, not the 19 at the top."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "13",
+    "from": "guide_math.counts.ramp.p75",
+    "to": "summary.ramp.p75",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "19",
+    "from": "guide_math.counts.draw.max",
+    "to": "summary.draw.max",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "19",
+    "from": "guide_math.counts.draw.max",
+    "to": "summary.draw.max",
+    "context": "If your first list \"has lots of draw,\" check it against the upper quartile of 12, not the 19 at the top."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "19",
+    "from": "guide_math.counts.removal.max",
+    "to": "summary.removal.max",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "2",
+    "from": "guide_math.counts.ramp.min",
+    "to": "summary.ramp.min",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "27",
+    "from": "guide_math.counts.ramp.max",
+    "to": "summary.ramp.max",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "3",
+    "from": "guide_math.counts.removal.min",
+    "to": "summary.removal.min",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "34",
+    "from": "guide_math.counts.lands.min",
+    "to": "summary.lands.min",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "37",
+    "from": "guide_math.counts.lands.p25",
+    "to": "summary.lands.p25",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "The median land count is 38."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "39",
+    "from": "guide_math.counts.lands.p75",
+    "to": "summary.lands.p75",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "44",
+    "from": "guide_math.counts.lands.max",
+    "to": "summary.lands.max",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "6",
+    "from": "guide_math.counts.removal.p25",
+    "to": "summary.removal.p25",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "7",
+    "from": "guide_math.counts.removal.median",
+    "to": "summary.removal.median",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "7",
+    "from": "guide_math.counts.removal.median",
+    "to": "summary.removal.median",
+    "context": "The median removal count is 7."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "8",
+    "from": "guide_math.counts.draw.p25",
+    "to": "summary.draw.p25",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "8",
+    "from": "guide_math.counts.ramp.p25",
+    "to": "summary.ramp.p25",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
     "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
     "text": "4",
     "from": "sets.iko.curve_labels.4",
@@ -166,6 +348,258 @@
     "from": "decks.mtgjson-BloodRites_LCC.ramp_count",
     "to": "decks.mtgjson-BloodRites_LCC.removal_count",
     "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal."
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.mana_value",
+    "to": "guide_math.curve.0.median",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.mana_value",
+    "to": "guide_math.curve.0.min",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.mana_value",
+    "to": "guide_math.curve.0.p25",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.mana_value",
+    "to": "guide_math.curve.0.p75",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.median",
+    "to": "guide_math.curve.0.mana_value",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.median",
+    "to": "guide_math.curve.0.min",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.median",
+    "to": "guide_math.curve.0.p25",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.median",
+    "to": "guide_math.curve.0.p75",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.min",
+    "to": "guide_math.curve.0.mana_value",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.min",
+    "to": "guide_math.curve.0.median",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.min",
+    "to": "guide_math.curve.0.p25",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.min",
+    "to": "guide_math.curve.0.p75",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p25",
+    "to": "guide_math.curve.0.mana_value",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p25",
+    "to": "guide_math.curve.0.median",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p25",
+    "to": "guide_math.curve.0.min",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p25",
+    "to": "guide_math.curve.0.p75",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p75",
+    "to": "guide_math.curve.0.mana_value",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p75",
+    "to": "guide_math.curve.0.median",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p75",
+    "to": "guide_math.curve.0.min",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p75",
+    "to": "guide_math.curve.0.p25",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "1",
+    "from": "guide_math.curve.1.mana_value",
+    "to": "guide_math.curve.1.min",
+    "context": "| 1 | 1 | 3 | 4 | 5 | 15 | 4.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "1",
+    "from": "guide_math.curve.1.min",
+    "to": "guide_math.curve.1.mana_value",
+    "context": "| 1 | 1 | 3 | 4 | 5 | 15 | 4.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "2",
+    "from": "guide_math.curve.2.mana_value",
+    "to": "guide_math.curve.2.min",
+    "context": "| 2 | 2 | 10 | 13 | 16 | 23 | 13.2 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "2",
+    "from": "guide_math.curve.2.min",
+    "to": "guide_math.curve.2.mana_value",
+    "context": "| 2 | 2 | 10 | 13 | 16 | 23 | 13.2 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "34",
+    "from": "guide_math.counts.lands.min",
+    "to": "summary.lands.min",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "37",
+    "from": "guide_math.counts.lands.p25",
+    "to": "summary.lands.p25",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "decks.mtgjson-CallingAllAngels_FDC.land_count",
+    "context": "because its land count is the median, 38,"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "because its land count is the median, 38,"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "The median land count is 38."
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "39",
+    "from": "guide_math.counts.lands.p75",
+    "to": "summary.lands.p75",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "44",
+    "from": "guide_math.counts.lands.max",
+    "to": "summary.lands.max",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "5",
+    "from": "guide_math.curve.6.mean",
+    "to": "guide_math.curve.6.median",
+    "context": "| 6 | 0 | 3 | 5 | 6 | 14 | 5 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "5",
+    "from": "guide_math.curve.6.median",
+    "to": "guide_math.curve.6.mean",
+    "context": "| 6 | 0 | 3 | 5 | 6 | 14 | 5 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "6",
+    "from": "guide_math.curve.6.mana_value",
+    "to": "guide_math.curve.6.p75",
+    "context": "| 6 | 0 | 3 | 5 | 6 | 14 | 5 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "6",
+    "from": "guide_math.curve.6.p75",
+    "to": "guide_math.curve.6.mana_value",
+    "context": "| 6 | 0 | 3 | 5 | 6 | 14 | 5 |"
   },
   {
     "file": "murders-at-karlov-manor-mtg-set-guide.mdx",

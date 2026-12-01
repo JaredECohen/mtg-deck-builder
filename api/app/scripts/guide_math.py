@@ -65,8 +65,12 @@ def average_mana_value(curve: list[dict]) -> float:
     return total / cards
 
 
-def _stats(pairs: list[tuple[str, int | float]], *, ndigits: int) -> dict:
-    full = distribution(pairs, ndigits=ndigits)
+EXACT_HANDS = (2, 3, 4)
+BOTTOM_FROM = 5
+
+
+def _stats(pairs: list[tuple[str, int | float]], *, ndigits: int, rounding: str = "half_even") -> dict:
+    full = distribution(pairs, ndigits=ndigits, rounding=rounding)
     return {key: full[key] for key in ("min", "p25", "median", "p75", "max", "mean")}
 
 
@@ -117,7 +121,10 @@ def build_guide_math(facts: dict) -> dict:
             if int(point["mana_value"]) != mana_value:
                 raise ValueError(f"{deck['id']} curve is out of order")
             pairs.append((deck["id"], int(point["card_count"])))
-        curve[str(mana_value)] = {"mana_value": mana_value, **_stats(pairs, ndigits=CURVE_DIGITS)}
+        curve[str(mana_value)] = {
+            "mana_value": mana_value,
+            **_stats(pairs, ndigits=CURVE_DIGITS, rounding="half_up"),
+        }
     averages = _stats(
         [(deck["id"], average_mana_value(deck["mana_curve"])) for deck in decks],
         ndigits=AVERAGE_DIGITS,
@@ -131,7 +138,14 @@ def build_guide_math(facts: dict) -> dict:
         "counts": counts,
         "average_mana_value": averages,
         "curve": curve,
-        "hands": {"2": 2, "3": 3, "4": 4},
+        "hands": {str(hand): hand for hand in (*EXACT_HANDS, BOTTOM_FROM)},
+        "exact_columns": len(EXACT_HANDS),
+        "next_exact_columns": len(EXACT_HANDS) - 1,
+        "cards_per_mulligan": 1,
+        "commander_deck_size": COMMANDER_CARDS + 1,
+        "lands_wrath_lists": sum(1 for deck in facts["decks"].values() if deck.get("name") == "Land's Wrath"),
+        "average_example_lists": 2,
+        "average_example_smooth": 1,
         "hyper": {
             "commander99": {str(lands): _land_row(COMMANDER_CARDS, lands) for lands in COMMANDER_LANDS},
             "constructed60": {str(lands): _land_row(CONSTRUCTED_CARDS, lands) for lands in CONSTRUCTED_LANDS},

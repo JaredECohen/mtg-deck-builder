@@ -50,6 +50,26 @@ def test_keep_rate_rises_as_the_deck_adds_lands():
     assert len(set(commander)) == len(commander)
 
 
+def test_curve_quartiles_round_half_up():
+    from app.scripts.precon_stats import round_half_up
+
+    assert round_half_up(8.25, 1) == 8.3
+    assert round_half_up(2.25, 1) == 2.3
+    assert round_half_up(17.75, 1) == 17.8
+    facts = json.loads(FACTS_PATH.read_text(encoding="utf-8"))
+    built = build_guide_math(facts)
+    assert built["curve"]["4"]["p25"] == 8.3
+    assert built["curve"]["7"]["p25"] == 2.3
+    assert built["curve"]["3"]["p75"] == 17.8
+    assert built["curve"]["0"]["max"] == 5
+    assert built["cards_per_mulligan"] == 1
+    assert built["commander_deck_size"] == 100
+    assert built["exact_columns"] == 3
+    assert built["next_exact_columns"] == 2
+    assert built["lands_wrath_lists"] == 1
+    assert built["hands"]["5"] == 5
+
+
 def test_committed_guide_math_matches_the_census_and_the_builder():
     facts = json.loads(FACTS_PATH.read_text(encoding="utf-8"))
     built = build_guide_math(facts)

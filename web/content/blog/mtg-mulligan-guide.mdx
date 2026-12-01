@@ -12,7 +12,7 @@ related: ["mana-curve-explained", "precon-lands-ramp-draw", "commander-precon-ga
 
 ## Short answer
 
-In Magic: The Gathering (MTG), an opening hand is a sample of the library, not a verdict on the deck. Keep it when the lands can cast the spells you actually drew. Mulligan when they cannot. The opening draw is 7 cards, which rule 103.5 calls the normal starting hand size. Commander mulligans start from a 99-card library. Constructed mulligans start from a 60-card library. The median price is $75.41.
+In Magic: The Gathering (MTG), an opening hand is a sample of the library, not a verdict on the deck. Keep it when the lands can cast the spells you actually drew. Mulligan when they cannot. The opening draw is 7 cards, which rule 103.5 calls the normal starting hand size. Commander mulligans start from a 99-card library. Constructed mulligans start from a 60-card library.
 
 The tables are hypergeometric counts: the ways to draw exactly that many lands, divided by the ways to draw a hand of the normal starting size. They are not a feeling about "a good mix." A hand can look exciting and still be a land count the table says is rare, or look boring and be the count the table says is common. Read the column, then decide. The keepable column is a different question from the exact columns. It asks whether bottoming a single card, which is what the London mulligan charges you, can leave the hand inside a usable land band.
 
@@ -33,15 +33,15 @@ A Commander deck sets its commander aside and draws from the rest of the library
 | 39 | 27.2% | 29.9% | 18.9% | 82.9% |
 | 40 | 26.2% | 30.2% | 20.0% | 84.0% |
 
-Read across a row, not down a superstition. The pair column is the share of hands with the smallest of those exact land counts. The triple column is the next. The quadruple column is the last of those exact counts. In this band the triple column is often the single largest of those columns, and it grows as the land row grows, while the pair column shrinks. That is the library doing arithmetic. Adding lands does not "feel smoother" in the abstract. It moves probability from the pair column toward the quadruple column and into the keepable column.
+Read across a row. The Exactly 2 column is the share of 7-card hands with exactly 2 lands, and the next two columns are 3 and 4 lands. The Exactly 3 column is the largest of the three from 37 lands up, and it grows as the land count grows, while the Exactly 2 column shrinks. That is the library doing arithmetic. Adding lands does not "feel smoother" in the abstract. It moves probability from the Exactly 2 column toward the Exactly 4 column and into the keepable column.
 
-The keepable column is larger than any exact column because it is a union, not a rival. It counts hands that can reach the band by bottoming a single card. Hands already in the pair, triple, or quadruple column can bottom a spell and stay there. A hand a step above the quadruple column can bottom a land and fall into the quadruple column. Hands poorer than the pair column cannot climb into it by bottoming a spell, because bottoming a spell keeps the same land count. Hands far richer than the quadruple column cannot fall far enough by bottoming a single land.
+The keepable column is larger than any exact column because it is a union, not a rival. It counts hands that can reach the band by bottoming a single card. Hands already in the Exactly 2, Exactly 3, or Exactly 4 column can bottom a spell and stay there. A hand a step above the Exactly 4 column can bottom a land and fall into the Exactly 4 column. Hands poorer than the Exactly 2 column cannot climb into it by bottoming a spell, because bottoming a spell keeps the same land count. Hands far richer than the Exactly 4 column cannot fall far enough by bottoming a single land.
 
-rule 103.5c says that in a multiplayer game the first mulligan does not put a card on the bottom. Commander tables are usually multiplayer, so that free pass is the ordinary rule, not a house favor. Use it when the hand is outside the keepable story: the free pass is cheapest on the hand that cannot cast anything. A later mulligan is the case the keepable column is describing, because that is the mulligan that bottoms a card.
+Rule 103.5c says that in a multiplayer game the first mulligan does not put a card on the bottom. Commander tables are usually multiplayer, so that free pass is the ordinary rule, not a house favor. Use it when the hand is outside the keepable story: the free pass is cheapest on the hand that cannot cast anything. A later mulligan is the case the keepable column is describing, because that is the mulligan that bottoms a card.
 
 ## Constructed opening hands
 
-Constructed libraries are smaller, so the same land count is a larger share of the deck, and the same hand size is a larger share of the library. The rows here are the land counts people actually sleeve when the curve is not a low-land aggro pile. A very low land count is a different deck and a different table. Do not read this grid as permission to sleeve a burn deck on the bottom row.
+Constructed libraries are smaller, so the same land count is a larger share of the deck, and the same hand size is a larger share of the library. The rows here are the land counts people actually sleeve when the curve is not a low-land aggro pile. A burn deck with fewer than 22 lands is below this table, so do not judge it by the 22-land row.
 
 | Lands in the deck | Exactly 2 | Exactly 3 | Exactly 4 | Keepable after bottoming |
 | --- | --- | --- | --- | --- |
@@ -51,33 +51,33 @@ Constructed libraries are smaller, so the same land count is a larger share of t
 | 25 | 25.2% | 31.2% | 21.4% | 86.0% |
 | 26 | 23.4% | 31.2% | 23.2% | 87.4% |
 
-The shape matches the Commander grid in direction and not in identity. More lands, a smaller pair column, a larger quadruple column, a larger keepable column. The levels are not the Commander levels. A constructed deck with the same numeral in the land column as a Commander deck is not the same draw, because the library behind the hand is a different size. Compare a row with the row in its own table.
+The shape matches the Commander grid in direction and not in identity. More lands, a smaller Exactly 2 column, a larger Exactly 4 column, a larger keepable column. The levels are not the Commander levels. A constructed deck with the same numeral in the land column as a Commander deck is not the same draw, because the library behind the hand is a different size. Compare a row with the row in its own table.
 
 <DeckBlock id="lotus-field" />
 
-Lotus Field Combo is a constructed list you can shuffle and judge by hand. Count the lands in the opening hand you draw, find that land total's row, and see whether the hand you are proud of is the common column or a tail. The deck block does not know your hand. It only shows the list the odds are about. Colors still matter after the land count is acceptable. A hand in the triple column that produces none of the colors its spells need is not saved by the column. The table is lands, not sources.
+Lotus Field Combo is a 60-card Pioneer Challenger deck with 24 lands, and its Scryfall sum is $43.67. Its row is the 24-land row. Shuffle it, draw seven, count the lands, and find that column in the 24 row to see whether you drew a common count or a rare one. The deck block does not know your hand. It only shows the list the odds are about. Colors still matter after the land count is acceptable. A hand in the Exactly 3 column that produces none of the colors its spells need is not saved by the column. The table is lands, not sources.
 
 <InArticleAd />
 
 ## Bottoming a card under the London mulligan
 
-rule 103.5 is the London procedure. You draw a full starting hand. If you refuse it, you shuffle it back, draw a full starting hand again, and, once you keep, put a card on the bottom for each mulligan you have taken, in any order you choose. You are not dealt a random smaller hand. You see the full hand and choose what leaves. That is why the keepable column is not the probability of drawing a smaller hand from the library. It is the probability that the full hand can be edited, by a single bottomed card, into the land band.
+Rule 103.5 is the London mulligan. You draw a full starting hand. To mulligan, you shuffle that hand into your library, draw a full starting hand again, and then put one card from it on the bottom of your library for each mulligan you have taken, in any order you choose. You are not dealt a random smaller hand. You see the full hand and choose what leaves. That is why the keepable column is not the probability of drawing a smaller hand from the library. It is the probability that the full hand can be edited, by a single bottomed card, into the land band.
 
-What you bottom is part of the decision the table cannot see. If the hand is rich in lands, bottom a land. If the hand is already in the band and has a spell you cannot cast or do not need, bottom that spell. If every card is a spell you need and the land count is already the pair column, bottoming a spell keeps the lands and costs you a spell. That can still be right. The column only says the land count can be saved. It does not say the spell you bottom was free in any sense but the rules sense.
+What you bottom is part of the decision the table cannot see. If the hand is rich in lands, bottom a land. If the hand is already in the band and has a spell you cannot cast or do not need, bottom that spell. If every card is a spell you need and the land count is already the Exactly 2 column, bottoming a spell keeps the lands and costs you a spell. That can still be right. The column only says the land count can be saved. It does not say the spell you bottom was free in any sense but the rules sense.
 
-A hand with no lands, or a single land, does not become a pair-column hand by bottoming. Bottoming a spell leaves the land count alone. Bottoming the only land makes it worse. Those hands are mulligans if another full hand is available, and they are especially mulligans when that first redraw is free. A hand that is only a land or so above the quadruple column is the interesting case: bottom the extra land, keep the quadruple count, and accept that you spent the mulligan to buy that edit.
+A hand with no lands, or a single land, does not become an Exactly 2 column hand by bottoming. Bottoming a spell leaves the land count alone. Bottoming the only land makes it worse. Those hands are mulligans if another full hand is available, and they are especially mulligans when that first redraw is free. A hand with exactly 5 lands is the interesting case: bottom a land, keep 4, and accept that you spent the mulligan to buy that edit.
 
-On the play you will not draw before your first turn. The hand you keep has to function as it is. On the draw you will see another card before that first land drop has to be enough. The tables are the same either way, because they describe the hand before that extra draw. Be stricter about a pair-column hand on the play, and a little more willing on the draw, when the spells are cheap enough that the missing land is not the spell you needed this turn.
+On the play you will not draw before your first turn. The hand you keep has to function as it is. On the draw, you draw a card before your first land drop. The tables are the same either way, because they describe the hand before that extra draw. Be stricter about an Exactly 2 column hand on the play, and a little more willing on the draw, when the spells are cheap enough that the missing land is not the spell you needed this turn.
 
 ## Hands the table does not decide
 
-Land count is the first cut, not the whole cut. After the column says the hand is ordinary, ask whether the spells match the deck. An aggro hand wants cheap creatures and a way to push damage. A control hand wants lands that keep coming and an answer that can be cast before the game is over. A combo hand wants a piece or a way to find the piece. A hand in the triple column full of cards from the wrong plan is a keep only if the plan can survive waiting. The [curve guide](/blog/mana-curve-explained) is how you know which spells were supposed to be cheap.
+Land count is the first cut, not the whole cut. After the column says the hand is ordinary, ask whether the spells match the deck. An aggro hand wants cheap creatures and a way to push damage. A control hand wants lands that keep coming and an answer that can be cast before the game is over. A combo hand wants a piece or a way to find the piece. A hand in the Exactly 3 column full of cards from the wrong plan is a keep only if the plan can survive waiting. The [curve guide](/blog/mana-curve-explained) is how you know which spells were supposed to be cheap.
 
-Colors are the second cut. Count sources, not just lands. Producing the wrong color is closer to a missing land than the total in the pair column suggests. A hand that can cast every spell but a single expensive card is fine. A hand that can cast nothing until a specific basic appears is a mulligan wearing a respectable total.
+Colors are the second cut. Count sources, not just lands. A land that makes the wrong color is closer to a missing land than the land count suggests. A hand that can cast every spell but a single expensive card is fine. A hand that can cast nothing until a specific basic appears is a mulligan wearing a respectable total.
 
 The matchup is the third cut, and only after sideboarding, when you know what you are facing. A hand of creature answers is a gift against a creature deck and a blank against a deck with none. The table does not know the matchup. You do, in games after the first.
 
-More reviewed deck guides are listed with the [deck archetype guides](/blog/deck-archetypes). The [precon census](/blog/precon-lands-ramp-draw) is the land band these Commander rows sit next to, not a second odds table.
+More reviewed deck guides are listed with the [deck archetype guides](/blog/deck-archetypes). The [precon census](/blog/precon-lands-ramp-draw) is where the Commander land counts in these rows come from.
 
 ## Common mistakes
 
@@ -91,11 +91,11 @@ More reviewed deck guides are listed with the [deck archetype guides](/blog/deck
 
 ### Why is the keepable column bigger than the exact columns?
 
-Because it adds several exact outcomes together, including the outcome just above the quadruple column. It is not a fourth way to draw the same hand. It is the share of hands for which a single bottomed card is enough to land in the band.
+Because it adds several exact outcomes together, including the outcome just above the Exactly 4 column. It is not a fourth way to draw the same hand. It is the share of hands for which a single bottomed card is enough to land in the band.
 
 ### Does the free mulligan change the table?
 
-The table is about a mulligan that bottoms a card. rule 103.5c keeps the first multiplayer mulligan from doing that. The redraw is still a full hand from the same library, so the exact columns still describe it. You simply do not pay the bottoming cost if you keep that redraw.
+The table is about a mulligan that bottoms a card. Rule 103.5c keeps the first multiplayer mulligan from doing that. The redraw is still a full hand from the same library, so the exact columns still describe it. You simply do not pay the bottoming cost if you keep that redraw.
 
 ### Are these percents a simulation?
 
@@ -103,7 +103,7 @@ No. They are the exact ratio of combinations. A simulation would wobble. These w
 
 ## How this was made
 
-The probabilities are hypergeometric counts committed in the repo and recomputed by the tests. Opening hands use the normal starting size in rule 103.5. The keepable column is the share of those hands that show a land count in the pair column, the triple column, the quadruple column, or the next count above that band, which is the count you can bottom a land from and still sit in the quadruple column. Commander rows use the ordinary library after a single commander is set aside. Constructed rows use a constructed library. Card names are Scryfall oracle names. The precon land band next to these rows is the MTGJSON snapshot. Fetched 2026-11-01. The median price is the median of fully priced unique precon lists, quoted so this page shares a source date with the census, not because a mulligan has a price. Partial price lists are left out of that median. No model wrote a figure.
+The probabilities are hypergeometric counts committed in the repo and recomputed by the tests. Opening hands use the normal starting size in rule 103.5. The keepable column is the share of those hands that show a land count in the Exactly 2 column, the Exactly 3 column, the Exactly 4 column, or the next count above that band, which is the count you can bottom a land from and still sit in the Exactly 4 column. Commander rows use the ordinary library after a single commander is set aside. Constructed rows use a constructed library. Card names are Scryfall oracle names. The precon land band next to these rows is the MTGJSON snapshot. Fetched 2026-11-01. No model wrote a figure.
 
 <FanContentNotice />
 

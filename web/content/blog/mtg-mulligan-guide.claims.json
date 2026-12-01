@@ -1,11 +1,5 @@
 [
   {
-    "text": "$75.41",
-    "path": "guide_math.price_median",
-    "as": "usd",
-    "context": "The median price is $75.41."
-  },
-  {
     "text": "99",
     "path": "guide_math.commander_cards",
     "as": "int",
@@ -18,10 +12,34 @@
     "context": "Constructed mulligans start from a 60-card library."
   },
   {
+    "text": "60",
+    "path": "guide_math.constructed_cards",
+    "as": "int",
+    "context": "Lotus Field Combo is a 60-card Pioneer Challenger deck with 24 lands, and its Scryfall sum is $43.67."
+  },
+  {
     "text": "7",
     "path": "guide_math.opening_hand",
     "as": "int",
     "context": "The opening draw is 7 cards, which rule 103.5 calls the normal starting hand size."
+  },
+  {
+    "text": "7",
+    "path": "guide_math.opening_hand",
+    "as": "int",
+    "context": "The Exactly 2 column is the share of 7-card hands with exactly 2 lands, and the next two columns are 3 and 4 lands."
+  },
+  {
+    "text": "seven",
+    "path": "guide_math.opening_hand",
+    "as": "words",
+    "context": "Shuffle it, draw seven, count the lands, and find that column in the 24 row to see whether you drew a common count or a rare one."
+  },
+  {
+    "text": "one",
+    "path": "guide_math.cards_per_mulligan",
+    "as": "words",
+    "context": "To mulligan, you shuffle that hand into your library, draw a full starting hand again, and then put one card from it on the bottom of your library for each mulligan you have taken, in any order you choose."
   },
   {
     "text": "2",
@@ -40,6 +58,210 @@
     "path": "guide_math.hands.4",
     "as": "int",
     "context": "| Lands in the deck | Exactly 2 | Exactly 3 | Exactly 4 | Keepable after bottoming |"
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "The Exactly 2 column is the share of 7-card hands with exactly 2 lands, and the next two columns are 3 and 4 lands."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.hands.3",
+    "as": "int",
+    "context": "The Exactly 2 column is the share of 7-card hands with exactly 2 lands, and the next two columns are 3 and 4 lands."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "The Exactly 2 column is the share of 7-card hands with exactly 2 lands, and the next two columns are 3 and 4 lands."
+  },
+  {
+    "text": "two",
+    "path": "guide_math.next_exact_columns",
+    "as": "words",
+    "context": "The Exactly 2 column is the share of 7-card hands with exactly 2 lands, and the next two columns are 3 and 4 lands."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.hands.3",
+    "as": "int",
+    "context": "The Exactly 3 column is the largest of the three from 37 lands up, and it grows as the land count grows, while the Exactly 2 column shrinks."
+  },
+  {
+    "text": "three",
+    "path": "guide_math.exact_columns",
+    "as": "words",
+    "context": "The Exactly 3 column is the largest of the three from 37 lands up, and it grows as the land count grows, while the Exactly 2 column shrinks."
+  },
+  {
+    "text": "37",
+    "path": "guide_math.hyper.commander99.37.lands",
+    "as": "int",
+    "context": "The Exactly 3 column is the largest of the three from 37 lands up, and it grows as the land count grows, while the Exactly 2 column shrinks."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "The Exactly 3 column is the largest of the three from 37 lands up, and it grows as the land count grows, while the Exactly 2 column shrinks."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "It moves probability from the Exactly 2 column toward the Exactly 4 column and into the keepable column."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "It moves probability from the Exactly 2 column toward the Exactly 4 column and into the keepable column."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "Hands already in the Exactly 2, Exactly 3, or Exactly 4 column can bottom a spell and stay there."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.hands.3",
+    "as": "int",
+    "context": "Hands already in the Exactly 2, Exactly 3, or Exactly 4 column can bottom a spell and stay there."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "Hands already in the Exactly 2, Exactly 3, or Exactly 4 column can bottom a spell and stay there."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "A hand a step above the Exactly 4 column can bottom a land and fall into the Exactly 4 column."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "Hands poorer than the Exactly 2 column cannot climb into it by bottoming a spell, because bottoming a spell keeps the same land count."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "Hands far richer than the Exactly 4 column cannot fall far enough by bottoming a single land."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "More lands, a smaller Exactly 2 column, a larger Exactly 4 column, a larger keepable column."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "More lands, a smaller Exactly 2 column, a larger Exactly 4 column, a larger keepable column."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.hands.3",
+    "as": "int",
+    "context": "A hand in the Exactly 3 column that produces none of the colors its spells need is not saved by the column."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.hands.3",
+    "as": "int",
+    "context": "A hand in the Exactly 3 column full of cards from the wrong plan is a keep only if the plan can survive waiting."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "If every card is a spell you need and the land count is already the Exactly 2 column, bottoming a spell keeps the lands and costs you a spell."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "A hand with no lands, or a single land, does not become an Exactly 2 column hand by bottoming."
+  },
+  {
+    "text": "5",
+    "path": "guide_math.hands.5",
+    "as": "int",
+    "context": "A hand with exactly 5 lands is the interesting case: bottom a land, keep 4, and accept that you spent the mulligan to buy that edit."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "A hand with exactly 5 lands is the interesting case: bottom a land, keep 4, and accept that you spent the mulligan to buy that edit."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "Be stricter about an Exactly 2 column hand on the play, and a little more willing on the draw, when the spells are cheap enough that the missing land is not the spell you needed this turn."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "Because it adds several exact outcomes together, including the outcome just above the Exactly 4 column."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "The keepable column is the share of those hands that show a land count in the Exactly 2 column, the Exactly 3 column, the Exactly 4 column, or the next count above that band, which is the count you can bottom a land from and still sit in the Exactly 4 column."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.hands.3",
+    "as": "int",
+    "context": "The keepable column is the share of those hands that show a land count in the Exactly 2 column, the Exactly 3 column, the Exactly 4 column, or the next count above that band, which is the count you can bottom a land from and still sit in the Exactly 4 column."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "The keepable column is the share of those hands that show a land count in the Exactly 2 column, the Exactly 3 column, the Exactly 4 column, or the next count above that band, which is the count you can bottom a land from and still sit in the Exactly 4 column."
+  },
+  {
+    "text": "22",
+    "path": "guide_math.hyper.constructed60.22.lands",
+    "as": "int",
+    "context": "A burn deck with fewer than 22 lands is below this table, so do not judge it by the 22-land row."
+  },
+  {
+    "text": "24",
+    "path": "decks.mtgjson-LotusFieldCombo_Q06.land_count",
+    "as": "int",
+    "context": "Lotus Field Combo is a 60-card Pioneer Challenger deck with 24 lands, and its Scryfall sum is $43.67."
+  },
+  {
+    "text": "$43.67",
+    "path": "decks.mtgjson-LotusFieldCombo_Q06.price_usd",
+    "as": "usd",
+    "context": "Lotus Field Combo is a 60-card Pioneer Challenger deck with 24 lands, and its Scryfall sum is $43.67."
+  },
+  {
+    "text": "24",
+    "path": "guide_math.hyper.constructed60.24.lands",
+    "as": "int",
+    "context": "Its row is the 24-land row."
+  },
+  {
+    "text": "24",
+    "path": "guide_math.hyper.constructed60.24.lands",
+    "as": "int",
+    "context": "Shuffle it, draw seven, count the lands, and find that column in the 24 row to see whether you drew a common count or a rare one."
   },
   {
     "text": "33",

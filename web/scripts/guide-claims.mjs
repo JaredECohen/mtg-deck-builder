@@ -80,6 +80,8 @@ export function factAt(root, path) {
 function censusNumberWord(word, after, before = "") {
   const lower = String(word).toLowerCase();
   if (lower === "one" && /^\s+color\b/i.test(after) && /\bmore than\s+$/i.test(before)) return false;
+  // "a rare one" is a pronoun for the count just named, not a second census figure.
+  if (lower === "one" && /\brare\s+$/i.test(before)) return false;
   return true;
 }
 

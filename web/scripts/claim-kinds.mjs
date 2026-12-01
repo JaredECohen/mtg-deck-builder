@@ -503,6 +503,10 @@ function structuralNoun(text, index, sentence, hints) {
   if (/^\s+cards in the top mana-value bucket\b/i.test(after)) {
     return { kind: "deck_curve", phrase: "top mana-value bucket", decks: deckNames };
   }
+  if (/^-land row\b/i.test(after)) {
+    const bucket = hyperBucket(hints.body || text, sentence) || "constructed60";
+    return { kind: "hyper_lands", bucket, lands: number, phrase: "land row" };
+  }
   if (/^-lands?\b/i.test(after)) return { kind: "deck_lands", phrase: "lands", decks: deckNames };
   if (/\bland counts run from\b/i.test(sentence)) {
     const named = deckAfter(after, hints.decks || []);
@@ -559,12 +563,18 @@ function structuralNoun(text, index, sentence, hints) {
     if (mv) return { kind: "curve", mv, scope: "set", phrase: "spells" };
   }
   if (/^[-–]drop\b/i.test(after)) return { kind: "curve_label", mv: number, phrase: "drop" };
+  if (/exactly\s+$/i.test(before) && /^\s+column\b/i.test(after)) return { kind: "hyper_hand", hand: number, phrase: "exactly" };
   if (/^\s+column\b/i.test(after)) return { kind: "curve_label", mv: number, phrase: "column" };
 
   if (/median average mana value is\s+$/i.test(before)) return { kind: "average_mv", stat: "median", phrase: "average mana value" };
   if (/median is\s+$/i.test(before) && /^\s+ramp\b/i.test(after)) return { kind: "median", metric: "ramp", phrase: "ramp median" };
   if (/median is\s+$/i.test(before) && /^\s+lands?\b/i.test(after)) return { kind: "median", metric: "lands", phrase: "land median" };
   if ((/median of\s+$/i.test(before) || /median(?: \w+){0,4} (?:is|of)\s+$/i.test(before)) && text[index] !== "$") {
+    const body = String(hints.body || sentence);
+    const located = body.indexOf(sentence);
+    const window = located < 0 ? sentence : body.slice(located, located + sentence.length + 160);
+    const manaValue = window.match(/nonland cards at mana value (\d+)/i);
+    if (manaValue) return { kind: "curve_bucket", mv: manaValue[1], stat: "median", phrase: "median" };
     const at = sentence.toLowerCase().lastIndexOf(number);
     let metric = medianMetric(sentence, at < 0 ? sentence.length : at);
     if (!metric) metric = metricWord(sentence.slice(0, index));
@@ -657,14 +667,82 @@ function structuralNoun(text, index, sentence, hints) {
     return { kind: "unique_lists", phrase: "unique lists" };
   }
   if (/^-card library\b/i.test(after)) return { kind: "opening_deck", cards: number, phrase: "card library" };
+  if (/-card\b(?:\s+[A-Za-z][A-Za-z'-]*){0,6}\s+deck\b/i.test(after)) {
+    return { kind: "opening_deck", cards: number, phrase: "card deck" };
+  }
+  if (/-card hands\b/i.test(after)) return { kind: "opening_hand", phrase: "card hands" };
   if (/opening draw is\s+$/i.test(before)) return { kind: "opening_hand", phrase: "opening draw" };
+  if (/fewer than\s+$/i.test(before) && /^\s+lands?\b/i.test(after)) {
+    const bucket = hyperBucket(hints.body || text, sentence) || "constructed60";
+    return { kind: "hyper_lands", bucket, lands: number, phrase: "lands" };
+  }
+  if (/from\s+$/i.test(before) && /^\s+lands?\b/i.test(after)) {
+    const bucket = hyperBucket(hints.body || text, sentence) || "commander99";
+    return { kind: "hyper_lands", bucket, lands: number, phrase: "lands" };
+  }
+  if (/^\s+row\b/i.test(after) && /\b(?:in the|the)\s+$/i.test(before)) {
+    const bucket = hyperBucket(hints.body || text, sentence);
+    if (bucket) return { kind: "hyper_lands", bucket, lands: number, phrase: "row" };
+  }
+  if (/^\s+and\s+\d+\s+lands?\b/i.test(after) && /columns are/i.test(sentence)) {
+    return { kind: "hyper_hand", hand: number, phrase: "lands in hand" };
+  }
+  if (/\band\s+$/i.test(before) && /^\s+lands?\b/i.test(after) && /columns are/i.test(sentence)) {
+    return { kind: "hyper_hand", hand: number, phrase: "lands in hand" };
+  }
+  if (/keep\s+$/i.test(before) && /exactly 5 lands/i.test(sentence)) return { kind: "hyper_hand", hand: number, phrase: "keep" };
+  if (/upper quartile of\s+$/i.test(before)) {
+    const metric = metricWord(sentence);
+    if (metric) return { kind: "stat", metric, stat: "p75", phrase: "upper quartile" };
+  }
+  if (/^\s+at the top\b/i.test(after) && /quartile/i.test(sentence)) {
+    const metric = metricWord(sentence);
+    if (metric) return { kind: "stat", metric, stat: "max", phrase: "at the top" };
+  }
+  if (/median,\s+$/i.test(before)) {
+    const metric = /land/.test(norm(sentence)) ? "lands" : metricWord(sentence);
+    if (metric) return { kind: "median", metric, phrase: "median", strict: true };
+  }
   if (/median average mana value is\s+$/i.test(before)) return { kind: "average_mv", stat: "median", phrase: "average mana value" };
   if (/exactly\s+$/i.test(before)) return { kind: "hyper_hand", hand: number, phrase: "exactly" };
   if (/\bat\s+$/i.test(before) && text[index] !== "$") {
     const namedDecks = clusterDeckNames(before, hints.decks || []);
     const metric = clusterMetric(sentence, index, hints);
     const kind = { lands: "deck_lands", ramp: "deck_ramp", draw: "deck_draw", removal: "deck_removal" }[metric];
-    if (namedDecks.length && kind) return { kind, phrase: metric, decks: namedDecks };
+    if (namedDecks.length && kind) return { kind, phrase: metric, decks: namedDecks, strict: true };
+  }
+  const token = (text.slice(index).match(/^[A-Za-z]+/) || [""])[0];
+  if (/^seven$/i.test(token) && /draw seven/i.test(sentence)) return { kind: "opening_hand", phrase: "draw seven" };
+  if (/^one$/i.test(token) && /put one card from it on the bottom/i.test(sentence)) {
+    return { kind: "mulligan_bottom", phrase: "one card" };
+  }
+  if (/^one$/i.test(token) && /one landfall list/i.test(sentence)) {
+    return { kind: "example_list", phrase: "landfall list", decks: ["Land's Wrath"] };
+  }
+  if (/^two$/i.test(token) && /next two columns/i.test(sentence)) return { kind: "next_columns", phrase: "two columns" };
+  if (/^two$/i.test(token) && /two lists can share an average/i.test(sentence)) {
+    return { kind: "average_example", which: "lists", phrase: "two lists" };
+  }
+  if (/^one$/i.test(token) && /one has a smooth middle/i.test(sentence)) {
+    return { kind: "average_example", which: "smooth", phrase: "one list" };
+  }
+  if (/^three$/i.test(token) && /largest of the three/i.test(sentence)) return { kind: "exact_columns", phrase: "three columns" };
+  if (/median of\s+$/i.test(before)) {
+    const body = String(hints.body || sentence);
+    const at = body.indexOf(sentence);
+    const window = at < 0 ? sentence : body.slice(at, at + sentence.length + 120);
+    const manaValue = window.match(/mana value (\d+)/i);
+    if (manaValue && /nonland cards at mana value/i.test(window)) {
+      return { kind: "curve_bucket", mv: manaValue[1], stat: "median", phrase: "median" };
+    }
+  }
+  if (/up to\s+$/i.test(before)) {
+    const body = String(hints.body || "");
+    const at = body.indexOf(sentence);
+    const window = at < 0 ? sentence : body.slice(Math.max(0, at - 400), at + sentence.length);
+    if (/mana value 0/.test(window) && /nonland cards at mana value 0/.test(window)) {
+      return { kind: "curve_bucket", mv: "0", stat: "max", phrase: "up to" };
+    }
   }
   return null;
 }
@@ -677,40 +755,36 @@ function clusterMetric(sentence, index, hints) {
   return carried === "land" ? "lands" : carried;
 }
 
+function endsWithDeckName(text, name) {
+  if (text.length < name.length) return false;
+  const start = text.length - name.length;
+  if (text.slice(start).toLowerCase() !== name.toLowerCase()) return false;
+  return start === 0 || !/[A-Za-z0-9]/.test(text[start - 1]);
+}
+
 function clusterDeckNames(before, decks) {
   if (!/\bat\s+$/i.test(before)) return [];
+  let rest = before.replace(/\s*at\s+$/i, "").replace(/\s+$/, "");
   const ordered = [...decks].sort((left, right) => right.name.length - left.name.length);
-  let masked = before;
-  for (const deck of ordered) {
-    const pattern = new RegExp(String(deck.name).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
-    masked = masked.replace(pattern, (match) => " ".repeat(match.length));
-  }
-  let start = 0;
-  for (const pivot of masked.matchAll(/\bat\s+\d+(?:\.\d+)?/gi)) {
-    const end = pivot.index + pivot[0].length;
-    if (end < masked.length) start = end;
-  }
-  const window = before.slice(start);
   const names = [];
-  const taken = [];
-  const haystack = window.toLowerCase();
-  for (const deck of ordered) {
-    const needle = String(deck.name).toLowerCase();
-    let from = 0;
-    while (from < haystack.length) {
-      const index = haystack.indexOf(needle, from);
-      if (index < 0) break;
-      const end = index + needle.length;
-      const beforeOk = index === 0 || !/[a-z0-9]/i.test(window[index - 1]);
-      const afterOk = end >= window.length || !/[a-z0-9]/i.test(window[end]);
-      const overlaps = taken.some(([takenStart, takenEnd]) => index < takenEnd && end > takenStart);
-      if (beforeOk && afterOk && !overlaps) {
-        taken.push([index, end]);
-        if (!names.includes(deck.name)) names.push(deck.name);
-        break;
-      }
-      from = index + 1;
+  while (rest) {
+    const hit = ordered.find((deck) => endsWithDeckName(rest, deck.name));
+    if (!hit) break;
+    names.unshift(hit.name);
+    rest = rest.slice(0, rest.length - hit.name.length).replace(/\s+$/, "");
+    if (/,\s*and$/i.test(rest)) {
+      rest = rest.replace(/,\s*and$/i, "").replace(/\s+$/, "");
+      continue;
     }
+    if (/\band$/i.test(rest)) {
+      rest = rest.replace(/\s*\band$/i, "").replace(/\s+$/, "");
+      continue;
+    }
+    if (/,$/.test(rest)) {
+      rest = rest.replace(/,$/, "").replace(/\s+$/, "");
+      continue;
+    }
+    break;
   }
   return names;
 }
@@ -1050,6 +1124,13 @@ function guideMathDescriptor(rest) {
   if (head === "commander_cards") return { kind: "opening_deck", cards: "99" };
   if (head === "constructed_cards") return { kind: "opening_deck", cards: "60" };
   if (head === "price_median") return { kind: "median", metric: "price" };
+  if (head === "cards_per_mulligan") return { kind: "mulligan_bottom" };
+  if (head === "commander_deck_size") return { kind: "opening_deck", cards: String(second || "100") };
+  if (head === "exact_columns") return { kind: "exact_columns" };
+  if (head === "next_exact_columns") return { kind: "next_columns" };
+  if (head === "lands_wrath_lists") return { kind: "example_list", deck: "Land's Wrath" };
+  if (head === "average_example_lists") return { kind: "average_example", which: "lists" };
+  if (head === "average_example_smooth") return { kind: "average_example", which: "smooth" };
   if (head === "hands" && second) return { kind: "hyper_hand", hand: second };
   if (head === "average_mana_value" && second) return { kind: "average_mv", stat: second };
   if (head === "counts" && second && third) {
@@ -1241,6 +1322,7 @@ export function descriptorsMatch(fact, noun) {
   if (fact.mv != null && noun.mv != null && String(fact.mv) !== String(noun.mv)) return false;
   if (fact.metric && noun.metric && fact.metric !== noun.metric) return false;
   if (fact.stat && noun.stat && fact.stat !== noun.stat) return false;
+  if (fact.which && noun.which && fact.which !== noun.which) return false;
   if (fact.card && noun.card && !sameName(fact.card, noun.card)) return false;
   if (fact.identity && noun.identity && fact.identity !== noun.identity) return false;
   if (fact.bracket && noun.bracket && String(fact.bracket) !== String(noun.bracket)) return false;
@@ -1281,6 +1363,11 @@ export function describeKind(descriptor) {
   if (descriptor.kind === "hyper_hand") return `exactly ${descriptor.hand}`;
   if (descriptor.kind === "opening_deck") return `${descriptor.cards}-card library`;
   if (descriptor.kind === "opening_hand") return "opening draw";
+  if (descriptor.kind === "mulligan_bottom") return "one card on the bottom";
+  if (descriptor.kind === "exact_columns") return "exact columns";
+  if (descriptor.kind === "next_columns") return "next columns";
+  if (descriptor.kind === "example_list") return `${descriptor.deck || "example"} list`;
+  if (descriptor.kind === "average_example") return descriptor.which === "smooth" ? "smooth list" : "two lists";
   if (descriptor.kind === "unique_lists") return "unique lists";
   if (descriptor.kind === "removal_commons") return "common removal";
   if (descriptor.kind === "fixing_lands") return "fixing lands";
@@ -1329,7 +1416,10 @@ function sameMeasure(fact, noun, context) {
     const nounMetric = noun.metric || { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal", lands: "lands" }[noun.kind];
     if (nounMetric === fact.metric && (!noun.stat || noun.stat === fact.which)) return true;
   }
-  if (fact.deck && text.includes(fact.deck.toLowerCase()) && (fact.kind === noun.kind || (fact.kind === "price" && noun.kind === "price"))) return true;
+  if (fact.deck && text.includes(fact.deck.toLowerCase()) && (fact.kind === noun.kind || (fact.kind === "price" && noun.kind === "price"))) {
+    if (noun.strict && noun.decks?.length && !deckListed(fact.deck, noun.decks)) return false;
+    return true;
+  }
   if (fact.kind === "price" && noun.kind === "price" && (text.includes("sum") || text.includes("price") || text.includes("$"))) return true;
   const deckNoun = { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal" }[noun.kind];
   const deckFact = ["deck_lands", "deck_ramp", "deck_draw", "deck_removal"].includes(fact.kind);

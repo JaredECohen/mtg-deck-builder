@@ -31,6 +31,7 @@ permanents and bringing them back (blink) is not removal.
 
 from __future__ import annotations
 
+import math
 import re
 import statistics
 from collections.abc import Iterable
@@ -229,11 +230,19 @@ def as_number(value: float) -> int | float:
     return rounded
 
 
-def distribution(pairs: list[tuple[str, int | float]], *, ndigits: int = 1) -> dict:
+def round_half_up(value: float, ndigits: int) -> int | float:
+    """Round half away from zero. Python's round() is half-even, which prints 8.25 as 8.2."""
+    factor = 10 ** ndigits
+    snapped = round(float(value) * factor, 6)
+    return as_number(math.floor(snapped + 0.5) / factor)
+
+
+def distribution(pairs: list[tuple[str, int | float]], *, ndigits: int = 1, rounding: str = "half_even") -> dict:
     """min, max, mean, median, quartiles, and the three lowest and highest decks.
 
     Summary figures are rounded to ``ndigits`` so a guide can quote them
     without a second rounding step. The middle half uses those rounded bounds.
+    Census summaries stay on half-even. Curve guides pass ``half_up``.
     """
     if not pairs:
         raise ValueError("distribution needs at least one deck")
@@ -242,6 +251,8 @@ def distribution(pairs: list[tuple[str, int | float]], *, ndigits: int = 1) -> d
     quarters = statistics.quantiles(values, n=4, method="inclusive") if len(values) >= 2 else [values[0], values[0], values[0]]
 
     def rounded(value: float) -> int | float:
+        if rounding == "half_up":
+            return round_half_up(value, ndigits)
         return as_number(round(value, ndigits))
 
     p25 = rounded(quarters[0])
