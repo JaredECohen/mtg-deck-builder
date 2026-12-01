@@ -1,115 +1,113 @@
 ---
 title: "MTG Mana Curve Explained: How to Build a Curve That Works"
-description: "What an MTG mana curve is, why it decides games, typical curves and land counts for aggro, midrange and control, and how to count your own deck's curve."
+description: "Median nonland counts at each mana value across unique Commander precons, plus the median land count and average mana value from that snapshot."
 date: 2026-10-19
+updated: 2026-12-01
+author: Deck Lab Editorial
+reviewed: true
 category: deck-archetypes
-keywords: ["mtg mana curve", "mana curve explained", "how many lands in a magic deck", "mtg land count"]
-related: []
-draft: false
+keywords: ["mtg mana curve", "mana curve explained", "commander mana curve", "average mana value"]
+related: ["precon-lands-ramp-draw", "how-to-build-your-first-commander-deck", "mtg-ramp-deck-guide"]
 ---
 
-A Magic: The Gathering (MTG) mana curve is the count of cards in your deck at each mana value: how many cost one, how many cost two, and so on. A good curve lets you spend all or most of your mana every turn, which is one of the biggest reasons some decks feel smooth and others feel clunky. Building a sensible curve, and pairing it with the right number of lands, is one of the simplest ways to make any deck better.
+## Short answer
 
-## What a mana curve is
+A Magic: The Gathering (MTG) mana curve is the count of nonland cards at each mana value. Lands are a separate count. The hump of that curve is the practical question: on the turns your lands would let you cast something, do you actually have something to cast? These medians use 174 unique lists. The median land count is 38. The median average mana value is 3.61. The median price is $75.41.
 
-Every card has a **mana value**: the total amount of mana in its cost, counting colored and generic symbols alike. Lightning Bolt (`{R}`) has a mana value of 1. Counterspell (`{U}{U}`) has a mana value of 2. Wrath of God (`{2}{W}{W}`) has a mana value of 4. Lands have a mana value of 0.
+The numbers below are not a taste judgment and they are not a stock list you must copy. They are the middle of the official Commander precon snapshot, anthology reprints counted once, with the same inclusive quartiles the precon census already publishes. If your pile sits inside the middle half of a row, you are in the band Wizards has actually shipped. If it sits on the low or high end of a row, you are at the edge of that band, which can be a real plan or a pile that will stall.
 
-If you sort the nonland cards in your deck into piles by mana value and line them up, you get a bar chart. That's the curve. Most decks have a hump shape: few cards at the very top, most cards in the low-to-middle range. The position of the hump tells you a lot about the deck. An aggro deck's hump sits at 1 and 2. A control deck's is flatter and further right.
+<InArticleAd />
 
-Two related terms:
+## What the bars are counting
 
-- **Curving out** means playing a card that uses all your mana on each early turn: a one-drop on turn one, a two-drop on turn two, a three-drop on turn three.
-- **Average mana value** is the total mana value of your nonland cards divided by how many there are. It's a rough single-number summary of how fast your deck is.
+Every nonland card has a mana value: the total mana in its cost, generic and colored symbols together. A cheap burn spell and a cheap creature can share a mana value and still do different jobs. The curve does not care about the job. It cares about when the card can be cast if the lands show up on schedule. Lands themselves are left out of the bars, because playing a land does not spend the mana the land just produced. A deck can look full of spells and still be unable to cast them if the land count is the thing that was cut.
 
+Curving out means spending the mana you have on an early turn instead of floating it unused. Unused mana on an early turn is gone. A later, larger spell can still be the right card, but it does not refund the turns you spent waiting. That is the trade the curve is balancing. Cheap cards come down while the game is still small. Expensive cards are often stronger and often do nothing until the lands catch up. The average mana value is a single summary of that balance: add up mana value times the number of nonland cards at that value, then divide by the number of nonland cards. It will not tell you whether the cheap end is a real spell or an empty bucket. The table will.
 
-## Why the curve matters
+Colored costs are the hidden half of the same picture. A spell with several symbols of a single color is harder to cast on time than a spell with the same mana value and only a single colored symbol. The bars in this guide do not measure that. They measure quantity of mana, not which colors the symbols ask for. After the bars look sane, count sources for each color you actually need on the early turns. A perfect hump still stumbles if the early spells all demand a color the lands are not producing.
 
-You usually get one land per turn, which means one more mana per turn. Mana you don't spend on a turn is gone. A deck that can't use its mana early falls behind on board, and a deck with too many cheap cards can run out of things to do later.
+Read the bars from the cheap end toward the expensive end, not as a beauty contest. A deck that wants to act on the early turns needs cards in the cheap buckets. A deck that wants a large spell later needs those cards too, or it needs ramp that the land count is not pretending to be. Ramp is not a land. A ramp spell still has a mana value, and it still has to be cast. Cutting lands because a ramp spell "is basically a land" is how a curve that looked fine on paper misses its first land drop.
 
-Picture two decks facing off. One plays a two-drop on turn two, a three-drop on turn three and a four-drop on turn four. The other has a hand full of five- and six-mana cards and does nothing until turn five. Even if the second deck's cards are individually stronger, it may already be too far behind to use them.
+## Quartiles at each mana value
 
-That's the core trade-off: cheap cards come down early but are usually less powerful; expensive cards are powerful but come down late. Your curve is how you balance the two to match your deck's plan.
+Each row is a single mana value. Low is the smallest count in the unique lists. Lower quartile and upper quartile are the inclusive quartiles. Median is the middle. High is the largest count. Mean is the ordinary average of the counts, which the very high lists can pull above the median. The last row is the top bucket: every nonland at that mana value or above it is filed there, and the average mana value treats the bucket as that threshold rather than as a higher number.
 
-## Typical curves by archetype
+| Mana value | Low | Lower quartile | Median | Upper quartile | High | Mean |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |
+| 1 | 1 | 3 | 4 | 5 | 15 | 4.3 |
+| 2 | 2 | 10 | 13 | 16 | 23 | 13.2 |
+| 3 | 6 | 13 | 16 | 17.8 | 24 | 15.3 |
+| 4 | 2 | 8.2 | 11 | 13 | 20 | 10.8 |
+| 5 | 1 | 6 | 7.5 | 10 | 15 | 7.6 |
+| 6 | 0 | 3 | 5 | 6 | 14 | 5 |
+| 7 | 0 | 2.2 | 4 | 6 | 15 | 4.4 |
 
-These ranges are for 60-card constructed decks and are meant as starting points. Exact numbers vary with format and card choices. The archetypes guide explains each game plan in more depth.
+The cheap end is thin on purpose in this sample. The median list is not a pile of one-mana threats. The mass sits in the middle rows, then thins again as the mana value climbs. That is a Commander shape. Games are long, the library is large, and a precon is built to do something after the early turns, not to empty its hand before anyone else has a board. A constructed aggro deck will not look like this table, and it should not. This page is the precon snapshot. A sixty-card aggro curve is a different format with a different job.
 
-| Archetype | Where the curve peaks | Highest common cards | Lands (60 cards) |
-| --- | --- | --- | --- |
-| Aggro | 1 and 2 mana | Few or no cards above 3 | 16-20 |
-| Midrange | 2 and 3 mana | Some 4s and a few 5s | 22-25 |
-| Control | Flat across 2-4 | A few finishers at 5+ | 24-26 |
+The bottom row is mostly empty. The median there means the typical list has no nonland cards filed at that mana value. A few lists do. Do not treat that median as a rule that zero-mana spells are illegal. Treat it as evidence that the products, as a group, are not built around them.
 
-**Aggro** wants to deploy threats from turn one and keep spending all its mana. A typical aggro deck has the majority of its spells at one and two mana.
+Lands and the average sit beside the bars, on the same quartile scale.
 
-**Midrange** wants a play every turn from two through four or five. Its curve is fuller in the middle, with a few powerful cards at the top.
+| Figure | Low | Lower quartile | Median | Upper quartile | High | Mean |
+| --- | --- | --- | --- | --- | --- | --- |
+| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |
+| Average mana value | 2.39 | 3.36 | 3.61 | 3.83 | 4.39 | 3.59 |
 
-**Control** cares less about using mana on turns one and two, and more about hitting every land drop so it can cast answers and then its expensive finishers. Its curve is flatter, and its land count is higher.
+The land row is the tight row. Most of the sample lives between the lower quartile and the upper quartile. The average mana value row is also tight: the middle half is a short span, not a gulf between aggro and battlecruiser. A list whose average is the low end of that row is fast for this sample. A list whose average is the high end is slow for this sample. Neither number, by itself, says the list is wrong. It says where the list sits among products that were actually printed.
 
-## How many lands should you play?
+<InArticleAd />
 
-Land count and curve go together. The higher your curve, the more lands you need to cast your spells on time.
+## Calling All Angels beside the median
 
-- **60-card constructed:** roughly 16 to 20 lands for aggro and lower-curve decks, around 22 to 25 for midrange, and 24 to 26 for control.
-- **40-card Limited** (draft and sealed): usually 17 lands. Fast, low-curve decks sometimes go to 16, and decks with lots of expensive cards sometimes go to 18.
-- **100-card Commander:** around 36 to 38 lands, plus additional ramp. The Commander deck guide covers that template in full.
+<DeckBlock id="calling-all-angels" />
 
-A common beginner error is cutting lands to fit more spells. Missing land drops loses more games than drawing an extra land, especially in slower decks. If you're unsure, err a land toward more rather than fewer. The beginner mistakes guide covers this and other common traps.
+Calling All Angels is the list to open next to this table because its land count is the median land count, not because it is a trophy. Lay its nonland cards into the same buckets as the rows above and see which buckets match the median column and which buckets lean toward a quartile. The deck block is the product printing. It is there so you can count, not so you can treat the face cards as a shopping list.
 
-## Smoothing your draws: cheap card draw and mana sinks
+If your own list matches Calling All Angels in the middle rows and then dumps a crowd of cards into the top bucket, you do not have "the same curve with a few finishers." You have a top-heavy list wearing a familiar land count. The lands will still show up. The spells in the top bucket will not, until the game has gone long enough for them. That can be the plan. It is not the median plan.
 
-Two kinds of cards make your curve more forgiving.
+The [precon census](/blog/precon-lands-ramp-draw) is the place for ramp, draw, and removal medians. This page does not repeat that job. A curve can be median and still be short on draw, or long on ramp, or thin on answers. Count those separately. The [stats table](/commander-precons/stats) is the same snapshot in grid form if you want a single list rather than the quartiles.
 
-**Cheap card selection** helps you find lands when you need them and spells when you have enough. One-mana spells like **Opt** and **Preordain** let you look at the top of your library and draw a card. Decks that play several of these can often run a land or two fewer, because they dig past bad draws.
+## Reading a hump without a stock list
 
-**Mana sinks** are cards that turn extra mana into value. A creature with an activated ability you can use repeatedly, a spell with kicker, or a card with cycling all give you something to do with excess lands. **Figure of Destiny** is a classic example: a one-mana creature that can spend more and more mana to grow into a large threat. Mana sinks make flooding (drawing too many lands) much less painful, which lets you safely play a slightly higher land count.
+Start with the median column and ask which of your buckets are far from it. A bucket at the low end of its row is a turn where you may have mana and no spell. A bucket at the high end of its row is a turn where you may have spells and not enough mana, unless ramp or a lower curve is carrying them. Move cards between buckets only when you can name the turn you are trying to fix. "This feels clunky" is not yet a cut. "The middle rows are empty and the top bucket is the high end" is a cut.
 
+Then look at the land row. If the curve's weight is toward the expensive rows, the land count wants to be at least the median, often toward the upper quartile, and the ramp package has to be castable. If the curve's weight is toward the cheap rows, you can sometimes sit toward the lower quartile of lands, and you should still be suspicious of going to the low end. The low end of the land row is a real product, not a target. Products at that end are the exception the table is showing you, not the center.
 
-## Colored mana: the curve's hidden half
+Mana sinks and cheap selection change how punishing a flood or a screw is. A spell that can spend extra mana later makes a slightly higher land count safer. A cheap spell that finds a land or a spell makes a slightly lower land count less miserable. They do not erase the table. They are reasons to move within the middle half, not reasons to leave the sample entirely.
 
-The curve counts *how much* mana your cards cost. You also have to check *which colors* that mana must be.
+Do this count before you add "just a couple more" expensive cards. Each of those cards is a slot that used to be in a cheaper row or in the land row. The median column is the picture of what happens when a whole product line makes that choice in public. Your list can disagree. It should disagree on purpose.
 
-A card with two colored symbols, like Counterspell (`{U}{U}`), is harder to cast on curve than a card with one, like Mana Leak (`{1}{U}`). In a two-color deck, a turn-two spell with two symbols of the same color needs that color from both of your first two lands. Some things to check:
-
-- **Count your colored sources.** For each color, count how many lands (and other mana sources) produce it. Your main color should have most of your sources.
-- **Watch early double-pip cards.** Cheap cards with two or more colored symbols want a deck heavily weighted toward that color.
-- **Put the demanding colors early.** If your splash color only appears on a couple of expensive cards, you have more turns to find a source for it.
-- **Use dual lands where you can.** Lands that produce two colors make every color requirement easier to meet.
-
-A deck can have a perfect curve and still stumble if half its two-drops need a color it rarely draws on turn two.
-
-## A worked example: counting a curve
-
-Let's count a curve for a 60-card mono-red aggro deck. It has 20 lands and 40 nonland cards:
-
-| Mana value | Number of cards | Mana value total |
-| --- | --- | --- |
-| 1 | 14 | 14 |
-| 2 | 14 | 28 |
-| 3 | 10 | 30 |
-| 4 | 2 | 8 |
-| **Total** | **40** | **80** |
-
-**Step 1: Sort.** Ignore lands and put each nonland card in a pile by mana value.
-
-**Step 2: Count each pile.** Here: 14 one-drops, 14 two-drops, 10 three-drops, 2 four-drops.
-
-**Step 3: Find the average.** Multiply each mana value by its card count and add them up: 14 + 28 + 30 + 8 = 80. Divide by 40 nonland cards: an average mana value of 2.0.
-
-**Step 4: Read it.** The hump sits squarely at 1 and 2, with almost nothing above 3. That's a classic aggro curve, and an average of 2.0 supports a lower land count. If this deck had six or seven four-drops, it would need more lands and would play more like midrange.
-
-Now compare a control deck with 26 lands and 34 nonland cards: perhaps 4 one-drops, 10 two-drops, 8 three-drops, 6 four-drops, 3 five-drops and 3 six-drops. That's 4 + 20 + 24 + 24 + 15 + 18 = 105, divided by 34 is about 3.1. The higher average is exactly why it needs more lands.
-
-## Practical rules of thumb
-
-- **Have early plays.** Most decks want a meaningful number of cards they can cast on turn two.
-- **Cap the top end.** Every expensive card is one you can't cast early. Keep only the ones that win games.
-- **Match lands to curve.** The higher your average mana value, the more lands you need.
-- **Count colored sources, not just lands.**
-- **Use selection and sinks** to make floods and screws hurt less.
-
-Every deck generated by the [Deck Lab builder](/) comes with its mana curve shown, so you can see at a glance whether the deck curves out the way its plan needs and adjust from there.
-
-<DeckLabCTA format="standard" brief="Low-curve mono-red aggro deck with 20 lands" />
+Partial price lists are left out of the price median quoted above. A missing price is not a blank. The [method page](/method) records how a card gets a price and how a card gets into the ramp, draw, and removal counts. This page only needed the curve, the lands, and the average.
 
 More reviewed deck guides are listed with the [deck archetype guides](/blog/deck-archetypes).
+
+## Common mistakes
+
+- Treating the median column as a law. It is the middle of a printed sample. A deliberate plan can sit at a quartile. A plan that has not been counted yet should not sit at the high end of the top bucket by accident.
+- Counting a land that draws or ramps as if it were also a spell in the curve. Lands stay in the land row. The bars are nonlands.
+- Reading the average mana value without the bars. A pair of lists can share an average while another is a smooth middle and the other is a hole in the middle with a crowd at the top.
+- Cutting lands to make room for a ramp spell, then discovering the ramp spell is stuck in hand with the expensive cards it was supposed to cast.
+- Comparing this table with a constructed aggro curve. Different library size, different game length, different job.
+
+## FAQ
+
+### Does the top bucket mean every card there costs the same?
+
+No. The bucket is a threshold. Cards above it are filed with it. The average uses the threshold, so it does not pretend those cards cost more than the bucket's label. If you need the true mana value of a particular card, read the card. The table is a distribution, not a printing of each cost.
+
+### Should a new list copy the median column exactly?
+
+Copy it as a starting picture, then move with a reason. The middle half is wide enough for real decks. The low and high ends are where you should be able to say why you left the middle.
+
+### Are anthology reprints in these medians twice?
+
+No. A reprint of an earlier list is the same cards in the same counts. These medians use the unique lists only. Counting the reprint again would pretend the sample learned something the second time the same deck was boxed.
+
+## How this was made
+
+Deck lists are the MTGJSON official snapshot. Mana values and card names are Scryfall. Fetched 2026-11-01. Quartiles are the inclusive quartiles used by the precon census, computed again from that snapshot for this page. The top bucket counts as its own threshold in the average. The median price is the median of fully priced unique lists; partial lists are excluded. No model wrote a figure. Regenerating the computation changes these numbers, so the diff has to be read before the page is treated as settled.
+
+<FanContentNotice />
+
+<DeckLabCTA format="commander" brief="A Commander deck with a middle-of-the-pack mana curve" />

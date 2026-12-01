@@ -309,6 +309,26 @@ function labelNoun(label, keywords) {
   return { kind: "label", phrase: text };
 }
 
+function quartileStat(head) {
+  if (head === "median") return "median";
+  if (head === "low") return "min";
+  if (head === "high") return "max";
+  if (/lower quartile/.test(head)) return "p25";
+  if (/upper quartile/.test(head)) return "p75";
+  if (head === "mean") return "mean";
+  return null;
+}
+
+function hyperBucket(body, line) {
+  const at = String(body || "").indexOf(String(line).trim());
+  const prior = at >= 0 ? String(body).slice(0, at) : "";
+  const heads = [...prior.matchAll(/^## (.+)$/gm)];
+  const heading = (heads.length ? heads[heads.length - 1][1] : "").toLowerCase();
+  if (heading.includes("constructed")) return "constructed60";
+  if (heading.includes("commander")) return "commander99";
+  return "";
+}
+
 function tableNoun({ context, index, body, keywords }) {
   const lineStart = context.lastIndexOf("\n", index - 1) + 1;
   const lineEndBreak = context.indexOf("\n", index);
@@ -349,6 +369,23 @@ function tableNoun({ context, index, body, keywords }) {
   if (header && /mana value/.test(norm(header[0] || "")) && /^\d+$/.test(row[0] || "")) {
     if (cell === 0) return { kind: "curve_label", mv: row[0], phrase: header[0] };
     if (/spell|card/.test(head)) return { kind: "curve", mv: row[0], scope: "set", phrase: header[cell] || "spells" };
+    const bucketStat = quartileStat(norm(header[cell] || ""));
+    if (bucketStat && /^mana value$/.test(norm(header[0] || ""))) {
+      return { kind: "curve_bucket", mv: row[0], stat: bucketStat, phrase: header[cell] };
+    }
+  }
+  if (header && /average mana value/.test(norm(row[0] || ""))) {
+    const averageStat = quartileStat(norm(header[cell] || ""));
+    if (averageStat) return { kind: "average_mv", stat: averageStat, phrase: header[cell] };
+  }
+  if (header && /lands in the deck/.test(norm(header[0] || "")) && /^\d+$/.test(row[0] || "")) {
+    const bucket = hyperBucket(body || context, line);
+    const lands = row[0];
+    if (cell === 0) return { kind: "hyper_lands", bucket, lands, phrase: header[0] };
+    const label = norm(header[cell] || "");
+    const exact = label.match(/^exactly (\d+)$/);
+    if (exact) return { kind: "hyper_exact", bucket, lands, hand: exact[1], phrase: header[cell] };
+    if (label.startsWith("keepable")) return { kind: "hyper_keep", bucket, lands, phrase: header[cell] };
   }
   if (cell > 0) {
     const labeled = labelNoun(row[0], keywords);
@@ -524,6 +561,7 @@ function structuralNoun(text, index, sentence, hints) {
   if (/^[-–]drop\b/i.test(after)) return { kind: "curve_label", mv: number, phrase: "drop" };
   if (/^\s+column\b/i.test(after)) return { kind: "curve_label", mv: number, phrase: "column" };
 
+  if (/median average mana value is\s+$/i.test(before)) return { kind: "average_mv", stat: "median", phrase: "average mana value" };
   if (/median is\s+$/i.test(before) && /^\s+ramp\b/i.test(after)) return { kind: "median", metric: "ramp", phrase: "ramp median" };
   if (/median is\s+$/i.test(before) && /^\s+lands?\b/i.test(after)) return { kind: "median", metric: "lands", phrase: "land median" };
   if ((/median of\s+$/i.test(before) || /median(?: \w+){0,4} (?:is|of)\s+$/i.test(before)) && text[index] !== "$") {
@@ -615,7 +653,66 @@ function structuralNoun(text, index, sentence, hints) {
   if (named && !/^(ramp|draw|removal|lands?|cards|basics)$/i.test(named)) {
     return { kind: "keyword", name: named, phrase: named };
   }
+  if (/these medians use\s+$/i.test(before) && /^\s+unique lists\b/i.test(after)) {
+    return { kind: "unique_lists", phrase: "unique lists" };
+  }
+  if (/^-card library\b/i.test(after)) return { kind: "opening_deck", cards: number, phrase: "card library" };
+  if (/opening draw is\s+$/i.test(before)) return { kind: "opening_hand", phrase: "opening draw" };
+  if (/median average mana value is\s+$/i.test(before)) return { kind: "average_mv", stat: "median", phrase: "average mana value" };
+  if (/exactly\s+$/i.test(before)) return { kind: "hyper_hand", hand: number, phrase: "exactly" };
+  if (/\bat\s+$/i.test(before) && text[index] !== "$") {
+    const namedDecks = clusterDeckNames(before, hints.decks || []);
+    const metric = clusterMetric(sentence, index, hints);
+    const kind = { lands: "deck_lands", ramp: "deck_ramp", draw: "deck_draw", removal: "deck_removal" }[metric];
+    if (namedDecks.length && kind) return { kind, phrase: metric, decks: namedDecks };
+  }
   return null;
+}
+
+function clusterMetric(sentence, index, hints) {
+  const local = closestMetric(sentence.slice(0, index).toLowerCase());
+  if (local) return local === "land" ? "lands" : local;
+  const carried = metricBeforeSentence(hints.body, sentence);
+  if (!carried) return null;
+  return carried === "land" ? "lands" : carried;
+}
+
+function clusterDeckNames(before, decks) {
+  if (!/\bat\s+$/i.test(before)) return [];
+  const ordered = [...decks].sort((left, right) => right.name.length - left.name.length);
+  let masked = before;
+  for (const deck of ordered) {
+    const pattern = new RegExp(String(deck.name).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+    masked = masked.replace(pattern, (match) => " ".repeat(match.length));
+  }
+  let start = 0;
+  for (const pivot of masked.matchAll(/\bat\s+\d+(?:\.\d+)?/gi)) {
+    const end = pivot.index + pivot[0].length;
+    if (end < masked.length) start = end;
+  }
+  const window = before.slice(start);
+  const names = [];
+  const taken = [];
+  const haystack = window.toLowerCase();
+  for (const deck of ordered) {
+    const needle = String(deck.name).toLowerCase();
+    let from = 0;
+    while (from < haystack.length) {
+      const index = haystack.indexOf(needle, from);
+      if (index < 0) break;
+      const end = index + needle.length;
+      const beforeOk = index === 0 || !/[a-z0-9]/i.test(window[index - 1]);
+      const afterOk = end >= window.length || !/[a-z0-9]/i.test(window[end]);
+      const overlaps = taken.some(([takenStart, takenEnd]) => index < takenEnd && end > takenStart);
+      if (beforeOk && afterOk && !overlaps) {
+        taken.push([index, end]);
+        if (!names.includes(deck.name)) names.push(deck.name);
+        break;
+      }
+      from = index + 1;
+    }
+  }
+  return names;
 }
 
 export function nounAt(context, index, hints = {}) {
@@ -942,7 +1039,35 @@ export function factDescriptor(path, facts) {
   if (parts[0] === "summary") return summaryDescriptor(parts.slice(1), facts);
   if (parts[0] === "game_changers") return changerDescriptor(parts, facts);
   if (parts[0] === "rules") return rulesDescriptor(parts.slice(1), facts);
+  if (parts[0] === "guide_math") return guideMathDescriptor(parts.slice(1));
   return { kind: "unknown", path };
+}
+
+function guideMathDescriptor(rest) {
+  const [head, second, third] = rest;
+  if (head === "unique_lists") return { kind: "unique_lists" };
+  if (head === "opening_hand") return { kind: "opening_hand" };
+  if (head === "commander_cards") return { kind: "opening_deck", cards: "99" };
+  if (head === "constructed_cards") return { kind: "opening_deck", cards: "60" };
+  if (head === "price_median") return { kind: "median", metric: "price" };
+  if (head === "hands" && second) return { kind: "hyper_hand", hand: second };
+  if (head === "average_mana_value" && second) return { kind: "average_mv", stat: second };
+  if (head === "counts" && second && third) {
+    if (third === "median") return { kind: "median", metric: second };
+    return { kind: "stat", metric: second, stat: third };
+  }
+  if (head === "curve" && second != null && third === "mana_value") return { kind: "curve_label", mv: second };
+  if (head === "curve" && second != null && third) return { kind: "curve_bucket", mv: second, stat: third };
+  if (head === "hyper" && rest.length >= 4) {
+    const bucket = second;
+    const lands = third;
+    const leaf = rest[3];
+    if (leaf === "lands") return { kind: "hyper_lands", bucket, lands };
+    if (leaf === "keep_2_to_4") return { kind: "hyper_keep", bucket, lands };
+    const exact = String(leaf || "").match(/^exactly_(\d+)$/);
+    if (exact) return { kind: "hyper_exact", bucket, lands, hand: exact[1] };
+  }
+  return { kind: "unknown", path: rest.join(".") };
 }
 
 function setDescriptor(rest) {
@@ -1102,6 +1227,10 @@ export function descriptorsMatch(fact, noun) {
     if (noun.kind === "deck_removal" && fact.kind === "removal" && fact.scope === "set" && noun.scope !== "deck") return true;
     if ((fact.kind === "median" || fact.kind === "stat") && fact.metric === "price" && noun.kind === "price") return true;
     if (fact.kind === "mainboard_99" && noun.kind === "mainboard_99") return deckListed(fact.deck, noun.decks);
+    const deckMetric = { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal" }[noun.kind];
+    if (fact.kind === "extreme" && deckMetric && fact.metric === deckMetric && noun.decks?.length && deckListed(fact.deck, noun.decks)) {
+      return true;
+    }
     return false;
   }
   if (noun.monoRange && fact.kind === "color") {
@@ -1115,6 +1244,10 @@ export function descriptorsMatch(fact, noun) {
   if (fact.card && noun.card && !sameName(fact.card, noun.card)) return false;
   if (fact.identity && noun.identity && fact.identity !== noun.identity) return false;
   if (fact.bracket && noun.bracket && String(fact.bracket) !== String(noun.bracket)) return false;
+  if (fact.hand != null && noun.hand != null && String(fact.hand) !== String(noun.hand)) return false;
+  if (fact.lands != null && noun.lands != null && String(fact.lands) !== String(noun.lands)) return false;
+  if (fact.bucket && noun.bucket && fact.bucket !== noun.bucket) return false;
+  if (fact.cards != null && noun.cards != null && String(fact.cards) !== String(noun.cards)) return false;
   if (!deckListed(fact.deck, noun.decks)) return false;
   if (fact.scope === "set" && noun.scope === "deck") return false;
   if (fact.kind === "removal" && noun.scope === "deck") return false;
@@ -1140,6 +1273,15 @@ export function describeKind(descriptor) {
   if (descriptor.kind === "deck_ramp") return "deck ramp";
   if (descriptor.kind === "deck_draw") return "deck draw";
   if (descriptor.kind === "deck_lands") return "deck lands";
+  if (descriptor.kind === "curve_bucket") return `mana value ${descriptor.mv} ${descriptor.stat}`;
+  if (descriptor.kind === "average_mv") return `average mana value ${descriptor.stat}`;
+  if (descriptor.kind === "hyper_exact") return `${descriptor.bucket} exactly ${descriptor.hand} at ${descriptor.lands} lands`;
+  if (descriptor.kind === "hyper_keep") return `${descriptor.bucket} keepable at ${descriptor.lands} lands`;
+  if (descriptor.kind === "hyper_lands") return `${descriptor.bucket} lands ${descriptor.lands}`;
+  if (descriptor.kind === "hyper_hand") return `exactly ${descriptor.hand}`;
+  if (descriptor.kind === "opening_deck") return `${descriptor.cards}-card library`;
+  if (descriptor.kind === "opening_hand") return "opening draw";
+  if (descriptor.kind === "unique_lists") return "unique lists";
   if (descriptor.kind === "removal_commons") return "common removal";
   if (descriptor.kind === "fixing_lands") return "fixing lands";
   if (descriptor.kind === "fixing_spells") return "fixing spells";
@@ -1204,6 +1346,13 @@ function sameMeasure(fact, noun, context) {
   if (noun.kind === "precons" && fact.kind === "card_precons" && fact.card && text.includes(fact.card.toLowerCase())) return true;
   if (fact.kind === "removal" && noun.kind === "deck_removal" && /sheet|census|booster|on the \d+/.test(text)) return true;
   if (noun.kind === "removal_commons" && fact.kind === "deck_removal" && /precon/.test(text)) return true;
+  const tied = { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal" }[noun.kind];
+  if (fact.kind === "stat" && tied && fact.metric === tied && noun.decks?.length && (fact.stat === "min" || fact.stat === "max")) {
+    const low = /low end|low cluster|sparse end/.test(text);
+    const high = /high end|mostly mana/.test(text);
+    if (fact.stat === "min" && low) return true;
+    if (fact.stat === "max" && high) return true;
+  }
   return false;
 }
 

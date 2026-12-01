@@ -52,6 +52,7 @@ export function formatFact(value, kind) {
     if (Math.abs(value - Math.round(value)) < 1e-6) return String(Math.round(value));
     return value.toFixed(1);
   }
+  if (kind === "dec2") return value.toFixed(2);
   if (kind === "usd") return `$${value.toFixed(2)}`;
   if (kind === "pct") return `${value.toFixed(1)}%`;
   if (kind === "words") return spellNumber(value);

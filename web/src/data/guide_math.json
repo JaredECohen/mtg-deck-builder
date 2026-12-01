@@ -1,0 +1,225 @@
+{
+  "unique_lists": 174,
+  "opening_hand": 7,
+  "commander_cards": 99,
+  "constructed_cards": 60,
+  "price_median": 75.41,
+  "counts": {
+    "lands": {
+      "min": 34,
+      "p25": 37,
+      "median": 38,
+      "p75": 39,
+      "max": 44,
+      "mean": 38.1
+    },
+    "ramp": {
+      "min": 2,
+      "p25": 8,
+      "median": 10,
+      "p75": 13,
+      "max": 27,
+      "mean": 10.7
+    },
+    "draw": {
+      "min": 1,
+      "p25": 8,
+      "median": 10,
+      "p75": 12,
+      "max": 19,
+      "mean": 10.2
+    },
+    "removal": {
+      "min": 3,
+      "p25": 6,
+      "median": 7,
+      "p75": 10,
+      "max": 19,
+      "mean": 7.9
+    }
+  },
+  "average_mana_value": {
+    "min": 2.39,
+    "p25": 3.36,
+    "median": 3.61,
+    "p75": 3.83,
+    "max": 4.39,
+    "mean": 3.59
+  },
+  "curve": {
+    "0": {
+      "mana_value": 0,
+      "min": 0,
+      "p25": 0,
+      "median": 0,
+      "p75": 0,
+      "max": 5,
+      "mean": 0.3
+    },
+    "1": {
+      "mana_value": 1,
+      "min": 1,
+      "p25": 3,
+      "median": 4,
+      "p75": 5,
+      "max": 15,
+      "mean": 4.3
+    },
+    "2": {
+      "mana_value": 2,
+      "min": 2,
+      "p25": 10,
+      "median": 13,
+      "p75": 16,
+      "max": 23,
+      "mean": 13.2
+    },
+    "3": {
+      "mana_value": 3,
+      "min": 6,
+      "p25": 13,
+      "median": 16,
+      "p75": 17.8,
+      "max": 24,
+      "mean": 15.3
+    },
+    "4": {
+      "mana_value": 4,
+      "min": 2,
+      "p25": 8.2,
+      "median": 11,
+      "p75": 13,
+      "max": 20,
+      "mean": 10.8
+    },
+    "5": {
+      "mana_value": 5,
+      "min": 1,
+      "p25": 6,
+      "median": 7.5,
+      "p75": 10,
+      "max": 15,
+      "mean": 7.6
+    },
+    "6": {
+      "mana_value": 6,
+      "min": 0,
+      "p25": 3,
+      "median": 5,
+      "p75": 6,
+      "max": 14,
+      "mean": 5
+    },
+    "7": {
+      "mana_value": 7,
+      "min": 0,
+      "p25": 2.2,
+      "median": 4,
+      "p75": 6,
+      "max": 15,
+      "mean": 4.4
+    }
+  },
+  "hands": {
+    "2": 2,
+    "3": 3,
+    "4": 4
+  },
+  "hyper": {
+    "commander99": {
+      "33": {
+        "lands": 33,
+        "exactly_2": 31.7,
+        "exactly_3": 26.4,
+        "exactly_4": 12.6,
+        "keep_2_to_4": 74.1
+      },
+      "34": {
+        "lands": 34,
+        "exactly_2": 31.1,
+        "exactly_3": 27.2,
+        "exactly_4": 13.6,
+        "keep_2_to_4": 75.8
+      },
+      "35": {
+        "lands": 35,
+        "exactly_2": 30.5,
+        "exactly_3": 27.9,
+        "exactly_4": 14.7,
+        "keep_2_to_4": 77.5
+      },
+      "36": {
+        "lands": 36,
+        "exactly_2": 29.7,
+        "exactly_3": 28.6,
+        "exactly_4": 15.7,
+        "keep_2_to_4": 79.0
+      },
+      "37": {
+        "lands": 37,
+        "exactly_2": 28.9,
+        "exactly_3": 29.1,
+        "exactly_4": 16.8,
+        "keep_2_to_4": 80.4
+      },
+      "38": {
+        "lands": 38,
+        "exactly_2": 28.1,
+        "exactly_3": 29.6,
+        "exactly_4": 17.8,
+        "keep_2_to_4": 81.7
+      },
+      "39": {
+        "lands": 39,
+        "exactly_2": 27.2,
+        "exactly_3": 29.9,
+        "exactly_4": 18.9,
+        "keep_2_to_4": 82.9
+      },
+      "40": {
+        "lands": 40,
+        "exactly_2": 26.2,
+        "exactly_3": 30.2,
+        "exactly_4": 20.0,
+        "keep_2_to_4": 84.0
+      }
+    },
+    "constructed60": {
+      "22": {
+        "lands": 22,
+        "exactly_2": 30.0,
+        "exactly_3": 29.4,
+        "exactly_4": 16.0,
+        "keep_2_to_4": 80.2
+      },
+      "23": {
+        "lands": 23,
+        "exactly_2": 28.6,
+        "exactly_3": 30.3,
+        "exactly_4": 17.8,
+        "keep_2_to_4": 82.5
+      },
+      "24": {
+        "lands": 24,
+        "exactly_2": 26.9,
+        "exactly_3": 30.9,
+        "exactly_4": 19.6,
+        "keep_2_to_4": 84.4
+      },
+      "25": {
+        "lands": 25,
+        "exactly_2": 25.2,
+        "exactly_3": 31.2,
+        "exactly_4": 21.4,
+        "keep_2_to_4": 86.0
+      },
+      "26": {
+        "lands": 26,
+        "exactly_2": 23.4,
+        "exactly_3": 31.2,
+        "exactly_4": 23.2,
+        "keep_2_to_4": 87.4
+      }
+    }
+  }
+}

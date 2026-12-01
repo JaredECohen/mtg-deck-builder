@@ -13,6 +13,24 @@
   },
   {
     "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "13",
+    "path": "sets.blb.outside_booster",
+    "context": "Another 13 paper cards in the set code are not booster printings."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "174",
+    "path": "summary.commander_precons",
+    "context": "The 27 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "22",
+    "path": "sets.blb.keyword_counts.Gift",
+    "context": "The 22 is the keyword, not a Food tally."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
     "text": "261",
     "path": "sets.blb.cards",
     "context": "### Are the 261 cards every Bloomburrow printing?"
@@ -24,22 +42,16 @@
     "context": "The ordinary layout is still 251 of the 261."
   },
   {
-    "file": "bloomburrow-mtg-set-guide.mdx",
-    "text": "22",
-    "path": "sets.blb.keyword_counts.Gift",
-    "context": "The 22 is the keyword, not a Food tally."
+    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
+    "text": "11",
+    "path": "sets.clb.curve.7",
+    "context": "The 7 column still has 11 spells."
   },
   {
-    "file": "bloomburrow-mtg-set-guide.mdx",
-    "text": "13",
-    "path": "sets.blb.outside_booster",
-    "context": "Another 13 paper cards in the set code are not booster printings."
-  },
-  {
-    "file": "bloomburrow-mtg-set-guide.mdx",
-    "text": "174",
-    "path": "summary.commander_precons",
-    "context": "The 27 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
+    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
+    "text": "285",
+    "path": "sets.clb.outside_booster",
+    "context": "The 285 are the other paper oracle cards in the set code."
   },
   {
     "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
@@ -61,27 +73,21 @@
   },
   {
     "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
-    "text": "11",
-    "path": "sets.clb.curve.7",
-    "context": "The 7 column still has 11 spells."
-  },
-  {
-    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
     "text": "one",
     "path": "sets.clb.layout_keyword.adventure.Treasure",
     "context": "Choose a background, 28, and treasure, 27, are the large keywords once evergreens are out. Goad is on 13 cards. Myriad is on 9. Backgrounds and treasure are both larger, so calling the set a goad set names the smaller keyword. The 25 adventures are a layout count. One adventure card, Young Red Dragon, makes treasure. None goad, so the adventure and goad counts do not overlap."
   },
   {
-    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
-    "text": "285",
-    "path": "sets.clb.outside_booster",
-    "context": "The 285 are the other paper oracle cards in the set code."
+    "file": "commander-precon-game-changers.mdx",
+    "text": "11",
+    "path": "summary.game_changers_found_in_precons",
+    "context": "11 of them appear in the 174 unique precon lists."
   },
   {
     "file": "commander-precon-game-changers.mdx",
-    "text": "4",
-    "path": "game_changers.0.precon_count",
-    "context": "It is $3.31, and it is in 4 unique lists."
+    "text": "11",
+    "path": "summary.game_changers_found_in_precons",
+    "context": "The rest of the 53 names, beyond the 11 above, are in no precon in this census."
   },
   {
     "file": "commander-precon-game-changers.mdx",
@@ -91,9 +97,27 @@
   },
   {
     "file": "commander-precon-game-changers.mdx",
+    "text": "18",
+    "path": "summary.precons_with_a_game_changer",
+    "context": "18 of 174 unique lists have a flagged card, and the names that repeat are Farewell and Seedborn Muse, each in 4 lists."
+  },
+  {
+    "file": "commander-precon-game-changers.mdx",
+    "text": "18",
+    "path": "summary.precons_with_a_game_changer",
+    "context": "18 of those lists include a flagged card."
+  },
+  {
+    "file": "commander-precon-game-changers.mdx",
     "text": "3",
     "path": "summary.bracket_floors.4",
     "context": "17 contain something the floor treats as upgraded, and 3 trip a harder flag."
+  },
+  {
+    "file": "commander-precon-game-changers.mdx",
+    "text": "4",
+    "path": "game_changers.0.precon_count",
+    "context": "It is $3.31, and it is in 4 unique lists."
   },
   {
     "file": "commander-precon-game-changers.mdx",
@@ -120,34 +144,16 @@
     "context": "This page has 53 names because that is what the 2026-11-01 bulk marks, and Farewell is on it."
   },
   {
-    "file": "commander-precon-game-changers.mdx",
-    "text": "11",
-    "path": "summary.game_changers_found_in_precons",
-    "context": "11 of them appear in the 174 unique precon lists."
-  },
-  {
-    "file": "commander-precon-game-changers.mdx",
-    "text": "11",
-    "path": "summary.game_changers_found_in_precons",
-    "context": "The rest of the 53 names, beyond the 11 above, are in no precon in this census."
-  },
-  {
-    "file": "commander-precon-game-changers.mdx",
-    "text": "18",
-    "path": "summary.precons_with_a_game_changer",
-    "context": "18 of 174 unique lists have a flagged card, and the names that repeat are Farewell and Seedborn Muse, each in 4 lists."
-  },
-  {
-    "file": "commander-precon-game-changers.mdx",
-    "text": "18",
-    "path": "summary.precons_with_a_game_changer",
-    "context": "18 of those lists include a flagged card."
-  },
-  {
     "file": "duskmourn-mtg-set-guide.mdx",
     "text": "16",
     "path": "decks.mtgjson-JumpScare_DSC.ramp_count",
     "context": "The count is 16, against a median of 10."
+  },
+  {
+    "file": "duskmourn-mtg-set-guide.mdx",
+    "text": "174",
+    "path": "summary.commander_precons",
+    "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
     "file": "duskmourn-mtg-set-guide.mdx",
@@ -162,28 +168,10 @@
     "context": "Booster cards, with alternate arts of the same card collapsed, total 271: 91 commons, 100 uncommons, 60 rares, and 20 mythics."
   },
   {
-    "file": "duskmourn-mtg-set-guide.mdx",
-    "text": "174",
-    "path": "summary.commander_precons",
-    "context": "The 16 is what the snapshot recorded, scored with the same ramp rule as all 174 unique precons in the census."
-  },
-  {
     "file": "foundations-mtg-set-guide.mdx",
     "text": "12",
     "path": "decks.mtgjson-ReignOfDragons_FDC.removal_count",
     "context": "This list has 12."
-  },
-  {
-    "file": "foundations-mtg-set-guide.mdx",
-    "text": "271",
-    "path": "sets.fdn.cards",
-    "context": "- Quoting 271 as every Foundations card."
-  },
-  {
-    "file": "foundations-mtg-set-guide.mdx",
-    "text": "271",
-    "path": "sets.fdn.cards",
-    "context": "A reader who quotes 271 as the whole Foundations set code has skipped the 241."
   },
   {
     "file": "foundations-mtg-set-guide.mdx",
@@ -208,6 +196,18 @@
     "text": "241",
     "path": "sets.fdn.outside_booster",
     "context": "Those 241 are still English paper cards under the same set code."
+  },
+  {
+    "file": "foundations-mtg-set-guide.mdx",
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "context": "- Quoting 271 as every Foundations card."
+  },
+  {
+    "file": "foundations-mtg-set-guide.mdx",
+    "text": "271",
+    "path": "sets.fdn.cards",
+    "context": "A reader who quotes 271 as the whole Foundations set code has skipped the 241."
   },
   {
     "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
@@ -265,9 +265,33 @@
   },
   {
     "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "100",
+    "path": "sets.mkm.rarity.uncommon",
+    "context": "81 plus 100 plus 70 plus 20 is the 271."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
     "text": "13",
     "path": "decks.mtgjson-RevenantRecon_MKC.draw_count",
     "context": "If the box feels like it draws more than 13, some of that feeling is triggers the rule refuses to count."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "20",
+    "path": "sets.mkm.rarity.mythic",
+    "context": "81 plus 100 plus 70 plus 20 is the 271."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "23",
+    "path": "sets.mkm.curve.5",
+    "context": "Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "27",
+    "path": "sets.mkm.curve.4",
+    "context": "Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells."
   },
   {
     "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
@@ -301,15 +325,9 @@
   },
   {
     "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "27",
-    "path": "sets.mkm.curve.4",
-    "context": "Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "23",
-    "path": "sets.mkm.curve.5",
-    "context": "Then 4 and 5 stay high, 27 and 23, and the 7 column is 7 spells."
+    "text": "70",
+    "path": "sets.mkm.rarity.rare",
+    "context": "81 plus 100 plus 70 plus 20 is the 271."
   },
   {
     "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
@@ -318,22 +336,10 @@
     "context": "81 plus 100 plus 70 plus 20 is the 271."
   },
   {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "20",
-    "path": "sets.mkm.rarity.mythic",
-    "context": "81 plus 100 plus 70 plus 20 is the 271."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "70",
-    "path": "sets.mkm.rarity.rare",
-    "context": "81 plus 100 plus 70 plus 20 is the 271."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "100",
-    "path": "sets.mkm.rarity.uncommon",
-    "context": "81 plus 100 plus 70 plus 20 is the 271."
+    "file": "outlaws-of-thunder-junction-mtg-set-guide.mdx",
+    "text": "174",
+    "path": "summary.commander_precons",
+    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
   },
   {
     "file": "outlaws-of-thunder-junction-mtg-set-guide.mdx",
@@ -342,10 +348,16 @@
     "context": "### Are the 271 cards the whole set code?"
   },
   {
-    "file": "outlaws-of-thunder-junction-mtg-set-guide.mdx",
-    "text": "174",
-    "path": "summary.commander_precons",
-    "context": "The 19 is the snapshot, scored with the same ramp rule as all 174 unique precons in the census."
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "17",
+    "path": "sets.one.keyword_counts.Corrupted",
+    "context": "Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "2",
+    "path": "sets.one.curve_labels.2",
+    "context": "The curve peaks at 2, with 50 spells, then 42 at 3."
   },
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
@@ -373,27 +385,15 @@
   },
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "39",
-    "path": "sets.one.color_each_mono",
-    "context": "Every mono color is 39."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "2",
-    "path": "sets.one.curve_labels.2",
-    "context": "The curve peaks at 2, with 50 spells, then 42 at 3."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "17",
-    "path": "sets.one.keyword_counts.Corrupted",
-    "context": "Corrupted, the payoff that cares about poison counters already in place, is smaller: 17 cards."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
     "text": "35",
     "path": "sets.one.removal",
     "context": "The booster has 35."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "39",
+    "path": "sets.one.color_each_mono",
+    "context": "Every mono color is 39."
   },
   {
     "file": "pioneer-challenger-decks.mdx",
@@ -403,75 +403,21 @@
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "19",
-    "path": "summary.draw.highest.0.value",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "1",
-    "path": "summary.draw.lowest.0.value",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "3",
-    "path": "summary.draw.lowest.1.value",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "4",
-    "path": "summary.draw.lowest.2.value",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "8",
-    "path": "summary.draw.p25",
-    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
     "text": "12",
     "path": "summary.draw.p75",
     "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "eight",
-    "path": "summary.duplicate_reprint_count",
-    "context": "This census starts from 182 Commander products in the MTGJSON snapshot, and eight of them are Commander Anthology reprints of an earlier list, the same cards in the same counts."
+    "text": "13",
+    "path": "summary.ramp.p75",
+    "context": "105 lists, 60.3%, fall between 8 and 13."
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "44",
-    "path": "summary.lands.highest.0.value",
-    "context": "The high end is Tricky Terrain and Reap the Tides at 44, and World Shaper at 42."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "42",
-    "path": "summary.lands.highest.2.value",
-    "context": "The high end is Tricky Terrain and Reap the Tides at 44, and World Shaper at 42."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "34",
-    "path": "summary.lands.lowest.0.value",
-    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "34",
-    "path": "summary.lands.min",
-    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "37",
-    "path": "summary.lands.p25",
-    "context": "132 of the 174 lists, 75.9%, sit between 37 and 39 lands."
+    "text": "14",
+    "path": "summary.precons_with_foil_commander",
+    "context": "14 unique lists needed that foil fallback."
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
@@ -487,45 +433,21 @@
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "14",
-    "path": "summary.precons_with_foil_commander",
-    "context": "14 unique lists needed that foil fallback."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
     "text": "18",
     "path": "summary.precons_with_unpriced",
     "context": "If the list you are pricing is among the 18 with a missing card, do not treat the total as the whole deck."
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "27",
-    "path": "summary.ramp.highest.0.value",
-    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
+    "text": "37",
+    "path": "summary.lands.p25",
+    "context": "132 of the 174 lists, 75.9%, sit between 37 and 39 lands."
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "23",
-    "path": "summary.ramp.highest.1.value",
-    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "22",
-    "path": "summary.ramp.highest.2.value",
-    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "2",
-    "path": "summary.ramp.lowest.0.value",
-    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "3",
-    "path": "summary.ramp.lowest.1.value",
-    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
+    "text": "8",
+    "path": "summary.draw.p25",
+    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
@@ -535,33 +457,9 @@
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
-    "text": "13",
-    "path": "summary.ramp.p75",
-    "context": "105 lists, 60.3%, fall between 8 and 13."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "19",
-    "path": "summary.removal.highest.0.value",
-    "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "18",
-    "path": "summary.removal.highest.1.value",
-    "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "15",
-    "path": "summary.removal.highest.2.value",
-    "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "3",
-    "path": "summary.removal.lowest.0.value",
-    "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
+    "text": "eight",
+    "path": "summary.duplicate_reprint_count",
+    "context": "This census starts from 182 Commander products in the MTGJSON snapshot, and eight of them are Commander Anthology reprints of an earlier list, the same cards in the same counts."
   },
   {
     "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
@@ -580,6 +478,12 @@
     "text": "275",
     "path": "sets.stx.cards",
     "context": "The mystical archive was a different set code and is not inside this 275."
+  },
+  {
+    "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
+    "text": "174",
+    "path": "summary.commander_precons",
+    "context": "The 19 is the snapshot, scored with the same draw rule as all 174 unique precons in the census."
   },
   {
     "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
@@ -606,33 +510,21 @@
     "context": "It is an ability word on 9 cards."
   },
   {
-    "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
+    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
+    "text": "15",
+    "path": "sets.woe.outside_booster",
+    "context": "Another 15 paper cards in the set code are not booster printings."
+  },
+  {
+    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
     "text": "174",
     "path": "summary.commander_precons",
-    "context": "The 19 is the snapshot, scored with the same draw rule as all 174 unique precons in the census."
-  },
-  {
-    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
-    "text": "261",
-    "path": "sets.woe.cards",
-    "context": "### Are the 261 cards the whole Wilds of Eldraine set code?"
-  },
-  {
-    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
-    "text": "261",
-    "path": "sets.woe.cards",
-    "context": "The ordinary layout is still 203 of the 261."
+    "context": "The published 5 ramp cards are what Wizards put in the box, scored by the same ramp rule as all 174 unique precons."
   },
   {
     "file": "wilds-of-eldraine-mtg-set-guide.mdx",
     "text": "2",
     "path": "sets.woe.curve_labels.2",
-    "context": "The pile sits on 2 and 3."
-  },
-  {
-    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
-    "text": "3",
-    "path": "sets.woe.curve_labels.3",
     "context": "The pile sits on 2 and 3."
   },
   {
@@ -649,6 +541,24 @@
   },
   {
     "file": "wilds-of-eldraine-mtg-set-guide.mdx",
+    "text": "261",
+    "path": "sets.woe.cards",
+    "context": "### Are the 261 cards the whole Wilds of Eldraine set code?"
+  },
+  {
+    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
+    "text": "261",
+    "path": "sets.woe.cards",
+    "context": "The ordinary layout is still 203 of the 261."
+  },
+  {
+    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
+    "text": "3",
+    "path": "sets.woe.curve_labels.3",
+    "context": "The pile sits on 2 and 3."
+  },
+  {
+    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
     "text": "34",
     "path": "sets.woe.keyword_counts.Role token",
     "context": "Adding 34, 20, and 50 treats separate counts as a single mechanic."
@@ -660,27 +570,15 @@
     "context": "Adding 34, 20, and 50 treats separate counts as a single mechanic."
   },
   {
-    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
-    "text": "15",
-    "path": "sets.woe.outside_booster",
-    "context": "Another 15 paper cards in the set code are not booster printings."
-  },
-  {
-    "file": "wilds-of-eldraine-mtg-set-guide.mdx",
-    "text": "174",
-    "path": "summary.commander_precons",
-    "context": "The published 5 ramp cards are what Wizards put in the box, scored by the same ramp rule as all 174 unique precons."
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "180",
+    "path": "sets.znr.curve_cards",
+    "context": "The 180 figure leaves lands out."
   },
   {
     "file": "zendikar-rising-mtg-set-guide.mdx",
     "text": "265",
     "path": "sets.znr.cards",
     "context": "The ordinary layout is 229 of the 265."
-  },
-  {
-    "file": "zendikar-rising-mtg-set-guide.mdx",
-    "text": "180",
-    "path": "sets.znr.curve_cards",
-    "context": "The 180 figure leaves lands out."
   }
 ]

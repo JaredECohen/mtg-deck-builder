@@ -87,6 +87,7 @@ test("rules facts cite the pinned Comprehensive Rules or the pinned oracle extra
 const publishedFacts = {
   ...JSON.parse(fs.readFileSync(path.join(webRoot, "src/data/precon_facts.json"), "utf8")),
   sets: JSON.parse(fs.readFileSync(path.join(webRoot, "src/data/set_facts.json"), "utf8")).sets,
+  guide_math: JSON.parse(fs.readFileSync(path.join(webRoot, "src/data/guide_math.json"), "utf8")),
 };
 
 const reviewedSentences = [
@@ -327,6 +328,29 @@ test("an unreadable noun is reported unless the claim is on the reviewed allowli
 function factAt(facts, factPath) {
   return String(factPath).split(".").reduce((node, part) => node?.[part], facts);
 }
+
+test("Peace Offering draw 19 and Prismari Performance removal 3 are tied census readings", () => {
+  const body = blogBody("precon-lands-ramp-draw.mdx");
+  const draw = "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12.";
+  const removal = "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15.";
+  const accept = (context, text, factPath) => {
+    const problems = nounKindProblems({
+      file: "precon-lands-ramp-draw.mdx",
+      body,
+      claims: [{ text, path: factPath, as: "int", context }],
+      facts: publishedFacts,
+    });
+    assert.deepEqual(problems, [], `${factPath} should read ${text}: ${problems.join("; ")}`);
+  };
+  accept(draw, "19", "summary.draw.highest.0.value");
+  accept(draw, "19", "summary.draw.highest.1.value");
+  accept(removal, "3", "summary.removal.lowest.0.value");
+  accept(removal, "3", "summary.removal.lowest.2.value");
+  assert.equal(publishedFacts.decks["mtgjson-PeaceOffering_BLC"].draw_count, 19);
+  assert.equal(publishedFacts.decks["mtgjson-PrismariPerformance_C21"].removal_count, 3);
+  assert.equal(publishedFacts.summary.draw.highest[1].name, "Peace Offering");
+  assert.equal(publishedFacts.summary.removal.lowest[2].name, "Prismari Performance");
+});
 
 test("same-value swaps miss nothing outside the reviewed equivalent readings", () => {
   const reviewed = JSON.parse(fs.readFileSync(path.join(fixtureDir, "swap-equivalents.json"), "utf8"));

@@ -1,0 +1,434 @@
+[
+  {
+    "text": "$75.41",
+    "path": "guide_math.price_median",
+    "as": "usd",
+    "context": "The median price is $75.41."
+  },
+  {
+    "text": "99",
+    "path": "guide_math.commander_cards",
+    "as": "int",
+    "context": "Commander mulligans start from a 99-card library."
+  },
+  {
+    "text": "60",
+    "path": "guide_math.constructed_cards",
+    "as": "int",
+    "context": "Constructed mulligans start from a 60-card library."
+  },
+  {
+    "text": "7",
+    "path": "guide_math.opening_hand",
+    "as": "int",
+    "context": "The opening draw is 7 cards, which rule 103.5 calls the normal starting hand size."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.hands.2",
+    "as": "int",
+    "context": "| Lands in the deck | Exactly 2 | Exactly 3 | Exactly 4 | Keepable after bottoming |"
+  },
+  {
+    "text": "3",
+    "path": "guide_math.hands.3",
+    "as": "int",
+    "context": "| Lands in the deck | Exactly 2 | Exactly 3 | Exactly 4 | Keepable after bottoming |"
+  },
+  {
+    "text": "4",
+    "path": "guide_math.hands.4",
+    "as": "int",
+    "context": "| Lands in the deck | Exactly 2 | Exactly 3 | Exactly 4 | Keepable after bottoming |"
+  },
+  {
+    "text": "33",
+    "path": "guide_math.hyper.commander99.33.lands",
+    "as": "int",
+    "context": "| 33 | 31.7% | 26.4% | 12.6% | 74.1% |"
+  },
+  {
+    "text": "31.7%",
+    "path": "guide_math.hyper.commander99.33.exactly_2",
+    "as": "pct",
+    "context": "| 33 | 31.7% | 26.4% | 12.6% | 74.1% |"
+  },
+  {
+    "text": "26.4%",
+    "path": "guide_math.hyper.commander99.33.exactly_3",
+    "as": "pct",
+    "context": "| 33 | 31.7% | 26.4% | 12.6% | 74.1% |"
+  },
+  {
+    "text": "12.6%",
+    "path": "guide_math.hyper.commander99.33.exactly_4",
+    "as": "pct",
+    "context": "| 33 | 31.7% | 26.4% | 12.6% | 74.1% |"
+  },
+  {
+    "text": "74.1%",
+    "path": "guide_math.hyper.commander99.33.keep_2_to_4",
+    "as": "pct",
+    "context": "| 33 | 31.7% | 26.4% | 12.6% | 74.1% |"
+  },
+  {
+    "text": "34",
+    "path": "guide_math.hyper.commander99.34.lands",
+    "as": "int",
+    "context": "| 34 | 31.1% | 27.2% | 13.6% | 75.8% |"
+  },
+  {
+    "text": "31.1%",
+    "path": "guide_math.hyper.commander99.34.exactly_2",
+    "as": "pct",
+    "context": "| 34 | 31.1% | 27.2% | 13.6% | 75.8% |"
+  },
+  {
+    "text": "27.2%",
+    "path": "guide_math.hyper.commander99.34.exactly_3",
+    "as": "pct",
+    "context": "| 34 | 31.1% | 27.2% | 13.6% | 75.8% |"
+  },
+  {
+    "text": "13.6%",
+    "path": "guide_math.hyper.commander99.34.exactly_4",
+    "as": "pct",
+    "context": "| 34 | 31.1% | 27.2% | 13.6% | 75.8% |"
+  },
+  {
+    "text": "75.8%",
+    "path": "guide_math.hyper.commander99.34.keep_2_to_4",
+    "as": "pct",
+    "context": "| 34 | 31.1% | 27.2% | 13.6% | 75.8% |"
+  },
+  {
+    "text": "35",
+    "path": "guide_math.hyper.commander99.35.lands",
+    "as": "int",
+    "context": "| 35 | 30.5% | 27.9% | 14.7% | 77.5% |"
+  },
+  {
+    "text": "30.5%",
+    "path": "guide_math.hyper.commander99.35.exactly_2",
+    "as": "pct",
+    "context": "| 35 | 30.5% | 27.9% | 14.7% | 77.5% |"
+  },
+  {
+    "text": "27.9%",
+    "path": "guide_math.hyper.commander99.35.exactly_3",
+    "as": "pct",
+    "context": "| 35 | 30.5% | 27.9% | 14.7% | 77.5% |"
+  },
+  {
+    "text": "14.7%",
+    "path": "guide_math.hyper.commander99.35.exactly_4",
+    "as": "pct",
+    "context": "| 35 | 30.5% | 27.9% | 14.7% | 77.5% |"
+  },
+  {
+    "text": "77.5%",
+    "path": "guide_math.hyper.commander99.35.keep_2_to_4",
+    "as": "pct",
+    "context": "| 35 | 30.5% | 27.9% | 14.7% | 77.5% |"
+  },
+  {
+    "text": "36",
+    "path": "guide_math.hyper.commander99.36.lands",
+    "as": "int",
+    "context": "| 36 | 29.7% | 28.6% | 15.7% | 79.0% |"
+  },
+  {
+    "text": "29.7%",
+    "path": "guide_math.hyper.commander99.36.exactly_2",
+    "as": "pct",
+    "context": "| 36 | 29.7% | 28.6% | 15.7% | 79.0% |"
+  },
+  {
+    "text": "28.6%",
+    "path": "guide_math.hyper.commander99.36.exactly_3",
+    "as": "pct",
+    "context": "| 36 | 29.7% | 28.6% | 15.7% | 79.0% |"
+  },
+  {
+    "text": "15.7%",
+    "path": "guide_math.hyper.commander99.36.exactly_4",
+    "as": "pct",
+    "context": "| 36 | 29.7% | 28.6% | 15.7% | 79.0% |"
+  },
+  {
+    "text": "79.0%",
+    "path": "guide_math.hyper.commander99.36.keep_2_to_4",
+    "as": "pct",
+    "context": "| 36 | 29.7% | 28.6% | 15.7% | 79.0% |"
+  },
+  {
+    "text": "37",
+    "path": "guide_math.hyper.commander99.37.lands",
+    "as": "int",
+    "context": "| 37 | 28.9% | 29.1% | 16.8% | 80.4% |"
+  },
+  {
+    "text": "28.9%",
+    "path": "guide_math.hyper.commander99.37.exactly_2",
+    "as": "pct",
+    "context": "| 37 | 28.9% | 29.1% | 16.8% | 80.4% |"
+  },
+  {
+    "text": "29.1%",
+    "path": "guide_math.hyper.commander99.37.exactly_3",
+    "as": "pct",
+    "context": "| 37 | 28.9% | 29.1% | 16.8% | 80.4% |"
+  },
+  {
+    "text": "16.8%",
+    "path": "guide_math.hyper.commander99.37.exactly_4",
+    "as": "pct",
+    "context": "| 37 | 28.9% | 29.1% | 16.8% | 80.4% |"
+  },
+  {
+    "text": "80.4%",
+    "path": "guide_math.hyper.commander99.37.keep_2_to_4",
+    "as": "pct",
+    "context": "| 37 | 28.9% | 29.1% | 16.8% | 80.4% |"
+  },
+  {
+    "text": "38",
+    "path": "guide_math.hyper.commander99.38.lands",
+    "as": "int",
+    "context": "| 38 | 28.1% | 29.6% | 17.8% | 81.7% |"
+  },
+  {
+    "text": "28.1%",
+    "path": "guide_math.hyper.commander99.38.exactly_2",
+    "as": "pct",
+    "context": "| 38 | 28.1% | 29.6% | 17.8% | 81.7% |"
+  },
+  {
+    "text": "29.6%",
+    "path": "guide_math.hyper.commander99.38.exactly_3",
+    "as": "pct",
+    "context": "| 38 | 28.1% | 29.6% | 17.8% | 81.7% |"
+  },
+  {
+    "text": "17.8%",
+    "path": "guide_math.hyper.commander99.38.exactly_4",
+    "as": "pct",
+    "context": "| 38 | 28.1% | 29.6% | 17.8% | 81.7% |"
+  },
+  {
+    "text": "81.7%",
+    "path": "guide_math.hyper.commander99.38.keep_2_to_4",
+    "as": "pct",
+    "context": "| 38 | 28.1% | 29.6% | 17.8% | 81.7% |"
+  },
+  {
+    "text": "39",
+    "path": "guide_math.hyper.commander99.39.lands",
+    "as": "int",
+    "context": "| 39 | 27.2% | 29.9% | 18.9% | 82.9% |"
+  },
+  {
+    "text": "27.2%",
+    "path": "guide_math.hyper.commander99.39.exactly_2",
+    "as": "pct",
+    "context": "| 39 | 27.2% | 29.9% | 18.9% | 82.9% |"
+  },
+  {
+    "text": "29.9%",
+    "path": "guide_math.hyper.commander99.39.exactly_3",
+    "as": "pct",
+    "context": "| 39 | 27.2% | 29.9% | 18.9% | 82.9% |"
+  },
+  {
+    "text": "18.9%",
+    "path": "guide_math.hyper.commander99.39.exactly_4",
+    "as": "pct",
+    "context": "| 39 | 27.2% | 29.9% | 18.9% | 82.9% |"
+  },
+  {
+    "text": "82.9%",
+    "path": "guide_math.hyper.commander99.39.keep_2_to_4",
+    "as": "pct",
+    "context": "| 39 | 27.2% | 29.9% | 18.9% | 82.9% |"
+  },
+  {
+    "text": "40",
+    "path": "guide_math.hyper.commander99.40.lands",
+    "as": "int",
+    "context": "| 40 | 26.2% | 30.2% | 20.0% | 84.0% |"
+  },
+  {
+    "text": "26.2%",
+    "path": "guide_math.hyper.commander99.40.exactly_2",
+    "as": "pct",
+    "context": "| 40 | 26.2% | 30.2% | 20.0% | 84.0% |"
+  },
+  {
+    "text": "30.2%",
+    "path": "guide_math.hyper.commander99.40.exactly_3",
+    "as": "pct",
+    "context": "| 40 | 26.2% | 30.2% | 20.0% | 84.0% |"
+  },
+  {
+    "text": "20.0%",
+    "path": "guide_math.hyper.commander99.40.exactly_4",
+    "as": "pct",
+    "context": "| 40 | 26.2% | 30.2% | 20.0% | 84.0% |"
+  },
+  {
+    "text": "84.0%",
+    "path": "guide_math.hyper.commander99.40.keep_2_to_4",
+    "as": "pct",
+    "context": "| 40 | 26.2% | 30.2% | 20.0% | 84.0% |"
+  },
+  {
+    "text": "22",
+    "path": "guide_math.hyper.constructed60.22.lands",
+    "as": "int",
+    "context": "| 22 | 30.0% | 29.4% | 16.0% | 80.2% |"
+  },
+  {
+    "text": "30.0%",
+    "path": "guide_math.hyper.constructed60.22.exactly_2",
+    "as": "pct",
+    "context": "| 22 | 30.0% | 29.4% | 16.0% | 80.2% |"
+  },
+  {
+    "text": "29.4%",
+    "path": "guide_math.hyper.constructed60.22.exactly_3",
+    "as": "pct",
+    "context": "| 22 | 30.0% | 29.4% | 16.0% | 80.2% |"
+  },
+  {
+    "text": "16.0%",
+    "path": "guide_math.hyper.constructed60.22.exactly_4",
+    "as": "pct",
+    "context": "| 22 | 30.0% | 29.4% | 16.0% | 80.2% |"
+  },
+  {
+    "text": "80.2%",
+    "path": "guide_math.hyper.constructed60.22.keep_2_to_4",
+    "as": "pct",
+    "context": "| 22 | 30.0% | 29.4% | 16.0% | 80.2% |"
+  },
+  {
+    "text": "23",
+    "path": "guide_math.hyper.constructed60.23.lands",
+    "as": "int",
+    "context": "| 23 | 28.6% | 30.3% | 17.8% | 82.5% |"
+  },
+  {
+    "text": "28.6%",
+    "path": "guide_math.hyper.constructed60.23.exactly_2",
+    "as": "pct",
+    "context": "| 23 | 28.6% | 30.3% | 17.8% | 82.5% |"
+  },
+  {
+    "text": "30.3%",
+    "path": "guide_math.hyper.constructed60.23.exactly_3",
+    "as": "pct",
+    "context": "| 23 | 28.6% | 30.3% | 17.8% | 82.5% |"
+  },
+  {
+    "text": "17.8%",
+    "path": "guide_math.hyper.constructed60.23.exactly_4",
+    "as": "pct",
+    "context": "| 23 | 28.6% | 30.3% | 17.8% | 82.5% |"
+  },
+  {
+    "text": "82.5%",
+    "path": "guide_math.hyper.constructed60.23.keep_2_to_4",
+    "as": "pct",
+    "context": "| 23 | 28.6% | 30.3% | 17.8% | 82.5% |"
+  },
+  {
+    "text": "24",
+    "path": "guide_math.hyper.constructed60.24.lands",
+    "as": "int",
+    "context": "| 24 | 26.9% | 30.9% | 19.6% | 84.4% |"
+  },
+  {
+    "text": "26.9%",
+    "path": "guide_math.hyper.constructed60.24.exactly_2",
+    "as": "pct",
+    "context": "| 24 | 26.9% | 30.9% | 19.6% | 84.4% |"
+  },
+  {
+    "text": "30.9%",
+    "path": "guide_math.hyper.constructed60.24.exactly_3",
+    "as": "pct",
+    "context": "| 24 | 26.9% | 30.9% | 19.6% | 84.4% |"
+  },
+  {
+    "text": "19.6%",
+    "path": "guide_math.hyper.constructed60.24.exactly_4",
+    "as": "pct",
+    "context": "| 24 | 26.9% | 30.9% | 19.6% | 84.4% |"
+  },
+  {
+    "text": "84.4%",
+    "path": "guide_math.hyper.constructed60.24.keep_2_to_4",
+    "as": "pct",
+    "context": "| 24 | 26.9% | 30.9% | 19.6% | 84.4% |"
+  },
+  {
+    "text": "25",
+    "path": "guide_math.hyper.constructed60.25.lands",
+    "as": "int",
+    "context": "| 25 | 25.2% | 31.2% | 21.4% | 86.0% |"
+  },
+  {
+    "text": "25.2%",
+    "path": "guide_math.hyper.constructed60.25.exactly_2",
+    "as": "pct",
+    "context": "| 25 | 25.2% | 31.2% | 21.4% | 86.0% |"
+  },
+  {
+    "text": "31.2%",
+    "path": "guide_math.hyper.constructed60.25.exactly_3",
+    "as": "pct",
+    "context": "| 25 | 25.2% | 31.2% | 21.4% | 86.0% |"
+  },
+  {
+    "text": "21.4%",
+    "path": "guide_math.hyper.constructed60.25.exactly_4",
+    "as": "pct",
+    "context": "| 25 | 25.2% | 31.2% | 21.4% | 86.0% |"
+  },
+  {
+    "text": "86.0%",
+    "path": "guide_math.hyper.constructed60.25.keep_2_to_4",
+    "as": "pct",
+    "context": "| 25 | 25.2% | 31.2% | 21.4% | 86.0% |"
+  },
+  {
+    "text": "26",
+    "path": "guide_math.hyper.constructed60.26.lands",
+    "as": "int",
+    "context": "| 26 | 23.4% | 31.2% | 23.2% | 87.4% |"
+  },
+  {
+    "text": "23.4%",
+    "path": "guide_math.hyper.constructed60.26.exactly_2",
+    "as": "pct",
+    "context": "| 26 | 23.4% | 31.2% | 23.2% | 87.4% |"
+  },
+  {
+    "text": "31.2%",
+    "path": "guide_math.hyper.constructed60.26.exactly_3",
+    "as": "pct",
+    "context": "| 26 | 23.4% | 31.2% | 23.2% | 87.4% |"
+  },
+  {
+    "text": "23.2%",
+    "path": "guide_math.hyper.constructed60.26.exactly_4",
+    "as": "pct",
+    "context": "| 26 | 23.4% | 31.2% | 23.2% | 87.4% |"
+  },
+  {
+    "text": "87.4%",
+    "path": "guide_math.hyper.constructed60.26.keep_2_to_4",
+    "as": "pct",
+    "context": "| 26 | 23.4% | 31.2% | 23.2% | 87.4% |"
+  }
+]

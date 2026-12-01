@@ -1,0 +1,182 @@
+[
+  {
+    "text": "174",
+    "path": "guide_math.unique_lists",
+    "as": "int",
+    "context": "These medians use 174 unique lists."
+  },
+  {
+    "text": "$75.41",
+    "path": "guide_math.price_median",
+    "as": "usd",
+    "context": "The median price is $75.41."
+  },
+  {
+    "text": "38",
+    "path": "guide_math.counts.lands.median",
+    "as": "num",
+    "context": "The median land count is 38."
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.ramp.median",
+    "as": "num",
+    "context": "The median ramp count is 10."
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.draw.median",
+    "as": "num",
+    "context": "The median draw count is 10."
+  },
+  {
+    "text": "7",
+    "path": "guide_math.counts.removal.median",
+    "as": "num",
+    "context": "The median removal count is 7."
+  },
+  {
+    "text": "34",
+    "path": "guide_math.counts.lands.min",
+    "as": "num",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "text": "37",
+    "path": "guide_math.counts.lands.p25",
+    "as": "num",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "text": "38",
+    "path": "guide_math.counts.lands.median",
+    "as": "num",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "text": "39",
+    "path": "guide_math.counts.lands.p75",
+    "as": "num",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "text": "44",
+    "path": "guide_math.counts.lands.max",
+    "as": "num",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "text": "38.1",
+    "path": "guide_math.counts.lands.mean",
+    "as": "num",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "text": "2",
+    "path": "guide_math.counts.ramp.min",
+    "as": "num",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "text": "8",
+    "path": "guide_math.counts.ramp.p25",
+    "as": "num",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.ramp.median",
+    "as": "num",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "text": "13",
+    "path": "guide_math.counts.ramp.p75",
+    "as": "num",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "text": "27",
+    "path": "guide_math.counts.ramp.max",
+    "as": "num",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "text": "10.7",
+    "path": "guide_math.counts.ramp.mean",
+    "as": "num",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "text": "1",
+    "path": "guide_math.counts.draw.min",
+    "as": "num",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "text": "8",
+    "path": "guide_math.counts.draw.p25",
+    "as": "num",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.draw.median",
+    "as": "num",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "text": "12",
+    "path": "guide_math.counts.draw.p75",
+    "as": "num",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "text": "19",
+    "path": "guide_math.counts.draw.max",
+    "as": "num",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "text": "10.2",
+    "path": "guide_math.counts.draw.mean",
+    "as": "num",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "text": "3",
+    "path": "guide_math.counts.removal.min",
+    "as": "num",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "text": "6",
+    "path": "guide_math.counts.removal.p25",
+    "as": "num",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "text": "7",
+    "path": "guide_math.counts.removal.median",
+    "as": "num",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.removal.p75",
+    "as": "num",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "text": "19",
+    "path": "guide_math.counts.removal.max",
+    "as": "num",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "text": "7.9",
+    "path": "guide_math.counts.removal.mean",
+    "as": "num",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  }
+]
