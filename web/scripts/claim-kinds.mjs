@@ -139,6 +139,63 @@ const DECK_STOP = new Set([
 const SHORT_DECK_ALIASES = new Set(["burn", "dimir", "gruul"]);
 const FUNCTION_WORDS = new Set(["of", "the", "and", "a", "an", "in", "on", "for", "to", "with", "from", "by", "at", "its"]);
 
+function namedDecksIn(text, decks) {
+  const ordered = [...decks].sort((left, right) => String(right.name || "").length - String(left.name || "").length);
+  const haystack = String(text);
+  const lower = haystack.toLowerCase();
+  const names = [];
+  const taken = [];
+  for (const deck of ordered) {
+    const needle = String(deck.name || "").toLowerCase();
+    if (needle.length < 4) continue;
+    let from = 0;
+    while (from < lower.length) {
+      const index = lower.indexOf(needle, from);
+      if (index < 0) break;
+      const end = index + needle.length;
+      const beforeOk = index === 0 || !/[A-Za-z0-9]/.test(haystack[index - 1]);
+      const afterOk = end >= haystack.length || !/[A-Za-z0-9]/.test(haystack[end]);
+      const overlaps = taken.some(([start, stop]) => index < stop && end > start);
+      if (beforeOk && afterOk && !overlaps) {
+        taken.push([index, end]);
+        if (!names.includes(deck.name)) names.push(deck.name);
+        break;
+      }
+      from = index + 1;
+    }
+  }
+  return names;
+}
+
+function hostSentence(hints, fragment) {
+  const body = String(hints.body || "");
+  const needle = String(fragment || "");
+  const at = needle && body.includes(needle) ? body.indexOf(needle) : -1;
+  const source = at >= 0 ? body : needle;
+  const origin = at >= 0 ? at : 0;
+  let start = 0;
+  for (const breakAt of [source.lastIndexOf("\n", origin - 1), source.lastIndexOf(". ", origin - 1)]) {
+    if (breakAt + 1 > start) start = breakAt + 1;
+  }
+  let end = source.length;
+  const lineEnd = source.indexOf("\n", origin);
+  const sentenceEnd = source.indexOf(". ", origin);
+  if (lineEnd >= 0) end = Math.min(end, lineEnd);
+  if (sentenceEnd >= 0) end = Math.min(end, sentenceEnd + 1);
+  return source.slice(start, end);
+}
+
+function contextDecks(hints, fragment) {
+  const sentence = hostSentence(hints, fragment);
+  const inSentence = namedDecksIn(sentence, hints.decks || []);
+  if (inSentence.length) return inSentence;
+  const body = String(hints.body || "");
+  const at = body.indexOf(String(fragment || ""));
+  if (at < 0) return [];
+  const paraStart = Math.max(body.lastIndexOf("\n\n", at), body.lastIndexOf("\n#", at), 0);
+  return namedDecksIn(body.slice(paraStart, at + String(fragment || "").length), hints.decks || []);
+}
+
 function subjectDecks(before, decks, lookback = 80) {
   const window = String(before).slice(Math.max(0, String(before).length - lookback));
   let best = null;
@@ -509,11 +566,12 @@ function structuralNoun(text, index, sentence, hints) {
   }
   if (/^-lands?\b/i.test(after)) return { kind: "deck_lands", phrase: "lands", decks: deckNames };
   if (/\bland counts run from\b/i.test(sentence)) {
-    const named = deckAfter(after, hints.decks || []);
+    const named = namedDecksIn(String(after).split(/\bto\b/i)[0], hints.decks || []);
     if (named.length) return { kind: "deck_lands", phrase: "land count", decks: named };
   }
   if (/^\s+on\b/i.test(after)) {
-    const named = deckAfter(after, hints.decks || []);
+    const head = String(after).replace(/^\s+on\s+/i, "").split(/[,.]/)[0];
+    const named = namedDecksIn(head, hints.decks || []);
     const metric = metricWord(sentence.slice(0, index));
     const kind = { lands: "deck_lands", ramp: "deck_ramp", draw: "deck_draw", removal: "deck_removal" }[metric];
     if (named.length && kind) return { kind, phrase: metric, decks: named };
@@ -552,7 +610,7 @@ function structuralNoun(text, index, sentence, hints) {
   }
 
   if (/mana value\s+$/i.test(before) || /at mana value\s+$/i.test(before)) {
-    return { kind: "curve_label", mv: number, phrase: "mana value" };
+    return { kind: "curve_label", mv: number, phrase: "mana value", decks: namedDecksIn(sentence, hints.decks || []) };
   }
   const hasCount = before.match(/mana value\s+(\d+)\s+(?:still\s+)?has\s+$/i);
   if (hasCount) return { kind: "curve", mv: hasCount[1], scope: "set", phrase: `mana value ${hasCount[1]}` };
@@ -580,7 +638,7 @@ function structuralNoun(text, index, sentence, hints) {
     if (!metric) metric = metricWord(sentence.slice(0, index));
     if (!metric) metric = metricBeforeSentence(hints.body, sentence);
     if (!metric) return null;
-    return { kind: "median", metric, phrase: "median", strict: true };
+    return { kind: "median", metric, phrase: "median", strict: true, decks: contextDecks(hints, sentence) };
   }
 
   if (/columns add up to the full\s+$/i.test(before)) return { kind: "cards", phrase: "columns" };
@@ -701,7 +759,15 @@ function structuralNoun(text, index, sentence, hints) {
   }
   if (/median,\s+$/i.test(before)) {
     const metric = /land/.test(norm(sentence)) ? "lands" : metricWord(sentence);
-    if (metric) return { kind: "median", metric, phrase: "median", strict: true };
+    if (metric) {
+      return {
+        kind: "median",
+        metric,
+        phrase: "median",
+        strict: true,
+        decks: contextDecks(hints, sentence),
+      };
+    }
   }
   if (/median average mana value is\s+$/i.test(before)) return { kind: "average_mv", stat: "median", phrase: "average mana value" };
   if (/exactly\s+$/i.test(before)) return { kind: "hyper_hand", hand: number, phrase: "exactly" };
@@ -951,7 +1017,14 @@ export function nounAt(context, index, hints = {}) {
 
   if (text[index] === "$") {
     const card = text.slice(Math.max(0, index - 48), index).match(/([A-Z][^($\n]{1,40}?)\s+\($/);
-    return { kind: "price", card: card?.[1]?.trim(), decks: deckNames, phrase: "price" };
+    let priceDecks = deckNames;
+    if (!priceDecks.length && /^its\b/i.test(sentence.trim()) && hints.body && hints.body !== text) {
+      const at = String(hints.body).indexOf(sentence);
+      const prior = at > 0 ? String(hints.body).slice(0, at) : "";
+      const prevBreak = Math.max(prior.lastIndexOf(". "), prior.lastIndexOf("\n"));
+      priceDecks = namedDecksIn(prior.slice(prevBreak + 1), hints.decks || []);
+    }
+    return { kind: "price", card: card?.[1]?.trim(), decks: priceDecks, phrase: "price" };
   }
   if (!found.length) return { kind: "unspecified", phrase: local.trim() };
   found.sort((left, right) => left.distance - right.distance || right.specificity - left.specificity);
@@ -1417,8 +1490,8 @@ function sameMeasure(fact, noun, context) {
     if (nounMetric === fact.metric && (!noun.stat || noun.stat === fact.which)) return true;
   }
   if (fact.deck && text.includes(fact.deck.toLowerCase()) && (fact.kind === noun.kind || (fact.kind === "price" && noun.kind === "price"))) {
-    if (noun.strict && noun.decks?.length && !deckListed(fact.deck, noun.decks)) return false;
-    return true;
+    if (!noun.decks?.length) return false;
+    return deckListed(fact.deck, noun.decks);
   }
   if (fact.kind === "price" && noun.kind === "price" && (text.includes("sum") || text.includes("price") || text.includes("$"))) return true;
   const deckNoun = { deck_lands: "lands", deck_ramp: "ramp", deck_draw: "draw", deck_removal: "removal" }[noun.kind];
@@ -1426,6 +1499,7 @@ function sameMeasure(fact, noun, context) {
   const censusFact = ["stat", "extreme", "median"].includes(fact.kind);
   const censusNoun = ["stat", "extreme", "median"].includes(noun.kind);
   if (statesBoth(text) && sameMetric(fact, noun) && ((deckNoun && censusFact) || (deckFact && censusNoun))) {
+    if (fact.deck && !noun.decks?.length) return false;
     return deckListed(fact.deck, noun.decks);
   }
   if (noun.kind === "commons" && fact.kind === "removal_commons" && /removal/.test(text) && /common/.test(text)) return true;

@@ -364,6 +364,22 @@ test("Name at N reads the names listed at the number, not a deck mentioned earli
   assert.ok(problems("decks.mtgjson-SneakAttack_ZNC.draw_count").length > 0);
 });
 
+test("Calling All Angels median 38 is not Abzan Armor's land count", () => {
+  const sentence = "Calling All Angels is the list to open next to this table because its land count is the median, 38, not because it is a trophy.";
+  const body = blogBody("mana-curve-explained.mdx");
+  const problems = (factPath, kind) => nounKindProblems({
+    file: "mana-curve-explained.mdx",
+    body,
+    claims: [{ text: "38", path: factPath, as: kind, context: sentence }],
+    facts: publishedFacts,
+  });
+  assert.equal(publishedFacts.decks["mtgjson-AbzanArmor_TDC"].land_count, 38);
+  assert.equal(publishedFacts.decks["mtgjson-CallingAllAngels_FDC"].land_count, 38);
+  assert.ok(problems("decks.mtgjson-AbzanArmor_TDC.land_count", "int").length > 0);
+  assert.deepEqual(problems("guide_math.counts.lands.median", "num"), []);
+  assert.deepEqual(problems("decks.mtgjson-CallingAllAngels_FDC.land_count", "int"), []);
+});
+
 test("same-value swaps miss nothing outside the reviewed equivalent readings", () => {
   const reviewed = JSON.parse(fs.readFileSync(path.join(fixtureDir, "swap-equivalents.json"), "utf8"));
   const sets = Object.fromEntries(Object.entries(publishedFacts.sets).map(([code, set]) => [code, factLeaves(set, `sets.${code}`)]));

@@ -257,7 +257,7 @@ function hyperClaims(math, bucket) {
 const LISTS = "These medians use 174 unique lists.";
 const PRICE_FAQ = "A precon is a legal, played-in product with these jobs already staffed, and the median fully priced unique precon costs $75.41.";
 const LANDFALL = "The [ramp guide](/blog/mtg-ramp-deck-guide) counts the lands and ramp in one landfall list, Land's Wrath.";
-const ANGELS = "Calling All Angels is the list to open next to this table because its land count is the median, 38, not because it is a trophy, and its Scryfall sum is $43.39.";
+const ANGELS_PRICE = "Its Scryfall sum is $43.39.";
 const LOTUS = "Lotus Field Combo is a 60-card Pioneer Challenger deck with 24 lands, and its Scryfall sum is $43.67.";
 const LOTUS_ROW = "Its row is the 24-land row.";
 const LOTUS_DRAW = "Shuffle it, draw seven, count the lands, and find that column in the 24 row to see whether you drew a common count or a rare one.";
@@ -298,7 +298,7 @@ export function claimsFor(slug, math) {
       claim("3.61", "guide_math.average_mana_value.median", "dec2", "The median average mana value is 3.61."),
       claim("38", "guide_math.counts.lands.median", "num", "The median land count is 38."),
       claim("38", "guide_math.counts.lands.median", "num", "because its land count is the median, 38,"),
-      claim("$43.39", "decks.mtgjson-CallingAllAngels_FDC.price_usd", "usd", ANGELS),
+      claim("$43.39", "decks.mtgjson-CallingAllAngels_FDC.price_usd", "usd", ANGELS_PRICE),
       ...quartileClaims(lands, "guide_math.counts.lands", math.counts.lands, numText),
       ...quartileClaims(average, "guide_math.average_mana_value", math.average_mana_value, dec2Text),
       ...curveClaims(math),

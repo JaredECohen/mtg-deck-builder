@@ -622,11 +622,5 @@
     "path": "decks.mtgjson-VelociRampTor_LCC.price_usd",
     "as": "usd",
     "context": "Open Land's Wrath when you want the same ramp count at $30.35 instead of $107.34."
-  },
-  {
-    "text": "one",
-    "path": "guide_math.lands_wrath_lists",
-    "as": "words",
-    "context": "The [ramp guide](/blog/mtg-ramp-deck-guide) counts the lands and ramp in one landfall list, Land's Wrath."
   }
 ]
