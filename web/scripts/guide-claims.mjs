@@ -52,6 +52,7 @@ export function formatFact(value, kind) {
     if (Math.abs(value - Math.round(value)) < 1e-6) return String(Math.round(value));
     return value.toFixed(1);
   }
+  if (kind === "dec2") return value.toFixed(2);
   if (kind === "usd") return `$${value.toFixed(2)}`;
   if (kind === "pct") return `${value.toFixed(1)}%`;
   if (kind === "words") return spellNumber(value);
@@ -79,6 +80,8 @@ export function factAt(root, path) {
 function censusNumberWord(word, after, before = "") {
   const lower = String(word).toLowerCase();
   if (lower === "one" && /^\s+color\b/i.test(after) && /\bmore than\s+$/i.test(before)) return false;
+  // "a rare one" is a pronoun for the count just named, not a second census figure.
+  if (lower === "one" && /\brare\s+$/i.test(before)) return false;
   return true;
 }
 

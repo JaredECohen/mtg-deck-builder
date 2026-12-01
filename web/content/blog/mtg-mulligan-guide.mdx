@@ -1,150 +1,110 @@
 ---
 title: "MTG Mulligan Guide: When to Keep, When to Mulligan, and What to Bottom"
-description: "An MTG mulligan guide: how the London mulligan works, how to judge a seven-card hand, worked keep-or-mull examples, Limited tips, and common mistakes."
+description: "Hypergeometric land odds for Commander and constructed opening hands, and how the London mulligan changes a keep when you bottom a card."
 date: 2026-10-19
+updated: 2026-12-01
+author: Deck Lab Editorial
+reviewed: true
 category: strategy
-keywords: ["mtg mulligan guide", "london mulligan", "when to mulligan mtg", "mtg opening hand"]
-related: []
-draft: false
+keywords: ["mtg mulligan guide", "london mulligan", "commander mulligan odds", "opening hand lands"]
+related: ["mana-curve-explained", "precon-lands-ramp-draw", "commander-precon-game-changers"]
 ---
 
-In Magic: The Gathering (MTG), keep a seven-card hand when it has enough lands to cast its spells, the right colors, and a realistic path to doing what your deck is built to do. Mulligan when it doesn't. Under the London mulligan you always draw a fresh seven and then put one card on the bottom for each mulligan you've taken, so a mulligan costs you one card of quantity but lets you pick the best six from seven.
+## Short answer
 
-That's the whole decision in two sentences. The rest of this guide is about applying it: how to read a hand quickly, how your deck and your position change the answer, and the mistakes that cost the most games.
+In Magic: The Gathering (MTG), an opening hand is a sample of the library, not a verdict on the deck. Keep it when the lands can cast the spells you actually drew. Mulligan when they cannot. The opening draw is 7 cards, which rule 103.5 calls the normal starting hand size. Commander mulligans start from a 99-card library. Constructed mulligans start from a 60-card library.
 
-## How the London mulligan works
+The tables are hypergeometric counts: the ways to draw exactly that many lands, divided by the ways to draw a hand of the normal starting size. They are not a feeling about "a good mix." A hand can look exciting and still be a land count the table says is rare, or look boring and be the count the table says is common. Read the column, then decide. The keepable column is a different question from the exact columns. It asks whether bottoming a single card, which is what the London mulligan charges you, can leave the hand inside a usable land band.
 
-At the start of a game, each player draws seven cards. Starting with the player who goes first, each player decides whether to keep or mulligan.
+<InArticleAd />
 
-If you mulligan, you shuffle your hand back into your library and draw a new seven. You can repeat this as many times as you like. Once you decide to keep, you put a number of cards from your hand on the bottom of your library equal to the number of times you mulliganed, in any order you choose.
+## Commander opening hands
 
-So:
+A Commander deck sets its commander aside and draws from the rest of the library. Partner lists keep a shorter library because a second commander is set aside with the first. The table uses the ordinary library size. The rows are a band of land counts around the precon medians, not a claim that every legal list uses a row from this band. The [curve guide](/blog/mana-curve-explained) is where those medians are counted. This page only asks what those land counts do to an opening hand.
 
-| Mulligans taken | You draw | You put on the bottom | You keep |
-| --- | --- | --- | --- |
-| 0 | 7 | 0 | 7 |
-| 1 | 7 | 1 | 6 |
-| 2 | 7 | 2 | 5 |
-| 3 | 7 | 3 | 4 |
+| Lands in the deck | Exactly 2 | Exactly 3 | Exactly 4 | Keepable after bottoming |
+| --- | --- | --- | --- | --- |
+| 33 | 31.7% | 26.4% | 12.6% | 74.1% |
+| 34 | 31.1% | 27.2% | 13.6% | 75.8% |
+| 35 | 30.5% | 27.9% | 14.7% | 77.5% |
+| 36 | 29.7% | 28.6% | 15.7% | 79.0% |
+| 37 | 28.9% | 29.1% | 16.8% | 80.4% |
+| 38 | 28.1% | 29.6% | 17.8% | 81.7% |
+| 39 | 27.2% | 29.9% | 18.9% | 82.9% |
+| 40 | 26.2% | 30.2% | 20.0% | 84.0% |
 
-The key detail is that you always see seven cards. A mulligan to six isn't a random six-card hand. It's the best six cards out of seven, which is much stronger than older mulligan rules allowed. That makes mulliganing a bad seven less painful than many players assume.
+Read across a row. The Exactly 2 column is the share of 7-card hands with exactly 2 lands, and the next two columns are 3 and 4 lands. The Exactly 3 column is the largest of the three from 37 lands up, and it grows as the land count grows, while the Exactly 2 column shrinks. That is the library doing arithmetic. Adding lands does not "feel smoother" in the abstract. It moves probability from the Exactly 2 column toward the Exactly 4 column and into the keepable column.
 
-### Commander's free mulligan
+The keepable column is larger than any exact column because it is a union, not a rival. It counts hands that can reach the band by bottoming a single card. Hands already in the Exactly 2, Exactly 3, or Exactly 4 column can bottom a spell and stay there. A hand a step above the Exactly 4 column can bottom a land and fall into the Exactly 4 column. Hands poorer than the Exactly 2 column cannot climb into it by bottoming a spell, because bottoming a spell keeps the same land count. Hands far richer than the Exactly 4 column cannot fall far enough by bottoming a single land.
 
-In multiplayer games, including most Commander games, your first mulligan is free. You shuffle, draw a new seven, and if you keep, you don't put any cards on the bottom for that first mulligan. Your second mulligan costs one card, your third costs two, and so on.
+Rule 103.5c says that in a multiplayer game the first mulligan does not put a card on the bottom. Commander tables are usually multiplayer, so that free pass is the ordinary rule, not a house favor. Use it when the hand is outside the keepable story: the free pass is cheapest on the hand that cannot cast anything. A later mulligan is the case the keepable column is describing, because that is the mulligan that bottoms a card.
 
-The free mulligan exists because a Commander deck is 100 cards with lots of one-of effects, and a hand that does nothing in a long multiplayer game is miserable. Use it. A hand with one land or no plan is worth throwing back when the redraw is free. Check with your table if you're playing two-player Commander or a house variant, since groups sometimes use different mulligan rules.
+## Constructed opening hands
 
+Constructed libraries are smaller, so the same land count is a larger share of the deck, and the same hand size is a larger share of the library. The rows here are the land counts people actually sleeve when the curve is not a low-land aggro pile. A burn deck with fewer than 22 lands is below this table, so do not judge it by the 22-land row.
 
-## How to evaluate a seven-card hand
+| Lands in the deck | Exactly 2 | Exactly 3 | Exactly 4 | Keepable after bottoming |
+| --- | --- | --- | --- | --- |
+| 22 | 30.0% | 29.4% | 16.0% | 80.2% |
+| 23 | 28.6% | 30.3% | 17.8% | 82.5% |
+| 24 | 26.9% | 30.9% | 19.6% | 84.4% |
+| 25 | 25.2% | 31.2% | 21.4% | 86.0% |
+| 26 | 23.4% | 31.2% | 23.2% | 87.4% |
 
-Go through these questions in order. Most hands are decided by the first two.
+The shape matches the Commander grid in direction and not in identity. More lands, a smaller Exactly 2 column, a larger Exactly 4 column, a larger keepable column. The levels are not the Commander levels. A constructed deck with the same numeral in the land column as a Commander deck is not the same draw, because the library behind the hand is a different size. Compare a row with the row in its own table.
 
-### 1. Land count
+<DeckBlock id="lotus-field" />
 
-In a typical 60-card deck with around 22 to 26 lands, a hand with 2 to 5 lands is in the rough keepable range. Fewer than two and you need to draw lands immediately to function. More than five and you have too few spells to do anything with your mana.
+Lotus Field Combo is a 60-card Pioneer Challenger deck with 24 lands, and its Scryfall sum is $43.67. Its row is the 24-land row. Shuffle it, draw seven, count the lands, and find that column in the 24 row to see whether you drew a common count or a rare one. The deck block does not know your hand. It only shows the list the odds are about. Colors still matter after the land count is acceptable. A hand in the Exactly 3 column that produces none of the colors its spells need is not saved by the column. The table is lands, not sources.
 
-- **0 or 1 land:** almost always a mulligan. The rare exception is a deck built around very cheap spells with a one-lander full of one-drops, and even then it's a gamble.
-- **2 lands:** keepable if your hand has cheap spells you can cast with those two lands. Stronger on the draw, since you see an extra card before you need a third land.
-- **3 or 4 lands:** the sweet spot for most decks.
-- **5 lands:** keepable if the two spells are good and your deck has expensive cards that want the mana. Weak in a fast deck.
-- **6 or 7 lands:** mulligan.
+<InArticleAd />
 
-These ranges shift with your deck. A low-curve aggro deck with fewer lands is happy with two. A control deck full of five-mana spells wants three or four. Your mana curve tells you how much mana your hand actually needs.
+## Bottoming a card under the London mulligan
 
-### 2. Colors
+Rule 103.5 is the London mulligan. You draw a full starting hand. To mulligan, you shuffle that hand into your library, draw a full starting hand again, and then put one card from it on the bottom of your library for each mulligan you have taken, in any order you choose. You are not dealt a random smaller hand. You see the full hand and choose what leaves. That is why the keepable column is not the probability of drawing a smaller hand from the library. It is the probability that the full hand can be edited, by a single bottomed card, into the land band.
 
-Count lands by color, not just in total. Three lands that all make red mana won't cast the blue spells in your hand. Ask whether you can cast your early spells on curve with the lands you have. A hand that can cast everything except one late-game card is fine. A hand that can't cast any of its spells until it draws a specific land type is close to a one-lander.
+What you bottom is part of the decision the table cannot see. If the hand is rich in lands, bottom a land. If the hand is already in the band and has a spell you cannot cast or do not need, bottom that spell. If every card is a spell you need and the land count is already the Exactly 2 column, bottoming a spell keeps the lands and costs you a spell. That can still be right. The column only says the land count can be saved. It does not say the spell you bottom was free in any sense but the rules sense.
 
-### 3. Curve
+A hand with no lands, or a single land, does not become an Exactly 2 column hand by bottoming. Bottoming a spell leaves the land count alone. Bottoming the only land makes it worse. Those hands are mulligans if another full hand is available, and they are especially mulligans when that first redraw is free. A hand with exactly 5 lands is the interesting case: bottom a land, keep 4, and accept that you spent the mulligan to buy that edit.
 
-Look at what you can do on turns one through three. A hand whose cheapest spell costs four mana spends the early game doing nothing, which is fine against some decks and fatal against others. A good hand usually has a play to make on turn two or three.
+On the play you will not draw before your first turn. The hand you keep has to function as it is. On the draw, you draw a card before your first land drop. The tables are the same either way, because they describe the hand before that extra draw. Be stricter about an Exactly 2 column hand on the play, and a little more willing on the draw, when the spells are cheap enough that the missing land is not the spell you needed this turn.
 
-### 4. Does the hand do what your deck does?
+## Hands the table does not decide
 
-This is the question beginners skip. Every deck has a job. An aggro deck needs to pressure the opponent early. A control deck needs answers and lands. A combo deck needs its pieces or ways to find them. A ramp deck needs ramp and something to ramp into.
+Land count is the first cut, not the whole cut. After the column says the hand is ordinary, ask whether the spells match the deck. An aggro hand wants cheap creatures and a way to push damage. A control hand wants lands that keep coming and an answer that can be cast before the game is over. A combo hand wants a piece or a way to find the piece. A hand in the Exactly 3 column full of cards from the wrong plan is a keep only if the plan can survive waiting. The [curve guide](/blog/mana-curve-explained) is how you know which spells were supposed to be cheap.
 
-A hand with three lands and four random spells can be technically functional and still lose because it doesn't advance your plan. Ask: if I draw nothing useful for three turns, does this hand still do its job?
+Colors are the second cut. Count sources, not just lands. A land that makes the wrong color is closer to a missing land than the land count suggests. A hand that can cast every spell but a single expensive card is fine. A hand that can cast nothing until a specific basic appears is a mulligan wearing a respectable total.
 
-## On the play vs on the draw
+The matchup is the third cut, and only after sideboarding, when you know what you are facing. A hand of creature answers is a gift against a creature deck and a blank against a deck with none. The table does not know the matchup. You do, in games after the first.
 
-In a two-player game, the player who goes first skips their first draw. That makes a real difference to which hands you keep.
+More reviewed deck guides are listed with the [deck archetype guides](/blog/deck-archetypes). The [precon census](/blog/precon-lands-ramp-draw) is where the Commander land counts in these rows come from.
 
-**On the play** you're a card behind but a turn ahead. Your hand has to function with exactly the seven cards you see, plus one draw per turn starting on turn two. Speed matters more, so hands with early plays get better and slow hands get worse.
+## Common mistakes
 
-**On the draw** you see one more card before your first land drop matters, which makes risky two-land hands more keepable. You're also reacting to your opponent's start, so interaction like removal becomes more valuable.
+- Treating a rare land count as a keep because the spells are exciting. Spells you cannot cast are not spells yet.
+- Treating the keepable column as the chance of a random smaller hand. It is the chance a full hand can be edited by bottoming a card.
+- Bottoming a land when the hand is already short, or bottoming a spell when the hand is flooded. The edit has a direction.
+- Ignoring the free first mulligan in a multiplayer game and keeping a hand that cannot play, out of fear of a cost you are not paying yet.
+- Using the Commander rows to judge a constructed hand, or the reverse. The libraries are different sizes.
 
-Rule of thumb: be a little stricter about land count on the play, and a little more willing to keep a two-lander with cheap spells on the draw.
+## FAQ
 
-## Worked examples: aggro
+### Why is the keepable column bigger than the exact columns?
 
-Picture a mono-red aggro deck with 20 lands, plenty of one- and two-drop creatures, and burn spells.
+Because it adds several exact outcomes together, including the outcome just above the Exactly 4 column. It is not a fourth way to draw the same hand. It is the share of hands for which a single bottomed card is enough to land in the band.
 
-**Hand A:** Mountain, Mountain, Monastery Swiftspear, Goblin Guide, Lightning Bolt, Lava Spike, Rift Bolt.
+### Does the free mulligan change the table?
 
-**Keep.** Two lands is enough for a deck where almost everything costs one mana. You have creatures on turn one, burn to finish, and a fast clock. This is exactly what the deck wants to do.
+The table is about a mulligan that bottoms a card. Rule 103.5c keeps the first multiplayer mulligan from doing that. The redraw is still a full hand from the same library, so the exact columns still describe it. You simply do not pay the bottoming cost if you keep that redraw.
 
-**Hand B:** Mountain, Mountain, Mountain, Mountain, Mountain, Lightning Bolt, Goblin Guide.
+### Are these percents a simulation?
 
-**Mulligan.** Five lands in a deck that tops out at two or three mana means two spells of action. Aggro wins by deploying threats fast, and this hand runs out of gas on turn two. A six-card hand built from a fresh seven is likely to be better.
+No. They are the exact ratio of combinations. A simulation would wobble. These will not, unless the library size or the hand size in the computation changes.
 
-**Hand C:** Mountain, Monastery Swiftspear, Goblin Guide, Lightning Bolt, Lava Spike, Rift Bolt, Skewer the Critics.
+## How this was made
 
-**Mulligan, usually.** One land with six one- and two-mana spells is tempting because everything is cheap. But you can cast one spell per turn until you draw more lands, and in a 20-land deck that's not guaranteed. On the draw against a slow deck some players keep this, but the safer choice is to send it back.
+The probabilities are hypergeometric counts committed in the repo and recomputed by the tests. Opening hands use the normal starting size in rule 103.5. The keepable column is the share of those hands that show a land count in the Exactly 2 column, the Exactly 3 column, the Exactly 4 column, or the next count above that band, which is the count you can bottom a land from and still sit in the Exactly 4 column. Commander rows use the ordinary library after a single commander is set aside. Constructed rows use a constructed library. Card names are Scryfall oracle names. The precon land band next to these rows is the MTGJSON snapshot. Fetched 2026-11-01. No model wrote a figure.
 
-## Worked examples: control
+<FanContentNotice />
 
-Now picture a blue-white control deck with 26 lands, counterspells, removal, board wipes and a few expensive finishers.
-
-**Hand D:** Island, Island, Plains, Glacial Fortress, Counterspell, Supreme Verdict, Opt.
-
-**Keep.** Four lands with both colors, cheap interaction, a board wipe and a cantrip to dig. This hand can answer early threats, wipe the board on turn four and keep hitting land drops. It does what control does.
-
-**Hand E:** Island, Plains, Supreme Verdict, Wrath of God, Sphinx's Revelation, Teferi, Hero of Dominaria, Dig Through Time.
-
-**Mulligan.** Two lands and nothing that costs less than four mana. Control can afford a slow start, but this hand needs to hit two more land drops in a row just to cast its first spell, and it has no early answers if the opponent starts fast.
-
-**Hand F:** Island, Island, Plains, Plains, Glacial Fortress, Counterspell, Sphinx's Revelation.
-
-**Keep, especially against a slow deck.** Five lands is usually too many, but control is the archetype that wants to hit every land drop and cast expensive spells. With a counterspell for the early game and a powerful card draw spell for the late game, this hand is fine. The same hand in the aggro deck above would be a clear mulligan, which is the point: the right answer depends on the deck.
-
-
-## Mulligans in Limited
-
-In Limited (draft and sealed), decks are 40 cards with around 17 lands. A few differences from Constructed:
-
-- **Hands are less consistent.** Your deck has fewer redundant cards, so you'll see more awkward hands. Don't hold every hand to Constructed standards, but don't keep bad hands just because the deck is weak, either.
-- **Lands matter most.** Most Limited games are decided by who uses their mana better. Three or four lands is ideal. Two-landers are keepable on the draw with cheap spells. One-landers and six-landers are mulligans.
-- **Colors are fragile.** Many Limited decks run two colors with roughly even land splits. A hand with only one color of land and spells of the other is close to unplayable.
-- **Bombs aren't a reason to keep.** A hand with your best rare and one land is still a one-lander.
-- **Know your format's speed.** In a fast Limited environment, a hand with no plays before turn four is risky. In a slower one, it might be fine.
-
-## What to put on the bottom
-
-After you keep a mulligan, you choose which cards to bottom. The principle is simple: bottom the cards that are least useful in this hand, and keep a balanced mix of lands and spells.
-
-- **Fix the land count first.** If you have too many lands, bottom a land. If you have just enough, bottom a spell.
-- **Bottom the most expensive card you can't cast soon.** A seven-mana spell in a three-land hand is often the first to go.
-- **Keep what your deck needs to function.** In aggro, keep the cheap threats. In control, keep the interaction. In combo, keep the pieces or the ways to find them.
-- **Bottom redundant or situational cards.** A second copy of a legendary card, or a sideboard-style answer that doesn't match the opponent's deck, is a good candidate.
-- **Remember what you bottomed.** Those cards are at the bottom of your library, and you probably won't draw them this game. If you bottomed your only copy of a key card, plan around not having it.
-
-## Common mulligan mistakes
-
-These are the errors that cost the most games, roughly in order of how often they show up. (For more general habits, see common MTG beginner mistakes.)
-
-1. **Keeping one-landers because the spells are good.** Spells you can't cast are blank cards. A great hand with one land is a bad hand.
-2. **Keeping seven lands' worth of nothing.** Five or six lands with weak spells feels safe because you won't miss land drops, but you won't do anything either.
-3. **Fearing the mulligan too much.** Under the London mulligan, a six is the best six of seven. It's a real cost, but a functional six usually beats a non-functional seven.
-4. **Ignoring play/draw.** The same two-lander can be a keep on the draw and a mulligan on the play.
-5. **Ignoring the matchup.** In game two and three, you know what your opponent is playing. A hand full of answers for creatures is great against aggro and weak against a deck with no creatures. After sideboarding, evaluate hands against the deck in front of you. Sideboarding 101 covers how to plan those games.
-6. **Keeping hands that can't do the deck's job.** Functional isn't enough. Ask whether the hand advances your plan.
-7. **Rushing the decision.** Take a moment to imagine your first three turns. If you can't see a reasonable sequence of plays, mulligan.
-
-## The short version
-
-Count your lands, check your colors, picture your first three turns, and ask whether the hand does what your deck is built to do. If the answer is no, mulligan with confidence. The London mulligan rewards players who throw back bad sevens, and Commander's free mulligan makes it even easier. Build a deck with a sound mana base and you'll face these decisions less often.
-
-<DeckLabCTA format="modern" brief="Mono-red aggro with a low curve and lots of burn" />
-
-More reviewed deck guides are listed with the [deck archetype guides](/blog/deck-archetypes).
+<DeckLabCTA format="commander" brief="A Commander deck with a normal land count and a mulligan plan" />

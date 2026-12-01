@@ -87,6 +87,7 @@ test("rules facts cite the pinned Comprehensive Rules or the pinned oracle extra
 const publishedFacts = {
   ...JSON.parse(fs.readFileSync(path.join(webRoot, "src/data/precon_facts.json"), "utf8")),
   sets: JSON.parse(fs.readFileSync(path.join(webRoot, "src/data/set_facts.json"), "utf8")).sets,
+  guide_math: JSON.parse(fs.readFileSync(path.join(webRoot, "src/data/guide_math.json"), "utf8")),
 };
 
 const reviewedSentences = [
@@ -328,6 +329,57 @@ function factAt(facts, factPath) {
   return String(factPath).split(".").reduce((node, part) => node?.[part], facts);
 }
 
+test("Peace Offering draw 19 and Prismari Performance removal 3 are tied census readings", () => {
+  const body = blogBody("precon-lands-ramp-draw.mdx");
+  const draw = "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12.";
+  const removal = "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15.";
+  const accept = (context, text, factPath) => {
+    const problems = nounKindProblems({
+      file: "precon-lands-ramp-draw.mdx",
+      body,
+      claims: [{ text, path: factPath, as: "int", context }],
+      facts: publishedFacts,
+    });
+    assert.deepEqual(problems, [], `${factPath} should read ${text}: ${problems.join("; ")}`);
+  };
+  accept(draw, "19", "summary.draw.highest.0.value");
+  accept(draw, "19", "summary.draw.highest.1.value");
+  accept(removal, "3", "summary.removal.lowest.0.value");
+  accept(removal, "3", "summary.removal.lowest.2.value");
+  assert.equal(publishedFacts.decks["mtgjson-PeaceOffering_BLC"].draw_count, 19);
+  assert.equal(publishedFacts.decks["mtgjson-PrismariPerformance_C21"].removal_count, 3);
+  assert.equal(publishedFacts.summary.draw.highest[1].name, "Peace Offering");
+  assert.equal(publishedFacts.summary.removal.lowest[2].name, "Prismari Performance");
+});
+
+test("Name at N reads the names listed at the number, not a deck mentioned earlier", () => {
+  const sentence = "Sneak Attack draws. Quick Draw, Peace Offering, and Jeskai Striker at 19 are tied.";
+  const problems = (factPath) => nounKindProblems({
+    file: "probe.mdx",
+    body: sentence,
+    claims: [{ text: "19", path: factPath, as: "int", context: sentence }],
+    facts: publishedFacts,
+  });
+  assert.deepEqual(problems("summary.draw.highest.1.value"), []);
+  assert.ok(problems("decks.mtgjson-SneakAttack_ZNC.draw_count").length > 0);
+});
+
+test("Calling All Angels median 38 is not Abzan Armor's land count", () => {
+  const sentence = "Calling All Angels is the list to open next to this table because its land count is the median, 38, not because it is a trophy.";
+  const body = blogBody("mana-curve-explained.mdx");
+  const problems = (factPath, kind) => nounKindProblems({
+    file: "mana-curve-explained.mdx",
+    body,
+    claims: [{ text: "38", path: factPath, as: kind, context: sentence }],
+    facts: publishedFacts,
+  });
+  assert.equal(publishedFacts.decks["mtgjson-AbzanArmor_TDC"].land_count, 38);
+  assert.equal(publishedFacts.decks["mtgjson-CallingAllAngels_FDC"].land_count, 38);
+  assert.ok(problems("decks.mtgjson-AbzanArmor_TDC.land_count", "int").length > 0);
+  assert.deepEqual(problems("guide_math.counts.lands.median", "num"), []);
+  assert.deepEqual(problems("decks.mtgjson-CallingAllAngels_FDC.land_count", "int"), []);
+});
+
 test("same-value swaps miss nothing outside the reviewed equivalent readings", () => {
   const reviewed = JSON.parse(fs.readFileSync(path.join(fixtureDir, "swap-equivalents.json"), "utf8"));
   const sets = Object.fromEntries(Object.entries(publishedFacts.sets).map(([code, set]) => [code, factLeaves(set, `sets.${code}`)]));
@@ -345,6 +397,12 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
   );
   const summary = factLeaves(publishedFacts.summary, "summary");
   const changers = factLeaves(publishedFacts.game_changers, "game_changers");
+  const guideMath = factLeaves(publishedFacts.guide_math, "guide_math");
+  const evergreen = new Set([
+    "mana-curve-explained.mdx",
+    "mtg-mulligan-guide.mdx",
+    "how-to-build-your-first-commander-deck.mdx",
+  ]);
   const scopeOf = (factPath) => {
     const set = factPath.match(/^sets\.([^.]+)\./);
     if (set) return sets[set[1]] || [];
@@ -352,6 +410,7 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     if (deck) return decks[deck[1]] || [];
     if (factPath.startsWith("summary.")) return summary;
     if (factPath.startsWith("game_changers.")) return changers;
+    if (factPath.startsWith("guide_math.")) return guideMath;
     return [];
   };
   const misses = [];
@@ -362,8 +421,10 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     const body = blogBody(mdx);
     const referenced = [...new Set(claims.map((claim) => claim.path.match(/^decks\.([^.]+)\./)?.[1]).filter(Boolean))];
     const referencedCounts = referenced.flatMap((id) => deckCounts[id] || []);
+    const referencedLeaves = referenced.flatMap((id) => decks[id] || []);
     for (const claim of claims) {
-      if (formatFact(factAt(publishedFacts, claim.path), "int") !== claim.text) continue;
+      const kind = evergreen.has(mdx) ? claim.as : "int";
+      if (formatFact(factAt(publishedFacts, claim.path), kind) !== claim.text) continue;
       const pool = new Map(scopeOf(claim.path));
       if (claim.path.startsWith("summary.")) {
         for (const row of referencedCounts) pool.set(row[0], row[1]);
@@ -372,8 +433,13 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
         for (const row of referencedCounts) pool.set(row[0], row[1]);
         for (const row of summaryStats) pool.set(row[0], row[1]);
       }
+      if (evergreen.has(mdx)) {
+        for (const row of guideMath) pool.set(row[0], row[1]);
+        for (const row of summaryStats) pool.set(row[0], row[1]);
+        for (const row of referencedLeaves) pool.set(row[0], row[1]);
+      }
       for (const [other, value] of pool) {
-        if (other === claim.path || formatFact(value, "int") !== claim.text) continue;
+        if (other === claim.path || formatFact(value, kind) !== claim.text) continue;
         pairs += 1;
         const problems = nounKindProblems({
           file: mdx,

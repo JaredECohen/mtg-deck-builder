@@ -29,6 +29,20 @@
   },
   {
     "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "10",
+    "from": "decks.mtgjson-FamilyMatters_BLC.ramp_count",
+    "to": "summary.ramp.median",
+    "context": "Family Matters has 10 ramp cards, the median, and 13 draw cards."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
+    "text": "40",
+    "from": "sets.blb.color.white",
+    "to": "sets.blb.color.black",
+    "context": "White and black are 40."
+  },
+  {
+    "file": "bloomburrow-mtg-set-guide.mdx",
     "text": "41",
     "from": "sets.blb.color.green",
     "to": "sets.blb.color.blue",
@@ -40,27 +54,6 @@
     "from": "sets.blb.color.green",
     "to": "sets.blb.color.red",
     "context": "Green, red, and blue are the largest mono colors, each at 41."
-  },
-  {
-    "file": "bloomburrow-mtg-set-guide.mdx",
-    "text": "40",
-    "from": "sets.blb.color.white",
-    "to": "sets.blb.color.black",
-    "context": "White and black are 40."
-  },
-  {
-    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
-    "text": "6",
-    "from": "decks.mtgjson-MindFlayarrrs_CLB.draw_count",
-    "to": "decks.mtgjson-MindFlayarrrs_CLB.removal_count",
-    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal."
-  },
-  {
-    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
-    "text": "53",
-    "from": "sets.clb.color.red",
-    "to": "sets.clb.color.blue",
-    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
   },
   {
     "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
@@ -77,11 +70,32 @@
     "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
   },
   {
+    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
+    "text": "53",
+    "from": "sets.clb.color.red",
+    "to": "sets.clb.color.blue",
+    "context": "Color on the 361 is white 52, blue 53, black 52, red 53, green 52, multicolor 33, and colorless 66."
+  },
+  {
+    "file": "commander-legends-battle-for-baldurs-gate-mtg-set-guide.mdx",
+    "text": "6",
+    "from": "decks.mtgjson-MindFlayarrrs_CLB.draw_count",
+    "to": "decks.mtgjson-MindFlayarrrs_CLB.removal_count",
+    "context": "Mind Flayarrrs plays 38 lands, 9 ramp, 6 draw, and 6 removal."
+  },
+  {
     "file": "commander-precon-game-changers.mdx",
     "text": "4",
     "from": "game_changers.0.precon_count",
     "to": "game_changers.1.precon_count",
     "context": "18 of 174 unique lists have a flagged card, and the names that repeat are Farewell and Seedborn Muse, each in 4 lists."
+  },
+  {
+    "file": "duskmourn-mtg-set-guide.mdx",
+    "text": "10",
+    "from": "decks.mtgjson-MiracleWorker_DSC.ramp_count",
+    "to": "summary.ramp.median",
+    "context": "Miracle Worker has 10 ramp cards, the median, and 13 draw cards, the most draw of these commander decks."
   },
   {
     "file": "duskmourn-mtg-set-guide.mdx",
@@ -112,11 +126,221 @@
     "context": "The counts are 9 raid, 6 flashback, and 6 landfall."
   },
   {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "1",
+    "from": "guide_math.counts.draw.min",
+    "to": "summary.draw.min",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.draw.median",
+    "to": "summary.draw.median",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.draw.median",
+    "to": "summary.draw.median",
+    "context": "The median draw count is 10."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.ramp.median",
+    "to": "summary.ramp.median",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.ramp.median",
+    "to": "summary.ramp.median",
+    "context": "The median ramp count is 10."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "10",
+    "from": "guide_math.counts.removal.p75",
+    "to": "summary.removal.p75",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "12",
+    "from": "guide_math.counts.draw.p75",
+    "to": "summary.draw.p75",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "12",
+    "from": "guide_math.counts.draw.p75",
+    "to": "summary.draw.p75",
+    "context": "If your first list \"has lots of draw,\" check it against the upper quartile of 12, not the 19 at the top."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "13",
+    "from": "guide_math.counts.ramp.p75",
+    "to": "summary.ramp.p75",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "19",
+    "from": "guide_math.counts.draw.max",
+    "to": "summary.draw.max",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "19",
+    "from": "guide_math.counts.draw.max",
+    "to": "summary.draw.max",
+    "context": "If your first list \"has lots of draw,\" check it against the upper quartile of 12, not the 19 at the top."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "19",
+    "from": "guide_math.counts.removal.max",
+    "to": "summary.removal.max",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "2",
+    "from": "guide_math.counts.ramp.min",
+    "to": "summary.ramp.min",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "27",
+    "from": "guide_math.counts.ramp.max",
+    "to": "summary.ramp.max",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "3",
+    "from": "guide_math.counts.removal.min",
+    "to": "summary.removal.min",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "34",
+    "from": "guide_math.counts.lands.min",
+    "to": "summary.lands.min",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "37",
+    "from": "guide_math.counts.lands.p25",
+    "to": "summary.lands.p25",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "The median land count is 38."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "39",
+    "from": "guide_math.counts.lands.p75",
+    "to": "summary.lands.p75",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "44",
+    "from": "guide_math.counts.lands.max",
+    "to": "summary.lands.max",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "6",
+    "from": "guide_math.counts.removal.p25",
+    "to": "summary.removal.p25",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "7",
+    "from": "guide_math.counts.removal.median",
+    "to": "summary.removal.median",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "7",
+    "from": "guide_math.counts.removal.median",
+    "to": "summary.removal.median",
+    "context": "The median removal count is 7."
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "8",
+    "from": "guide_math.counts.draw.p25",
+    "to": "summary.draw.p25",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "how-to-build-your-first-commander-deck.mdx",
+    "text": "8",
+    "from": "guide_math.counts.ramp.p25",
+    "to": "summary.ramp.p25",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
     "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
     "text": "4",
     "from": "sets.iko.curve_labels.4",
     "to": "sets.iko.curve.7",
     "context": "Mana value 1 has 23, mana value 2 has 48, mana value 3 has 52, mana value 4 has 29, mana value 5 has 15, mana value 6 has 9, and mana value 7 has 4."
+  },
+  {
+    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "to": "summary.removal.median",
+    "context": "It has 7 removal cards, which is the median, not a sparse box."
+  },
+  {
+    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "to": "summary.removal.median",
+    "context": "Removal at 7 matches the precon median of 7."
+  },
+  {
+    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
+    "text": "7",
+    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
+    "to": "summary.removal.median",
+    "context": "Removal matches the median of 7."
+  },
+  {
+    "file": "lost-caverns-of-ixalan-mtg-set-guide.mdx",
+    "text": "3",
+    "from": "sets.lci.curve_labels.3",
+    "to": "sets.lci.curve.7",
+    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
   },
   {
     "file": "lost-caverns-of-ixalan-mtg-set-guide.mdx",
@@ -126,11 +350,277 @@
     "context": "Blood Rites plays 37 lands, 8 ramp, 9 draw, and 8 removal."
   },
   {
-    "file": "lost-caverns-of-ixalan-mtg-set-guide.mdx",
-    "text": "3",
-    "from": "sets.lci.curve_labels.3",
-    "to": "sets.lci.curve.7",
-    "context": "Mana value 1 has 30, mana value 2 has 63, mana value 3 has 42, mana value 4 has 24, mana value 5 has 16, mana value 6 has 11, and mana value 7 has 3."
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.mana_value",
+    "to": "guide_math.curve.0.median",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.mana_value",
+    "to": "guide_math.curve.0.min",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.mana_value",
+    "to": "guide_math.curve.0.p25",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.mana_value",
+    "to": "guide_math.curve.0.p75",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.median",
+    "to": "guide_math.curve.0.mana_value",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.median",
+    "to": "guide_math.curve.0.min",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.median",
+    "to": "guide_math.curve.0.p25",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.median",
+    "to": "guide_math.curve.0.p75",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.min",
+    "to": "guide_math.curve.0.mana_value",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.min",
+    "to": "guide_math.curve.0.median",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.min",
+    "to": "guide_math.curve.0.p25",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.min",
+    "to": "guide_math.curve.0.p75",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p25",
+    "to": "guide_math.curve.0.mana_value",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p25",
+    "to": "guide_math.curve.0.median",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p25",
+    "to": "guide_math.curve.0.min",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p25",
+    "to": "guide_math.curve.0.p75",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p75",
+    "to": "guide_math.curve.0.mana_value",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p75",
+    "to": "guide_math.curve.0.median",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p75",
+    "to": "guide_math.curve.0.min",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "0",
+    "from": "guide_math.curve.0.p75",
+    "to": "guide_math.curve.0.p25",
+    "context": "| 0 | 0 | 0 | 0 | 0 | 5 | 0.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "1",
+    "from": "guide_math.curve.1.mana_value",
+    "to": "guide_math.curve.1.min",
+    "context": "| 1 | 1 | 3 | 4 | 5 | 15 | 4.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "1",
+    "from": "guide_math.curve.1.min",
+    "to": "guide_math.curve.1.mana_value",
+    "context": "| 1 | 1 | 3 | 4 | 5 | 15 | 4.3 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "2",
+    "from": "guide_math.curve.2.mana_value",
+    "to": "guide_math.curve.2.min",
+    "context": "| 2 | 2 | 10 | 13 | 16 | 23 | 13.2 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "2",
+    "from": "guide_math.curve.2.min",
+    "to": "guide_math.curve.2.mana_value",
+    "context": "| 2 | 2 | 10 | 13 | 16 | 23 | 13.2 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "34",
+    "from": "guide_math.counts.lands.min",
+    "to": "summary.lands.min",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "37",
+    "from": "guide_math.counts.lands.p25",
+    "to": "summary.lands.p25",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "decks.mtgjson-CallingAllAngels_FDC.land_count",
+    "context": "because its land count is the median, 38,"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "because its land count is the median, 38,"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "The median land count is 38."
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "39",
+    "from": "guide_math.counts.lands.p75",
+    "to": "summary.lands.p75",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "44",
+    "from": "guide_math.counts.lands.max",
+    "to": "summary.lands.max",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "5",
+    "from": "guide_math.curve.6.mean",
+    "to": "guide_math.curve.6.median",
+    "context": "| 6 | 0 | 3 | 5 | 6 | 14 | 5 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "5",
+    "from": "guide_math.curve.6.median",
+    "to": "guide_math.curve.6.mean",
+    "context": "| 6 | 0 | 3 | 5 | 6 | 14 | 5 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "6",
+    "from": "guide_math.curve.6.mana_value",
+    "to": "guide_math.curve.6.p75",
+    "context": "| 6 | 0 | 3 | 5 | 6 | 14 | 5 |"
+  },
+  {
+    "file": "mana-curve-explained.mdx",
+    "text": "6",
+    "from": "guide_math.curve.6.p75",
+    "to": "guide_math.curve.6.mana_value",
+    "context": "| 6 | 0 | 3 | 5 | 6 | 14 | 5 |"
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "36",
+    "from": "sets.mkm.color.white",
+    "to": "sets.mkm.color.black",
+    "context": "The mono colors sit from 36 to 37."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "36",
+    "from": "sets.mkm.color.white",
+    "to": "sets.mkm.color.green",
+    "context": "The mono colors sit from 36 to 37."
+  },
+  {
+    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
+    "text": "37",
+    "from": "sets.mkm.color.red",
+    "to": "sets.mkm.color.blue",
+    "context": "The mono colors sit from 36 to 37."
   },
   {
     "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
@@ -169,6 +659,20 @@
   },
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "10",
+    "from": "summary.draw.median",
+    "to": "decks.mtgjson-RebellionRising_ONC.draw_count",
+    "context": "Draw matches the median of 10."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "2",
+    "from": "sets.one.curve_labels.2",
+    "to": "sets.one.curve.7",
+    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
     "text": "261",
     "from": "sets.one.cards",
     "to": "sets.one.layouts.normal",
@@ -180,6 +684,13 @@
     "from": "sets.one.cards",
     "to": "sets.one.layouts.normal",
     "context": "The layout column agrees: all 261 cards use the ordinary layout."
+  },
+  {
+    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
+    "text": "38",
+    "from": "summary.lands.median",
+    "to": "decks.mtgjson-RebellionRising_ONC.land_count",
+    "context": "The land count matches the precon median of 38."
   },
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
@@ -211,13 +722,6 @@
   },
   {
     "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "2",
-    "from": "sets.one.curve_labels.2",
-    "to": "sets.one.curve.7",
-    "context": "Mana value 1 has 31, mana value 2 has 50, mana value 3 has 42, mana value 4 has 28, mana value 5 has 16, mana value 6 has 6, and mana value 7 has 2."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
     "text": "6",
     "from": "sets.one.curve_labels.6",
     "to": "sets.one.curve.6",
@@ -236,6 +740,27 @@
     "from": "decks.mtgjson-AzoriusSpirits_Q06.ramp_count",
     "to": "decks.mtgjson-AzoriusSpirits_Q06.removal_count",
     "context": "| Azorius Spirits | 23 | 0 | 4 | 0 | 8 | $16.20 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "0",
+    "from": "decks.mtgjson-OrzhovAuras_Q06.ramp_count",
+    "to": "decks.mtgjson-OrzhovAuras_Q06.removal_count",
+    "context": "| Orzhov Auras | 19 | 0 | 8 | 0 | 31 | $34.75 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "0",
+    "from": "decks.mtgjson-OrzhovHumans_Q08.ramp_count",
+    "to": "decks.mtgjson-OrzhovHumans_Q08.draw_count",
+    "context": "| Orzhov Humans | 22 | 0 | 0 | 6 | 16 | $38.56 |"
+  },
+  {
+    "file": "pioneer-challenger-decks.mdx",
+    "text": "20",
+    "from": "decks.mtgjson-MonoRedBurn_Q06.land_count",
+    "to": "decks.mtgjson-MonoRedBurn_Q06.mana_curve.1.card_count",
+    "context": "| Mono-Red Burn | 20 | 0 | 4 | 16 | 20 | $24.76 |"
   },
   {
     "file": "pioneer-challenger-decks.mdx",
@@ -259,25 +784,11 @@
     "context": "| Lotus Field Combo | 24 | 4 | 8 | 0 | 8 | $43.67 |"
   },
   {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "20",
-    "from": "decks.mtgjson-MonoRedBurn_Q06.land_count",
-    "to": "decks.mtgjson-MonoRedBurn_Q06.mana_curve.1.card_count",
-    "context": "| Mono-Red Burn | 20 | 0 | 4 | 16 | 20 | $24.76 |"
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "0",
-    "from": "decks.mtgjson-OrzhovAuras_Q06.ramp_count",
-    "to": "decks.mtgjson-OrzhovAuras_Q06.removal_count",
-    "context": "| Orzhov Auras | 19 | 0 | 8 | 0 | 31 | $34.75 |"
-  },
-  {
-    "file": "pioneer-challenger-decks.mdx",
-    "text": "0",
-    "from": "decks.mtgjson-OrzhovHumans_Q08.ramp_count",
-    "to": "decks.mtgjson-OrzhovHumans_Q08.draw_count",
-    "context": "| Orzhov Humans | 22 | 0 | 0 | 6 | 16 | $38.56 |"
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "1",
+    "from": "summary.draw.min",
+    "to": "summary.draw.lowest.0.value",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
   },
   {
     "file": "precon-lands-ramp-draw.mdx",
@@ -306,6 +817,202 @@
     "from": "summary.ramp.median",
     "to": "summary.draw.median",
     "context": "Start a new Commander list at the medians: about 38 lands, 10 ramp pieces, and 10 draw pieces."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "19",
+    "from": "summary.draw.highest.0.value",
+    "to": "summary.draw.highest.1.value",
+    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "19",
+    "from": "summary.draw.highest.0.value",
+    "to": "summary.draw.highest.2.value",
+    "context": "Draw runs from Heavenly Inferno at 1, Power Hungry at 3, and Arm for Battle at 4 up to Quick Draw, Peace Offering, and Jeskai Striker at 19, with 99 lists (56.9%) between 8 and 12."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "19",
+    "from": "summary.draw.max",
+    "to": "summary.draw.highest.0.value",
+    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "19",
+    "from": "summary.removal.highest.0.value",
+    "to": "summary.removal.max",
+    "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "19",
+    "from": "summary.removal.max",
+    "to": "summary.removal.highest.0.value",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "2",
+    "from": "summary.ramp.lowest.0.value",
+    "to": "summary.ramp.min",
+    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "2",
+    "from": "summary.ramp.min",
+    "to": "summary.ramp.lowest.0.value",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "27",
+    "from": "summary.ramp.highest.0.value",
+    "to": "decks.mtgjson-AnimatedArmy_BLC.ramp_count",
+    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "27",
+    "from": "summary.ramp.highest.0.value",
+    "to": "summary.ramp.max",
+    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "27",
+    "from": "summary.ramp.max",
+    "to": "summary.ramp.highest.0.value",
+    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "3",
+    "from": "summary.ramp.lowest.1.value",
+    "to": "summary.ramp.lowest.2.value",
+    "context": "Adaptive Enchantment at 2, and Arm for Battle and Eternal Bargain at 3 are the sparse end, and Animated Army at 27, From Cute to Brute at 23, and Tinker Time at 22 are the decks that are mostly mana."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "3",
+    "from": "summary.removal.lowest.0.value",
+    "to": "summary.removal.lowest.1.value",
+    "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "3",
+    "from": "summary.removal.lowest.0.value",
+    "to": "summary.removal.lowest.2.value",
+    "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "3",
+    "from": "summary.removal.lowest.0.value",
+    "to": "summary.removal.min",
+    "context": "The low cluster is 20 Ways to Win, Deep Clue Sea, and Prismari Performance at 3, and the high end is Draconic Destruction at 19, From Cute to Brute at 18, and Heavenly Inferno at 15."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "3",
+    "from": "summary.removal.min",
+    "to": "summary.removal.lowest.0.value",
+    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.lowest.0.value",
+    "to": "summary.lands.lowest.1.value",
+    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.lowest.0.value",
+    "to": "summary.lands.lowest.2.value",
+    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.lowest.0.value",
+    "to": "summary.lands.min",
+    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.min",
+    "to": "summary.lands.lowest.0.value",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.min",
+    "to": "summary.lands.lowest.0.value",
+    "context": "If a new Commander list is creeping toward 34 lands, it is at the edge of what Wizards has actually shipped, not at a secret smarter number."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.min",
+    "to": "summary.lands.lowest.0.value",
+    "context": "The floor of the sample is still 34 lands."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.min",
+    "to": "summary.lands.lowest.0.value",
+    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.min",
+    "to": "summary.lands.lowest.1.value",
+    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "34",
+    "from": "summary.lands.min",
+    "to": "summary.lands.lowest.2.value",
+    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "44",
+    "from": "summary.lands.highest.0.value",
+    "to": "summary.lands.highest.1.value",
+    "context": "The high end is Tricky Terrain and Reap the Tides at 44, and World Shaper at 42."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "44",
+    "from": "summary.lands.highest.0.value",
+    "to": "summary.lands.max",
+    "context": "The high end is Tricky Terrain and Reap the Tides at 44, and World Shaper at 42."
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "44",
+    "from": "summary.lands.max",
+    "to": "summary.lands.highest.0.value",
+    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
+  },
+  {
+    "file": "precon-lands-ramp-draw.mdx",
+    "text": "44",
+    "from": "summary.lands.max",
+    "to": "summary.lands.highest.0.value",
+    "context": "A landfall deck can justify climbing toward 44 lands."
   },
   {
     "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
@@ -320,6 +1027,13 @@
     "from": "sets.stx.color.blue",
     "to": "sets.stx.color.black",
     "context": "Blue and black are 30 each."
+  },
+  {
+    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
+    "text": "30",
+    "from": "sets.stx.color.blue",
+    "to": "sets.stx.color.black",
+    "context": "Mono colors sit between 30 and 32."
   },
   {
     "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
@@ -365,17 +1079,17 @@
   },
   {
     "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
-    "text": "9",
-    "from": "decks.mtgjson-MarduSurge_TDC.draw_count",
-    "to": "decks.mtgjson-MarduSurge_TDC.ramp_count",
-    "context": "Mardu Surge has 9 draw cards and 9 ramp cards."
-  },
-  {
-    "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
     "text": "12",
     "from": "sets.tdm.keyword_counts.Mobilize",
     "to": "sets.tdm.keyword_counts.Renew",
     "context": "- Adding mobilize and renew because both sit at 12."
+  },
+  {
+    "file": "tarkir-dragonstorm-mtg-set-guide.mdx",
+    "text": "9",
+    "from": "decks.mtgjson-MarduSurge_TDC.draw_count",
+    "to": "decks.mtgjson-MarduSurge_TDC.ramp_count",
+    "context": "Mardu Surge has 9 draw cards and 9 ramp cards."
   },
   {
     "file": "wilds-of-eldraine-mtg-set-guide.mdx",
@@ -383,6 +1097,13 @@
     "from": "sets.woe.color.white",
     "to": "sets.woe.color.green",
     "context": "Color, counting a multicolor card once, is white 43, blue 42, black 46, red 45, green 43, multicolor 22, and colorless 20."
+  },
+  {
+    "file": "zendikar-rising-mtg-set-guide.mdx",
+    "text": "1",
+    "from": "sets.znr.curve_labels.1",
+    "to": "sets.znr.curve.7",
+    "context": "Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1."
   },
   {
     "file": "zendikar-rising-mtg-set-guide.mdx",
@@ -432,180 +1153,5 @@
     "from": "sets.znr.color.red",
     "to": "sets.znr.color.white",
     "context": "White, blue, black, and red are tied at 44."
-  },
-  {
-    "file": "zendikar-rising-mtg-set-guide.mdx",
-    "text": "1",
-    "from": "sets.znr.curve_labels.1",
-    "to": "sets.znr.curve.7",
-    "context": "Mana value 1 has 27, mana value 2 has 57, mana value 3 has 50, mana value 4 has 20, mana value 5 has 17, mana value 6 has 8, and mana value 7 has 1."
-  },
-  {
-    "file": "bloomburrow-mtg-set-guide.mdx",
-    "text": "10",
-    "from": "decks.mtgjson-FamilyMatters_BLC.ramp_count",
-    "to": "summary.ramp.median",
-    "context": "Family Matters has 10 ramp cards, the median, and 13 draw cards."
-  },
-  {
-    "file": "duskmourn-mtg-set-guide.mdx",
-    "text": "10",
-    "from": "decks.mtgjson-MiracleWorker_DSC.ramp_count",
-    "to": "summary.ramp.median",
-    "context": "Miracle Worker has 10 ramp cards, the median, and 13 draw cards, the most draw of these commander decks."
-  },
-  {
-    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
-    "text": "7",
-    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
-    "to": "summary.removal.median",
-    "context": "Removal at 7 matches the precon median of 7."
-  },
-  {
-    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
-    "text": "7",
-    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
-    "to": "summary.removal.median",
-    "context": "Removal matches the median of 7."
-  },
-  {
-    "file": "ikoria-lair-of-behemoths-mtg-set-guide.mdx",
-    "text": "7",
-    "from": "decks.mtgjson-ArcaneMaelstrom_C20.removal_count",
-    "to": "summary.removal.median",
-    "context": "It has 7 removal cards, which is the median, not a sparse box."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "36",
-    "from": "sets.mkm.color.white",
-    "to": "sets.mkm.color.black",
-    "context": "The mono colors sit from 36 to 37."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "36",
-    "from": "sets.mkm.color.white",
-    "to": "sets.mkm.color.green",
-    "context": "The mono colors sit from 36 to 37."
-  },
-  {
-    "file": "murders-at-karlov-manor-mtg-set-guide.mdx",
-    "text": "37",
-    "from": "sets.mkm.color.red",
-    "to": "sets.mkm.color.blue",
-    "context": "The mono colors sit from 36 to 37."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "38",
-    "from": "summary.lands.median",
-    "to": "decks.mtgjson-RebellionRising_ONC.land_count",
-    "context": "The land count matches the precon median of 38."
-  },
-  {
-    "file": "phyrexia-all-will-be-one-mtg-set-guide.mdx",
-    "text": "10",
-    "from": "summary.draw.median",
-    "to": "decks.mtgjson-RebellionRising_ONC.draw_count",
-    "context": "Draw matches the median of 10."
-  },
-  {
-    "file": "strixhaven-school-of-mages-mtg-set-guide.mdx",
-    "text": "30",
-    "from": "sets.stx.color.blue",
-    "to": "sets.stx.color.black",
-    "context": "Mono colors sit between 30 and 32."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "34",
-    "from": "summary.lands.min",
-    "to": "summary.lands.lowest.0.value",
-    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "44",
-    "from": "summary.lands.max",
-    "to": "summary.lands.highest.0.value",
-    "context": "| Lands | 34 | 37 | 38 | 39 | 44 | 38.1 |"
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "2",
-    "from": "summary.ramp.min",
-    "to": "summary.ramp.lowest.0.value",
-    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "27",
-    "from": "summary.ramp.max",
-    "to": "summary.ramp.highest.0.value",
-    "context": "| Ramp | 2 | 8 | 10 | 13 | 27 | 10.7 |"
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "1",
-    "from": "summary.draw.min",
-    "to": "summary.draw.lowest.0.value",
-    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "19",
-    "from": "summary.draw.max",
-    "to": "summary.draw.highest.0.value",
-    "context": "| Draw | 1 | 8 | 10 | 12 | 19 | 10.2 |"
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "3",
-    "from": "summary.removal.min",
-    "to": "summary.removal.lowest.0.value",
-    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "19",
-    "from": "summary.removal.max",
-    "to": "summary.removal.highest.0.value",
-    "context": "| Removal | 3 | 6 | 7 | 10 | 19 | 7.9 |"
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "34",
-    "from": "summary.lands.lowest.0.value",
-    "to": "summary.lands.min",
-    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "34",
-    "from": "summary.lands.min",
-    "to": "summary.lands.lowest.0.value",
-    "context": "The low end is From Cute to Brute, Hatsune Miku, and Political Puppets at 34."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "34",
-    "from": "summary.lands.min",
-    "to": "summary.lands.lowest.0.value",
-    "context": "If a new Commander list is creeping toward 34 lands, it is at the edge of what Wizards has actually shipped, not at a secret smarter number."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "44",
-    "from": "summary.lands.max",
-    "to": "summary.lands.highest.0.value",
-    "context": "A landfall deck can justify climbing toward 44 lands."
-  },
-  {
-    "file": "precon-lands-ramp-draw.mdx",
-    "text": "34",
-    "from": "summary.lands.min",
-    "to": "summary.lands.lowest.0.value",
-    "context": "The floor of the sample is still 34 lands."
   }
 ]
