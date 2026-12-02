@@ -9,6 +9,7 @@ import {
   GUIDE_MATH_PATH,
   averageManaValue,
   buildGuideMath,
+  resolveType,
   categoryTableLines,
   claimsFor,
   curveTableLines,
@@ -29,6 +30,26 @@ const stored = JSON.parse(fs.readFileSync(GUIDE_MATH_PATH, "utf8"));
 
 test("guide math recomputes to the committed file", () => {
   assert.deepEqual(buildGuideMath(facts), stored);
+});
+
+test("a front_card layout is skipped so the real card is used", () => {
+  const cards = {
+    "Savage Lands": [
+      { type_line: "Card", layout: "front_card" },
+      { type_line: "Land", layout: "normal" },
+    ],
+    Blink: [
+      { type_line: "Card", layout: "front_card" },
+      { type_line: "Enchantment — Saga", layout: "saga" },
+    ],
+  };
+  assert.equal(resolveType("Savage Lands", cards).type_line, "Land");
+  assert.equal(resolveType("Blink", cards).type_line, "Enchantment — Saga");
+  assert.equal(stored.types.land.median, 38);
+  assert.equal(stored.types.land.max, 44);
+  assert.equal(stored.types.creature.median, 28);
+  assert.equal(stored.types.enchantment.median, 5);
+  assert.equal(stored.types.planeswalker.median, 0);
 });
 
 test("the top curve bucket counts as seven in the average", () => {

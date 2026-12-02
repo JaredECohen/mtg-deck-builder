@@ -233,6 +233,16 @@
   "starting_life": 20,
   "commander_life": 40,
   "commander_damage": 21,
+  "life_loss": 0,
+  "bracket_source": "https://magic.wizards.com/en/formats/commander",
+  "game_changer_cap": 3,
+  "bracket_ids": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5
+  },
   "types": {
     "land": {
       "min": 34,
@@ -240,7 +250,7 @@
       "median": 38,
       "p75": 39,
       "max": 44,
-      "mean": 38.1
+      "mean": 38.2
     },
     "creature": {
       "min": 11,

@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 from pathlib import Path
 
 from app.scripts.precon_stats import distribution
@@ -21,6 +22,14 @@ TYPES_PATH = REPO / "web" / "src" / "data" / "census_type_lines.json"
 DECKS_PATH = REPO / "api" / "app" / "data" / "official_decks.json"
 OUT_PATH = REPO / "web" / "src" / "data" / "guide_math.json"
 RULES_PATH = REPO / "web" / "content" / "rules" / "MagicCompRules-20261106.txt"
+BRACKET_PATH = REPO / "web" / "content" / "rules" / "commander-bracket-limits.txt"
+BRACKET_SOURCE = "https://magic.wizards.com/en/formats/commander"
+BRACKET_QUOTE = (
+    "Bracket 1 and 2 decks exclude Game Changers. "
+    "Bracket 3 allows for up to three Game Changers. "
+    "Brackets 4 and 5 allow for unlimited Game Changers."
+)
+_CAP_WORDS = {"three": 3}
 
 TOKEN_LAYOUTS = {"token", "double_faced_token", "emblem", "art_series"}
 TYPE_ORDER = ("Land", "Creature", "Planeswalker", "Battle", "Instant", "Sorcery", "Enchantment", "Artifact")
@@ -120,11 +129,40 @@ def _is_token_type(type_line: str) -> bool:
     return False
 
 
+def _skip_front_card(info: dict | list | None) -> dict | None:
+    """A front_card row is the memorabilia face, not the sleeveable card."""
+    if info is None:
+        return None
+    rows = info if isinstance(info, list) else [info]
+    for row in rows:
+        if str(row.get("layout") or "") != "front_card":
+            return row
+    return None
+
+
 def resolve_type_line(name: str, cards: dict) -> dict | None:
-    info = cards.get(name)
+    info = _skip_front_card(cards.get(name))
     if info is None and " // " in name:
-        info = cards.get(name.split(" // ", 1)[0])
+        info = _skip_front_card(cards.get(name.split(" // ", 1)[0]))
     return info
+
+
+def bracket_policy(text: str) -> dict:
+    """Per-bracket Game Changer limits copied from the pinned Wizards page."""
+    if f"source: {BRACKET_SOURCE}" not in text:
+        raise ValueError("bracket limits source drifted")
+    if BRACKET_QUOTE not in text:
+        raise ValueError("bracket limits quote drifted")
+    cap = re.search(r"up to (three|\d+) Game Changers", BRACKET_QUOTE)
+    if cap is None:
+        raise ValueError("bracket cap drifted")
+    token = cap.group(1)
+    cap_value = int(token) if token.isdigit() else _CAP_WORDS[token]
+    ids = {str(number): number for number in range(1, 6)}
+    for number in ids:
+        if not re.search(rf"\b{number}\b", BRACKET_QUOTE):
+            raise ValueError(f"bracket {number} left the quote")
+    return {"source": BRACKET_SOURCE, "cap": cap_value, "ids": ids}
 
 
 def primary_type(type_line: str) -> str:
@@ -236,6 +274,7 @@ def build_guide_math(facts: dict) -> dict:
         ndigits=AVERAGE_DIGITS,
     )
     rules = RULES_PATH.read_text(encoding="utf-8")
+    policy = bracket_policy(BRACKET_PATH.read_text(encoding="utf-8"))
     type_cards = json.loads(TYPES_PATH.read_text(encoding="utf-8"))["cards"]
     return {
         "unique_lists": len(decks),
@@ -261,6 +300,10 @@ def build_guide_math(facts: dict) -> dict:
         "starting_life": cited_rule_number(rules, "103.4", "starting life total of 20"),
         "commander_life": cited_rule_number(rules, "903.7", "life total to 40"),
         "commander_damage": cited_rule_number(rules, "903.10a", "21 or more combat damage"),
+        "life_loss": cited_rule_number(rules, "104.3b", "life total is 0 or less"),
+        "bracket_source": policy["source"],
+        "game_changer_cap": policy["cap"],
+        "bracket_ids": policy["ids"],
         "types": type_mix(facts, type_cards, decks),
         "color_width": color_widths(decks),
     }

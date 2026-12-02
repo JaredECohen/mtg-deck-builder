@@ -14,7 +14,7 @@ related: ["mtg-mulligan-guide", "how-to-build-your-first-commander-deck", "mana-
 
 Magic: The Gathering (MTG) is a game of turns. Each turn has the same phases. Players play lands for mana, cast spells with that mana, and attack with creatures. The constructed starting life total is 20. The commander starting life total is 40. The commander combat damage total is 21. Rule 903.5a is the 100-card deck. Rule 103.5 and rule 903.7 both draw 7-card hands. The library under a single commander is a 99-card library. These medians use 174 unique lists.
 
-The type table below is not a taste judgment. It is the middle of the official Commander precon snapshot, anthology reprints counted once. Lands in that table use the same Land word on the front face that the precon census uses, so the land median is the census land median. The other rows are the front-face type after Land is taken out: a creature that is also an artifact is a creature, because that is the permanent that can attack.
+The type table below is not a taste judgment. It is the middle of the official Commander precon snapshot, anthology reprints counted once. Lands in that table are a front face whose types include Land, and the land median is the census land median. The other rows are the front-face type after Land is taken out: a creature that is also an artifact is a creature, because that is the permanent that can attack.
 
 <InArticleAd />
 
@@ -30,7 +30,7 @@ The stack is the zone where spells and abilities wait. Rule 405 is that zone. Th
 
 ## What the precons sleeve
 
-A new player can learn the card types from the rulebook and still have no picture of how many of each type a real product puts in the deck. The table is that picture. Each row is a front-face type on the mainboard of the unique Commander products. A card whose type line is only the word Card, on a front-card layout in the same oracle bulk, is left out. The land census does not treat that row as a land either.
+A new player can learn the card types from the rulebook and still have no picture of how many of each type a real product puts in the deck. The table is that picture. Each row is a front-face type on the mainboard of the unique Commander products. A front-card layout is skipped, so Savage Lands resolves to a land and Blink resolves to an enchantment. The land median is still the census land median.
 
 | Type | Median | High |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Lands are not spells. They are how the spells become castable. Cutting them beca
 
 ## Life, damage, and the library
 
-Rule 103.4 is the constructed starting life total quoted above. A player at less than that total has not lost yet. A player whose life total has been reduced past the last point loses. Damage, life loss, and paying life are different ways to get there, and the card text says which effect it is. Rule 104.3c is the library loss: a player who must draw more cards than the library has left loses the game. Players call that decking. It is a real loss, not a side rule. Rule 104.3d is poison. This page cites the rule and does not restate the poison threshold as its own figure, because the words in the rule are the source.
+Rule 103.4 is the constructed starting life total quoted above. A player whose life total is 0 or less loses the game. Rule 104.3b is that state-based action. Damage, life loss, and paying life are different ways to get there, and the card text says which effect it is. Rule 104.3c is the library loss: a player who must draw more cards than the library has left loses the game. Players call that decking. It is a real loss, not a side rule. Rule 104.3d is poison. This page cites the rule and does not restate the poison threshold as its own figure, because the words in the rule are the source.
 
 Commander changes the life total and adds a damage total, both quoted above. It also changes the deck size and the library size, both quoted above. The commander starts outside the library. Rule 903.6 puts it into the command zone, and the rest of the deck is shuffled into the library. That is why the library figure is smaller than the deck figure. The [mulligan guide](/blog/mtg-mulligan-guide) is the arithmetic of drawing from that library. This page only fixes the sizes the rules name.
 
@@ -64,7 +64,7 @@ Color is how a deck asks for the right lands. White, blue, black, red, and green
 
 <DeckBlock id="mono-red-burn" />
 
-Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76. It is here because a new player can hold a small constructed list next to the turn structure. Lightning Bolt is in that list. It is an instant, so it can be cast on the opponent's turn if its controller has priority and the mana. The deck block is the product printing. It is not a claim that the list is the right purchase, and the sum is the Scryfall total on the snapshot, not a store price that updates by itself.
+Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76. It is here because a new player can hold a small constructed list next to the turn structure. Lightning Strike is in that list. It is an instant, so it can be cast on the opponent's turn if its controller has priority and the mana. The deck block is the product printing. It is not a claim that the list is the right purchase, and the sum is the Scryfall total on the snapshot, not a store price that updates by itself.
 
 A Commander list is a different size, quoted above, and a different life total, quoted above. The [first Commander deck guide](/blog/how-to-build-your-first-commander-deck) is the staffing of lands, ramp, draw, and removal once the deck is that size. This page stops at the types and the rules those counts sit inside.
 
@@ -94,7 +94,7 @@ From the Comprehensive Rules file dated in the section below. The constructed to
 
 ## How this was made
 
-Deck lists are the MTGJSON official snapshot. Front-face type lines are the Scryfall oracle-cards bulk dated 2026-11-01, committed as the census type-line file with that bulk's URL. A double-faced deck name uses the front face, matching the precon census. Land means the front face's types include Land. After that, creature outranks planeswalker, battle, instant, sorcery, enchantment, and artifact, so an artifact creature counts as a creature. Quartiles are the same inclusive method as the other census figures. Life totals, the deck size, the library size, and commander damage are integers copied from the pinned Comprehensive Rules, and the build fails if those sentences leave the file. The opening hand is the normal starting size in rule 103.5. No model wrote a figure. Regenerating the computation changes the table, so the diff has to be read before the page is treated as settled.
+Deck lists are the MTGJSON official snapshot. Front-face type lines are the Scryfall oracle-cards bulk dated 2026-11-01, committed as the census type-line file with that bulk's URL. A front-card layout is skipped before that reading, so a memorabilia row does not hide the real card. A double-faced deck name uses the front face, matching the precon census. Land means the front face's types include Land. Life loss is rule 104.3b in the pinned Comprehensive Rules. After that, creature outranks planeswalker, battle, instant, sorcery, enchantment, and artifact, so an artifact creature counts as a creature. Quartiles are the same inclusive method as the other census figures. Life totals, the deck size, the library size, and commander damage are integers copied from the pinned Comprehensive Rules, and the build fails if those sentences leave the file. The opening hand is the normal starting size in rule 103.5. No model wrote a figure. Regenerating the computation changes the table, so the diff has to be read before the page is treated as settled.
 
 <FanContentNotice />
 

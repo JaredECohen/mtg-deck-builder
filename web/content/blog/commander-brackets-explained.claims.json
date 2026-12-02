@@ -6,6 +6,42 @@
     "context": "These medians use 174 unique lists."
   },
   {
+    "text": "3",
+    "path": "guide_math.game_changer_cap",
+    "as": "int",
+    "context": "Wizards' Commander format page allows up to 3 Game Changers."
+  },
+  {
+    "text": "1",
+    "path": "guide_math.bracket_ids.1",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.bracket_ids.2",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.bracket_ids.3",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.bracket_ids.4",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "5",
+    "path": "guide_math.bracket_ids.5",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
     "text": "53",
     "path": "summary.game_changer_list_size",
     "as": "int",

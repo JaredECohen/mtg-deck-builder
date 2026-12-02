@@ -1,7 +1,7 @@
 {
   "source": "https://data.scryfall.io/oracle-cards/oracle-cards-20261101220203.jsonl.gz",
   "updated_at": "2026-11-01T22:02:03.472+00:00",
-  "note": "First non-token oracle row for each card name in the Commander products of official_decks.json. A deck name with two faces resolves to the front face, matching precon_facts.",
+  "note": "First non-token, non-front-card oracle row for each card name in the Commander products of official_decks.json. A front_card row is the memorabilia face and is skipped. A deck name with two faces resolves to the front face, matching precon_facts.",
   "cards": {
     "A Little Chat": {
       "type_line": "Instant",
@@ -2240,8 +2240,8 @@
       "layout": "normal"
     },
     "Blink": {
-      "type_line": "Card",
-      "layout": "front_card"
+      "type_line": "Enchantment \u2014 Saga",
+      "layout": "saga"
     },
     "Blinkmoth Urn": {
       "type_line": "Artifact",
@@ -18456,8 +18456,8 @@
       "layout": "normal"
     },
     "Savage Lands": {
-      "type_line": "Card",
-      "layout": "front_card"
+      "type_line": "Land",
+      "layout": "normal"
     },
     "Savage Stomp": {
       "type_line": "Sorcery",

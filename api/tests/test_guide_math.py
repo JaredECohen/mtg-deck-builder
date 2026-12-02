@@ -9,11 +9,13 @@ from app.scripts.guide_math import (
     FACTS_PATH,
     OPENING_HAND,
     OUT_PATH,
+    TYPES_PATH,
     average_mana_value,
     build_guide_math,
     hypergeometric,
     keep_two_to_four,
     percent,
+    resolve_type_line,
 )
 
 
@@ -70,6 +72,27 @@ def test_curve_quartiles_round_half_up():
     assert built["hands"]["5"] == 5
 
 
+def test_front_card_layout_resolves_to_the_real_card():
+    cards = {
+        "Savage Lands": [
+            {"type_line": "Card", "layout": "front_card"},
+            {"type_line": "Land", "layout": "normal"},
+        ],
+        "Blink": [
+            {"type_line": "Card", "layout": "front_card"},
+            {"type_line": "Enchantment — Saga", "layout": "saga"},
+            {"type_line": "Card", "layout": "front_card"},
+        ],
+    }
+    assert resolve_type_line("Savage Lands", cards)["type_line"] == "Land"
+    assert resolve_type_line("Blink", cards)["type_line"] == "Enchantment — Saga"
+    committed = json.loads(TYPES_PATH.read_text(encoding="utf-8"))["cards"]
+    assert committed["Savage Lands"]["layout"] != "front_card"
+    assert committed["Savage Lands"]["type_line"] == "Land"
+    assert committed["Blink"]["type_line"] == "Enchantment — Saga"
+    assert committed["Blink"]["layout"] == "saga"
+
+
 def test_life_totals_and_type_mix_recompute_from_the_snapshots():
     from app.scripts.guide_math import RULES_PATH, cited_rule_number
 
@@ -79,6 +102,11 @@ def test_life_totals_and_type_mix_recompute_from_the_snapshots():
     assert built["starting_life"] == cited_rule_number(rules, "103.4", "starting life total of 20") == 20
     assert built["commander_life"] == cited_rule_number(rules, "903.7", "life total to 40") == 40
     assert built["commander_damage"] == cited_rule_number(rules, "903.10a", "21 or more combat damage") == 21
+    assert built["life_loss"] == cited_rule_number(rules, "104.3b", "life total is 0 or less") == 0
+    assert built["game_changer_cap"] == 3
+    assert built["bracket_ids"] == {"1": 1, "2": 2, "3": 3, "4": 4, "5": 5}
+    assert built["bracket_source"] == "https://magic.wizards.com/en/formats/commander"
+    assert "up to three Game Changers" in (RULES_PATH.parent / "commander-bracket-limits.txt").read_text(encoding="utf-8")
     assert built["commander_deck_size"] == cited_rule_number(rules, "903.5a", "exactly 100 cards") == 100
     assert built["types"]["land"]["median"] == built["counts"]["lands"]["median"] == facts["summary"]["lands"]["median"]
     assert built["types"]["land"]["max"] == built["counts"]["lands"]["max"]
@@ -87,6 +115,9 @@ def test_life_totals_and_type_mix_recompute_from_the_snapshots():
     assert built["color_width"]["2"]["decks"] == 59
     assert built["types"]["creature"]["median"] == 28
     assert built["types"]["planeswalker"]["median"] == 0
+    assert built["types"]["enchantment"]["median"] == 5
+    assert built["types"]["instant"]["median"] == 6
+    assert built["types"]["land"]["max"] == 44
 
 
 def test_committed_guide_math_matches_the_census_and_the_builder():

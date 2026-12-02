@@ -54,6 +54,12 @@
     "context": "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76."
   },
   {
+    "text": "0",
+    "path": "guide_math.life_loss",
+    "as": "int",
+    "context": "A player whose life total is 0 or less loses the game."
+  },
+  {
     "text": "38",
     "path": "guide_math.counts.lands.median",
     "as": "num",

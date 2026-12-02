@@ -12,6 +12,14 @@ export const PRECON_FACTS_PATH = path.join(HERE, "..", "src", "data", "precon_fa
 export const TYPE_LINES_PATH = path.join(HERE, "..", "src", "data", "census_type_lines.json");
 export const OFFICIAL_DECKS_PATH = path.join(HERE, "..", "..", "api", "app", "data", "official_decks.json");
 export const RULES_PATH = path.join(HERE, "..", "content", "rules", "MagicCompRules-20261106.txt");
+export const BRACKET_PATH = path.join(HERE, "..", "content", "rules", "commander-bracket-limits.txt");
+export const BRACKET_SOURCE = "https://magic.wizards.com/en/formats/commander";
+export const BRACKET_QUOTE = [
+  "Bracket 1 and 2 decks exclude Game Changers.",
+  "Bracket 3 allows for up to three Game Changers.",
+  "Brackets 4 and 5 allow for unlimited Game Changers.",
+].join(" ");
+const CAP_WORDS = { three: 3 };
 
 const TOKEN_LAYOUTS = new Set(["token", "double_faced_token", "emblem", "art_series"]);
 const TYPE_ORDER = ["Land", "Creature", "Planeswalker", "Battle", "Instant", "Sorcery", "Enchantment", "Artifact"];
@@ -131,10 +139,33 @@ function tokenType(typeLine) {
   return String(typeLine).split("//").some((face) => face.replace(/[—–]/g, " ").split(/\s+/).includes("Token"));
 }
 
-function resolveType(name, cards) {
-  if (cards[name]) return cards[name];
-  if (String(name).includes(" // ")) return cards[String(name).split(" // ")[0]] || null;
+function skipFrontCard(info) {
+  if (!info) return null;
+  const rows = Array.isArray(info) ? info : [info];
+  return rows.find((row) => row.layout !== "front_card") || null;
+}
+
+export function resolveType(name, cards) {
+  const info = skipFrontCard(cards[name]);
+  if (info) return info;
+  if (String(name).includes(" // ")) return skipFrontCard(cards[String(name).split(" // ")[0]]);
   return null;
+}
+
+export function bracketPolicy(text) {
+  const body = String(text);
+  if (!body.includes(`source: ${BRACKET_SOURCE}`)) throw new Error("bracket limits source drifted");
+  if (!body.includes(BRACKET_QUOTE)) throw new Error("bracket limits quote drifted");
+  const cap = BRACKET_QUOTE.match(/up to (three|\d+) Game Changers/);
+  if (!cap) throw new Error("bracket cap drifted");
+  const capValue = /^\d+$/.test(cap[1]) ? Number(cap[1]) : CAP_WORDS[cap[1]];
+  if (capValue == null) throw new Error("bracket cap drifted");
+  const ids = {};
+  for (let number = 1; number <= 5; number += 1) {
+    if (!new RegExp(`\\b${number}\\b`).test(BRACKET_QUOTE)) throw new Error(`bracket ${number} left the quote`);
+    ids[String(number)] = number;
+  }
+  return { source: BRACKET_SOURCE, cap: capValue, ids };
 }
 
 function primaryType(typeLine) {
@@ -219,6 +250,8 @@ export function buildGuideMath(facts) {
   for (let lands = 33; lands <= 40; lands += 1) hyper.commander99[String(lands)] = landRow(COMMANDER_CARDS, lands);
   for (let lands = 22; lands <= 26; lands += 1) hyper.constructed60[String(lands)] = landRow(CONSTRUCTED_CARDS, lands);
   const exactHands = [2, 3, 4];
+  const policy = bracketPolicy(fs.readFileSync(BRACKET_PATH, "utf8"));
+  const rulesText = fs.readFileSync(RULES_PATH, "utf8");
   return {
     unique_lists: decks.length,
     opening_hand: OPENING_HAND,
@@ -237,9 +270,13 @@ export function buildGuideMath(facts) {
     average_example_lists: 2,
     average_example_smooth: 1,
     hyper,
-    starting_life: citedRuleNumber(fs.readFileSync(RULES_PATH, "utf8"), "103.4", "starting life total of 20"),
-    commander_life: citedRuleNumber(fs.readFileSync(RULES_PATH, "utf8"), "903.7", "life total to 40"),
-    commander_damage: citedRuleNumber(fs.readFileSync(RULES_PATH, "utf8"), "903.10a", "21 or more combat damage"),
+    starting_life: citedRuleNumber(rulesText, "103.4", "starting life total of 20"),
+    commander_life: citedRuleNumber(rulesText, "903.7", "life total to 40"),
+    commander_damage: citedRuleNumber(rulesText, "903.10a", "21 or more combat damage"),
+    life_loss: citedRuleNumber(rulesText, "104.3b", "life total is 0 or less"),
+    bracket_source: policy.source,
+    game_changer_cap: policy.cap,
+    bracket_ids: policy.ids,
     types: typeMix(facts, JSON.parse(fs.readFileSync(TYPE_LINES_PATH, "utf8")).cards, decks),
     color_width: colorWidths(decks),
   };
@@ -475,6 +512,7 @@ const PLAY_DECK = "Rule 903.5a is the 100-card deck.";
 const PLAY_HAND = "Rule 103.5 and rule 903.7 both draw 7-card hands.";
 const PLAY_LIBRARY = "The library under a single commander is a 99-card library.";
 const PLAY_BURN = "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76.";
+const PLAY_LOSS = "A player whose life total is 0 or less loses the game.";
 const IDENTITY_SENTENCE = "The most common color identity is RUW, on 13 decks (7.5%).";
 const JESKAI_PRICE = "Jeskai Striker's Scryfall sum is $53.62.";
 const CHANGER_LIST = "The dated list holds 53 Game Changer names.";
@@ -484,6 +522,8 @@ const CORE_FLOOR = "The core floor 154 is the list-only reading with no flagged 
 const UPGRADED_FLOOR = "The upgraded floor 17 is the next band.";
 const OPTIMIZED_FLOOR = "The optimized floor 3 is the smallest band.";
 const CREATIVE_PRICE = "Creative Energy's Scryfall sum is $58.93.";
+const GC_CAP = "Wizards' Commander format page allows up to 3 Game Changers.";
+const GC_BANDS = "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited.";
 
 const TYPE_LABELS = [
   ["creature", "Creature"],
@@ -543,6 +583,7 @@ function playClaims(math) {
     claim("99", "guide_math.commander_cards", "int", PLAY_LIBRARY),
     claim("60", "guide_math.constructed_cards", "int", PLAY_BURN),
     claim("$24.76", "decks.mtgjson-MonoRedBurn_Q06.price_usd", "usd", PLAY_BURN),
+    claim("0", "guide_math.life_loss", "int", PLAY_LOSS),
     claim(numText(math.counts.lands.median), "guide_math.counts.lands.median", "num", typeTableLines(math)[1]),
     claim(numText(math.counts.lands.max), "guide_math.counts.lands.max", "num", typeTableLines(math)[1]),
   ];
@@ -582,6 +623,12 @@ function bracketClaims(math) {
   const facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"));
   const claims = [
     claim("174", "guide_math.unique_lists", "int", LISTS),
+    claim("3", "guide_math.game_changer_cap", "int", GC_CAP),
+    claim("1", "guide_math.bracket_ids.1", "int", GC_BANDS),
+    claim("2", "guide_math.bracket_ids.2", "int", GC_BANDS),
+    claim("3", "guide_math.bracket_ids.3", "int", GC_BANDS),
+    claim("4", "guide_math.bracket_ids.4", "int", GC_BANDS),
+    claim("5", "guide_math.bracket_ids.5", "int", GC_BANDS),
     claim("53", "summary.game_changer_list_size", "int", CHANGER_LIST),
     claim("11", "summary.game_changers_found_in_precons", "int", CHANGER_FOUND),
     claim("18", "summary.precons_with_a_game_changer", "int", CHANGER_ANY),

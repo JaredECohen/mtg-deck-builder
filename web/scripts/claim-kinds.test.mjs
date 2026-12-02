@@ -405,7 +405,7 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
       .map((key) => [`decks.${id}.${key}`, deck[key]]),
   ]));
   const summaryStats = ["lands", "ramp", "draw", "removal"].flatMap((metric) =>
-    ["min", "max", "median", "p25", "p75"]
+    ["min", "max", "median", "p25", "p75", "mean"]
       .filter((stat) => typeof publishedFacts.summary?.[metric]?.[stat] === "number")
       .map((stat) => [`summary.${metric}.${stat}`, publishedFacts.summary[metric][stat]]),
   );
@@ -416,6 +416,9 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     "mana-curve-explained.mdx",
     "mtg-mulligan-guide.mdx",
     "how-to-build-your-first-commander-deck.mdx",
+    "how-to-play-magic-the-gathering.mdx",
+    "what-is-commander-edh.mdx",
+    "commander-brackets-explained.mdx",
   ]);
   const scopeOf = (factPath) => {
     const set = factPath.match(/^sets\.([^.]+)\./);

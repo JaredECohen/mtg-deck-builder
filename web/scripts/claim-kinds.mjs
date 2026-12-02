@@ -760,6 +760,18 @@ function structuralNoun(text, index, sentence, hints) {
   if (/commander combat damage total is\s+$/i.test(before)) {
     return { kind: "combat_damage", name: "commander", phrase: "combat damage" };
   }
+  if (/whose life total is\s+$/i.test(before)) {
+    return { kind: "life_total", name: "loss", phrase: "life total" };
+  }
+  if (/up to\s+$/i.test(before) && /game changer/i.test(sentence)) {
+    return { kind: "game_changer_cap", bracket: "3", phrase: "up to" };
+  }
+  if (/brackets?\s+$/i.test(before) && /unlimited|allow none/i.test(sentence)) {
+    return { kind: "bracket_id", bracket: number, phrase: "bracket" };
+  }
+  if (/\d+\s+and\s+$/i.test(before) && /unlimited|allow none/i.test(sentence)) {
+    return { kind: "bracket_id", bracket: number, phrase: "bracket" };
+  }
   if (/fewer than\s+$/i.test(before) && /^\s+lands?\b/i.test(after)) {
     const bucket = hyperBucket(hints.body || text, sentence) || "constructed60";
     return { kind: "hyper_lands", bucket, lands: number, phrase: "lands" };
@@ -1261,6 +1273,9 @@ function guideMathDescriptor(rest) {
   if (head === "starting_life") return { kind: "life_total", name: "constructed" };
   if (head === "commander_life") return { kind: "life_total", name: "commander" };
   if (head === "commander_damage") return { kind: "combat_damage", name: "commander" };
+  if (head === "life_loss") return { kind: "life_total", name: "loss" };
+  if (head === "game_changer_cap") return { kind: "game_changer_cap", bracket: "3" };
+  if (head === "bracket_ids" && second) return { kind: "bracket_id", bracket: second };
   if (head === "types" && second && third) return { kind: "type_mix", name: second, stat: third };
   if (head === "color_width" && second && third === "decks") return { kind: "color_width", name: second };
   if (head === "hyper" && rest.length >= 4) {
@@ -1651,6 +1666,9 @@ function factCueNear(fact, context, index, hints = {}) {
   }
   if (fact.kind === "life_total" && fact.name === "constructed") cues.push("starting life");
   if (fact.kind === "life_total" && fact.name === "commander") cues.push("commander starting");
+  if (fact.kind === "life_total" && fact.name === "loss") cues.push("life total");
+  if (fact.kind === "game_changer_cap") cues.push("game changer");
+  if (fact.kind === "bracket_id") cues.push("bracket");
   if (fact.kind === "combat_damage") cues.push("combat damage");
   if (fact.kind === "type_mix" && fact.name) cues.push(fact.name);
   if (fact.kind === "color_width" && fact.name) {
