@@ -70,6 +70,25 @@ def test_curve_quartiles_round_half_up():
     assert built["hands"]["5"] == 5
 
 
+def test_life_totals_and_type_mix_recompute_from_the_snapshots():
+    from app.scripts.guide_math import RULES_PATH, cited_rule_number
+
+    facts = json.loads(FACTS_PATH.read_text(encoding="utf-8"))
+    built = build_guide_math(facts)
+    rules = RULES_PATH.read_text(encoding="utf-8")
+    assert built["starting_life"] == cited_rule_number(rules, "103.4", "starting life total of 20") == 20
+    assert built["commander_life"] == cited_rule_number(rules, "903.7", "life total to 40") == 40
+    assert built["commander_damage"] == cited_rule_number(rules, "903.10a", "21 or more combat damage") == 21
+    assert built["commander_deck_size"] == cited_rule_number(rules, "903.5a", "exactly 100 cards") == 100
+    assert built["types"]["land"]["median"] == built["counts"]["lands"]["median"] == facts["summary"]["lands"]["median"]
+    assert built["types"]["land"]["max"] == built["counts"]["lands"]["max"]
+    assert sum(row["decks"] for row in built["color_width"].values()) == built["unique_lists"] == 174
+    assert built["color_width"]["3"]["decks"] == 85
+    assert built["color_width"]["2"]["decks"] == 59
+    assert built["types"]["creature"]["median"] == 28
+    assert built["types"]["planeswalker"]["median"] == 0
+
+
 def test_committed_guide_math_matches_the_census_and_the_builder():
     facts = json.loads(FACTS_PATH.read_text(encoding="utf-8"))
     built = build_guide_math(facts)

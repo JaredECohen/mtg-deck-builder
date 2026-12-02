@@ -229,5 +229,86 @@
         "keep_2_to_4": 87.4
       }
     }
+  },
+  "starting_life": 20,
+  "commander_life": 40,
+  "commander_damage": 21,
+  "types": {
+    "land": {
+      "min": 34,
+      "p25": 37,
+      "median": 38,
+      "p75": 39,
+      "max": 44,
+      "mean": 38.1
+    },
+    "creature": {
+      "min": 11,
+      "p25": 25,
+      "median": 28,
+      "p75": 32,
+      "max": 44,
+      "mean": 28.2
+    },
+    "planeswalker": {
+      "min": 0,
+      "p25": 0,
+      "median": 0,
+      "p75": 1,
+      "max": 17,
+      "mean": 0.5
+    },
+    "instant": {
+      "min": 0,
+      "p25": 5,
+      "median": 6,
+      "p75": 8,
+      "max": 25,
+      "mean": 6.9
+    },
+    "sorcery": {
+      "min": 1,
+      "p25": 6,
+      "median": 8,
+      "p75": 11,
+      "max": 23,
+      "mean": 8.8
+    },
+    "enchantment": {
+      "min": 0,
+      "p25": 3,
+      "median": 5,
+      "p75": 8,
+      "max": 26,
+      "mean": 6.2
+    },
+    "artifact": {
+      "min": 1,
+      "p25": 7,
+      "median": 9,
+      "p75": 13,
+      "max": 30,
+      "mean": 10.2
+    }
+  },
+  "color_width": {
+    "0": {
+      "decks": 1
+    },
+    "1": {
+      "decks": 13
+    },
+    "2": {
+      "decks": 59
+    },
+    "3": {
+      "decks": 85
+    },
+    "4": {
+      "decks": 7
+    },
+    "5": {
+      "decks": 9
+    }
   }
 }

@@ -352,6 +352,20 @@ test("Peace Offering draw 19 and Prismari Performance removal 3 are tied census 
   assert.equal(publishedFacts.summary.removal.lowest[2].name, "Prismari Performance");
 });
 
+test("Name at N stops at a clause break", () => {
+  const sentence = "The removal floor names Prismari Performance, and 20 Ways to Win at 3 is the tied reading.";
+  const problems = (factPath) => nounKindProblems({
+    file: "probe.mdx",
+    body: sentence,
+    claims: [{ text: "3", path: factPath, as: "int", context: sentence }],
+    facts: publishedFacts,
+  });
+  assert.equal(publishedFacts.decks["mtgjson-20WaysToWin_SLD"].removal_count, 3);
+  assert.equal(publishedFacts.decks["mtgjson-PrismariPerformance_C21"].removal_count, 3);
+  assert.deepEqual(problems("decks.mtgjson-20WaysToWin_SLD.removal_count"), []);
+  assert.ok(problems("decks.mtgjson-PrismariPerformance_C21.removal_count").length > 0);
+});
+
 test("Name at N reads the names listed at the number, not a deck mentioned earlier", () => {
   const sentence = "Sneak Attack draws. Quick Draw, Peace Offering, and Jeskai Striker at 19 are tied.";
   const problems = (factPath) => nounKindProblems({

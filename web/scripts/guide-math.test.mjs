@@ -17,6 +17,10 @@ import {
   hyperTableLines,
   keepTwoToFour,
   percent,
+  typeTableLines,
+  colorBandLines,
+  jobMedianLines,
+  gameChangerLines,
 } from "./guide-math.mjs";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -75,12 +79,16 @@ test("the three guides print the computed tables and claims", () => {
     "mana-curve-explained": [...curveTableLines(stored), ...figureTableLines(stored)],
     "mtg-mulligan-guide": [...hyperTableLines(stored, "commander99"), ...hyperTableLines(stored, "constructed60")],
     "how-to-build-your-first-commander-deck": categoryTableLines(stored),
+    "how-to-play-magic-the-gathering": typeTableLines(stored),
+    "what-is-commander-edh": [...jobMedianLines(stored), ...colorBandLines(stored)],
+    "commander-brackets-explained": gameChangerLines(facts),
   };
   for (const [slug, lines] of Object.entries(guides)) {
     const body = fs.readFileSync(path.join(root, "..", "content", "blog", `${slug}.mdx`), "utf8");
     for (const line of lines) assert.ok(body.includes(line), `${slug} missing ${line}`);
     const claims = JSON.parse(fs.readFileSync(path.join(root, "..", "content", "blog", `${slug}.claims.json`), "utf8"));
     assert.deepEqual(claims, claimsFor(slug, stored));
+    for (const claim of claims) assert.ok(body.includes(claim.context), `${slug} missing context ${claim.context}`);
   }
 });
 

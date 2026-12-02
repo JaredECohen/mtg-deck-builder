@@ -408,6 +408,27 @@ function tableNoun({ context, index, body, keywords }) {
     if (/one[- ]drops?/.test(head)) return { kind: "deck_curve", mv: "1", decks, phrase: header[cell] };
     if (/sum|price/.test(head)) return { kind: "price", decks, phrase: header[cell] };
     if (head === "precons" || head === "decks") return { kind: "card_precons", card, phrase: card || header[cell] };
+    const typeName = {
+      creature: "creature",
+      planeswalker: "planeswalker",
+      instant: "instant",
+      sorcery: "sorcery",
+      enchantment: "enchantment",
+      artifact: "artifact",
+    }[norm(row[0] || "")];
+    if (typeName && cell > 0) {
+      if (head === "median") return { kind: "type_mix", name: typeName, stat: "median", phrase: row[0] };
+      if (head === "high") return { kind: "type_mix", name: typeName, stat: "max", phrase: row[0] };
+    }
+    const band = {
+      colorless: "0",
+      "mono color": "1",
+      pair: "2",
+      trio: "3",
+      quad: "4",
+      wubrg: "5",
+    }[norm(row[0] || "")];
+    if (band && head === "groups" && cell > 0) return { kind: "color_width", name: band, phrase: row[0] };
     const rowMetric = /^land/.test(norm(row[0] || "")) ? "lands" : /^(ramp|draw|removal)$/.test(norm(row[0] || "")) ? norm(row[0]) : null;
     if (rowMetric) {
       if (head === "median") return { kind: "median", metric: rowMetric, phrase: header[cell] };
@@ -730,6 +751,15 @@ function structuralNoun(text, index, sentence, hints) {
   }
   if (/-card hands\b/i.test(after)) return { kind: "opening_hand", phrase: "card hands" };
   if (/opening draw is\s+$/i.test(before)) return { kind: "opening_hand", phrase: "opening draw" };
+  if (/constructed starting life total is\s+$/i.test(before)) {
+    return { kind: "life_total", name: "constructed", phrase: "starting life" };
+  }
+  if (/commander starting life total is\s+$/i.test(before)) {
+    return { kind: "life_total", name: "commander", phrase: "commander life" };
+  }
+  if (/commander combat damage total is\s+$/i.test(before)) {
+    return { kind: "combat_damage", name: "commander", phrase: "combat damage" };
+  }
   if (/fewer than\s+$/i.test(before) && /^\s+lands?\b/i.test(after)) {
     const bucket = hyperBucket(hints.body || text, sentence) || "constructed60";
     return { kind: "hyper_lands", bucket, lands: number, phrase: "lands" };
@@ -772,7 +802,9 @@ function structuralNoun(text, index, sentence, hints) {
   if (/median average mana value is\s+$/i.test(before)) return { kind: "average_mv", stat: "median", phrase: "average mana value" };
   if (/exactly\s+$/i.test(before)) return { kind: "hyper_hand", hand: number, phrase: "exactly" };
   if (/\bat\s+$/i.test(before) && text[index] !== "$") {
-    const namedDecks = clusterDeckNames(before, hints.decks || []);
+    const origin = text.lastIndexOf(sentence, index);
+    const clusterBefore = origin >= 0 ? text.slice(origin, index) : before;
+    const namedDecks = clusterDeckNames(clusterBefore, hints.decks || []);
     const metric = clusterMetric(sentence, index, hints);
     const kind = { lands: "deck_lands", ramp: "deck_ramp", draw: "deck_draw", removal: "deck_removal" }[metric];
     if (namedDecks.length && kind) return { kind, phrase: metric, decks: namedDecks, strict: true };
@@ -828,6 +860,29 @@ function endsWithDeckName(text, name) {
   return start === 0 || !/[A-Za-z0-9]/.test(text[start - 1]);
 }
 
+function peelListSeparator(rest, decks) {
+  const commaAnd = rest.match(/^(.*),\s*and$/i);
+  if (commaAnd) {
+    const left = commaAnd[1].replace(/\s+$/, "");
+    const hit = decks.find((deck) => endsWithDeckName(left, deck.name));
+    if (!hit) return null;
+    const beforeName = left.slice(0, left.length - hit.name.length).replace(/\s+$/, "");
+    // ", and" continues an oxford list. A comma-and after a finished clause does not.
+    if (!/,$/.test(beforeName)) return null;
+    return left;
+  }
+  const conj = rest.match(/^(.*)\band$/i);
+  if (conj) {
+    const left = conj[1].replace(/\s+$/, "");
+    return decks.some((deck) => endsWithDeckName(left, deck.name)) ? left : null;
+  }
+  if (/,$/.test(rest)) {
+    const left = rest.replace(/,$/, "").replace(/\s+$/, "");
+    return decks.some((deck) => endsWithDeckName(left, deck.name)) ? left : null;
+  }
+  return null;
+}
+
 function clusterDeckNames(before, decks) {
   if (!/\bat\s+$/i.test(before)) return [];
   let rest = before.replace(/\s*at\s+$/i, "").replace(/\s+$/, "");
@@ -838,19 +893,10 @@ function clusterDeckNames(before, decks) {
     if (!hit) break;
     names.unshift(hit.name);
     rest = rest.slice(0, rest.length - hit.name.length).replace(/\s+$/, "");
-    if (/,\s*and$/i.test(rest)) {
-      rest = rest.replace(/,\s*and$/i, "").replace(/\s+$/, "");
-      continue;
-    }
-    if (/\band$/i.test(rest)) {
-      rest = rest.replace(/\s*\band$/i, "").replace(/\s+$/, "");
-      continue;
-    }
-    if (/,$/.test(rest)) {
-      rest = rest.replace(/,$/, "").replace(/\s+$/, "");
-      continue;
-    }
-    break;
+    if (!rest) break;
+    const peeled = peelListSeparator(rest, ordered);
+    if (peeled == null) break;
+    rest = peeled;
   }
   return names;
 }
@@ -1212,6 +1258,11 @@ function guideMathDescriptor(rest) {
   }
   if (head === "curve" && second != null && third === "mana_value") return { kind: "curve_label", mv: second };
   if (head === "curve" && second != null && third) return { kind: "curve_bucket", mv: second, stat: third };
+  if (head === "starting_life") return { kind: "life_total", name: "constructed" };
+  if (head === "commander_life") return { kind: "life_total", name: "commander" };
+  if (head === "commander_damage") return { kind: "combat_damage", name: "commander" };
+  if (head === "types" && second && third) return { kind: "type_mix", name: second, stat: third };
+  if (head === "color_width" && second && third === "decks") return { kind: "color_width", name: second };
   if (head === "hyper" && rest.length >= 4) {
     const bucket = second;
     const lands = third;
@@ -1389,6 +1440,9 @@ export function descriptorsMatch(fact, noun) {
   }
   if (noun.monoRange && fact.kind === "color") {
     return ["white", "blue", "black", "red", "green", "each_mono"].includes(fact.name);
+  }
+  if (fact.kind === "life_total" || fact.kind === "combat_damage" || fact.kind === "type_mix" || fact.kind === "color_width") {
+    if (fact.kind !== noun.kind) return false;
   }
   if (fact.name && noun.name && !sameName(fact.name, noun.name)) return false;
   if (fact.layout && noun.layout && fact.layout !== noun.layout) return false;
@@ -1592,7 +1646,17 @@ function factCueNear(fact, context, index, hints = {}) {
   if (fact.kind === "card_precons") return Boolean(fact.card) && wordNear(context, index, fact.card);
   if (fact.kind === "precons") cues.push("precon", "lists");
   if (fact.kind === "price") cues.push("price", "sum");
-  if (fact.kind === "game_changer_list" || fact.kind === "game_changers_found") cues.push("game changer");
+  if (fact.kind === "game_changer_list" || fact.kind === "game_changers_found" || fact.kind === "precons_with_game_changer") {
+    cues.push("game changer");
+  }
+  if (fact.kind === "life_total" && fact.name === "constructed") cues.push("starting life");
+  if (fact.kind === "life_total" && fact.name === "commander") cues.push("commander starting");
+  if (fact.kind === "combat_damage") cues.push("combat damage");
+  if (fact.kind === "type_mix" && fact.name) cues.push(fact.name);
+  if (fact.kind === "color_width" && fact.name) {
+    const label = { 0: "colorless", 1: "mono", 2: "pair", 3: "trio", 4: "quad", 5: "wubrg" }[fact.name];
+    if (label) cues.push(label);
+  }
   return cues.filter((cue) => cue && String(cue).length >= 3).some((cue) => wordNear(context, index, cue));
 }
 
