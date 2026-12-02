@@ -9,6 +9,21 @@ import { fileURLToPath } from "node:url";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const GUIDE_MATH_PATH = path.join(HERE, "..", "src", "data", "guide_math.json");
 export const PRECON_FACTS_PATH = path.join(HERE, "..", "src", "data", "precon_facts.json");
+export const TYPE_LINES_PATH = path.join(HERE, "..", "src", "data", "census_type_lines.json");
+export const OFFICIAL_DECKS_PATH = path.join(HERE, "..", "..", "api", "app", "data", "official_decks.json");
+export const RULES_PATH = path.join(HERE, "..", "content", "rules", "MagicCompRules-20261106.txt");
+export const BRACKET_PATH = path.join(HERE, "..", "content", "rules", "commander-bracket-limits.txt");
+export const BRACKET_SOURCE = "https://magic.wizards.com/en/formats/commander";
+export const BRACKET_QUOTE = [
+  "Bracket 1 and 2 decks exclude Game Changers.",
+  "Bracket 3 allows for up to three Game Changers.",
+  "Brackets 4 and 5 allow for unlimited Game Changers.",
+].join(" ");
+const CAP_WORDS = { three: 3 };
+
+const TOKEN_LAYOUTS = new Set(["token", "double_faced_token", "emblem", "art_series"]);
+const TYPE_ORDER = ["Land", "Creature", "Planeswalker", "Battle", "Instant", "Sorcery", "Enchantment", "Artifact"];
+const TYPE_KEYS = ["land", "creature", "planeswalker", "instant", "sorcery", "enchantment", "artifact"];
 
 const OPENING_HAND = 7;
 const COMMANDER_CARDS = 99;
@@ -100,6 +115,101 @@ export function averageManaValue(curve) {
   return curve.reduce((sum, count, manaValue) => sum + manaValue * count, 0) / cards;
 }
 
+function ruleLine(line, ruleId) {
+  return line.startsWith(ruleId) && (line.length === ruleId.length || !/[A-Za-z0-9]/.test(line[ruleId.length]));
+}
+
+export function citedRuleNumber(text, ruleId, quote) {
+  const lines = String(text).split(/\n/);
+  const start = lines.findIndex((line) => ruleLine(line, ruleId));
+  if (start < 0) throw new Error(`missing rule ${ruleId}`);
+  const chunk = [lines[start]];
+  for (let i = start + 1; i < lines.length; i += 1) {
+    if (lines[i].length >= 4 && /^\d{3}/.test(lines[i]) && !/[A-Za-z0-9]/.test(lines[i][3])) break;
+    chunk.push(lines[i]);
+  }
+  const body = chunk.join("\n");
+  if (!body.includes(quote)) throw new Error(`${ruleId} lost ${quote}`);
+  const digits = quote.split(/\s+/).filter((part) => /^\d+$/.test(part)).map(Number);
+  if (digits.length !== 1) throw new Error(`${quote} does not state one integer`);
+  return digits[0];
+}
+
+function tokenType(typeLine) {
+  return String(typeLine).split("//").some((face) => face.replace(/[—–]/g, " ").split(/\s+/).includes("Token"));
+}
+
+function skipFrontCard(info) {
+  if (!info) return null;
+  const rows = Array.isArray(info) ? info : [info];
+  return rows.find((row) => row.layout !== "front_card") || null;
+}
+
+export function resolveType(name, cards) {
+  const info = skipFrontCard(cards[name]);
+  if (info) return info;
+  if (String(name).includes(" // ")) return skipFrontCard(cards[String(name).split(" // ")[0]]);
+  return null;
+}
+
+export function bracketPolicy(text) {
+  const body = String(text);
+  if (!body.includes(`source: ${BRACKET_SOURCE}`)) throw new Error("bracket limits source drifted");
+  if (!body.includes(BRACKET_QUOTE)) throw new Error("bracket limits quote drifted");
+  const cap = BRACKET_QUOTE.match(/up to (three|\d+) Game Changers/);
+  if (!cap) throw new Error("bracket cap drifted");
+  const capValue = /^\d+$/.test(cap[1]) ? Number(cap[1]) : CAP_WORDS[cap[1]];
+  if (capValue == null) throw new Error("bracket cap drifted");
+  const ids = {};
+  for (let number = 1; number <= 5; number += 1) {
+    if (!new RegExp(`\\b${number}\\b`).test(BRACKET_QUOTE)) throw new Error(`bracket ${number} left the quote`);
+    ids[String(number)] = number;
+  }
+  return { source: BRACKET_SOURCE, cap: capValue, ids };
+}
+
+function primaryType(typeLine) {
+  const face = String(typeLine || "").split("//")[0];
+  const words = face.split("—")[0].split("–")[0].split(/\s+/);
+  for (const label of TYPE_ORDER) if (words.includes(label)) return label.toLowerCase();
+  return "other";
+}
+
+function typeMix(facts, cards, decks) {
+  const byFile = new Map(decks.map((deck) => [deck.file_name, deck]));
+  const reprints = new Set();
+  for (const group of facts.summary.duplicate_reprints) {
+    for (const copy of group.copies) reprints.add(copy.id);
+  }
+  const official = JSON.parse(fs.readFileSync(OFFICIAL_DECKS_PATH, "utf8"));
+  const columns = Object.fromEntries(TYPE_KEYS.map((key) => [key, []]));
+  for (const product of official.decks) {
+    if (product.format !== "commander") continue;
+    const fact = byFile.get(product.file_name);
+    if (!fact || reprints.has(fact.id)) continue;
+    const counts = Object.fromEntries(TYPE_KEYS.map((key) => [key, 0]));
+    for (const card of product.mainboard || []) {
+      const info = resolveType(card.name, cards);
+      if (!info) continue;
+      if (TOKEN_LAYOUTS.has(info.layout) || tokenType(info.type_line)) continue;
+      const bucket = primaryType(info.type_line);
+      if (!(bucket in counts)) continue;
+      counts[bucket] += card.quantity || 0;
+    }
+    for (const key of TYPE_KEYS) columns[key].push(counts[key]);
+  }
+  return Object.fromEntries(TYPE_KEYS.map((key) => [key, stats(columns[key], 1)]));
+}
+
+function colorWidths(decks) {
+  const counts = Object.fromEntries(["0", "1", "2", "3", "4", "5"].map((width) => [width, 0]));
+  for (const deck of decks) {
+    const width = String((deck.color_identity || []).length);
+    counts[width] = (counts[width] || 0) + 1;
+  }
+  return Object.fromEntries(Object.entries(counts).map(([width, decksInBand]) => [width, { decks: decksInBand }]));
+}
+
 function uniqueDecks(facts) {
   const reprints = new Set();
   for (const group of facts.summary.duplicate_reprints) {
@@ -140,6 +250,8 @@ export function buildGuideMath(facts) {
   for (let lands = 33; lands <= 40; lands += 1) hyper.commander99[String(lands)] = landRow(COMMANDER_CARDS, lands);
   for (let lands = 22; lands <= 26; lands += 1) hyper.constructed60[String(lands)] = landRow(CONSTRUCTED_CARDS, lands);
   const exactHands = [2, 3, 4];
+  const policy = bracketPolicy(fs.readFileSync(BRACKET_PATH, "utf8"));
+  const rulesText = fs.readFileSync(RULES_PATH, "utf8");
   return {
     unique_lists: decks.length,
     opening_hand: OPENING_HAND,
@@ -158,6 +270,15 @@ export function buildGuideMath(facts) {
     average_example_lists: 2,
     average_example_smooth: 1,
     hyper,
+    starting_life: citedRuleNumber(rulesText, "103.4", "starting life total of 20"),
+    commander_life: citedRuleNumber(rulesText, "903.7", "life total to 40"),
+    commander_damage: citedRuleNumber(rulesText, "903.10a", "21 or more combat damage"),
+    life_loss: citedRuleNumber(rulesText, "104.3b", "life total is 0 or less"),
+    bracket_source: policy.source,
+    game_changer_cap: policy.cap,
+    bracket_ids: policy.ids,
+    types: typeMix(facts, JSON.parse(fs.readFileSync(TYPE_LINES_PATH, "utf8")).cards, decks),
+    color_width: colorWidths(decks),
   };
 }
 
@@ -378,5 +499,148 @@ export function claimsFor(slug, math) {
     claims.push(claim("one", "guide_math.lands_wrath_lists", "words", LANDFALL));
     return claims;
   }
+  if (slug === "how-to-play-magic-the-gathering") return playClaims(math);
+  if (slug === "what-is-commander-edh") return commanderIdentityClaims(math);
+  if (slug === "commander-brackets-explained") return bracketClaims(math);
   throw new Error(`no claims for ${slug}`);
+}
+
+const PLAY_LIFE = "The constructed starting life total is 20.";
+const PLAY_COMMANDER_LIFE = "The commander starting life total is 40.";
+const PLAY_DAMAGE = "The commander combat damage total is 21.";
+const PLAY_DECK = "Rule 903.5a is the 100-card deck.";
+const PLAY_HAND = "Rule 103.5 and rule 903.7 both draw 7-card hands.";
+const PLAY_LIBRARY = "The library under a single commander is a 99-card library.";
+const PLAY_BURN = "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76.";
+const PLAY_LOSS = "A player whose life total is 0 or less loses the game.";
+const IDENTITY_SENTENCE = "The most common color identity is RUW, on 13 decks (7.5%).";
+const JESKAI_PRICE = "Jeskai Striker's Scryfall sum is $53.62.";
+const CHANGER_LIST = "The dated list holds 53 Game Changer names.";
+const CHANGER_FOUND = "11 Game Changer names show up in the unique precons.";
+const CHANGER_ANY = "18 unique lists contain any Game Changer.";
+const CORE_FLOOR = "The core floor 154 is the list-only reading with no flagged card.";
+const UPGRADED_FLOOR = "The upgraded floor 17 is the next band.";
+const OPTIMIZED_FLOOR = "The optimized floor 3 is the smallest band.";
+const CREATIVE_PRICE = "Creative Energy's Scryfall sum is $58.93.";
+const GC_CAP = "Wizards' Commander format page allows up to 3 Game Changers.";
+const GC_BANDS = "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited.";
+
+const TYPE_LABELS = [
+  ["creature", "Creature"],
+  ["planeswalker", "Planeswalker"],
+  ["instant", "Instant"],
+  ["sorcery", "Sorcery"],
+  ["enchantment", "Enchantment"],
+  ["artifact", "Artifact"],
+];
+const COLOR_BANDS = [
+  ["0", "Colorless"],
+  ["1", "Mono-color"],
+  ["2", "Pair"],
+  ["3", "Trio"],
+  ["4", "Quad"],
+  ["5", "WUBRG"],
+];
+
+export function typeTableLines(math) {
+  const lines = ["| Type | Median | High |", "| Land | " + [math.counts.lands.median, math.counts.lands.max].map(numText).join(" | ") + " |"];
+  for (const [key, label] of TYPE_LABELS) {
+    const row = math.types[key];
+    lines.push(`| ${label} | ${numText(row.median)} | ${numText(row.max)} |`);
+  }
+  return lines;
+}
+
+export function colorBandLines(math) {
+  return [
+    "| Band | Groups |",
+    ...COLOR_BANDS.map(([width, label]) => `| ${label} | ${math.color_width[width].decks} |`),
+  ];
+}
+
+export function jobMedianLines(math) {
+  return [
+    "| Job | Median |",
+    `| Lands | ${numText(math.counts.lands.median)} |`,
+    `| Ramp | ${numText(math.counts.ramp.median)} |`,
+    `| Draw | ${numText(math.counts.draw.median)} |`,
+    `| Removal | ${numText(math.counts.removal.median)} |`,
+  ];
+}
+
+export function gameChangerLines(facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"))) {
+  return ["| Card | Precons |", ...facts.game_changers.map((row) => `| ${row.name} | ${row.precon_count} |`)];
+}
+
+function playClaims(math) {
+  const claims = [
+    claim("174", "guide_math.unique_lists", "int", LISTS),
+    claim("20", "guide_math.starting_life", "int", PLAY_LIFE),
+    claim("40", "guide_math.commander_life", "int", PLAY_COMMANDER_LIFE),
+    claim("21", "guide_math.commander_damage", "int", PLAY_DAMAGE),
+    claim("100", "guide_math.commander_deck_size", "int", PLAY_DECK),
+    claim("7", "guide_math.opening_hand", "int", PLAY_HAND),
+    claim("99", "guide_math.commander_cards", "int", PLAY_LIBRARY),
+    claim("60", "guide_math.constructed_cards", "int", PLAY_BURN),
+    claim("$24.76", "decks.mtgjson-MonoRedBurn_Q06.price_usd", "usd", PLAY_BURN),
+    claim("0", "guide_math.life_loss", "int", PLAY_LOSS),
+    claim(numText(math.counts.lands.median), "guide_math.counts.lands.median", "num", typeTableLines(math)[1]),
+    claim(numText(math.counts.lands.max), "guide_math.counts.lands.max", "num", typeTableLines(math)[1]),
+  ];
+  for (const [key] of TYPE_LABELS) {
+    const line = typeTableLines(math).find((row) => row.startsWith(`| ${TYPE_LABELS.find((item) => item[0] === key)[1]} |`));
+    claims.push(claim(numText(math.types[key].median), `guide_math.types.${key}.median`, "num", line));
+    claims.push(claim(numText(math.types[key].max), `guide_math.types.${key}.max`, "num", line));
+  }
+  return claims;
+}
+
+function commanderIdentityClaims(math) {
+  const facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"));
+  const top = facts.summary.color_identity[0];
+  const claims = [
+    claim("174", "guide_math.unique_lists", "int", LISTS),
+    claim("40", "guide_math.commander_life", "int", PLAY_COMMANDER_LIFE),
+    claim("21", "guide_math.commander_damage", "int", PLAY_DAMAGE),
+    claim("100", "guide_math.commander_deck_size", "int", PLAY_DECK),
+    claim(String(top.decks), "summary.color_identity.0.decks", "int", IDENTITY_SENTENCE),
+    claim(pctText(top.pct), "summary.color_identity.0.pct", "pct", IDENTITY_SENTENCE),
+    claim("$53.62", "decks.mtgjson-JeskaiStriker_TDC.price_usd", "usd", JESKAI_PRICE),
+  ];
+  for (const metric of ["lands", "ramp", "draw", "removal"]) {
+    const label = metric === "lands" ? "Lands" : metric[0].toUpperCase() + metric.slice(1);
+    const line = `| ${label} | ${numText(math.counts[metric].median)} |`;
+    claims.push(claim(numText(math.counts[metric].median), `guide_math.counts.${metric}.median`, "num", line));
+  }
+  for (const [width, label] of COLOR_BANDS) {
+    const line = `| ${label} | ${math.color_width[width].decks} |`;
+    claims.push(claim(String(math.color_width[width].decks), `guide_math.color_width.${width}.decks`, "int", line));
+  }
+  return claims;
+}
+
+function bracketClaims(math) {
+  const facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"));
+  const claims = [
+    claim("174", "guide_math.unique_lists", "int", LISTS),
+    claim("3", "guide_math.game_changer_cap", "int", GC_CAP),
+    claim("1", "guide_math.bracket_ids.1", "int", GC_BANDS),
+    claim("2", "guide_math.bracket_ids.2", "int", GC_BANDS),
+    claim("3", "guide_math.bracket_ids.3", "int", GC_BANDS),
+    claim("4", "guide_math.bracket_ids.4", "int", GC_BANDS),
+    claim("5", "guide_math.bracket_ids.5", "int", GC_BANDS),
+    claim("53", "summary.game_changer_list_size", "int", CHANGER_LIST),
+    claim("11", "summary.game_changers_found_in_precons", "int", CHANGER_FOUND),
+    claim("18", "summary.precons_with_a_game_changer", "int", CHANGER_ANY),
+    claim("154", "summary.bracket_floors.2", "int", CORE_FLOOR),
+    claim("17", "summary.bracket_floors.3", "int", UPGRADED_FLOOR),
+    claim("3", "summary.bracket_floors.4", "int", OPTIMIZED_FLOOR),
+    claim("$58.93", "decks.mtgjson-CreativeEnergy_M3C.price_usd", "usd", CREATIVE_PRICE),
+  ];
+  facts.game_changers.forEach((row, index) => {
+    const line = `| ${row.name} | ${row.precon_count} |`;
+    claims.push(claim(String(row.precon_count), `game_changers.${index}.precon_count`, "int", line));
+  });
+  void math;
+  return claims;
 }

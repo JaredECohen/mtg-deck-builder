@@ -11,13 +11,29 @@ from __future__ import annotations
 
 import json
 import math
+import re
 from pathlib import Path
 
 from app.scripts.precon_stats import distribution
 
 REPO = Path(__file__).resolve().parents[3]
 FACTS_PATH = REPO / "web" / "src" / "data" / "precon_facts.json"
+TYPES_PATH = REPO / "web" / "src" / "data" / "census_type_lines.json"
+DECKS_PATH = REPO / "api" / "app" / "data" / "official_decks.json"
 OUT_PATH = REPO / "web" / "src" / "data" / "guide_math.json"
+RULES_PATH = REPO / "web" / "content" / "rules" / "MagicCompRules-20261106.txt"
+BRACKET_PATH = REPO / "web" / "content" / "rules" / "commander-bracket-limits.txt"
+BRACKET_SOURCE = "https://magic.wizards.com/en/formats/commander"
+BRACKET_QUOTE = (
+    "Bracket 1 and 2 decks exclude Game Changers. "
+    "Bracket 3 allows for up to three Game Changers. "
+    "Brackets 4 and 5 allow for unlimited Game Changers."
+)
+_CAP_WORDS = {"three": 3}
+
+TOKEN_LAYOUTS = {"token", "double_faced_token", "emblem", "art_series"}
+TYPE_ORDER = ("Land", "Creature", "Planeswalker", "Battle", "Instant", "Sorcery", "Enchantment", "Artifact")
+TYPE_KEYS = ("land", "creature", "planeswalker", "instant", "sorcery", "enchantment", "artifact")
 
 OPENING_HAND = 7
 COMMANDER_CARDS = 99
@@ -72,6 +88,134 @@ BOTTOM_FROM = 5
 def _stats(pairs: list[tuple[str, int | float]], *, ndigits: int, rounding: str = "half_even") -> dict:
     full = distribution(pairs, ndigits=ndigits, rounding=rounding)
     return {key: full[key] for key in ("min", "p25", "median", "p75", "max", "mean")}
+
+
+def _rule_line(line: str, rule_id: str) -> bool:
+    if not line.startswith(rule_id):
+        return False
+    return len(line) == len(rule_id) or not line[len(rule_id)].isalnum()
+
+
+def rule_body(text: str, rule_id: str) -> str:
+    """The pinned Comprehensive Rules paragraph for ``rule_id``."""
+    lines = text.splitlines()
+    start = next((i for i, line in enumerate(lines) if _rule_line(line, rule_id)), -1)
+    if start < 0:
+        raise KeyError(rule_id)
+    chunk = [lines[start]]
+    for line in lines[start + 1 :]:
+        if len(line) >= 4 and line[:3].isdigit() and not line[3].isalnum():
+            break
+        chunk.append(line)
+    return "\n".join(chunk)
+
+
+def cited_rule_number(text: str, rule_id: str, quote: str) -> int:
+    """The integer a dated rules paragraph states, or raise if the quote drifted."""
+    body = rule_body(text, rule_id)
+    if quote not in body:
+        raise ValueError(f"{rule_id} no longer contains {quote!r}")
+    digits = [int(part) for part in quote.split() if part.isdigit()]
+    if len(digits) != 1:
+        raise ValueError(f"{quote!r} does not state one integer")
+    return digits[0]
+
+
+def _is_token_type(type_line: str) -> bool:
+    for face in type_line.split("//"):
+        words = face.replace("—", " ").replace("–", " ").split()
+        if "Token" in words:
+            return True
+    return False
+
+
+def _skip_front_card(info: dict | list | None) -> dict | None:
+    """A front_card row is the memorabilia face, not the sleeveable card."""
+    if info is None:
+        return None
+    rows = info if isinstance(info, list) else [info]
+    for row in rows:
+        if str(row.get("layout") or "") != "front_card":
+            return row
+    return None
+
+
+def resolve_type_line(name: str, cards: dict) -> dict | None:
+    info = _skip_front_card(cards.get(name))
+    if info is None and " // " in name:
+        info = _skip_front_card(cards.get(name.split(" // ", 1)[0]))
+    return info
+
+
+def bracket_policy(text: str) -> dict:
+    """Per-bracket Game Changer limits copied from the pinned Wizards page."""
+    if f"source: {BRACKET_SOURCE}" not in text:
+        raise ValueError("bracket limits source drifted")
+    if BRACKET_QUOTE not in text:
+        raise ValueError("bracket limits quote drifted")
+    cap = re.search(r"up to (three|\d+) Game Changers", BRACKET_QUOTE)
+    if cap is None:
+        raise ValueError("bracket cap drifted")
+    token = cap.group(1)
+    cap_value = int(token) if token.isdigit() else _CAP_WORDS[token]
+    ids = {str(number): number for number in range(1, 6)}
+    for number in ids:
+        if not re.search(rf"\b{number}\b", BRACKET_QUOTE):
+            raise ValueError(f"bracket {number} left the quote")
+    return {"source": BRACKET_SOURCE, "cap": cap_value, "ids": ids}
+
+
+def primary_type(type_line: str) -> str:
+    """One bucket for the front face. Land wins, then creature, then the other card types."""
+    face = (type_line or "").split("//", 1)[0]
+    words = face.split("—", 1)[0].split("–", 1)[0].split()
+    for label in TYPE_ORDER:
+        if label in words:
+            return label.lower()
+    return "other"
+
+
+def type_mix(facts: dict, cards: dict, decks: list[dict]) -> dict:
+    """Median copies of each front-face type on the unique Commander mainboards."""
+    by_file = {deck["file_name"]: deck for deck in decks}
+    reprints = {copy["id"] for group in facts["summary"]["duplicate_reprints"] for copy in group["copies"]}
+    columns = {key: [] for key in TYPE_KEYS}
+    for product in decks_from(decks_path()):
+        fact = by_file.get(product["file_name"])
+        if fact is None or fact["id"] in reprints or fact.get("format") != "commander":
+            continue
+        counts = {key: 0 for key in TYPE_KEYS}
+        for card in product.get("mainboard") or []:
+            info = resolve_type_line(str(card.get("name") or ""), cards)
+            if info is None:
+                continue
+            if info.get("layout") in TOKEN_LAYOUTS or _is_token_type(str(info.get("type_line") or "")):
+                continue
+            bucket = primary_type(str(info.get("type_line") or ""))
+            if bucket not in counts:
+                continue
+            counts[bucket] += int(card.get("quantity") or 0)
+        for key in TYPE_KEYS:
+            columns[key].append((fact["id"], counts[key]))
+    return {key: _stats(columns[key], ndigits=CURVE_DIGITS) for key in TYPE_KEYS}
+
+
+def decks_path() -> Path:
+    return DECKS_PATH
+
+
+def decks_from(path: Path) -> list[dict]:
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    return [deck for deck in payload["decks"] if deck.get("format") == "commander"]
+
+
+def color_widths(decks: list[dict]) -> dict:
+    """How many colors the commander's identity contains, colorless included as 0."""
+    counts = {str(width): 0 for width in range(6)}
+    for deck in decks:
+        width = len(deck.get("color_identity") or [])
+        counts[str(width)] = counts.get(str(width), 0) + 1
+    return {width: {"decks": count} for width, count in counts.items()}
 
 
 def unique_commander_decks(facts: dict) -> list[dict]:
@@ -129,6 +273,9 @@ def build_guide_math(facts: dict) -> dict:
         [(deck["id"], average_mana_value(deck["mana_curve"])) for deck in decks],
         ndigits=AVERAGE_DIGITS,
     )
+    rules = RULES_PATH.read_text(encoding="utf-8")
+    policy = bracket_policy(BRACKET_PATH.read_text(encoding="utf-8"))
+    type_cards = json.loads(TYPES_PATH.read_text(encoding="utf-8"))["cards"]
     return {
         "unique_lists": len(decks),
         "opening_hand": OPENING_HAND,
@@ -150,6 +297,15 @@ def build_guide_math(facts: dict) -> dict:
             "commander99": {str(lands): _land_row(COMMANDER_CARDS, lands) for lands in COMMANDER_LANDS},
             "constructed60": {str(lands): _land_row(CONSTRUCTED_CARDS, lands) for lands in CONSTRUCTED_LANDS},
         },
+        "starting_life": cited_rule_number(rules, "103.4", "starting life total of 20"),
+        "commander_life": cited_rule_number(rules, "903.7", "life total to 40"),
+        "commander_damage": cited_rule_number(rules, "903.10a", "21 or more combat damage"),
+        "life_loss": cited_rule_number(rules, "104.3b", "life total is 0 or less"),
+        "bracket_source": policy["source"],
+        "game_changer_cap": policy["cap"],
+        "bracket_ids": policy["ids"],
+        "types": type_mix(facts, type_cards, decks),
+        "color_width": color_widths(decks),
     }
 
 

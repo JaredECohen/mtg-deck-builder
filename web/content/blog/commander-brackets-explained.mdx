@@ -1,132 +1,141 @@
 ---
-title: "Commander Brackets Explained: What Brackets 1 to 5 Mean"
-description: "Commander brackets explained: what each of the five official brackets means, how Game Changers and combos factor in, and how to use them before a game."
+title: "Commander Brackets Explained: What the Census Can Count"
+description: "The Scryfall Game Changer list dated 2026-11-01, how many unique precons contain each name, and the list-only floor counts from that census."
 date: 2026-10-19
+updated: 2026-12-02
+author: Deck Lab Editorial
+reviewed: true
 category: formats
 keywords: ["commander brackets explained", "commander bracket system", "edh brackets", "commander game changers"]
-related: []
-draft: false
+related: ["what-is-commander-edh", "commander-precon-game-changers", "precon-lands-ramp-draw"]
 ---
 
-The Commander brackets are an official Magic: The Gathering (MTG) system from Wizards of the Coast, introduced in 2025, that sorts Commander decks into five power levels: 1 Exhibition, 2 Core, 3 Upgraded, 4 Optimized and 5 cEDH. Each bracket describes what kind of game a deck is built for and which especially strong cards and strategies it includes. Their purpose is to help players find opponents with similar expectations before a game starts.
+## Short answer
 
-If you are new to the format itself, start with what is Commander (EDH). This guide assumes you know the basic rules.
+A Commander bracket is a way Magic: The Gathering (MTG) players describe the game they want before they sit down. This page does not restate an announcement from memory, and it does not invent intent labels the rules snapshot does not contain. The names below are the cards Scryfall marks as Game Changers on the oracle bulk dated 2026-11-01. The dated list holds 53 Game Changer names. 11 Game Changer names show up in the unique precons. 18 unique lists contain any Game Changer. These medians use 174 unique lists. Wizards' Commander format page allows up to 3 Game Changers. Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited. That page is https://magic.wizards.com/en/formats/commander.
 
-## Why Commander needed brackets
+The list-only floor this app computes can read the core floor, the upgraded floor, or the optimized floor. The [method page](/method) is where those inputs are defined. Exhibition and competitive tables are about intent, so a list cannot show them. The counts below are how many unique products landed on each floor the census can see. They are not a claim that the floor is the conversation you should skip.
 
-Commander has no single power level. One player at the table might bring an untouched preconstructed deck, while another brings a list tuned to win as early as possible. Before brackets, players described their decks with a vague "it's about a 7 out of 10", and everyone's 7 meant something different.
+<InArticleAd />
 
-The bracket system replaces that guesswork with shared terms. It combines two things:
+## The dated name list
 
-1. **Intent.** What kind of game is the deck trying to have? A themed, laid-back game or a competitive one?
-2. **Concrete signals.** Does the deck contain cards and patterns that reliably push games toward high power, such as Game Changers, mass land denial, chains of extra turns or two-card infinite combos?
+Every row is an oracle name from that bulk. The Precons column is how many unique Commander lists in the MTGJSON snapshot contain that name. An empty count means the name is on the Scryfall list and in none of those products. Anthology reprints are not a second copy of the same cards. A double-faced name is the full oracle name, including the back face, because that is the name the bulk stored.
 
-Neither part works alone. A deck with no flagged cards can still be built to crush a casual table, and a deck with one powerful card can still be relaxed. That is why brackets are best understood as a starting point for a conversation.
+| Card | Precons |
+| --- | --- |
+| Farewell | 4 |
+| Seedborn Muse | 4 |
+| Jeska's Will | 2 |
+| Notion Thief | 2 |
+| Aura Shards | 1 |
+| Crop Rotation | 1 |
+| Cyclonic Rift | 1 |
+| Fierce Guardianship | 1 |
+| Gamble | 1 |
+| Narset, Parter of Veils | 1 |
+| Teferi's Protection | 1 |
+| Ad Nauseam | 0 |
+| Ancient Tomb | 0 |
+| Biorhythm | 0 |
+| Bolas's Citadel | 0 |
+| Braids, Cabal Minion | 0 |
+| Chrome Mox | 0 |
+| Coalition Victory | 0 |
+| Consecrated Sphinx | 0 |
+| Demonic Tutor | 0 |
+| Drannith Magistrate | 0 |
+| Enlightened Tutor | 0 |
+| Field of the Dead | 0 |
+| Force of Will | 0 |
+| Gaea's Cradle | 0 |
+| Gifts Ungiven | 0 |
+| Glacial Chasm | 0 |
+| Grand Arbiter Augustin IV | 0 |
+| Grim Monolith | 0 |
+| Humility | 0 |
+| Imperial Seal | 0 |
+| Intuition | 0 |
+| Lion's Eye Diamond | 0 |
+| Mana Vault | 0 |
+| Mishra's Workshop | 0 |
+| Mox Diamond | 0 |
+| Mystical Tutor | 0 |
+| Natural Order | 0 |
+| Necropotence | 0 |
+| Opposition Agent | 0 |
+| Orcish Bowmasters | 0 |
+| Panoptic Mirror | 0 |
+| Rhystic Study | 0 |
+| Serra's Sanctum | 0 |
+| Smothering Tithe | 0 |
+| Survival of the Fittest | 0 |
+| Tergrid, God of Fright // Tergrid's Lantern | 0 |
+| Thassa's Oracle | 0 |
+| The One Ring | 0 |
+| The Tabernacle at Pendrell Vale | 0 |
+| Underworld Breach | 0 |
+| Vampiric Tutor | 0 |
+| Worldly Tutor | 0 |
 
+Read an empty count as a real result. The download did not drop those names. The products in this census did not sleeve them. The names with a positive count are the whole overlap. There is no hidden extra name. The [Game Changer precon guide](/blog/commander-precon-game-changers) opens the lists that contain the names with a price beside them. This page is the full list, including the names the products skipped, and it does not repeat that price table.
 
-## The signals: what moves a deck between brackets
+A flagged card is still legal in Commander on this snapshot. The column is not a banned column. If a later bulk adds or drops a name, this table is wrong until the facts file is rebuilt. That is the point of dating it.
 
-Before going bracket by bracket, it helps to understand the four signals the system uses.
+## Precons that contain a flagged card
 
-### Game Changers
+Most unique lists contain none of these names. The "any" count above is the lists that contain at least a single flagged card, not the sum of the Precons column. A list with several flagged cards is still a single list in that count. Adding the column would count a list again for every flagged name it holds, which is a different question. The column answers "how many products include this card." The "any" sentence answers "how many products include a card from the list."
 
-**Game Changers** are a named list of individual cards that Wizards considers strong enough to shift a game on their own, whether by generating huge advantage, finding exactly the right card, or shutting other players out. Examples from the list include:
+Farewell and Seedborn Muse are the names the products repeated. The rest of the overlap is thinner: a couple of names in a pair of lists, and several names in a single list. That shape matters if you are trying to learn the list from precons. A precon teaches you the names it actually printed. It does not teach you the long tail of empty counts. Those names show up when someone builds past the product, which is a different deck than the product in the box.
 
-- Rhystic Study
-- Cyclonic Rift
-- Demonic Tutor
-- Smothering Tithe
-- The One Ring
+The [precon census](/blog/precon-lands-ramp-draw) is the land, ramp, draw, and removal picture of the same lists. A list can sit on the medians there and still contain a flagged card, or sit on the medians and contain none. The jobs and the flagged names are separate counts. Do not treat a high land count as evidence the list is "safe," and do not treat an empty flagged column as evidence the list is gentle. The column only knows the names in the table.
 
-The official list is longer and is updated over time, with cards added and removed as Wizards reviews the format, so check the current version on Wizards' site rather than relying on any copy you find elsewhere. Notably, the Game Changers list is separate from the Commander banned list: Game Changers are legal, they just indicate a higher bracket.
+<InArticleAd />
 
-### Mass land denial
+## The list-only floor
 
-**Mass land denial** means cards that destroy, lock down or otherwise deny lands to many players at once. Armageddon, which destroys all lands, is the classic example, and cards like Winter Orb or Blood Moon, which stop lands from untapping or from producing their normal colors, fall in the same category. These effects can leave a whole table unable to play for many turns, which is why they are kept out of the lower brackets.
+The core floor 154 is the list-only reading with no flagged card. The upgraded floor 17 is the next band. The optimized floor 3 is the smallest band. A floor moves when the census sees a flagged card, and it can move again when the mass-land-denial check, chained extra turns, or a listed combo matches. Those checks live in the method page. This page does not paraphrase them into a new rule. It reports how many unique lists the check placed on each floor.
 
-### Extra-turn chains
+The core floor is the large group. That does not mean those lists are identical, or that they are the right game for every table. It means the check did not see the signals it knows how to see. The upgraded floor is the smaller group. The optimized floor is a handful of named products, and the Game Changer precon guide names them. If your list is not among those products, the floor still applies, but you compute it from your own cards rather than from this table. The table only covers the products.
 
-Taking a single extra turn is a normal part of Magic. Taking extra turn after extra turn, often by recasting or copying the same effect, means the other players at the table don't get to play. The bracket system treats **chaining** extra turns as a high-power pattern.
+What the floor cannot do is read the table's intent. A themed pile with no flagged card and a competitive pile with no flagged card can share the core floor. The difference is the conversation, not a cell in this census. Use the floor as the part you can point at, then say what the deck is trying to do. [What Commander is](/blog/what-is-commander-edh) is the rules conversation. This page is the flagged-card conversation.
 
-### Two-card infinite combos
+## Creative Energy on the table
 
-A **two-card infinite combo** is a pair of cards that, together, produce an unbounded loop and usually win the game on the spot. Thassa's Oracle with Demonic Consultation is a well-known example, as is Exquisite Blood with Sanguine Bond. Because just two cards can end the game, often with little warning, the lower brackets avoid them and the middle bracket only allows ones that come together late in the game.
+<DeckBlock id="creative-energy" />
 
-## The five brackets, one by one
+Creative Energy's Scryfall sum is $58.93. Farewell is in that product, which is why the deck block is here: you can open a real list and see a flagged card sitting among the other spells, with a Scryfall sum that is not the price of Farewell alone. The sum is the snapshot total. Adding a different flagged card later, or cutting Farewell, makes a different receipt and can make a different floor. Do not keep calling that list the precon.
 
-### Bracket 1: Exhibition
+If the table you play at does not use this vocabulary, the census is still a list of names and counts. You can ignore the floor words and still use the column. If the table does use the vocabulary, start from the floor the list actually trips, not from the floor you wish the precon had.
 
-**Intent:** the theme comes first, and winning is secondary. Bracket 1 decks are built to show off an idea: a deck where every card features a particular character, a deck that only uses cards from one old set, or a joke deck built around a silly win condition.
+More reviewed format guides are listed in the [formats section](/blog/formats).
 
-**Typical deck:** heavily themed, often with cards that are deliberately weaker than the best options because they fit the concept.
+## Common mistakes
 
-**What's expected:** no Game Changers, no mass land denial, no extra-turn chains, no two-card infinite combos, and very few tutors (cards that search your library for a specific card). Expect slow, interactive games where everyone gets to show off their deck.
+- Treating an empty count as a missing download. The empty rows are names the bulk marked and the products did not include.
+- Adding the Precons column and calling the total the number of lists that contain any flagged card. A list with several names would be counted again.
+- Calling every empty list the same game. The core floor is a check, not a promise about intent.
+- Copying a flagged card into a different precon and keeping the old sum. The sum on this page is the product that was priced.
+- Reading the floor as a ban list. The names are legal on this snapshot. The floor is a label the app computes from them.
 
-### Bracket 2: Core
+## FAQ
 
-**Intent:** a fair, casual game where every player has a real chance. This is roughly the level of a typical preconstructed Commander deck.
+### Does an empty count mean the products skipped the name?
 
-**Typical deck:** a coherent strategy with reasonable card quality, but without the most efficient or game-warping cards. Games tend to develop over several turns, and players expect to interact with each other's boards.
+Yes. The column is a presence column. An empty count means the unique products did not include the name. This page does not turn each row into a format-legality sentence.
 
-**What's expected:** the same restrictions as bracket 1: no Game Changers, no mass land denial, no extra-turn chains, no two-card infinite combos, and tutors kept sparse. The difference from bracket 1 is intent: a bracket 2 deck is trying to win a fair game, not just tell a story.
+### Does the floor see a commander in the command zone?
 
+The check looks at the commander and the mainboard. A flagged commander counts. A flagged card only in a sideboard would not be in this Commander census, because these products are not built as sideboard decks. Rule 903.5f says Commander games do not use sideboards. That citation is the rules file, not a bracket announcement.
 
-### Bracket 3: Upgraded
+### Why are exhibition and competitive missing from the counts?
 
-**Intent:** a stronger deck that has been tuned past a preconstructed level, but still aims for a game that isn't decided in the first few turns.
+Because the method page records that those labels depend on the table, and the list cannot show them. The census stops at the floors it can compute. Inventing the missing labels from memory would be a different article than the census supports.
 
-**Typical deck:** more synergy, better mana, stronger removal and card draw, and a clearer plan to close out the game.
+## How this was made
 
-**What's expected:** **up to three Game Changers.** Still no mass land denial and no chained extra turns. Two-card combos are only acceptable if they come together late in the game, not as an early win. Players at this bracket should expect stronger interaction and faster games than bracket 2.
+Game Changer names are the cards Scryfall marks as Game Changers on the oracle bulk dated 2026-11-01. The committed list is copied from that field, and the facts build fails if the file and the bulk disagree. The per-bracket Game Changer limits are the pinned sentences from Wizards' Commander format page, and the build fails if those sentences leave the file. Deck lists are the MTGJSON official snapshot. Prices are Scryfall. Fetched 2026-11-01. Precon counts are unique Commander lists, with anthology reprints kept once. The "any" count is lists whose flagged-card list is not empty. The floors are the list-only reading in the bracket module, totaled in the census summary. No model wrote a figure. Regenerating the facts changes the table, so the diff has to be read before the page is treated as settled.
 
-### Bracket 4: Optimized
+<FanContentNotice />
 
-**Intent:** high power. These decks use the strongest cards available to them and aim to win efficiently.
-
-**Typical deck:** a focused, streamlined list that can include any number of Game Changers, fast mana, plenty of tutors and powerful combos.
-
-**What's expected:** no restrictions beyond the format's banned list. Mass land denial, extra-turn chains and two-card infinite combos are all fair game. Everyone at a bracket 4 table should be prepared for explosive turns and early threats.
-
-### Bracket 5: cEDH
-
-**Intent:** competitive play. cEDH, short for competitive EDH, means building and playing to win at the highest level, often with tournament-style expectations.
-
-**Typical deck:** a bracket 4 card pool, played with a tournament mindset. Lists are tuned for speed and consistency, and players closely follow what other competitive decks are doing.
-
-**What's expected:** the card pool is the same as bracket 4. The difference is in mindset: the whole table agrees that the goal is to win as efficiently as possible, and nobody expects to hold back.
-
-## Brackets at a glance
-
-| Bracket | Name | Intent | Game Changers | Mass land denial | Extra-turn chains | Two-card combos |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Exhibition | Theme first | None | No | No | No |
-| 2 | Core | Fair, casual games | None | No | No | No |
-| 3 | Upgraded | Tuned, but not early wins | Up to 3 | No | No | Late game only |
-| 4 | Optimized | High power | Any number | Allowed | Allowed | Allowed |
-| 5 | cEDH | Competitive play | Any number | Allowed | Allowed | Allowed |
-
-## Brackets are a conversation tool, not a rulebook
-
-The most important thing to understand about brackets is what they aren't. They don't change the rules of the game, and they aren't a legality check. A deck that technically meets bracket 2 limits can still be built to steamroll a casual table, and a bracket 4 card in a relaxed deck doesn't make that deck a threat.
-
-Use brackets as the start of your pre-game conversation (often called the Rule 0 conversation), then fill in the details:
-
-- "My deck is a bracket 3 with two Game Changers."
-- "It has a late-game combo, but it usually wins through combat."
-- "It's a bracket 2 deck, but it plays a lot of removal."
-
-This also explains why brackets 1 and 5 are hard to judge from a decklist alone. Bracket 1 depends on whether the deck is truly built around a theme, and bracket 5 depends on the table's competitive intent, not on cards a bracket 4 deck couldn't also play. The cards in a deck can tell you a lot about brackets 2 through 4, but intent is something only the players can describe.
-
-When in doubt, aim for a deck that sits comfortably in the middle of a bracket, and be honest if it is pushing against the top.
-
-## How Deck Lab uses brackets
-
-Deck Lab reads the bracket signals in any Commander list it builds. It flags Game Changers, mass land denial, extra-turn cards, tutors and known two-card combos, then estimates the deck's bracket. Because brackets 1 and 5 depend on intent, the estimate is a floor between 2 and 4, with notes explaining what moved it there.
-
-You can also ask the [builder](/) to aim for a target bracket. At brackets 1 through 3 it won't add mass land denial or extra-turn cards on its own. At brackets 1 and 2 it also leaves out Game Changers and breaks up two-card combos. At bracket 3 it allows up to three Game Changers, and only ones you specifically ask for. For the rest of the deck-building process, see how to build your first Commander deck.
-
-Know your bracket, say it out loud before the game, and adjust when the table tells you a deck feels stronger or weaker than its label.
-
-<DeckLabCTA format="commander" brief="A bracket 3 deck with a clear plan and no more than three Game Changers" />
-
-More reviewed deck guides are listed with the [deck archetype guides](/blog/deck-archetypes).
+<DeckLabCTA format="commander" brief="A Commander deck with no Game Changer cards" />

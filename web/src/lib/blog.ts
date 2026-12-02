@@ -36,7 +36,7 @@ export const CATEGORIES = {
   formats: {
     label: "Formats Explained",
     description:
-      "Standard, Commander, Modern, Pioneer, Pauper and Limited: what each format is, which cards it allows, and who it suits.",
+      "Commander rules and brackets, and the Pioneer Challenger decks: what the reviewed format guides actually cover.",
   },
   "deck-archetypes": {
     label: "Deck Archetypes & Styles",

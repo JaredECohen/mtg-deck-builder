@@ -14,18 +14,17 @@ const nextConfig = require("../../next.config.js") as {
 
 test("thin format and strategy hubs 301 to /blog and leave the nav and sitemap", async () => {
   assert.deepEqual(thinHubRedirects, [
-    { source: "/blog/formats", destination: "/blog", statusCode: 301 },
     { source: "/blog/strategy", destination: "/blog", statusCode: 301 },
   ]);
   assert.deepEqual(await nextConfig.redirects(), thinHubRedirects);
 
   const paths = indexableStaticPaths();
   const nav = categoryNavIds();
-  assert.equal(isIndexableHub("formats"), false);
+  assert.equal(isIndexableHub("formats"), true);
   assert.equal(isIndexableHub("strategy"), false);
   assert.equal(isIndexableHub("deck-archetypes"), true);
   assert.equal(isIndexableHub("sets"), true);
-  assert.deepEqual(nav, ["deck-archetypes", "sets"]);
+  assert.deepEqual(nav, ["formats", "deck-archetypes", "sets"]);
   for (const rule of thinHubRedirects) {
     assert.equal(paths.includes(rule.source), false);
     assert.equal(nav.some((id) => rule.source === `/blog/${id}`), false);

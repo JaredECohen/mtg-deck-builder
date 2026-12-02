@@ -1,0 +1,146 @@
+[
+  {
+    "text": "174",
+    "path": "guide_math.unique_lists",
+    "as": "int",
+    "context": "These medians use 174 unique lists."
+  },
+  {
+    "text": "20",
+    "path": "guide_math.starting_life",
+    "as": "int",
+    "context": "The constructed starting life total is 20."
+  },
+  {
+    "text": "40",
+    "path": "guide_math.commander_life",
+    "as": "int",
+    "context": "The commander starting life total is 40."
+  },
+  {
+    "text": "21",
+    "path": "guide_math.commander_damage",
+    "as": "int",
+    "context": "The commander combat damage total is 21."
+  },
+  {
+    "text": "100",
+    "path": "guide_math.commander_deck_size",
+    "as": "int",
+    "context": "Rule 903.5a is the 100-card deck."
+  },
+  {
+    "text": "7",
+    "path": "guide_math.opening_hand",
+    "as": "int",
+    "context": "Rule 103.5 and rule 903.7 both draw 7-card hands."
+  },
+  {
+    "text": "99",
+    "path": "guide_math.commander_cards",
+    "as": "int",
+    "context": "The library under a single commander is a 99-card library."
+  },
+  {
+    "text": "60",
+    "path": "guide_math.constructed_cards",
+    "as": "int",
+    "context": "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76."
+  },
+  {
+    "text": "$24.76",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.price_usd",
+    "as": "usd",
+    "context": "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76."
+  },
+  {
+    "text": "0",
+    "path": "guide_math.life_loss",
+    "as": "int",
+    "context": "A player whose life total is 0 or less loses the game."
+  },
+  {
+    "text": "38",
+    "path": "guide_math.counts.lands.median",
+    "as": "num",
+    "context": "| Land | 38 | 44 |"
+  },
+  {
+    "text": "44",
+    "path": "guide_math.counts.lands.max",
+    "as": "num",
+    "context": "| Land | 38 | 44 |"
+  },
+  {
+    "text": "28",
+    "path": "guide_math.types.creature.median",
+    "as": "num",
+    "context": "| Creature | 28 | 44 |"
+  },
+  {
+    "text": "44",
+    "path": "guide_math.types.creature.max",
+    "as": "num",
+    "context": "| Creature | 28 | 44 |"
+  },
+  {
+    "text": "0",
+    "path": "guide_math.types.planeswalker.median",
+    "as": "num",
+    "context": "| Planeswalker | 0 | 17 |"
+  },
+  {
+    "text": "17",
+    "path": "guide_math.types.planeswalker.max",
+    "as": "num",
+    "context": "| Planeswalker | 0 | 17 |"
+  },
+  {
+    "text": "6",
+    "path": "guide_math.types.instant.median",
+    "as": "num",
+    "context": "| Instant | 6 | 25 |"
+  },
+  {
+    "text": "25",
+    "path": "guide_math.types.instant.max",
+    "as": "num",
+    "context": "| Instant | 6 | 25 |"
+  },
+  {
+    "text": "8",
+    "path": "guide_math.types.sorcery.median",
+    "as": "num",
+    "context": "| Sorcery | 8 | 23 |"
+  },
+  {
+    "text": "23",
+    "path": "guide_math.types.sorcery.max",
+    "as": "num",
+    "context": "| Sorcery | 8 | 23 |"
+  },
+  {
+    "text": "5",
+    "path": "guide_math.types.enchantment.median",
+    "as": "num",
+    "context": "| Enchantment | 5 | 26 |"
+  },
+  {
+    "text": "26",
+    "path": "guide_math.types.enchantment.max",
+    "as": "num",
+    "context": "| Enchantment | 5 | 26 |"
+  },
+  {
+    "text": "9",
+    "path": "guide_math.types.artifact.median",
+    "as": "num",
+    "context": "| Artifact | 9 | 30 |"
+  },
+  {
+    "text": "30",
+    "path": "guide_math.types.artifact.max",
+    "as": "num",
+    "context": "| Artifact | 9 | 30 |"
+  }
+]

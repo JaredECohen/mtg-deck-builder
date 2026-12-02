@@ -1,0 +1,404 @@
+[
+  {
+    "text": "174",
+    "path": "guide_math.unique_lists",
+    "as": "int",
+    "context": "These medians use 174 unique lists."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.game_changer_cap",
+    "as": "int",
+    "context": "Wizards' Commander format page allows up to 3 Game Changers."
+  },
+  {
+    "text": "1",
+    "path": "guide_math.bracket_ids.1",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "2",
+    "path": "guide_math.bracket_ids.2",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "3",
+    "path": "guide_math.bracket_ids.3",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "4",
+    "path": "guide_math.bracket_ids.4",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "5",
+    "path": "guide_math.bracket_ids.5",
+    "as": "int",
+    "context": "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited."
+  },
+  {
+    "text": "53",
+    "path": "summary.game_changer_list_size",
+    "as": "int",
+    "context": "The dated list holds 53 Game Changer names."
+  },
+  {
+    "text": "11",
+    "path": "summary.game_changers_found_in_precons",
+    "as": "int",
+    "context": "11 Game Changer names show up in the unique precons."
+  },
+  {
+    "text": "18",
+    "path": "summary.precons_with_a_game_changer",
+    "as": "int",
+    "context": "18 unique lists contain any Game Changer."
+  },
+  {
+    "text": "154",
+    "path": "summary.bracket_floors.2",
+    "as": "int",
+    "context": "The core floor 154 is the list-only reading with no flagged card."
+  },
+  {
+    "text": "17",
+    "path": "summary.bracket_floors.3",
+    "as": "int",
+    "context": "The upgraded floor 17 is the next band."
+  },
+  {
+    "text": "3",
+    "path": "summary.bracket_floors.4",
+    "as": "int",
+    "context": "The optimized floor 3 is the smallest band."
+  },
+  {
+    "text": "$58.93",
+    "path": "decks.mtgjson-CreativeEnergy_M3C.price_usd",
+    "as": "usd",
+    "context": "Creative Energy's Scryfall sum is $58.93."
+  },
+  {
+    "text": "4",
+    "path": "game_changers.0.precon_count",
+    "as": "int",
+    "context": "| Farewell | 4 |"
+  },
+  {
+    "text": "4",
+    "path": "game_changers.1.precon_count",
+    "as": "int",
+    "context": "| Seedborn Muse | 4 |"
+  },
+  {
+    "text": "2",
+    "path": "game_changers.2.precon_count",
+    "as": "int",
+    "context": "| Jeska's Will | 2 |"
+  },
+  {
+    "text": "2",
+    "path": "game_changers.3.precon_count",
+    "as": "int",
+    "context": "| Notion Thief | 2 |"
+  },
+  {
+    "text": "1",
+    "path": "game_changers.4.precon_count",
+    "as": "int",
+    "context": "| Aura Shards | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "game_changers.5.precon_count",
+    "as": "int",
+    "context": "| Crop Rotation | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "game_changers.6.precon_count",
+    "as": "int",
+    "context": "| Cyclonic Rift | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "game_changers.7.precon_count",
+    "as": "int",
+    "context": "| Fierce Guardianship | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "game_changers.8.precon_count",
+    "as": "int",
+    "context": "| Gamble | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "game_changers.9.precon_count",
+    "as": "int",
+    "context": "| Narset, Parter of Veils | 1 |"
+  },
+  {
+    "text": "1",
+    "path": "game_changers.10.precon_count",
+    "as": "int",
+    "context": "| Teferi's Protection | 1 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.11.precon_count",
+    "as": "int",
+    "context": "| Ad Nauseam | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.12.precon_count",
+    "as": "int",
+    "context": "| Ancient Tomb | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.13.precon_count",
+    "as": "int",
+    "context": "| Biorhythm | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.14.precon_count",
+    "as": "int",
+    "context": "| Bolas's Citadel | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.15.precon_count",
+    "as": "int",
+    "context": "| Braids, Cabal Minion | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.16.precon_count",
+    "as": "int",
+    "context": "| Chrome Mox | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.17.precon_count",
+    "as": "int",
+    "context": "| Coalition Victory | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.18.precon_count",
+    "as": "int",
+    "context": "| Consecrated Sphinx | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.19.precon_count",
+    "as": "int",
+    "context": "| Demonic Tutor | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.20.precon_count",
+    "as": "int",
+    "context": "| Drannith Magistrate | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.21.precon_count",
+    "as": "int",
+    "context": "| Enlightened Tutor | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.22.precon_count",
+    "as": "int",
+    "context": "| Field of the Dead | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.23.precon_count",
+    "as": "int",
+    "context": "| Force of Will | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.24.precon_count",
+    "as": "int",
+    "context": "| Gaea's Cradle | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.25.precon_count",
+    "as": "int",
+    "context": "| Gifts Ungiven | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.26.precon_count",
+    "as": "int",
+    "context": "| Glacial Chasm | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.27.precon_count",
+    "as": "int",
+    "context": "| Grand Arbiter Augustin IV | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.28.precon_count",
+    "as": "int",
+    "context": "| Grim Monolith | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.29.precon_count",
+    "as": "int",
+    "context": "| Humility | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.30.precon_count",
+    "as": "int",
+    "context": "| Imperial Seal | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.31.precon_count",
+    "as": "int",
+    "context": "| Intuition | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.32.precon_count",
+    "as": "int",
+    "context": "| Lion's Eye Diamond | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.33.precon_count",
+    "as": "int",
+    "context": "| Mana Vault | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.34.precon_count",
+    "as": "int",
+    "context": "| Mishra's Workshop | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.35.precon_count",
+    "as": "int",
+    "context": "| Mox Diamond | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.36.precon_count",
+    "as": "int",
+    "context": "| Mystical Tutor | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.37.precon_count",
+    "as": "int",
+    "context": "| Natural Order | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.38.precon_count",
+    "as": "int",
+    "context": "| Necropotence | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.39.precon_count",
+    "as": "int",
+    "context": "| Opposition Agent | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.40.precon_count",
+    "as": "int",
+    "context": "| Orcish Bowmasters | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.41.precon_count",
+    "as": "int",
+    "context": "| Panoptic Mirror | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.42.precon_count",
+    "as": "int",
+    "context": "| Rhystic Study | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.43.precon_count",
+    "as": "int",
+    "context": "| Serra's Sanctum | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.44.precon_count",
+    "as": "int",
+    "context": "| Smothering Tithe | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.45.precon_count",
+    "as": "int",
+    "context": "| Survival of the Fittest | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.46.precon_count",
+    "as": "int",
+    "context": "| Tergrid, God of Fright // Tergrid's Lantern | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.47.precon_count",
+    "as": "int",
+    "context": "| Thassa's Oracle | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.48.precon_count",
+    "as": "int",
+    "context": "| The One Ring | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.49.precon_count",
+    "as": "int",
+    "context": "| The Tabernacle at Pendrell Vale | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.50.precon_count",
+    "as": "int",
+    "context": "| Underworld Breach | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.51.precon_count",
+    "as": "int",
+    "context": "| Vampiric Tutor | 0 |"
+  },
+  {
+    "text": "0",
+    "path": "game_changers.52.precon_count",
+    "as": "int",
+    "context": "| Worldly Tutor | 0 |"
+  }
+]

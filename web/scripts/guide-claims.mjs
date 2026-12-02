@@ -85,8 +85,12 @@ function censusNumberWord(word, after, before = "") {
   return true;
 }
 
+const SPELLED_IN_NAME = /\b(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:one|two|three|four|five|six|seven|eight|nine)\b|\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b/i;
+
 function maskNames(text, names) {
-  const ordered = [...names].filter((name) => typeof name === "string" && /\d/.test(name)).sort((a, b) => b.length - a.length);
+  const ordered = [...names]
+    .filter((name) => typeof name === "string" && (/\d/.test(name) || SPELLED_IN_NAME.test(name)))
+    .sort((a, b) => b.length - a.length);
   let masked = text;
   for (const name of ordered) masked = masked.split(name).join(" ");
   return masked;
@@ -588,7 +592,7 @@ function occurrenceBound(occurrence, claims, names) {
   const sentence = compact(occurrence.sentence);
   for (const claim of claims) {
     if (claim.text !== occurrence.text || !claim.context) continue;
-    const context = compact(claim.context);
+    const context = compact(maskNames(claim.context, names));
     if (context.includes(sentence) || sentence.includes(context)) return true;
     for (const at of numberPositions(context, occurrence.text)) {
       if (anchorsAgree(occurrence, anchorsAt(context, at, names), context)) return true;

@@ -1,0 +1,104 @@
+[
+  {
+    "text": "174",
+    "path": "guide_math.unique_lists",
+    "as": "int",
+    "context": "These medians use 174 unique lists."
+  },
+  {
+    "text": "40",
+    "path": "guide_math.commander_life",
+    "as": "int",
+    "context": "The commander starting life total is 40."
+  },
+  {
+    "text": "21",
+    "path": "guide_math.commander_damage",
+    "as": "int",
+    "context": "The commander combat damage total is 21."
+  },
+  {
+    "text": "100",
+    "path": "guide_math.commander_deck_size",
+    "as": "int",
+    "context": "Rule 903.5a is the 100-card deck."
+  },
+  {
+    "text": "13",
+    "path": "summary.color_identity.0.decks",
+    "as": "int",
+    "context": "The most common color identity is RUW, on 13 decks (7.5%)."
+  },
+  {
+    "text": "7.5%",
+    "path": "summary.color_identity.0.pct",
+    "as": "pct",
+    "context": "The most common color identity is RUW, on 13 decks (7.5%)."
+  },
+  {
+    "text": "$53.62",
+    "path": "decks.mtgjson-JeskaiStriker_TDC.price_usd",
+    "as": "usd",
+    "context": "Jeskai Striker's Scryfall sum is $53.62."
+  },
+  {
+    "text": "38",
+    "path": "guide_math.counts.lands.median",
+    "as": "num",
+    "context": "| Lands | 38 |"
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.ramp.median",
+    "as": "num",
+    "context": "| Ramp | 10 |"
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.draw.median",
+    "as": "num",
+    "context": "| Draw | 10 |"
+  },
+  {
+    "text": "7",
+    "path": "guide_math.counts.removal.median",
+    "as": "num",
+    "context": "| Removal | 7 |"
+  },
+  {
+    "text": "1",
+    "path": "guide_math.color_width.0.decks",
+    "as": "int",
+    "context": "| Colorless | 1 |"
+  },
+  {
+    "text": "13",
+    "path": "guide_math.color_width.1.decks",
+    "as": "int",
+    "context": "| Mono-color | 13 |"
+  },
+  {
+    "text": "59",
+    "path": "guide_math.color_width.2.decks",
+    "as": "int",
+    "context": "| Pair | 59 |"
+  },
+  {
+    "text": "85",
+    "path": "guide_math.color_width.3.decks",
+    "as": "int",
+    "context": "| Trio | 85 |"
+  },
+  {
+    "text": "7",
+    "path": "guide_math.color_width.4.decks",
+    "as": "int",
+    "context": "| Quad | 7 |"
+  },
+  {
+    "text": "9",
+    "path": "guide_math.color_width.5.decks",
+    "as": "int",
+    "context": "| WUBRG | 9 |"
+  }
+]

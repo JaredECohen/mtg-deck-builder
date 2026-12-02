@@ -1,0 +1,3 @@
+source: https://magic.wizards.com/en/formats/commander
+fetched: 2026-12-02
+Bracket 1 and 2 decks exclude Game Changers. Bracket 3 allows for up to three Game Changers. Brackets 4 and 5 allow for unlimited Game Changers.
