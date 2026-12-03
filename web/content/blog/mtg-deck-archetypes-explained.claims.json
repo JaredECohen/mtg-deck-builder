@@ -9,31 +9,37 @@
     "text": "38",
     "path": "guide_math.counts.lands.median",
     "as": "num",
-    "context": "The commander products' median land count is 38."
+    "context": "The unique Commander lists' median land count is 38."
   },
   {
     "text": "10",
     "path": "guide_math.counts.ramp.median",
     "as": "num",
-    "context": "The commander products' median ramp count is 10."
+    "context": "The unique Commander lists' median ramp count is 10."
   },
   {
     "text": "10",
     "path": "guide_math.counts.draw.median",
     "as": "num",
-    "context": "The commander products' median draw count is 10."
+    "context": "The unique Commander lists' median draw count is 10."
   },
   {
     "text": "7",
     "path": "guide_math.counts.removal.median",
     "as": "num",
-    "context": "The commander products' median removal count is 7."
+    "context": "The unique Commander lists' median removal count is 7."
   },
   {
     "text": "$75.41",
     "path": "guide_math.price_median",
     "as": "usd",
-    "context": "That staffing sits under a price median of $75.41."
+    "context": "The fully priced unique lists have a price median of $75.41."
+  },
+  {
+    "text": "three",
+    "path": "guide_math.archetype_plans",
+    "as": "words",
+    "context": "All three sums are under the Commander price median quoted above, on this date."
   },
   {
     "text": "23",

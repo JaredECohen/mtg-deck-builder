@@ -11,6 +11,7 @@ export const GUIDE_MATH_PATH = path.join(HERE, "..", "src", "data", "guide_math.
 export const PRECON_FACTS_PATH = path.join(HERE, "..", "src", "data", "precon_facts.json");
 export const TYPE_LINES_PATH = path.join(HERE, "..", "src", "data", "census_type_lines.json");
 export const OFFICIAL_DECKS_PATH = path.join(HERE, "..", "..", "api", "app", "data", "official_decks.json");
+const EXAMPLE_DECKS_PATH = path.join(HERE, "..", "src", "data", "example-decks.json");
 export const RULES_PATH = path.join(HERE, "..", "content", "rules", "MagicCompRules-20261106.txt");
 export const BRACKET_PATH = path.join(HERE, "..", "content", "rules", "commander-bracket-limits.txt");
 export const BRACKET_SOURCE = "https://magic.wizards.com/en/formats/commander";
@@ -231,7 +232,15 @@ function landRow(population, lands) {
   };
 }
 
+const budgetCountCache = new WeakMap();
+
 export function budgetCounts(facts, ceiling = BUDGET_CEILING_USD) {
+  let byCeiling = budgetCountCache.get(facts);
+  if (!byCeiling) {
+    byCeiling = new Map();
+    budgetCountCache.set(facts, byCeiling);
+  }
+  if (byCeiling.has(ceiling)) return byCeiling.get(ceiling);
   let pioneer = 0;
   let commander = 0;
   for (const deck of Object.values(facts.decks)) {
@@ -241,7 +250,26 @@ export function budgetCounts(facts, ceiling = BUDGET_CEILING_USD) {
     else if (deck.format === "commander") commander += 1;
     else throw new Error(`unexpected format under the ceiling: ${deck.format}`);
   }
-  return { ceiling_usd: ceiling, lists: pioneer + commander, pioneer, commander };
+  const result = { ceiling_usd: ceiling, lists: pioneer + commander, pioneer, commander };
+  byCeiling.set(ceiling, result);
+  return result;
+}
+
+function budgetPartial(facts, ceiling = BUDGET_CEILING_USD) {
+  const partial = Object.values(facts.decks).filter((deck) => {
+    const price = deck.price_usd;
+    return deck.format === "commander" && typeof price === "number" && price < ceiling && deck.unpriced?.length;
+  });
+  if (partial.some((deck) => deck.unpriced.length !== 1)) {
+    throw new Error("partial commander lists do not each have one unpriced card");
+  }
+  return { lists: partial.length, unpriced_each: partial.length ? 1 : 0 };
+}
+
+function tokenTriumphPrintingUsd() {
+  const total = JSON.parse(fs.readFileSync(EXAMPLE_DECKS_PATH, "utf8")).decks?.["token-triumph"]?.analysis?.total_cost_usd;
+  if (typeof total !== "number") throw new Error("token triumph product printing missing");
+  return total;
 }
 
 export function buildGuideMath(facts) {
@@ -266,6 +294,8 @@ export function buildGuideMath(facts) {
   const exactHands = [2, 3, 4];
   const policy = bracketPolicy(fs.readFileSync(BRACKET_PATH, "utf8"));
   const rulesText = fs.readFileSync(RULES_PATH, "utf8");
+  const budget = budgetCounts(facts);
+  const partial = budgetPartial(facts);
   return {
     unique_lists: decks.length,
     opening_hand: OPENING_HAND,
@@ -294,10 +324,15 @@ export function buildGuideMath(facts) {
     types: typeMix(facts, JSON.parse(fs.readFileSync(TYPE_LINES_PATH, "utf8")).cards, decks),
     color_width: colorWidths(decks),
     limited_cards: citedRuleNumber(rulesText, "100.2b", "minimum deck size of 40"),
-    budget_ceiling_usd: budgetCounts(facts).ceiling_usd,
-    budget_lists: budgetCounts(facts).lists,
-    budget_pioneer: budgetCounts(facts).pioneer,
-    budget_commander: budgetCounts(facts).commander,
+    budget_ceiling_usd: budget.ceiling_usd,
+    budget_lists: budget.lists,
+    budget_pioneer: budget.pioneer,
+    budget_commander: budget.commander,
+    budget_shown: BUDGET_DECKS.length,
+    budget_partial: partial.lists,
+    budget_unpriced_each: partial.unpriced_each,
+    archetype_plans: ARCHETYPE_DECKS.length,
+    token_triumph_printing_usd: tokenTriumphPrintingUsd(),
   };
 }
 
@@ -544,8 +579,8 @@ const CORE_FLOOR = "The core floor 154 is the list-only reading with no flagged 
 const UPGRADED_FLOOR = "The upgraded floor 17 is the next band.";
 const OPTIMIZED_FLOOR = "The optimized floor 3 is the smallest band.";
 const CREATIVE_PRICE = "Creative Energy's Scryfall sum is $58.93.";
-const GC_CAP = "For the third bracket only, the Wizards Commander format page allows up to 3 Game Changers.";
-const GC_BANDS = "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited.";
+const GC_CAP = "For the third bracket only, Wizards' Commander format page allows up to 3 Game Changers.";
+const GC_BANDS = "Brackets 1 and 2 allow none, Bracket 3 is the only bracket with that cap, and Brackets 4 and 5 are unlimited.";
 
 const TYPE_LABELS = [
   ["creature", "Creature"],
@@ -720,17 +755,25 @@ const FORMAT_COMMANDER_DECK = "Rule 903.5a is the 100-card deck.";
 const FORMAT_PRODUCTS = "This census starts from 182 Commander products.";
 const FORMAT_PIONEER = "The snapshot holds 8 Pioneer Challenger decks.";
 const FORMAT_OFFICIAL = "The file holds 190 official product decks.";
+const FORMAT_LISTS = "Without anthology reprints, that is 174 unique lists.";
 const FORMAT_BURN = "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76.";
-const BUDGET_CEILING = "The page ceiling is fifty.";
+const BUDGET_CEILING = "The page ceiling is $50.";
+const BUDGET_CEILING_WORD = "The $50 in the first paragraph is that ceiling.";
+const BUDGET_HEADING = "## Four of the 31 lists under $50";
 const BUDGET_KEPT = "The ceiling filter keeps 31 lists.";
 const BUDGET_PIONEER = "Under that ceiling, 8 of those lists are Pioneer Challenger decks.";
 const BUDGET_COMMANDER = "Under that ceiling, 23 of those lists are Commander products.";
+const BUDGET_SLICE = "The table is four of the 31 lists, not the whole filter.";
+const BUDGET_FAMILY = "All eight Challenger sums are in the";
+const BUDGET_PARTIAL = "Two of the 23 Commander lists, Mystic Intellect and Nature's Vengeance, each have one card with no English nonfoil price in the bulk, so their sums cover the priced cards only.";
+const BUDGET_PRINTING = "The deck block shows the product-printing total, which can differ from the table's Scryfall census sum, and Token Triumph is the example: the table is $29.49 and the product-printing total is $36.09.";
 const BUDGET_MEDIAN = "The fully priced unique lists have a price median of $75.41.";
-const ARCH_LAND = "The commander products' median land count is 38.";
-const ARCH_RAMP = "The commander products' median ramp count is 10.";
-const ARCH_DRAW = "The commander products' median draw count is 10.";
-const ARCH_REMOVAL = "The commander products' median removal count is 7.";
-const ARCH_PRICE = "That staffing sits under a price median of $75.41.";
+const ARCH_LAND = "The unique Commander lists' median land count is 38.";
+const ARCH_RAMP = "The unique Commander lists' median ramp count is 10.";
+const ARCH_DRAW = "The unique Commander lists' median draw count is 10.";
+const ARCH_REMOVAL = "The unique Commander lists' median removal count is 7.";
+const ARCH_PRICE = "The fully priced unique lists have a price median of $75.41.";
+const ARCH_SUMS = "All three sums are under the Commander price median quoted above, on this date.";
 const ARCH_SPIRITS = "Azorius Spirits' land count is 23, and its Scryfall sum is $16.20.";
 const ARCH_SPIRITS_REMOVAL = "Azorius Spirits' removal count is 0.";
 const ARCH_STOMPY = "Gruul Stompy's land count is 25, and its Scryfall sum is $34.70.";
@@ -746,7 +789,7 @@ function formatClaims(math) {
     claim("20", "guide_math.starting_life", "int", PLAY_LIFE),
     claim("40", "guide_math.commander_life", "int", PLAY_COMMANDER_LIFE),
     claim("182", "summary.commander_products", "int", FORMAT_PRODUCTS),
-    claim("174", "guide_math.unique_lists", "int", LISTS),
+    claim("174", "guide_math.unique_lists", "int", FORMAT_LISTS),
     claim("8", "summary.pioneer_challenger", "int", FORMAT_PIONEER),
     claim("190", "summary.official_decks", "int", FORMAT_OFFICIAL),
     claim("60", "guide_math.constructed_cards", "int", FORMAT_BURN),
@@ -762,11 +805,23 @@ function formatClaims(math) {
 function budgetClaims() {
   const facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"));
   const claims = [
-    claim("fifty", "guide_math.budget_ceiling_usd", "words", BUDGET_CEILING),
+    claim("$50", "guide_math.budget_ceiling_usd", "usd", BUDGET_CEILING),
+    claim("$50", "guide_math.budget_ceiling_usd", "usd", BUDGET_CEILING_WORD),
+    claim("$50", "guide_math.budget_ceiling_usd", "usd", BUDGET_HEADING),
     claim("31", "guide_math.budget_lists", "int", BUDGET_KEPT),
+    claim("31", "guide_math.budget_lists", "int", BUDGET_HEADING),
+    claim("31", "guide_math.budget_lists", "int", BUDGET_SLICE),
+    claim("four", "guide_math.budget_shown", "words", BUDGET_HEADING),
+    claim("four", "guide_math.budget_shown", "words", BUDGET_SLICE),
     claim("8", "guide_math.budget_pioneer", "int", BUDGET_PIONEER),
+    claim("eight", "guide_math.budget_pioneer", "words", BUDGET_FAMILY),
     claim("23", "guide_math.budget_commander", "int", BUDGET_COMMANDER),
+    claim("23", "guide_math.budget_commander", "int", BUDGET_PARTIAL),
+    claim("two", "guide_math.budget_partial", "words", BUDGET_PARTIAL),
+    claim("one", "guide_math.budget_unpriced_each", "words", BUDGET_PARTIAL),
     claim("$75.41", "guide_math.price_median", "usd", BUDGET_MEDIAN),
+    claim("$29.49", "decks.mtgjson-TokenTriumph_SCD.price_usd", "usd", BUDGET_PRINTING),
+    claim("$36.09", "guide_math.token_triumph_printing_usd", "usd", BUDGET_PRINTING),
   ];
   for (const id of BUDGET_DECKS) {
     const deck = facts.decks[id];
@@ -786,6 +841,7 @@ function archetypeClaims(math) {
     claim(numText(math.counts.draw.median), "guide_math.counts.draw.median", "num", ARCH_DRAW),
     claim(numText(math.counts.removal.median), "guide_math.counts.removal.median", "num", ARCH_REMOVAL),
     claim("$75.41", "guide_math.price_median", "usd", ARCH_PRICE),
+    claim("three", "guide_math.archetype_plans", "words", ARCH_SUMS),
     claim("23", "decks.mtgjson-AzoriusSpirits_Q06.land_count", "int", ARCH_SPIRITS),
     claim("$16.20", "decks.mtgjson-AzoriusSpirits_Q06.price_usd", "usd", ARCH_SPIRITS),
     claim("0", "decks.mtgjson-AzoriusSpirits_Q06.removal_count", "int", ARCH_SPIRITS_REMOVAL),

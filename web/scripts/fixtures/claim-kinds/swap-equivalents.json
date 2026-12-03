@@ -1236,27 +1236,27 @@
     "text": "38",
     "from": "guide_math.counts.lands.median",
     "to": "summary.lands.median",
-    "context": "The commander products' median land count is 38."
+    "context": "The unique Commander lists' median land count is 38."
   },
   {
     "file": "mtg-deck-archetypes-explained.mdx",
     "text": "10",
     "from": "guide_math.counts.ramp.median",
     "to": "summary.ramp.median",
-    "context": "The commander products' median ramp count is 10."
+    "context": "The unique Commander lists' median ramp count is 10."
   },
   {
     "file": "mtg-deck-archetypes-explained.mdx",
     "text": "10",
     "from": "guide_math.counts.draw.median",
     "to": "summary.draw.median",
-    "context": "The commander products' median draw count is 10."
+    "context": "The unique Commander lists' median draw count is 10."
   },
   {
     "file": "mtg-deck-archetypes-explained.mdx",
     "text": "7",
     "from": "guide_math.counts.removal.median",
     "to": "summary.removal.median",
-    "context": "The commander products' median removal count is 7."
+    "context": "The unique Commander lists' median removal count is 7."
   }
 ]

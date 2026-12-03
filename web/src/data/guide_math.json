@@ -325,5 +325,10 @@
   "budget_ceiling_usd": 50,
   "budget_lists": 31,
   "budget_pioneer": 8,
-  "budget_commander": 23
+  "budget_commander": 23,
+  "budget_shown": 4,
+  "budget_partial": 2,
+  "budget_unpriced_each": 1,
+  "archetype_plans": 3,
+  "token_triumph_printing_usd": 36.09
 }

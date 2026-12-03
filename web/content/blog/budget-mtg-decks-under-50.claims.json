@@ -1,9 +1,21 @@
 [
   {
-    "text": "fifty",
+    "text": "$50",
     "path": "guide_math.budget_ceiling_usd",
-    "as": "words",
-    "context": "The page ceiling is fifty."
+    "as": "usd",
+    "context": "The page ceiling is $50."
+  },
+  {
+    "text": "$50",
+    "path": "guide_math.budget_ceiling_usd",
+    "as": "usd",
+    "context": "The $50 in the first paragraph is that ceiling."
+  },
+  {
+    "text": "$50",
+    "path": "guide_math.budget_ceiling_usd",
+    "as": "usd",
+    "context": "## Four of the 31 lists under $50"
   },
   {
     "text": "31",
@@ -12,10 +24,40 @@
     "context": "The ceiling filter keeps 31 lists."
   },
   {
+    "text": "31",
+    "path": "guide_math.budget_lists",
+    "as": "int",
+    "context": "## Four of the 31 lists under $50"
+  },
+  {
+    "text": "31",
+    "path": "guide_math.budget_lists",
+    "as": "int",
+    "context": "The table is four of the 31 lists, not the whole filter."
+  },
+  {
+    "text": "four",
+    "path": "guide_math.budget_shown",
+    "as": "words",
+    "context": "## Four of the 31 lists under $50"
+  },
+  {
+    "text": "four",
+    "path": "guide_math.budget_shown",
+    "as": "words",
+    "context": "The table is four of the 31 lists, not the whole filter."
+  },
+  {
     "text": "8",
     "path": "guide_math.budget_pioneer",
     "as": "int",
     "context": "Under that ceiling, 8 of those lists are Pioneer Challenger decks."
+  },
+  {
+    "text": "eight",
+    "path": "guide_math.budget_pioneer",
+    "as": "words",
+    "context": "All eight Challenger sums are in the"
   },
   {
     "text": "23",
@@ -24,10 +66,40 @@
     "context": "Under that ceiling, 23 of those lists are Commander products."
   },
   {
+    "text": "23",
+    "path": "guide_math.budget_commander",
+    "as": "int",
+    "context": "Two of the 23 Commander lists, Mystic Intellect and Nature's Vengeance, each have one card with no English nonfoil price in the bulk, so their sums cover the priced cards only."
+  },
+  {
+    "text": "two",
+    "path": "guide_math.budget_partial",
+    "as": "words",
+    "context": "Two of the 23 Commander lists, Mystic Intellect and Nature's Vengeance, each have one card with no English nonfoil price in the bulk, so their sums cover the priced cards only."
+  },
+  {
+    "text": "one",
+    "path": "guide_math.budget_unpriced_each",
+    "as": "words",
+    "context": "Two of the 23 Commander lists, Mystic Intellect and Nature's Vengeance, each have one card with no English nonfoil price in the bulk, so their sums cover the priced cards only."
+  },
+  {
     "text": "$75.41",
     "path": "guide_math.price_median",
     "as": "usd",
     "context": "The fully priced unique lists have a price median of $75.41."
+  },
+  {
+    "text": "$29.49",
+    "path": "decks.mtgjson-TokenTriumph_SCD.price_usd",
+    "as": "usd",
+    "context": "The deck block shows the product-printing total, which can differ from the table's Scryfall census sum, and Token Triumph is the example: the table is $29.49 and the product-printing total is $36.09."
+  },
+  {
+    "text": "$36.09",
+    "path": "guide_math.token_triumph_printing_usd",
+    "as": "usd",
+    "context": "The deck block shows the product-printing total, which can differ from the table's Scryfall census sum, and Token Triumph is the example: the table is $29.49 and the product-printing total is $36.09."
   },
   {
     "text": "23",

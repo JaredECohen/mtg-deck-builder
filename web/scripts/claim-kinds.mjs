@@ -705,8 +705,37 @@ function structuralNoun(text, index, sentence, hints) {
   if (/^\s+spells\b/i.test(after) && /not lands|common and uncommon|spells total/i.test(sentence)) {
     return { kind: "curve_cards", phrase: "spells" };
   }
-  if (/page ceiling is\s+$/i.test(before)) return { kind: "budget_ceiling", phrase: "page ceiling" };
+  if (/page ceiling is\s+\$?$/i.test(before)) return { kind: "budget_ceiling", phrase: "page ceiling" };
+  if (text[index] === "$" && /first paragraph is that ceiling/i.test(sentence)) {
+    return { kind: "budget_ceiling", phrase: "page ceiling" };
+  }
+  if (/lists under\s+\$?$/i.test(before)) return { kind: "budget_ceiling", phrase: "page ceiling" };
+  if (text[index] === "$" && /product-printing total is\s+\$?$/i.test(before)) {
+    return { kind: "product_printing", phrase: "product-printing", decks: ["Token Triumph"] };
+  }
   if (/ceiling filter keeps\s+$/i.test(before)) return { kind: "budget_lists", phrase: "ceiling filter" };
+  if (/of the\s+$/i.test(before) && /^\s+lists\b/i.test(after) && /(?:not the whole filter|lists under)/i.test(sentence)) {
+    return { kind: "budget_lists", phrase: "lists" };
+  }
+  if (/Two of the\s+$/i.test(before) && /^\s+Commander lists\b/i.test(after)) {
+    return { kind: "budget_commander", phrase: "Commander lists" };
+  }
+  const spelled = (text.slice(index).match(/^[A-Za-z]+/) || [""])[0];
+  if (/^four$/i.test(spelled) && /of the\s+\d+\s+lists/i.test(text.slice(index))) {
+    return { kind: "budget_shown", phrase: "shown lists" };
+  }
+  if (/^eight$/i.test(spelled) && /Challenger sums/i.test(sentence)) {
+    return { kind: "budget_pioneer", phrase: "Challenger" };
+  }
+  if (/^two$/i.test(spelled) && /nonfoil price/i.test(sentence)) {
+    return { kind: "budget_partial", phrase: "partial lists" };
+  }
+  if (/^one$/i.test(spelled) && /one card with no English nonfoil price/i.test(sentence)) {
+    return { kind: "budget_unpriced_card", phrase: "unpriced card" };
+  }
+  if (/^three$/i.test(spelled) && /three sums are under/i.test(sentence)) {
+    return { kind: "archetype_plans", phrase: "named plans" };
+  }
   if (/^\s+of those lists are Pioneer Challenger decks\b/i.test(after)) {
     return { kind: "budget_pioneer", phrase: "Pioneer Challenger" };
   }
@@ -761,6 +790,9 @@ function structuralNoun(text, index, sentence, hints) {
     return { kind: "keyword", name: named, phrase: named };
   }
   if (/these medians use\s+$/i.test(before) && /^\s+unique lists\b/i.test(after)) {
+    return { kind: "unique_lists", phrase: "unique lists" };
+  }
+  if (/anthology reprints, that is\s+$/i.test(before) && /^\s+unique lists\b/i.test(after)) {
     return { kind: "unique_lists", phrase: "unique lists" };
   }
   if (/^-card library\b/i.test(after)) return { kind: "opening_deck", cards: number, phrase: "card library" };
@@ -1301,6 +1333,11 @@ function guideMathDescriptor(rest) {
   if (head === "budget_lists") return { kind: "budget_lists" };
   if (head === "budget_pioneer") return { kind: "budget_pioneer" };
   if (head === "budget_commander") return { kind: "budget_commander" };
+  if (head === "budget_shown") return { kind: "budget_shown" };
+  if (head === "budget_partial") return { kind: "budget_partial" };
+  if (head === "budget_unpriced_each") return { kind: "budget_unpriced_card" };
+  if (head === "archetype_plans") return { kind: "archetype_plans" };
+  if (head === "token_triumph_printing_usd") return { kind: "product_printing" };
   if (head === "hyper" && rest.length >= 4) {
     const bucket = second;
     const lands = third;
