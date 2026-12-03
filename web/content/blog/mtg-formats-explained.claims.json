@@ -1,0 +1,92 @@
+[
+  {
+    "text": "60",
+    "path": "guide_math.constructed_cards",
+    "as": "int",
+    "context": "Rule 100.2a is the 60-card deck."
+  },
+  {
+    "text": "40",
+    "path": "guide_math.limited_cards",
+    "as": "int",
+    "context": "Rule 100.2b is the 40-card deck."
+  },
+  {
+    "text": "100",
+    "path": "guide_math.commander_deck_size",
+    "as": "int",
+    "context": "Rule 903.5a is the 100-card deck."
+  },
+  {
+    "text": "20",
+    "path": "guide_math.starting_life",
+    "as": "int",
+    "context": "The constructed starting life total is 20."
+  },
+  {
+    "text": "40",
+    "path": "guide_math.commander_life",
+    "as": "int",
+    "context": "The commander starting life total is 40."
+  },
+  {
+    "text": "182",
+    "path": "summary.commander_products",
+    "as": "int",
+    "context": "This census starts from 182 Commander products."
+  },
+  {
+    "text": "174",
+    "path": "guide_math.unique_lists",
+    "as": "int",
+    "context": "Without anthology reprints, that is 174 unique lists."
+  },
+  {
+    "text": "8",
+    "path": "summary.pioneer_challenger",
+    "as": "int",
+    "context": "The snapshot holds 8 Pioneer Challenger decks."
+  },
+  {
+    "text": "190",
+    "path": "summary.official_decks",
+    "as": "int",
+    "context": "The file holds 190 official product decks."
+  },
+  {
+    "text": "60",
+    "path": "guide_math.constructed_cards",
+    "as": "int",
+    "context": "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76."
+  },
+  {
+    "text": "$24.76",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.price_usd",
+    "as": "usd",
+    "context": "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76."
+  },
+  {
+    "text": "8",
+    "path": "summary.pioneer_challenger",
+    "as": "int",
+    "context": "| Pioneer Challenger | 8 |"
+  },
+  {
+    "text": "182",
+    "path": "summary.commander_products",
+    "as": "int",
+    "context": "| Commander products | 182 |"
+  },
+  {
+    "text": "174",
+    "path": "guide_math.unique_lists",
+    "as": "int",
+    "context": "| Unique lists | 174 |"
+  },
+  {
+    "text": "190",
+    "path": "summary.official_decks",
+    "as": "int",
+    "context": "| Official product decks | 190 |"
+  }
+]

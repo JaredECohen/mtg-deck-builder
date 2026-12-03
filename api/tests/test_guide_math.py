@@ -118,6 +118,12 @@ def test_life_totals_and_type_mix_recompute_from_the_snapshots():
     assert built["types"]["enchantment"]["median"] == 5
     assert built["types"]["instant"]["median"] == 6
     assert built["types"]["land"]["max"] == 44
+    assert built["limited_cards"] == cited_rule_number(rules, "100.2b", "minimum deck size of 40") == 40
+    assert built["budget_ceiling_usd"] == 50
+    assert built["budget_lists"] == 31
+    assert built["budget_pioneer"] == 8
+    assert built["budget_commander"] == 23
+    assert built["budget_pioneer"] + built["budget_commander"] == built["budget_lists"]
 
 
 def test_committed_guide_math_matches_the_census_and_the_builder():

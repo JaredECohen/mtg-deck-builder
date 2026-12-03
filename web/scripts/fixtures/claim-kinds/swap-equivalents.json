@@ -1230,5 +1230,33 @@
     "from": "guide_math.counts.removal.median",
     "to": "summary.removal.median",
     "context": "| Removal | 7 |"
+  },
+  {
+    "file": "mtg-deck-archetypes-explained.mdx",
+    "text": "38",
+    "from": "guide_math.counts.lands.median",
+    "to": "summary.lands.median",
+    "context": "The unique Commander lists' median land count is 38."
+  },
+  {
+    "file": "mtg-deck-archetypes-explained.mdx",
+    "text": "10",
+    "from": "guide_math.counts.ramp.median",
+    "to": "summary.ramp.median",
+    "context": "The unique Commander lists' median ramp count is 10."
+  },
+  {
+    "file": "mtg-deck-archetypes-explained.mdx",
+    "text": "10",
+    "from": "guide_math.counts.draw.median",
+    "to": "summary.draw.median",
+    "context": "The unique Commander lists' median draw count is 10."
+  },
+  {
+    "file": "mtg-deck-archetypes-explained.mdx",
+    "text": "7",
+    "from": "guide_math.counts.removal.median",
+    "to": "summary.removal.median",
+    "context": "The unique Commander lists' median removal count is 7."
   }
 ]

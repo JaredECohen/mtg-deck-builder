@@ -1,0 +1,170 @@
+[
+  {
+    "text": "174",
+    "path": "guide_math.unique_lists",
+    "as": "int",
+    "context": "These medians use 174 unique lists."
+  },
+  {
+    "text": "38",
+    "path": "guide_math.counts.lands.median",
+    "as": "num",
+    "context": "The unique Commander lists' median land count is 38."
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.ramp.median",
+    "as": "num",
+    "context": "The unique Commander lists' median ramp count is 10."
+  },
+  {
+    "text": "10",
+    "path": "guide_math.counts.draw.median",
+    "as": "num",
+    "context": "The unique Commander lists' median draw count is 10."
+  },
+  {
+    "text": "7",
+    "path": "guide_math.counts.removal.median",
+    "as": "num",
+    "context": "The unique Commander lists' median removal count is 7."
+  },
+  {
+    "text": "$75.41",
+    "path": "guide_math.price_median",
+    "as": "usd",
+    "context": "The fully priced unique lists have a price median of $75.41."
+  },
+  {
+    "text": "three",
+    "path": "guide_math.archetype_plans",
+    "as": "words",
+    "context": "All three sums are under the Commander price median quoted above, on this date."
+  },
+  {
+    "text": "23",
+    "path": "decks.mtgjson-AzoriusSpirits_Q06.land_count",
+    "as": "int",
+    "context": "Azorius Spirits' land count is 23, and its Scryfall sum is $16.20."
+  },
+  {
+    "text": "$16.20",
+    "path": "decks.mtgjson-AzoriusSpirits_Q06.price_usd",
+    "as": "usd",
+    "context": "Azorius Spirits' land count is 23, and its Scryfall sum is $16.20."
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-AzoriusSpirits_Q06.removal_count",
+    "as": "int",
+    "context": "Azorius Spirits' removal count is 0."
+  },
+  {
+    "text": "25",
+    "path": "decks.mtgjson-GruulStompy_Q08.land_count",
+    "as": "int",
+    "context": "Gruul Stompy's land count is 25, and its Scryfall sum is $34.70."
+  },
+  {
+    "text": "$34.70",
+    "path": "decks.mtgjson-GruulStompy_Q08.price_usd",
+    "as": "usd",
+    "context": "Gruul Stompy's land count is 25, and its Scryfall sum is $34.70."
+  },
+  {
+    "text": "10",
+    "path": "decks.mtgjson-GruulStompy_Q08.ramp_count",
+    "as": "int",
+    "context": "Gruul Stompy's ramp count is 10."
+  },
+  {
+    "text": "20",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.land_count",
+    "as": "int",
+    "context": "| Mono-Red Burn | 20 | 0 | 4 | 16 | $24.76 |"
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.ramp_count",
+    "as": "int",
+    "context": "| Mono-Red Burn | 20 | 0 | 4 | 16 | $24.76 |"
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.draw_count",
+    "as": "int",
+    "context": "| Mono-Red Burn | 20 | 0 | 4 | 16 | $24.76 |"
+  },
+  {
+    "text": "16",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.removal_count",
+    "as": "int",
+    "context": "| Mono-Red Burn | 20 | 0 | 4 | 16 | $24.76 |"
+  },
+  {
+    "text": "$24.76",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.price_usd",
+    "as": "usd",
+    "context": "| Mono-Red Burn | 20 | 0 | 4 | 16 | $24.76 |"
+  },
+  {
+    "text": "26",
+    "path": "decks.mtgjson-DimirControl_Q08.land_count",
+    "as": "int",
+    "context": "| Dimir Control | 26 | 0 | 4 | 12 | $29.21 |"
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-DimirControl_Q08.ramp_count",
+    "as": "int",
+    "context": "| Dimir Control | 26 | 0 | 4 | 12 | $29.21 |"
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-DimirControl_Q08.draw_count",
+    "as": "int",
+    "context": "| Dimir Control | 26 | 0 | 4 | 12 | $29.21 |"
+  },
+  {
+    "text": "12",
+    "path": "decks.mtgjson-DimirControl_Q08.removal_count",
+    "as": "int",
+    "context": "| Dimir Control | 26 | 0 | 4 | 12 | $29.21 |"
+  },
+  {
+    "text": "$29.21",
+    "path": "decks.mtgjson-DimirControl_Q08.price_usd",
+    "as": "usd",
+    "context": "| Dimir Control | 26 | 0 | 4 | 12 | $29.21 |"
+  },
+  {
+    "text": "24",
+    "path": "decks.mtgjson-LotusFieldCombo_Q06.land_count",
+    "as": "int",
+    "context": "| Lotus Field Combo | 24 | 4 | 8 | 0 | $43.67 |"
+  },
+  {
+    "text": "4",
+    "path": "decks.mtgjson-LotusFieldCombo_Q06.ramp_count",
+    "as": "int",
+    "context": "| Lotus Field Combo | 24 | 4 | 8 | 0 | $43.67 |"
+  },
+  {
+    "text": "8",
+    "path": "decks.mtgjson-LotusFieldCombo_Q06.draw_count",
+    "as": "int",
+    "context": "| Lotus Field Combo | 24 | 4 | 8 | 0 | $43.67 |"
+  },
+  {
+    "text": "0",
+    "path": "decks.mtgjson-LotusFieldCombo_Q06.removal_count",
+    "as": "int",
+    "context": "| Lotus Field Combo | 24 | 4 | 8 | 0 | $43.67 |"
+  },
+  {
+    "text": "$43.67",
+    "path": "decks.mtgjson-LotusFieldCombo_Q06.price_usd",
+    "as": "usd",
+    "context": "| Lotus Field Combo | 24 | 4 | 8 | 0 | $43.67 |"
+  }
+]

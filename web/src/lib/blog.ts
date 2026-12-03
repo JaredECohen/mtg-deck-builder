@@ -36,12 +36,12 @@ export const CATEGORIES = {
   formats: {
     label: "Formats Explained",
     description:
-      "Commander rules and brackets, and the Pioneer Challenger decks: what the reviewed format guides actually cover.",
+      "Commander rules and brackets, Pioneer Challenger decks, deck size and life, and legality: what the reviewed format guides actually cover.",
   },
   "deck-archetypes": {
     label: "Deck Archetypes & Styles",
     description:
-      "Aggro, control, midrange, combo and tempo, plus the deckbuilding fundamentals behind them: mana curves, budgets and your first Commander deck.",
+      "Burn, control, and combo from the printed Pioneer lists, sacrifice and mill plans, and the deckbuilding fundamentals behind them: mana curves, budget lists, and your first Commander deck.",
   },
   strategy: {
     label: "Strategy & Improvement",

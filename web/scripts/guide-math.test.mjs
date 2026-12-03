@@ -22,6 +22,9 @@ import {
   colorBandLines,
   jobMedianLines,
   gameChangerLines,
+  formatFamilyLines,
+  budgetListLines,
+  archetypePlanLines,
 } from "./guide-math.mjs";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -103,6 +106,9 @@ test("the three guides print the computed tables and claims", () => {
     "how-to-play-magic-the-gathering": typeTableLines(stored),
     "what-is-commander-edh": [...jobMedianLines(stored), ...colorBandLines(stored)],
     "commander-brackets-explained": gameChangerLines(facts),
+    "mtg-formats-explained": formatFamilyLines(facts),
+    "budget-mtg-decks-under-50": budgetListLines(facts),
+    "mtg-deck-archetypes-explained": archetypePlanLines(facts),
   };
   for (const [slug, lines] of Object.entries(guides)) {
     const body = fs.readFileSync(path.join(root, "..", "content", "blog", `${slug}.mdx`), "utf8");

@@ -127,6 +127,8 @@ test("formatFact matches the study-guide formatter", () => {
   assert.equal(formatFact(12.8, "num"), "12.8");
   assert.equal(formatFact(8, "num"), "8");
   assert.equal(formatFact(16.09, "usd"), "$16.09");
+  assert.equal(formatFact(50, "usd"), "$50");
+  assert.equal(formatFact(36.09, "usd"), "$36.09");
   assert.equal(formatFact(75.8, "pct"), "75.8%");
   assert.equal(formatFact(38.2, "int"), null);
 });
@@ -136,7 +138,7 @@ test("a price that disagrees with the facts fixture fails", () => {
   const claims = JSON.parse(fs.readFileSync(path.join(fixtureDir, "bad-price.claims.json"), "utf8"));
   const body = fs.readFileSync(path.join(fixtureDir, "bad-price.mdx"), "utf8");
   const problems = claimProblems({ file: "bad-price.mdx", body, claims, facts });
-  assert.ok(problems.some((line) => line.includes("$38.00")));
+  assert.ok(problems.some((line) => line.includes("formats as $38,")));
   assert.ok(problems.some((line) => line.includes("$9.99")));
 });
 

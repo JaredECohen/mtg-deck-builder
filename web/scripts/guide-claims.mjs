@@ -53,17 +53,36 @@ export function formatFact(value, kind) {
     return value.toFixed(1);
   }
   if (kind === "dec2") return value.toFixed(2);
-  if (kind === "usd") return `$${value.toFixed(2)}`;
+  if (kind === "usd") {
+    // A whole dollar is the digits after the sign. $50.00 would not be the claim text.
+    if (Math.abs(value - Math.round(value)) < 1e-6) return `$${Math.round(value)}`;
+    return `$${value.toFixed(2)}`;
+  }
   if (kind === "pct") return `${value.toFixed(1)}%`;
   if (kind === "words") return spellNumber(value);
   return null;
 }
 
+function claimContextHas(context, text) {
+  const haystack = String(context);
+  if (text.startsWith("$") || text.endsWith("%")) {
+    const escaped = String(text).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp(`${escaped}(?!\\d)(?!\\.\\d)`).test(haystack);
+  }
+  if (haystack.includes(text)) return true;
+  // The extractor stores spelled counts in lowercase. A heading can capitalize the same word.
+  if (!/[A-Za-z]/.test(text) || /\d/.test(text)) return false;
+  const escaped = String(text).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`(?<![\\d.])${escaped}(?!\\d)(?!\\.\\d)`, "i").test(haystack);
+}
+
 function claimAppears(body, text) {
-  if (text.startsWith("$") || text.endsWith("%")) return body.includes(text);
-  const escaped = text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const escaped = String(text).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  if (text.startsWith("$") || text.endsWith("%")) return new RegExp(`${escaped}(?!\\d)(?!\\.\\d)`).test(body);
   // A sentence period is a boundary. A decimal point is not, so 12.8 is not "12" or "8".
-  return new RegExp(`(?<![\\d.])${escaped}(?!\\d)(?!\\.\\d)`).test(body);
+  // Spelled counts are the same word in title case ("Four" is "four").
+  const flags = /[A-Za-z]/.test(text) ? "i" : "";
+  return new RegExp(`(?<![\\d.])${escaped}(?!\\d)(?!\\.\\d)`, flags).test(body);
 }
 
 export function factAt(root, path) {
@@ -418,7 +437,7 @@ export function claimProblems({ file, body, claims, facts }) {
     }
     if (!claim.context || !body.includes(claim.context)) {
       problems.push(`${file}: claim ${claim.text} is not tied to its sentence`);
-    } else if (!claim.context.includes(claim.text)) {
+    } else if (!claimContextHas(claim.context, claim.text)) {
       problems.push(`${file}: claim context for ${claim.text} does not contain that value`);
     }
     texts.push(claim.text);

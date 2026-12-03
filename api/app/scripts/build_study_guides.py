@@ -44,6 +44,8 @@ def format_fact(value: object, kind: str) -> str:
             return str(int(round(number)))
         return f"{number:.1f}"
     if kind == "usd":
+        if abs(number - round(number)) < 1e-6:
+            return f"${round(number)}"
         return f"${number:.2f}"
     if kind == "pct":
         return f"{number:.1f}%"

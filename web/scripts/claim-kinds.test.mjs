@@ -419,6 +419,9 @@ test("same-value swaps miss nothing outside the reviewed equivalent readings", (
     "how-to-play-magic-the-gathering.mdx",
     "what-is-commander-edh.mdx",
     "commander-brackets-explained.mdx",
+    "mtg-formats-explained.mdx",
+    "budget-mtg-decks-under-50.mdx",
+    "mtg-deck-archetypes-explained.mdx",
   ]);
   const scopeOf = (factPath) => {
     const set = factPath.match(/^sets\.([^.]+)\./);

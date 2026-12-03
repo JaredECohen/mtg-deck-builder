@@ -21,6 +21,18 @@ FACTS_PATH = REPO / "web" / "src" / "data" / "precon_facts.json"
 TYPES_PATH = REPO / "web" / "src" / "data" / "census_type_lines.json"
 DECKS_PATH = REPO / "api" / "app" / "data" / "official_decks.json"
 OUT_PATH = REPO / "web" / "src" / "data" / "guide_math.json"
+EXAMPLE_DECKS_PATH = REPO / "web" / "src" / "data" / "example-decks.json"
+BUDGET_TABLE = (
+    "mtgjson-AzoriusSpirits_Q06",
+    "mtgjson-MonoRedBurn_Q06",
+    "mtgjson-GraveDanger_SCD",
+    "mtgjson-TokenTriumph_SCD",
+)
+ARCHETYPE_PLANS = (
+    "mtgjson-MonoRedBurn_Q06",
+    "mtgjson-DimirControl_Q08",
+    "mtgjson-LotusFieldCombo_Q06",
+)
 RULES_PATH = REPO / "web" / "content" / "rules" / "MagicCompRules-20261106.txt"
 BRACKET_PATH = REPO / "web" / "content" / "rules" / "commander-bracket-limits.txt"
 BRACKET_SOURCE = "https://magic.wizards.com/en/formats/commander"
@@ -245,6 +257,75 @@ def _land_row(population: int, lands: int) -> dict:
     }
 
 
+BUDGET_CEILING_USD = 50
+
+
+def budget_counts(facts: dict, ceiling: float = BUDGET_CEILING_USD) -> dict:
+    """Lists whose Scryfall sum is strictly under the page ceiling.
+
+    The ceiling is the question the budget page asks. It is not a card price.
+    Every compared sum is that deck's price_usd from the precon snapshot.
+    The same facts object and ceiling are not walked again.
+    """
+    slot = getattr(budget_counts, "_slot", None)
+    if slot is None or slot[0] is not facts:
+        slot = (facts, {})
+        budget_counts._slot = slot
+    cached = slot[1].get(ceiling)
+    if cached is not None:
+        return cached
+    pioneer = 0
+    commander = 0
+    for deck in facts["decks"].values():
+        price = deck.get("price_usd")
+        if not isinstance(price, (int, float)) or price >= ceiling:
+            continue
+        fmt = deck.get("format")
+        if fmt == "pioneer":
+            pioneer += 1
+        elif fmt == "commander":
+            commander += 1
+        else:
+            raise ValueError(f"unexpected format under the ceiling: {fmt}")
+    result = {
+        "ceiling_usd": ceiling,
+        "lists": pioneer + commander,
+        "pioneer": pioneer,
+        "commander": commander,
+    }
+    slot[1][ceiling] = result
+    return result
+
+
+def budget_partial(facts: dict, ceiling: float = BUDGET_CEILING_USD) -> dict:
+    """Commander lists under the ceiling whose sum leaves a card out."""
+    partial = []
+    for deck in facts["decks"].values():
+        price = deck.get("price_usd")
+        if deck.get("format") != "commander":
+            continue
+        if not isinstance(price, (int, float)) or price >= ceiling:
+            continue
+        missing = deck.get("unpriced") or []
+        if missing:
+            partial.append(deck)
+    if any(len(deck.get("unpriced") or []) != 1 for deck in partial):
+        raise ValueError("partial commander lists do not each have one unpriced card")
+    names = sorted(deck.get("name") or "" for deck in partial)
+    expected = ["Mystic Intellect", "Nature's Vengeance"]
+    if names != expected:
+        raise ValueError(f"partial commander lists are {', '.join(names)}")
+    return {"lists": len(partial), "unpriced_each": 1 if partial else 0}
+
+
+def token_triumph_printing_usd() -> float:
+    decks = json.loads(EXAMPLE_DECKS_PATH.read_text(encoding="utf-8"))["decks"]
+    total = decks["token-triumph"]["analysis"]["total_cost_usd"]
+    if not isinstance(total, (int, float)):
+        raise ValueError("token triumph product printing missing")
+    return total
+
+
 def build_guide_math(facts: dict) -> dict:
     decks = unique_commander_decks(facts)
     if len(decks) != facts["summary"]["commander_precons"]:
@@ -276,6 +357,8 @@ def build_guide_math(facts: dict) -> dict:
     rules = RULES_PATH.read_text(encoding="utf-8")
     policy = bracket_policy(BRACKET_PATH.read_text(encoding="utf-8"))
     type_cards = json.loads(TYPES_PATH.read_text(encoding="utf-8"))["cards"]
+    budget = budget_counts(facts)
+    partial = budget_partial(facts)
     return {
         "unique_lists": len(decks),
         "opening_hand": OPENING_HAND,
@@ -306,6 +389,16 @@ def build_guide_math(facts: dict) -> dict:
         "bracket_ids": policy["ids"],
         "types": type_mix(facts, type_cards, decks),
         "color_width": color_widths(decks),
+        "limited_cards": cited_rule_number(rules, "100.2b", "minimum deck size of 40"),
+        "budget_ceiling_usd": budget["ceiling_usd"],
+        "budget_lists": budget["lists"],
+        "budget_pioneer": budget["pioneer"],
+        "budget_commander": budget["commander"],
+        "budget_shown": len(BUDGET_TABLE),
+        "budget_partial": partial["lists"],
+        "budget_unpriced_each": partial["unpriced_each"],
+        "archetype_plans": len(ARCHETYPE_PLANS),
+        "token_triumph_printing_usd": token_triumph_printing_usd(),
     }
 
 

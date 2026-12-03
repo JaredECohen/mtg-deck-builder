@@ -51,7 +51,7 @@ test("the sets hub table matches the pinned census and each precon's colors", ()
   assert.equal(fdn?.cards, 271);
   assert.equal(fdn?.precons[0]?.name, "Reign of Dragons");
   assert.equal(indexableStaticPaths().filter((path) => path.endsWith("-mtg-set-guide")).length, 19);
-  assert.equal(indexableStaticPaths().length, 52);
+  assert.equal(indexableStaticPaths().length, 55);
   for (const row of rows) {
     assert.ok(row.cards > 0);
     assert.equal(row.common + row.uncommon > 0, true);
