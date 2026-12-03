@@ -3,7 +3,7 @@
 //   node scripts/check-guides.mjs
 //
 // Checks, per article:
-// - frontmatter: title, description (120-170 chars), date, known category
+// - frontmatter: title, description (120-160 chars; 160 is seo.ts DESCRIPTION_MAX), date, known category
 // - one article per publishing day (the drip schedule)
 // - internal /blog links and `related` slugs resolve to a guide or category.
 //   Links to a guide scheduled later are fine: they render as plain text
@@ -61,7 +61,8 @@ for (const post of live) {
 
   if (!data.title) fail("missing title");
   const description = String(data.description ?? "");
-  if (description.length < 120 || description.length > 170) fail(`description is ${description.length} chars (want 120-170)`);
+  // 160 must match DESCRIPTION_MAX in ../src/lib/seo.ts (plain node cannot import that .ts).
+  if (description.length < 120 || description.length > 160) fail(`description is ${description.length} chars (want 120-160)`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) fail(`bad date "${date}"`);
   if (!CATEGORIES.has(String(data.category))) fail(`unknown category "${data.category}"`);
 
