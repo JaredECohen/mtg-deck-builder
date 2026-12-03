@@ -35,8 +35,11 @@ test("every guide's metadata title and description fit the limits", () => {
     const { data } = matter(fs.readFileSync(path.join(blogDir, file), "utf8"));
     if (data.draft === true || data.archived === true) continue;
     const title = documentTitle(String(data.title ?? ""));
-    const description = metaDescription(String(data.description ?? ""));
+    const raw = String(data.description ?? "");
+    const description = metaDescription(raw);
     assert.ok(title.length <= TITLE_MAX, `${file} title ${title.length}: ${title}`);
+    assert.ok(raw.length <= DESCRIPTION_MAX, `${file} raw description ${raw.length}`);
+    assert.equal(metaDescription(raw), raw);
     assert.ok(description.length <= DESCRIPTION_MAX, `${file} description ${description.length}`);
     assert.equal(socialTitle(String(data.title ?? "")).length <= TITLE_MAX, true);
   }
