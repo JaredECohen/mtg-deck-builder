@@ -138,7 +138,7 @@ test("a price that disagrees with the facts fixture fails", () => {
   const claims = JSON.parse(fs.readFileSync(path.join(fixtureDir, "bad-price.claims.json"), "utf8"));
   const body = fs.readFileSync(path.join(fixtureDir, "bad-price.mdx"), "utf8");
   const problems = claimProblems({ file: "bad-price.mdx", body, claims, facts });
-  assert.ok(problems.some((line) => line.includes("$38")));
+  assert.ok(problems.some((line) => line.includes("formats as $38,")));
   assert.ok(problems.some((line) => line.includes("$9.99")));
 });
 

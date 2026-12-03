@@ -311,6 +311,10 @@ def budget_partial(facts: dict, ceiling: float = BUDGET_CEILING_USD) -> dict:
             partial.append(deck)
     if any(len(deck.get("unpriced") or []) != 1 for deck in partial):
         raise ValueError("partial commander lists do not each have one unpriced card")
+    names = sorted(deck.get("name") or "" for deck in partial)
+    expected = ["Mystic Intellect", "Nature's Vengeance"]
+    if names != expected:
+        raise ValueError(f"partial commander lists are {', '.join(names)}")
     return {"lists": len(partial), "unpriced_each": 1 if partial else 0}
 
 

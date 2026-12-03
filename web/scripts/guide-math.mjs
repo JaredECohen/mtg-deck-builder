@@ -263,6 +263,11 @@ function budgetPartial(facts, ceiling = BUDGET_CEILING_USD) {
   if (partial.some((deck) => deck.unpriced.length !== 1)) {
     throw new Error("partial commander lists do not each have one unpriced card");
   }
+  const names = partial.map((deck) => deck.name).sort();
+  const expected = ["Mystic Intellect", "Nature's Vengeance"];
+  if (names.length !== expected.length || names.some((name, index) => name !== expected[index])) {
+    throw new Error(`partial commander lists are ${names.join(", ")}`);
+  }
   return { lists: partial.length, unpriced_each: partial.length ? 1 : 0 };
 }
 

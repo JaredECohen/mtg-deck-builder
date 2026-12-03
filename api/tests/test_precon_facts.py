@@ -238,6 +238,13 @@ def test_game_changer_drift_report_names_missing_and_extra_cards():
     assert names_in_oracle(lines) == ["Farewell"]
 
 
+def test_usd_whole_dollars_drop_the_cents():
+    from app.scripts.build_study_guides import format_fact
+
+    assert format_fact(50, "usd") == "$50"
+    assert format_fact(16.2, "usd") == "$16.20"
+
+
 def test_study_guide_template_calls_a_full_total_the_whole_list():
     from pathlib import Path
 

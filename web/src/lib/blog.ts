@@ -41,7 +41,7 @@ export const CATEGORIES = {
   "deck-archetypes": {
     label: "Deck Archetypes & Styles",
     description:
-      "Burn, control, and combo from the printed Pioneer lists, plus the deckbuilding fundamentals behind them: mana curves, budget lists, and your first Commander deck.",
+      "Burn, control, and combo from the printed Pioneer lists, sacrifice and mill plans, and the deckbuilding fundamentals behind them: mana curves, budget lists, and your first Commander deck.",
   },
   strategy: {
     label: "Strategy & Improvement",

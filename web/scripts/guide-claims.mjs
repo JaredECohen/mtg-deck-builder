@@ -64,16 +64,21 @@ export function formatFact(value, kind) {
 }
 
 function claimContextHas(context, text) {
-  if (String(context).includes(text)) return true;
+  const haystack = String(context);
+  if (text.startsWith("$") || text.endsWith("%")) {
+    const escaped = String(text).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp(`${escaped}(?!\\d)(?!\\.\\d)`).test(haystack);
+  }
+  if (haystack.includes(text)) return true;
   // The extractor stores spelled counts in lowercase. A heading can capitalize the same word.
   if (!/[A-Za-z]/.test(text) || /\d/.test(text)) return false;
   const escaped = String(text).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  return new RegExp(`(?<![\\d.])${escaped}(?!\\d)(?!\\.\\d)`, "i").test(context);
+  return new RegExp(`(?<![\\d.])${escaped}(?!\\d)(?!\\.\\d)`, "i").test(haystack);
 }
 
 function claimAppears(body, text) {
-  if (text.startsWith("$") || text.endsWith("%")) return body.includes(text);
-  const escaped = text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const escaped = String(text).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  if (text.startsWith("$") || text.endsWith("%")) return new RegExp(`${escaped}(?!\\d)(?!\\.\\d)`).test(body);
   // A sentence period is a boundary. A decimal point is not, so 12.8 is not "12" or "8".
   // Spelled counts are the same word in title case ("Four" is "four").
   const flags = /[A-Za-z]/.test(text) ? "i" : "";
