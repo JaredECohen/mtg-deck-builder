@@ -705,6 +705,24 @@ function structuralNoun(text, index, sentence, hints) {
   if (/^\s+spells\b/i.test(after) && /not lands|common and uncommon|spells total/i.test(sentence)) {
     return { kind: "curve_cards", phrase: "spells" };
   }
+  if (/page ceiling is\s+$/i.test(before)) return { kind: "budget_ceiling", phrase: "page ceiling" };
+  if (/ceiling filter keeps\s+$/i.test(before)) return { kind: "budget_lists", phrase: "ceiling filter" };
+  if (/^\s+of those lists are Pioneer Challenger decks\b/i.test(after)) {
+    return { kind: "budget_pioneer", phrase: "Pioneer Challenger" };
+  }
+  if (/^\s+of those lists are Commander products\b/i.test(after)) {
+    return { kind: "budget_commander", phrase: "Commander products" };
+  }
+  if (/Pioneer Challenger\s+\|\s+$/i.test(before)) return { kind: "challenger", phrase: "Pioneer Challenger" };
+  if (/Commander products\s+\|\s+$/i.test(before)) return { kind: "products", phrase: "Commander products" };
+  if (/Unique lists\s+\|\s+$/i.test(before)) return { kind: "unique_lists", phrase: "Unique lists" };
+  if (/official product decks\s+\|\s+$/i.test(before)) return { kind: "official_decks", phrase: "official product decks" };
+  if (/snapshot holds\s+$/i.test(before) && /^\s+Pioneer Challenger decks\b/i.test(after)) {
+    return { kind: "challenger", phrase: "Pioneer Challenger decks" };
+  }
+  if (/file holds\s+$/i.test(before) && /^\s+official product decks\b/i.test(after)) {
+    return { kind: "official_decks", phrase: "official product decks" };
+  }
   if (/\blists?\s+$/i.test(before.slice(-16)) || /^\s+lists?\b/i.test(after)) return { kind: "precons", phrase: "lists" };
   if (/draw count,\s+$/i.test(before)) return { kind: "deck_draw", phrase: "draw count", decks: deckNames };
   if (/ramp against\s+$/i.test(before) || /^\s+ramp against\b/i.test(after)) {
@@ -1278,6 +1296,11 @@ function guideMathDescriptor(rest) {
   if (head === "bracket_ids" && second) return { kind: "bracket_id", bracket: second };
   if (head === "types" && second && third) return { kind: "type_mix", name: second, stat: third };
   if (head === "color_width" && second && third === "decks") return { kind: "color_width", name: second };
+  if (head === "limited_cards") return { kind: "opening_deck", cards: "40" };
+  if (head === "budget_ceiling_usd") return { kind: "budget_ceiling" };
+  if (head === "budget_lists") return { kind: "budget_lists" };
+  if (head === "budget_pioneer") return { kind: "budget_pioneer" };
+  if (head === "budget_commander") return { kind: "budget_commander" };
   if (head === "hyper" && rest.length >= 4) {
     const bucket = second;
     const lands = third;

@@ -28,6 +28,7 @@ const TYPE_KEYS = ["land", "creature", "planeswalker", "instant", "sorcery", "en
 const OPENING_HAND = 7;
 const COMMANDER_CARDS = 99;
 const CONSTRUCTED_CARDS = 60;
+const BUDGET_CEILING_USD = 50;
 
 function pythonRound(value, digits) {
   const factor = 10 ** digits;
@@ -230,6 +231,19 @@ function landRow(population, lands) {
   };
 }
 
+export function budgetCounts(facts, ceiling = BUDGET_CEILING_USD) {
+  let pioneer = 0;
+  let commander = 0;
+  for (const deck of Object.values(facts.decks)) {
+    const price = deck.price_usd;
+    if (typeof price !== "number" || price >= ceiling) continue;
+    if (deck.format === "pioneer") pioneer += 1;
+    else if (deck.format === "commander") commander += 1;
+    else throw new Error(`unexpected format under the ceiling: ${deck.format}`);
+  }
+  return { ceiling_usd: ceiling, lists: pioneer + commander, pioneer, commander };
+}
+
 export function buildGuideMath(facts) {
   const decks = uniqueDecks(facts);
   const field = { lands: "land_count", ramp: "ramp_count", draw: "draw_count", removal: "removal_count" };
@@ -279,6 +293,11 @@ export function buildGuideMath(facts) {
     bracket_ids: policy.ids,
     types: typeMix(facts, JSON.parse(fs.readFileSync(TYPE_LINES_PATH, "utf8")).cards, decks),
     color_width: colorWidths(decks),
+    limited_cards: citedRuleNumber(rulesText, "100.2b", "minimum deck size of 40"),
+    budget_ceiling_usd: budgetCounts(facts).ceiling_usd,
+    budget_lists: budgetCounts(facts).lists,
+    budget_pioneer: budgetCounts(facts).pioneer,
+    budget_commander: budgetCounts(facts).commander,
   };
 }
 
@@ -502,6 +521,9 @@ export function claimsFor(slug, math) {
   if (slug === "how-to-play-magic-the-gathering") return playClaims(math);
   if (slug === "what-is-commander-edh") return commanderIdentityClaims(math);
   if (slug === "commander-brackets-explained") return bracketClaims(math);
+  if (slug === "mtg-formats-explained") return formatClaims(math);
+  if (slug === "budget-mtg-decks-under-50") return budgetClaims(math);
+  if (slug === "mtg-deck-archetypes-explained") return archetypeClaims(math);
   throw new Error(`no claims for ${slug}`);
 }
 
@@ -522,7 +544,7 @@ const CORE_FLOOR = "The core floor 154 is the list-only reading with no flagged 
 const UPGRADED_FLOOR = "The upgraded floor 17 is the next band.";
 const OPTIMIZED_FLOOR = "The optimized floor 3 is the smallest band.";
 const CREATIVE_PRICE = "Creative Energy's Scryfall sum is $58.93.";
-const GC_CAP = "Wizards' Commander format page allows up to 3 Game Changers.";
+const GC_CAP = "For the third bracket only, the Wizards Commander format page allows up to 3 Game Changers.";
 const GC_BANDS = "Brackets 1 and 2 allow none, Bracket 3 is where that cap starts, and Brackets 4 and 5 are unlimited.";
 
 const TYPE_LABELS = [
@@ -570,6 +592,53 @@ export function jobMedianLines(math) {
 
 export function gameChangerLines(facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"))) {
   return ["| Card | Precons |", ...facts.game_changers.map((row) => `| ${row.name} | ${row.precon_count} |`)];
+}
+
+function usdText(value) {
+  return `$${Number(value).toFixed(2)}`;
+}
+
+export function formatFamilyLines(facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"))) {
+  const summary = facts.summary;
+  return [
+    "| Family | Lists |",
+    `| Pioneer Challenger | ${summary.pioneer_challenger} |`,
+    `| Commander products | ${summary.commander_products} |`,
+    `| Unique lists | ${summary.commander_precons} |`,
+    `| Official product decks | ${summary.official_decks} |`,
+  ];
+}
+
+const BUDGET_DECKS = [
+  "mtgjson-AzoriusSpirits_Q06",
+  "mtgjson-MonoRedBurn_Q06",
+  "mtgjson-GraveDanger_SCD",
+  "mtgjson-TokenTriumph_SCD",
+];
+
+const ARCHETYPE_DECKS = [
+  "mtgjson-MonoRedBurn_Q06",
+  "mtgjson-DimirControl_Q08",
+  "mtgjson-LotusFieldCombo_Q06",
+];
+
+function deckStatLine(deck, columns) {
+  const cells = [deck.name, ...columns.map((key) => (key === "price_usd" ? usdText(deck.price_usd) : String(deck[key])))];
+  return `| ${cells.join(" | ")} |`;
+}
+
+export function budgetListLines(facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"))) {
+  return [
+    "| List | Lands | Scryfall sum |",
+    ...BUDGET_DECKS.map((id) => deckStatLine(facts.decks[id], ["land_count", "price_usd"])),
+  ];
+}
+
+export function archetypePlanLines(facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"))) {
+  return [
+    "| Plan | Lands | Ramp | Draw | Removal | Scryfall sum |",
+    ...ARCHETYPE_DECKS.map((id) => deckStatLine(facts.decks[id], ["land_count", "ramp_count", "draw_count", "removal_count", "price_usd"])),
+  ];
 }
 
 function playClaims(math) {
@@ -642,5 +711,96 @@ function bracketClaims(math) {
     claims.push(claim(String(row.precon_count), `game_changers.${index}.precon_count`, "int", line));
   });
   void math;
+  return claims;
+}
+
+const FORMAT_CONSTRUCTED = "Rule 100.2a is the 60-card deck.";
+const FORMAT_LIMITED = "Rule 100.2b is the 40-card deck.";
+const FORMAT_COMMANDER_DECK = "Rule 903.5a is the 100-card deck.";
+const FORMAT_PRODUCTS = "This census starts from 182 Commander products.";
+const FORMAT_PIONEER = "The snapshot holds 8 Pioneer Challenger decks.";
+const FORMAT_OFFICIAL = "The file holds 190 official product decks.";
+const FORMAT_BURN = "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76.";
+const BUDGET_CEILING = "The page ceiling is fifty.";
+const BUDGET_KEPT = "The ceiling filter keeps 31 lists.";
+const BUDGET_PIONEER = "Under that ceiling, 8 of those lists are Pioneer Challenger decks.";
+const BUDGET_COMMANDER = "Under that ceiling, 23 of those lists are Commander products.";
+const BUDGET_MEDIAN = "The fully priced unique lists have a price median of $75.41.";
+const ARCH_LAND = "The commander products' median land count is 38.";
+const ARCH_RAMP = "The commander products' median ramp count is 10.";
+const ARCH_DRAW = "The commander products' median draw count is 10.";
+const ARCH_REMOVAL = "The commander products' median removal count is 7.";
+const ARCH_PRICE = "That staffing sits under a price median of $75.41.";
+const ARCH_SPIRITS = "Azorius Spirits' land count is 23, and its Scryfall sum is $16.20.";
+const ARCH_SPIRITS_REMOVAL = "Azorius Spirits' removal count is 0.";
+const ARCH_STOMPY = "Gruul Stompy's land count is 25, and its Scryfall sum is $34.70.";
+const ARCH_STOMPY_RAMP = "Gruul Stompy's ramp count is 10.";
+
+function formatClaims(math) {
+  const facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"));
+  const lines = formatFamilyLines(facts);
+  const claims = [
+    claim("60", "guide_math.constructed_cards", "int", FORMAT_CONSTRUCTED),
+    claim("40", "guide_math.limited_cards", "int", FORMAT_LIMITED),
+    claim("100", "guide_math.commander_deck_size", "int", FORMAT_COMMANDER_DECK),
+    claim("20", "guide_math.starting_life", "int", PLAY_LIFE),
+    claim("40", "guide_math.commander_life", "int", PLAY_COMMANDER_LIFE),
+    claim("182", "summary.commander_products", "int", FORMAT_PRODUCTS),
+    claim("174", "guide_math.unique_lists", "int", LISTS),
+    claim("8", "summary.pioneer_challenger", "int", FORMAT_PIONEER),
+    claim("190", "summary.official_decks", "int", FORMAT_OFFICIAL),
+    claim("60", "guide_math.constructed_cards", "int", FORMAT_BURN),
+    claim("$24.76", "decks.mtgjson-MonoRedBurn_Q06.price_usd", "usd", FORMAT_BURN),
+    claim(String(facts.summary.pioneer_challenger), "summary.pioneer_challenger", "int", lines[1]),
+    claim(String(facts.summary.commander_products), "summary.commander_products", "int", lines[2]),
+    claim(String(math.unique_lists), "guide_math.unique_lists", "int", lines[3]),
+    claim(String(facts.summary.official_decks), "summary.official_decks", "int", lines[4]),
+  ];
+  return claims;
+}
+
+function budgetClaims() {
+  const facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"));
+  const claims = [
+    claim("fifty", "guide_math.budget_ceiling_usd", "words", BUDGET_CEILING),
+    claim("31", "guide_math.budget_lists", "int", BUDGET_KEPT),
+    claim("8", "guide_math.budget_pioneer", "int", BUDGET_PIONEER),
+    claim("23", "guide_math.budget_commander", "int", BUDGET_COMMANDER),
+    claim("$75.41", "guide_math.price_median", "usd", BUDGET_MEDIAN),
+  ];
+  for (const id of BUDGET_DECKS) {
+    const deck = facts.decks[id];
+    const line = deckStatLine(deck, ["land_count", "price_usd"]);
+    claims.push(claim(String(deck.land_count), `decks.${id}.land_count`, "int", line));
+    claims.push(claim(usdText(deck.price_usd), `decks.${id}.price_usd`, "usd", line));
+  }
+  return claims;
+}
+
+function archetypeClaims(math) {
+  const facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"));
+  const claims = [
+    claim("174", "guide_math.unique_lists", "int", LISTS),
+    claim(numText(math.counts.lands.median), "guide_math.counts.lands.median", "num", ARCH_LAND),
+    claim(numText(math.counts.ramp.median), "guide_math.counts.ramp.median", "num", ARCH_RAMP),
+    claim(numText(math.counts.draw.median), "guide_math.counts.draw.median", "num", ARCH_DRAW),
+    claim(numText(math.counts.removal.median), "guide_math.counts.removal.median", "num", ARCH_REMOVAL),
+    claim("$75.41", "guide_math.price_median", "usd", ARCH_PRICE),
+    claim("23", "decks.mtgjson-AzoriusSpirits_Q06.land_count", "int", ARCH_SPIRITS),
+    claim("$16.20", "decks.mtgjson-AzoriusSpirits_Q06.price_usd", "usd", ARCH_SPIRITS),
+    claim("0", "decks.mtgjson-AzoriusSpirits_Q06.removal_count", "int", ARCH_SPIRITS_REMOVAL),
+    claim("25", "decks.mtgjson-GruulStompy_Q08.land_count", "int", ARCH_STOMPY),
+    claim("$34.70", "decks.mtgjson-GruulStompy_Q08.price_usd", "usd", ARCH_STOMPY),
+    claim("10", "decks.mtgjson-GruulStompy_Q08.ramp_count", "int", ARCH_STOMPY_RAMP),
+  ];
+  for (const id of ARCHETYPE_DECKS) {
+    const deck = facts.decks[id];
+    const line = deckStatLine(deck, ["land_count", "ramp_count", "draw_count", "removal_count", "price_usd"]);
+    claims.push(claim(String(deck.land_count), `decks.${id}.land_count`, "int", line));
+    claims.push(claim(String(deck.ramp_count), `decks.${id}.ramp_count`, "int", line));
+    claims.push(claim(String(deck.draw_count), `decks.${id}.draw_count`, "int", line));
+    claims.push(claim(String(deck.removal_count), `decks.${id}.removal_count`, "int", line));
+    claims.push(claim(usdText(deck.price_usd), `decks.${id}.price_usd`, "usd", line));
+  }
   return claims;
 }

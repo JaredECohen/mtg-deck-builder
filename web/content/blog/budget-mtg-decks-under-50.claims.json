@@ -1,0 +1,80 @@
+[
+  {
+    "text": "fifty",
+    "path": "guide_math.budget_ceiling_usd",
+    "as": "words",
+    "context": "The page ceiling is fifty."
+  },
+  {
+    "text": "31",
+    "path": "guide_math.budget_lists",
+    "as": "int",
+    "context": "The ceiling filter keeps 31 lists."
+  },
+  {
+    "text": "8",
+    "path": "guide_math.budget_pioneer",
+    "as": "int",
+    "context": "Under that ceiling, 8 of those lists are Pioneer Challenger decks."
+  },
+  {
+    "text": "23",
+    "path": "guide_math.budget_commander",
+    "as": "int",
+    "context": "Under that ceiling, 23 of those lists are Commander products."
+  },
+  {
+    "text": "$75.41",
+    "path": "guide_math.price_median",
+    "as": "usd",
+    "context": "The fully priced unique lists have a price median of $75.41."
+  },
+  {
+    "text": "23",
+    "path": "decks.mtgjson-AzoriusSpirits_Q06.land_count",
+    "as": "int",
+    "context": "| Azorius Spirits | 23 | $16.20 |"
+  },
+  {
+    "text": "$16.20",
+    "path": "decks.mtgjson-AzoriusSpirits_Q06.price_usd",
+    "as": "usd",
+    "context": "| Azorius Spirits | 23 | $16.20 |"
+  },
+  {
+    "text": "20",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.land_count",
+    "as": "int",
+    "context": "| Mono-Red Burn | 20 | $24.76 |"
+  },
+  {
+    "text": "$24.76",
+    "path": "decks.mtgjson-MonoRedBurn_Q06.price_usd",
+    "as": "usd",
+    "context": "| Mono-Red Burn | 20 | $24.76 |"
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-GraveDanger_SCD.land_count",
+    "as": "int",
+    "context": "| Grave Danger | 39 | $23.86 |"
+  },
+  {
+    "text": "$23.86",
+    "path": "decks.mtgjson-GraveDanger_SCD.price_usd",
+    "as": "usd",
+    "context": "| Grave Danger | 39 | $23.86 |"
+  },
+  {
+    "text": "39",
+    "path": "decks.mtgjson-TokenTriumph_SCD.land_count",
+    "as": "int",
+    "context": "| Token Triumph | 39 | $29.49 |"
+  },
+  {
+    "text": "$29.49",
+    "path": "decks.mtgjson-TokenTriumph_SCD.price_usd",
+    "as": "usd",
+    "context": "| Token Triumph | 39 | $29.49 |"
+  }
+]

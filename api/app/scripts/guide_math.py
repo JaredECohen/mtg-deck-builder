@@ -245,6 +245,36 @@ def _land_row(population: int, lands: int) -> dict:
     }
 
 
+BUDGET_CEILING_USD = 50
+
+
+def budget_counts(facts: dict, ceiling: float = BUDGET_CEILING_USD) -> dict:
+    """Lists whose Scryfall sum is strictly under the page ceiling.
+
+    The ceiling is the question the budget page asks. It is not a card price.
+    Every compared sum is that deck's price_usd from the precon snapshot.
+    """
+    pioneer = 0
+    commander = 0
+    for deck in facts["decks"].values():
+        price = deck.get("price_usd")
+        if not isinstance(price, (int, float)) or price >= ceiling:
+            continue
+        fmt = deck.get("format")
+        if fmt == "pioneer":
+            pioneer += 1
+        elif fmt == "commander":
+            commander += 1
+        else:
+            raise ValueError(f"unexpected format under the ceiling: {fmt}")
+    return {
+        "ceiling_usd": ceiling,
+        "lists": pioneer + commander,
+        "pioneer": pioneer,
+        "commander": commander,
+    }
+
+
 def build_guide_math(facts: dict) -> dict:
     decks = unique_commander_decks(facts)
     if len(decks) != facts["summary"]["commander_precons"]:
@@ -306,6 +336,11 @@ def build_guide_math(facts: dict) -> dict:
         "bracket_ids": policy["ids"],
         "types": type_mix(facts, type_cards, decks),
         "color_width": color_widths(decks),
+        "limited_cards": cited_rule_number(rules, "100.2b", "minimum deck size of 40"),
+        "budget_ceiling_usd": budget_counts(facts)["ceiling_usd"],
+        "budget_lists": budget_counts(facts)["lists"],
+        "budget_pioneer": budget_counts(facts)["pioneer"],
+        "budget_commander": budget_counts(facts)["commander"],
     }
 
 
