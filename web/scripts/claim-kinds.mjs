@@ -710,6 +710,8 @@ function structuralNoun(text, index, sentence, hints) {
     return { kind: "budget_ceiling", phrase: "page ceiling" };
   }
   if (/lists under\s+\$?$/i.test(before)) return { kind: "budget_ceiling", phrase: "page ceiling" };
+  if (/decks under\s+\$?$/i.test(before)) return { kind: "budget_ceiling", phrase: "page ceiling" };
+  if (/add up under\s+\$?$/i.test(before)) return { kind: "budget_ceiling", phrase: "page ceiling" };
   if (text[index] === "$" && /product-printing total is\s+\$?$/i.test(before)) {
     return { kind: "product_printing", phrase: "product-printing", decks: ["Token Triumph"] };
   }
@@ -721,7 +723,7 @@ function structuralNoun(text, index, sentence, hints) {
     return { kind: "budget_commander", phrase: "Commander lists" };
   }
   const spelled = (text.slice(index).match(/^[A-Za-z]+/) || [""])[0];
-  if (/^four$/i.test(spelled) && /of the\s+\d+\s+lists/i.test(text.slice(index))) {
+  if (/^four$/i.test(spelled) && (/of the\s+\d+\s+lists/i.test(text.slice(index)) || /^\s+examples\b/i.test(text.slice(index + spelled.length)))) {
     return { kind: "budget_shown", phrase: "shown lists" };
   }
   if (/^eight$/i.test(spelled) && /Challenger sums/i.test(sentence)) {
@@ -796,7 +798,7 @@ function structuralNoun(text, index, sentence, hints) {
     return { kind: "unique_lists", phrase: "unique lists" };
   }
   if (/^-card library\b/i.test(after)) return { kind: "opening_deck", cards: number, phrase: "card library" };
-  if (/-card\b(?:\s+[A-Za-z][A-Za-z'-]*){0,6}\s+deck\b/i.test(after)) {
+  if (/-card\b(?:\s+[A-Za-z][A-Za-z'-]*){0,6}\s+decks?\b/i.test(after)) {
     return { kind: "opening_deck", cards: number, phrase: "card deck" };
   }
   if (/-card hands\b/i.test(after)) return { kind: "opening_hand", phrase: "card hands" };

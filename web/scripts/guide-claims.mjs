@@ -101,6 +101,8 @@ function censusNumberWord(word, after, before = "") {
   if (lower === "one" && /^\s+color\b/i.test(after) && /\bmore than\s+$/i.test(before)) return false;
   // "a rare one" is a pronoun for the count just named, not a second census figure.
   if (lower === "one" && /\brare\s+$/i.test(before)) return false;
+  // "each one" points at the thing just named ("each bracket"), not a count of one.
+  if (lower === "one" && /\beach\s+$/i.test(before)) return false;
   return true;
 }
 
@@ -418,12 +420,15 @@ export function cardDeckProblems({ file, text, decks }) {
  * Templated guides. Each claim's formatted fact must equal its text, the text
  * must appear in the prose, and every literal in the prose must be a claim.
  */
-export function claimProblems({ file, body, claims, facts }) {
+export function claimProblems({ file, body, claims, facts, extra = "" }) {
   const problems = [];
   if (!Array.isArray(claims) || !claims.length) {
     problems.push(`${file}: missing claims for a templated guide`);
     return problems;
   }
+  // A description can be the sentence a headline number binds to. The body
+  // scan below still only counts literals in the article.
+  const page = extra ? `${extra}\n${body}` : body;
   const texts = [];
   for (const claim of claims) {
     const value = factAt(facts, claim.path);
@@ -435,7 +440,7 @@ export function claimProblems({ file, body, claims, facts }) {
     if (formatted !== claim.text) {
       problems.push(`${file}: claim ${claim.path} formats as ${formatted}, prose says ${claim.text}`);
     }
-    if (!claim.context || !body.includes(claim.context)) {
+    if (!claim.context || !page.includes(claim.context)) {
       problems.push(`${file}: claim ${claim.text} is not tied to its sentence`);
     } else if (!claimContextHas(claim.context, claim.text)) {
       problems.push(`${file}: claim context for ${claim.text} does not contain that value`);

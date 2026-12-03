@@ -493,6 +493,7 @@ export function claimsFor(slug, math) {
     return [
       claim("99", "guide_math.commander_cards", "int", "Commander mulligans start from a 99-card library."),
       claim("60", "guide_math.constructed_cards", "int", "Constructed mulligans start from a 60-card library."),
+      claim("60", "guide_math.constructed_cards", "int", MULLIGAN_DESCRIPTION),
       claim("60", "guide_math.constructed_cards", "int", LOTUS),
       claim("7", "guide_math.opening_hand", "int", "The opening draw is 7 cards, which rule 103.5 calls the normal starting hand size."),
       claim("7", "guide_math.opening_hand", "int", EXACT_SHARE),
@@ -571,6 +572,8 @@ const PLAY_LIFE = "The constructed starting life total is 20.";
 const PLAY_COMMANDER_LIFE = "The commander starting life total is 40.";
 const PLAY_DAMAGE = "The commander combat damage total is 21.";
 const PLAY_DECK = "Rule 903.5a is the 100-card deck.";
+const COMMANDER_DESCRIPTION = "What Commander (EDH) is: a 100-card deck led by a legendary commander, with starting life and commander damage, plus how official precons are built.";
+const MULLIGAN_DESCRIPTION = "When to keep or mulligan your opening hand in Magic, and how the London mulligan changes land odds for Commander and 60-card decks.";
 const PLAY_HAND = "Rule 103.5 and rule 903.7 both draw 7-card hands.";
 const PLAY_LIBRARY = "The library under a single commander is a 99-card library.";
 const PLAY_BURN = "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76.";
@@ -712,6 +715,7 @@ function commanderIdentityClaims(math) {
     claim("40", "guide_math.commander_life", "int", PLAY_COMMANDER_LIFE),
     claim("21", "guide_math.commander_damage", "int", PLAY_DAMAGE),
     claim("100", "guide_math.commander_deck_size", "int", PLAY_DECK),
+    claim("100", "guide_math.commander_deck_size", "int", COMMANDER_DESCRIPTION),
     claim(String(top.decks), "summary.color_identity.0.decks", "int", IDENTITY_SENTENCE),
     claim(pctText(top.pct), "summary.color_identity.0.pct", "pct", IDENTITY_SENTENCE),
     claim("$53.62", "decks.mtgjson-JeskaiStriker_TDC.price_usd", "usd", JESKAI_PRICE),
@@ -762,6 +766,7 @@ const FORMAT_PIONEER = "The snapshot holds 8 Pioneer Challenger decks.";
 const FORMAT_OFFICIAL = "The file holds 190 official product decks.";
 const FORMAT_LISTS = "Without anthology reprints, that is 174 unique lists.";
 const FORMAT_BURN = "Mono-Red Burn is a 60-card Pioneer Challenger deck, and its Scryfall sum is $24.76.";
+const BUDGET_DESCRIPTION = "Budget MTG decks under $50: official Commander and Pioneer lists whose cards add up under $50, with four examples and their land counts.";
 const BUDGET_CEILING = "The page ceiling is $50.";
 const BUDGET_CEILING_WORD = "The $50 in the first paragraph is that ceiling.";
 const BUDGET_HEADING = "## Four of the 31 lists under $50";
@@ -810,6 +815,8 @@ function formatClaims(math) {
 function budgetClaims() {
   const facts = JSON.parse(fs.readFileSync(PRECON_FACTS_PATH, "utf8"));
   const claims = [
+    claim("$50", "guide_math.budget_ceiling_usd", "usd", BUDGET_DESCRIPTION),
+    claim("four", "guide_math.budget_shown", "words", BUDGET_DESCRIPTION),
     claim("$50", "guide_math.budget_ceiling_usd", "usd", BUDGET_CEILING),
     claim("$50", "guide_math.budget_ceiling_usd", "usd", BUDGET_CEILING_WORD),
     claim("$50", "guide_math.budget_ceiling_usd", "usd", BUDGET_HEADING),
