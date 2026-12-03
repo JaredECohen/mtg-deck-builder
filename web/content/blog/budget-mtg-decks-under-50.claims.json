@@ -3,6 +3,18 @@
     "text": "$50",
     "path": "guide_math.budget_ceiling_usd",
     "as": "usd",
+    "context": "Budget MTG decks under $50: official Commander and Pioneer lists whose cards add up under $50, with four examples and their land counts."
+  },
+  {
+    "text": "four",
+    "path": "guide_math.budget_shown",
+    "as": "words",
+    "context": "Budget MTG decks under $50: official Commander and Pioneer lists whose cards add up under $50, with four examples and their land counts."
+  },
+  {
+    "text": "$50",
+    "path": "guide_math.budget_ceiling_usd",
+    "as": "usd",
     "context": "The page ceiling is $50."
   },
   {

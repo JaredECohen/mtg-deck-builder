@@ -15,6 +15,12 @@
     "text": "60",
     "path": "guide_math.constructed_cards",
     "as": "int",
+    "context": "When to keep or mulligan your opening hand in Magic, and how the London mulligan changes land odds for Commander and 60-card decks."
+  },
+  {
+    "text": "60",
+    "path": "guide_math.constructed_cards",
+    "as": "int",
     "context": "Lotus Field Combo is a 60-card Pioneer Challenger deck with 24 lands, and its Scryfall sum is $43.67."
   },
   {

@@ -24,6 +24,12 @@
     "context": "Rule 903.5a is the 100-card deck."
   },
   {
+    "text": "100",
+    "path": "guide_math.commander_deck_size",
+    "as": "int",
+    "context": "What Commander (EDH) is: a 100-card deck led by a legendary commander, with starting life and commander damage, plus how official precons are built."
+  },
+  {
     "text": "13",
     "path": "summary.color_identity.0.decks",
     "as": "int",

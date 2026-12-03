@@ -47,7 +47,7 @@ export function reviewPost({ file, data, body, exampleIds, claims = null, facts 
   const title = data?.title ?? "";
   const description = data?.description ?? "";
   if (claims) {
-    for (const problem of claimProblems({ file, body, claims, facts })) problems.push(problem);
+    for (const problem of claimProblems({ file, body, claims, facts, extra: description })) problems.push(problem);
     for (const problem of headlineLiteralProblems({ file, title, description, claims, facts })) problems.push(problem);
   } else if (catalog) {
     for (const problem of legacyClaimProblems({ file, body, catalog, exampleIds })) problems.push(problem);
